@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $1.29 (2026-11-27, ledger)
-- **Since first found:** **-13.4%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: -13.4% vs IWM +0.7% = **-14.1 pts** vs IWM; direction 0, tracked only (10 days)
+- **Latest price:** $1.30 (2026-11-30, ledger)
+- **Since first found:** **-12.4%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: -12.4% vs IWM +0.7% = **-13.1 pts** vs IWM; direction 0, tracked only (13 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TE ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | -19.1% | -22.0% | $57.2M | $1.49 | $1.49 | $1.29 | -13.4% | -13.4% | +0.7% |  | 10 | live |
-| 2026-11-17 | `setup_supply_atm` | 0 | -34.9% | -10.7% | $58.0M | $1.33 | $1.30 | $1.29 | -3.0% | -0.8% | +2.1% |  | 9 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | -19.1% | -22.0% | $57.2M | $1.49 | $1.49 | $1.30 | -12.4% | -12.4% | +0.7% |  | 13 | live |
+| 2026-11-17 | `setup_supply_atm` | 0 | -34.9% | -10.7% | $58.0M | $1.33 | $1.30 | $1.30 | -1.9% | +0.4% | +2.1% |  | 12 | live |

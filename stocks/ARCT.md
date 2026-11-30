@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `strategic_placement` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $8.56 (2026-11-27, ledger)
-- **Since first found:** **+7.4%** (found 2026-11-17 via `strategic_placement` at $7.97). From the next open $8.00: +7.0% vs IWM +2.1% = **+4.9 pts** vs IWM; direction 0, tracked only (9 days)
+- **Latest price:** $8.85 (2026-11-30, ledger)
+- **Since first found:** **+11.0%** (found 2026-11-17 via `strategic_placement` at $7.97). From the next open $8.00: +10.6% vs IWM +2.1% = **+8.5 pts** vs IWM; direction 0, tracked only (12 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 31 May 2027: ARCT: Meiji license deadline; otherwise ARCT refunds about $11.1M of Meiji premium
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for ARCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-17 | `strategic_placement` | 0 | -12.4% | -4.1% | $6.8M | $7.97 | $8.00 | $8.56 | +7.4% | +7.0% | +2.1% |  | 9 | live |
+| 2026-11-17 | `strategic_placement` | 0 | -12.4% | -4.1% | $6.8M | $7.97 | $8.00 | $8.85 | +11.0% | +10.6% | +2.1% |  | 12 | live |

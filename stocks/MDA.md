@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $29.04 (2026-11-27, ledger) · 1d +6.6%, 5d +8.5%, 20d -0.3% (market context, 2026-11-27)
-- **Since first found:** **+5.3%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +7.0% vs IWM +0.9% = **+6.2 pts** vs IWM; direction +1 → excess +6.2% (43 days)
+- **Latest price:** $30.00 (2026-11-30, ledger) · 1d +2.8%, 5d +16.7%, 20d +10.2% (market context, 2026-11-30)
+- **Since first found:** **+8.8%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +10.6% vs IWM +0.9% = **+9.7 pts** vs IWM; direction +1 → excess +9.7% (46 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: MDA +8.5% 5d vs peer median -0.1%; peers didn't move with it. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-11-27)
+- **Peers / sympathy:** no flag (self 5d +16.7% vs peer median +15.1%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 31 Aug 2027: MDA: latest end of the hedging period on CSG's cash-settled swap
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-28](../scans/2026-11-28.md#press-releases)**: Press: MDA SPACE COMPLETES ACQUISITION OF BLUE CANYON TECHNOLOGIES (PR Newswire, published Fri 27 Nov) ([release](https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-blue-canyon-technologies-302951817.html))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **MDA:** CSG's swap on 1,737,572 shares (1.07%). ([triage](../watch/digests/2026-11-25-triage.md)) · Filings: `SCHEDULE 13D/A` 24 Nov
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1857047/000121390026123797/0001213900-26-123797-index.htm))
 - **[2026-11-11](../scans/2026-11-11.md#triage-notes)**: Triage: **TWST, MDA, BMM** 13G/13G-A: passive holders, no change. **GPRO** 8-K: furnishes the 12b-25 numbers. ([triage](../watch/digests/2026-11-11-triage.md)) · Filings: `SCHEDULE 13G/A` 10 Nov
@@ -37,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for MDA ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $29.04 | +5.3% | +7.0% | +0.9% | +6.2% | 43 | live |
-| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $29.04 | +1.3% | +1.3% | -0.6% |  | 42 | live |
+| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $30.00 | +8.8% | +10.6% | +0.9% | +9.7% | 46 | live |
+| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $30.00 | +4.6% | +4.6% | -0.6% |  | 45 | live |

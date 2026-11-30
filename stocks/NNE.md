@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $9.54 (2026-11-27, ledger)
-- **Since first found:** **-38.9%** (found 2026-10-02 via `8k_tender_offer` at $15.62). From the next open $15.70: -39.2% vs IWM -2.9% = **-36.4 pts** vs IWM; direction 0, tracked only (53 days)
+- **Latest price:** $10.15 (2026-11-30, ledger)
+- **Since first found:** **-35.0%** (found 2026-10-02 via `8k_tender_offer` at $15.62). From the next open $15.70: -35.4% vs IWM -2.9% = **-32.5 pts** vs IWM; direction 0, tracked only (56 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for NNE ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-02 | `8k_tender_offer` | 0 | -7.6% | -0.7% | $32.3M | $15.62 | $15.70 | $9.54 | -38.9% | -39.2% | -2.9% |  | 53 | live |
-| 2026-10-15 | `linked_peer` | 0 | -18.7% | +4.5% | $34.2M | $13.59 | $13.57 | $9.54 | -29.8% | -29.7% | -0.6% |  | 42 | live |
+| 2026-10-02 | `8k_tender_offer` | 0 | -7.6% | -0.7% | $32.3M | $15.62 | $15.70 | $10.15 | -35.0% | -35.4% | -2.9% |  | 56 | live |
+| 2026-10-15 | `linked_peer` | 0 | -18.7% | +4.5% | $34.2M | $13.59 | $13.57 | $10.15 | -25.3% | -25.2% | -0.6% |  | 45 | live |
