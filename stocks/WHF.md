@@ -88,8 +88,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.07 (2026-11-30, ledger) · 1d -2.1%, 5d +1.5%, 20d +1.2% (market context, 2026-11-30)
-- **Since first found:** **+15.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +16.1% vs IWM -2.3% = **+18.4 pts** vs IWM; direction +1 → excess +18.4% (62 days)
+- **Latest price:** $8.09 (2026-11-30, ledger) · 1d -1.9%, 5d +1.7%, 20d +1.4% (market context, 2026-11-30)
+- **Since first found:** **+16.0%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +16.3% vs IWM -2.1% = **+18.5 pts** vs IWM; direction +1 → excess +18.5% (62 days)
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 1 Dec 2026: WHF: $85M notes mature in December, check refinancing
@@ -122,4 +122,4 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.07 | +15.8% | +16.1% | -2.3% | +18.4% | 62 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.09 | +16.0% | +16.3% | -2.1% | +18.5% | 62 | live |

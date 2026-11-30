@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $9.11 (2026-11-30, ledger) · 1d +1.1%, 5d +24.4%, 20d -6.6% (market context, 2026-11-30)
-- **Since first found:** **+24.4%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +2.9% vs IWM +2.9% = **+0.0 pts** vs IWM; direction 0, tracked only (7 days)
+- **Latest price:** $9.14 (2026-11-30, ledger) · 1d +1.1%, 5d +24.4%, 20d -6.6% (market context, 2026-11-30)
+- **Since first found:** **+24.8%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +3.2% vs IWM +3.1% = **+0.1 pts** vs IWM; direction 0, tracked only (7 days)
 - **Peers / sympathy:** solo_move: KNOP +24.4% 5d vs peer median +6.5%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: KNOP: annual meeting, 2pm UK (WATCH T024)
@@ -31,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.11 | +24.4% | +2.9% | +2.9% |  | 7 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.14 | +24.8% | +3.2% | +3.1% |  | 7 | live |

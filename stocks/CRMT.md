@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `distress_avoid` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $0.181 (2026-11-30, ledger) · 1d -37.6%, 5d -75.2%, 20d -82.6% (market context, 2026-11-30)
-- **Since first found:** **-85.5%** (found 2026-10-08 via `8k_strategic_review` at $1.25). From the next open $1.26: -85.7% vs IWM -1.6% = **-84.1 pts** vs IWM; direction +1 → excess -84.1% (52 days)
+- **Latest price:** $0.177 (2026-11-30, ledger) · 1d -39.7%, 5d -76.0%, 20d -83.2% (market context, 2026-11-30)
+- **Since first found:** **-85.8%** (found 2026-10-08 via `8k_strategic_review` at $1.25). From the next open $1.26: -85.9% vs IWM -1.4% = **-84.5 pts** vs IWM; direction +1 → excess -84.5% (52 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: CRMT -75.2% 5d vs peer median +4.2%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: CRMT -76.0% 5d vs peer median +4.3%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-11-30)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 21 Feb 2027: CRMT: sale deadline under the Chapter 11 plan ($2.5M for common holders; AVOID register)
@@ -46,7 +46,7 @@ Every [ledger](../ledger/LEDGER.md) row for CRMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_strategic_review` | +1 | +9.8% | +11.6% | $756k | $1.25 | $1.26 | $0.181 | -85.5% | -85.7% | -1.6% | -84.1% | 52 | live |
-| 2026-10-10 | `distress_avoid` | 0 | +27.6% | +8.0% | $495k | $1.35 | $1.36 | $0.181 | -86.6% | -86.7% | -1.7% |  | 49 | live |
-| 2026-10-15 | `8k_strategic_review` | +1 | +21.4% | -0.7% | $420k | $1.35 | $1.36 | $0.181 | -86.6% | -86.7% | -0.6% | -86.1% | 45 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 | -23.7% | -53.5% | $486k | $0.330 | $0.320 | $0.181 | -45.2% | -43.5% | +4.0% | -47.5% | 5 | live |
+| 2026-10-08 | `8k_strategic_review` | +1 | +9.8% | +11.6% | $756k | $1.25 | $1.26 | $0.177 | -85.8% | -85.9% | -1.4% | -84.5% | 52 | live |
+| 2026-10-10 | `distress_avoid` | 0 | +27.6% | +8.0% | $495k | $1.35 | $1.36 | $0.177 | -86.8% | -87.0% | -1.5% |  | 49 | live |
+| 2026-10-15 | `8k_strategic_review` | +1 | +21.4% | -0.7% | $420k | $1.35 | $1.36 | $0.177 | -86.8% | -87.0% | -0.5% | -86.5% | 45 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 | -23.7% | -53.5% | $486k | $0.330 | $0.320 | $0.177 | -46.2% | -44.5% | +4.2% | -48.7% | 5 | live |
