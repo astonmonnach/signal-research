@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
 - **Latest price:** $14.56 (2026-11-30, ledger) · 1d -2.2%, 5d +0.4%, 20d -7.8% (market context, 2026-11-30)
-- **Since first found:** **-10.1%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -11.9% vs IWM -3.2% = **-8.7 pts** vs IWM; direction 0, tracked only (32 days)
+- **Since first found:** **-10.1%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -11.9% vs IWM -3.1% = **-8.7 pts** vs IWM; direction 0, tracked only (32 days)
 - **Peers / sympathy:** no flag (self 5d +0.4% vs peer median +4.6%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 30 Nov 2026: NPB: CMG purchase of the retail mortgage channels expected to complete (T017)
@@ -36,4 +36,4 @@ Every [ledger](../ledger/LEDGER.md) row for NPB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $14.56 | -10.1% | -11.9% | -3.2% |  | 32 | live |
+| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $14.56 | -10.1% | -11.9% | -3.1% |  | 32 | live |

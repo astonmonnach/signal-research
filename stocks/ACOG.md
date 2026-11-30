@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `insider_buy` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
 - **Latest price:** $10.20 (2026-11-30, ledger)
-- **Since first found:** **+18.5%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +18.6% vs IWM -1.2% = **+19.9 pts** vs IWM; direction 0, tracked only (40 days)
+- **Since first found:** **+18.5%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +18.6% vs IWM -1.2% = **+19.8 pts** vs IWM; direction 0, tracked only (40 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

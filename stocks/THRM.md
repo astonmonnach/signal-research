@@ -104,7 +104,7 @@
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-29 (watchlist thread (X 29 Sep)); `insider_cluster` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
 - **Latest price:** $30.58 (2026-11-30, ledger) · 1d -1.4%, 5d +8.7%, 20d -1.2% (market context, 2026-11-30)
-- **Since first found:** **-3.7%** (found 2026-09-29 via `idea_merger` at $33.92). From the next open $34.08: -4.2% vs IWM -2.4% = **-1.8 pts** vs IWM; direction 0, tracked only (61 days). Includes +$2.07 cash (special_dividend)
+- **Since first found:** **-3.7%** (found 2026-09-29 via `idea_merger` at $33.92). From the next open $34.08: -4.2% vs IWM -2.4% = **-1.9 pts** vs IWM; direction 0, tracked only (61 days). Includes +$2.07 cash (special_dividend)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** solo_move: THRM +8.7% 5d vs peer median +3.6%; peers didn't move with it. Peer groups: auto parts (6), SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -141,6 +141,6 @@ Every [ledger](../ledger/LEDGER.md) row for THRM ([rules](../ledger/RULES.md)): 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-09-29 | `idea_merger` | 0 | -7.4% | +0.9% | $15.0M | $33.92 | $34.08 | $30.58 | -3.7% | -4.2% | -2.4% |  | 61 | live |
 | 2026-10-09 | `8k_merger_agreement` | 0 | -11.0% | -0.8% | $59.9M | $29.68 | $29.62 | $30.58 | +3.0% | +3.2% | -1.8% |  | 49 | live |
-| 2026-10-27 | `insider_cluster` | 0 | -0.1% | +11.3% | $87.5M | $31.82 | $31.96 | $30.58 | -3.9% | -4.3% | -2.5% |  | 33 | live |
+| 2026-10-27 | `insider_cluster` | 0 | -0.1% | +11.3% | $87.5M | $31.82 | $31.96 | $30.58 | -3.9% | -4.3% | -2.4% |  | 33 | live |
 
 _Corporate-action adjustment: +$2.07 cash (special_dividend)._

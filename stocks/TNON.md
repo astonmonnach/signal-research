@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
 - **Latest price:** $1.17 (2026-11-30, ledger)
-- **Since first found:** **-59.5%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -58.5% vs IWM +0.0% = **-58.5 pts** vs IWM; direction -1 → excess +58.5% (47 days)
+- **Since first found:** **-59.5%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -58.5% vs IWM +0.1% = **-58.6 pts** vs IWM; direction -1 → excess +58.6% (47 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for TNON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.17 | -59.5% | -58.5% | +0.0% | +58.5% | 47 | live |
-| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.17 | -46.8% | -46.8% | -1.0% |  | 35 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.17 | -34.6% | -33.1% | -2.0% | +31.1% | 17 | live |
+| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.17 | -59.5% | -58.5% | +0.1% | +58.6% | 47 | live |
+| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.17 | -46.8% | -46.8% | -0.9% |  | 35 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.17 | -34.6% | -33.1% | -1.9% | +31.2% | 17 | live |

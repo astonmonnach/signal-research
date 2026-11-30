@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
 - **Latest price:** $187.74 (2026-11-30, ledger)
-- **Since first found:** **-26.0%** (found 2026-10-05 via `longterm_research` at $253.62). From the next open $253.20: -25.9% vs IWM -3.9% = **-22.0 pts** vs IWM; direction 0, tracked only (55 days)
+- **Since first found:** **-26.0%** (found 2026-10-05 via `longterm_research` at $253.62). From the next open $253.20: -25.9% vs IWM -3.8% = **-22.1 pts** vs IWM; direction 0, tracked only (55 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for VRT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -0.4% | +0.6% | $1340.3M | $253.62 | $253.20 | $187.74 | -26.0% | -25.9% | -3.9% |  | 55 | live |
-| 2026-10-27 | `8k_merger_agreement` | 0 | -3.1% | +4.4% | $1296.7M | $208.56 | $243.00 | $187.74 | -10.0% | -22.7% | -2.5% |  | 33 | live |
+| 2026-10-05 | `longterm_research` | 0 | -0.4% | +0.6% | $1340.3M | $253.62 | $253.20 | $187.74 | -26.0% | -25.9% | -3.8% |  | 55 | live |
+| 2026-10-27 | `8k_merger_agreement` | 0 | -3.1% | +4.4% | $1296.7M | $208.56 | $243.00 | $187.74 | -10.0% | -22.7% | -2.4% |  | 33 | live |

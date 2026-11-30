@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
 - **Latest price:** $3.08 (2026-11-30, ledger)
-- **Since first found:** **-43.6%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -42.4% vs IWM -2.9% = **-39.5 pts** vs IWM; direction 0, tracked only (28 days)
+- **Since first found:** **-43.6%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -42.4% vs IWM -2.9% = **-39.6 pts** vs IWM; direction 0, tracked only (28 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

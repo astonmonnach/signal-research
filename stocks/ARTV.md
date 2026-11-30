@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md)); `value_gap` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
 - **Latest price:** $3.97 (2026-11-30, ledger) · 1d +0.2%, 5d +5.0%, 20d -5.2% (market context, 2026-11-30)
-- **Since first found:** **-7.0%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: -8.7% vs IWM -2.5% = **-6.3 pts** vs IWM; direction +1 → excess -6.3% (33 days)
+- **Since first found:** **-7.0%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: -8.7% vs IWM -2.4% = **-6.3 pts** vs IWM; direction +1 → excess -6.3% (33 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (self 5d +5.0% vs peer median +9.5%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,7 +33,7 @@ Every [ledger](../ledger/LEDGER.md) row for ARTV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `8k_strategic_review` | +1 | +4.6% | -30.7% | $4.6M | $4.27 | $4.35 | $3.97 | -7.0% | -8.7% | -2.5% | -6.3% | 33 | live |
-| 2026-10-28 | `below_cash` | 0 | -34.9% | +0.1% | $5.1M | $4.28 | $4.22 | $3.97 | -7.1% | -5.9% | -3.2% |  | 32 | live |
-| 2026-11-09 | `8k_strategic_review` | +1 | -1.0% | +1.7% | $5.8M | $4.22 | $4.19 | $3.97 | -5.9% | -5.2% | -2.3% | -3.0% | 20 | live |
-| 2026-11-10 | `value_gap` | 0 | +0.7% | -3.8% | $5.9M | $4.06 | $4.10 | $3.97 | -2.2% | -3.2% | -3.4% |  | 19 | live |
+| 2026-10-27 | `8k_strategic_review` | +1 | +4.6% | -30.7% | $4.6M | $4.27 | $4.35 | $3.97 | -7.0% | -8.7% | -2.4% | -6.3% | 33 | live |
+| 2026-10-28 | `below_cash` | 0 | -34.9% | +0.1% | $5.1M | $4.28 | $4.22 | $3.97 | -7.1% | -5.9% | -3.1% |  | 32 | live |
+| 2026-11-09 | `8k_strategic_review` | +1 | -1.0% | +1.7% | $5.8M | $4.22 | $4.19 | $3.97 | -5.9% | -5.2% | -2.2% | -3.0% | 20 | live |
+| 2026-11-10 | `value_gap` | 0 | +0.7% | -3.8% | $5.9M | $4.06 | $4.10 | $3.97 | -2.2% | -3.2% | -3.3% |  | 19 | live |
