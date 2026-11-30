@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $9.14 (2026-11-30, ledger) · 1d +1.1%, 5d +24.4%, 20d -6.6% (market context, 2026-11-30)
-- **Since first found:** **+24.8%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +3.2% vs IWM +3.1% = **+0.1 pts** vs IWM; direction 0, tracked only (7 days)
-- **Peers / sympathy:** solo_move: KNOP +24.4% 5d vs peer median +6.5%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Latest price:** $9.09 (2026-11-30, ledger) · 1d +0.9%, 5d +24.2%, 20d -6.8% (market context, 2026-11-30)
+- **Since first found:** **+24.2%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +2.7% vs IWM +2.8% = **-0.1 pts** vs IWM; direction 0, tracked only (7 days)
+- **Peers / sympathy:** solo_move: KNOP +24.2% 5d vs peer median +6.7%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: KNOP: annual meeting, 2pm UK (WATCH T024)
   - Thu 18 Feb 2027: KNOP: T024 deadline, 90 days after KNOT paid $12.50 for Astaris's units
@@ -31,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.14 | +24.8% | +3.2% | +3.1% |  | 7 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.09 | +24.2% | +2.7% | +2.8% |  | 7 | live |

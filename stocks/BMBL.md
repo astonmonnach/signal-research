@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-13 (nth run 13 Oct (research/BMBL-2026-10-13.html))
-- **Latest price:** $6.01 (2026-11-30, ledger) · 1d +0.4%, 5d +0.8%, 20d +0.4% (market context, 2026-11-30)
-- **Since first found:** **+1.1%** (found 2026-10-13 via `8k_merger_agreement` at $5.95). From the next open $5.95: +1.1% vs IWM +0.3% = **+0.8 pts** vs IWM; direction 0, tracked only (47 days)
+- **Latest price:** $6.00 (2026-11-30, ledger) · 1d +0.2%, 5d +0.5%, 20d +0.2% (market context, 2026-11-30)
+- **Since first found:** **+0.8%** (found 2026-10-13 via `8k_merger_agreement` at $5.95). From the next open $5.95: +0.8% vs IWM +0.0% = **+0.8 pts** vs IWM; direction 0, tracked only (47 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median +9.2% 5d vs BMBL +0.8%; peers moved, it didn't. Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** missed_peer_move: peer median +9.8% 5d vs BMBL +0.5%; peers moved, it didn't. Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 12 Jul 2027: BMBL: last date for the $6.05 Ithaca deal to close
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -43,5 +43,5 @@ Every [ledger](../ledger/LEDGER.md) row for BMBL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.01 | +1.1% | +1.1% | +0.3% |  | 47 | live |
-| 2026-10-13 | `merger_arb` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.01 | +1.1% | +1.1% | +0.3% |  | 47 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.00 | +0.8% | +0.8% | +0.0% |  | 47 | live |
+| 2026-10-13 | `merger_arb` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.00 | +0.8% | +0.8% | +0.0% |  | 47 | live |
