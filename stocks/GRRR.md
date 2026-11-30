@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_convert` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
 - **Latest price:** $7.82 (2026-11-30, ledger)
-- **Since first found:** **+3.7%** (found 2026-11-01 via `setup_supply_convert` at $7.54). From the next open $7.60: +2.9% vs IWM -2.9% = **+5.8 pts** vs IWM; direction 0, tracked only (28 days)
+- **Since first found:** **+3.7%** (found 2026-11-01 via `setup_supply_convert` at $7.54). From the next open $7.60: +2.9% vs IWM -2.9% = **+5.7 pts** vs IWM; direction 0, tracked only (28 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

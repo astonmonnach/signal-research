@@ -23,7 +23,7 @@
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
 - **Latest price:** $0.343 (2026-11-30, ledger)
-- **Since first found:** **-33.6%** (found 2026-10-04 via `setup_supply_deficiency` at $0.516). From the next open $0.491: -30.2% vs IWM -3.0% = **-27.2 pts** vs IWM; direction 0, tracked only (56 days)
+- **Since first found:** **-33.6%** (found 2026-10-04 via `setup_supply_deficiency` at $0.516). From the next open $0.491: -30.2% vs IWM -3.0% = **-27.3 pts** vs IWM; direction 0, tracked only (56 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

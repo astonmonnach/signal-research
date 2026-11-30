@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_registered_direct` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
 - **Latest price:** $6.32 (2026-11-30, ledger)
-- **Since first found:** **+327.0%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +307.7% vs IWM -1.6% = **+309.4 pts** vs IWM; direction 0, tracked only (34 days)
+- **Since first found:** **+327.0%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +307.7% vs IWM -1.6% = **+309.3 pts** vs IWM; direction 0, tracked only (34 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

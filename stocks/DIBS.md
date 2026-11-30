@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
 - **Latest price:** $5.55 (2026-11-30, ledger) · 1d +3.2%, 5d +2.4%, 20d +12.3% (market context, 2026-11-30)
-- **Since first found:** **+29.1%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +29.1% vs IWM -1.2% = **+30.3 pts** vs IWM; direction 0, tracked only (40 days)
+- **Since first found:** **+29.1%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +29.1% vs IWM -1.2% = **+30.2 pts** vs IWM; direction 0, tracked only (40 days)
 - **Peers / sympathy:** no flag (self 5d +2.4% vs peer median +3.5%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

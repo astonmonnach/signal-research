@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `holder_buying` logged 2026-11-01 (daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md))
 - **Latest price:** $39.48 (2026-11-30, ledger)
-- **Since first found:** **+3.8%** (found 2026-11-01 via `holder_buying` at $38.03). From the next open $38.89: +1.5% vs IWM -2.9% = **+4.5 pts** vs IWM; direction 0, tracked only (28 days)
+- **Since first found:** **+3.8%** (found 2026-11-01 via `holder_buying` at $38.03). From the next open $38.89: +1.5% vs IWM -2.9% = **+4.4 pts** vs IWM; direction 0, tracked only (28 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

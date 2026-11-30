@@ -22,7 +22,7 @@
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
 - **Latest price:** $0.384 (2026-11-30, ledger)
-- **Since first found:** **-28.9%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -28.3% vs IWM -2.4% = **-25.8 pts** vs IWM; direction -1 → excess +25.9% (61 days)
+- **Since first found:** **-28.9%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -28.3% vs IWM -2.4% = **-25.9 pts** vs IWM; direction -1 → excess +25.9% (61 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -49,5 +49,5 @@ Every [ledger](../ledger/LEDGER.md) row for FLD ([rules](../ledger/RULES.md)): f
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.384 | -28.9% | -28.3% | -2.4% | +25.9% | 61 | live |
 | 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.384 | -29.1% | -27.6% | -3.0% |  | 56 | live |
-| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.384 | -24.8% | -25.2% | -1.6% | +23.5% | 34 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.384 | -12.8% | -4.3% | -3.4% | +0.9% | 19 | live |
+| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.384 | -24.8% | -25.2% | -1.6% | +23.6% | 34 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.384 | -12.8% | -4.3% | -3.3% | +1.0% | 19 | live |

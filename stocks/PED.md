@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
 - **Latest price:** $9.38 (2026-11-30, ledger) · 1d +2.5%, 5d -1.9%, 20d -43.6% (market context, 2026-11-30)
-- **Since first found:** **-26.8%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -28.1% vs IWM +0.7% = **-28.8 pts** vs IWM; direction 0, tracked only (46 days)
+- **Since first found:** **-26.8%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -28.1% vs IWM +0.8% = **-28.9 pts** vs IWM; direction 0, tracked only (46 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (self 5d -1.9% vs peer median +3.4%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -41,6 +41,6 @@ Every [ledger](../ledger/LEDGER.md) row for PED ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $9.38 | -26.8% | -28.1% | +0.7% |  | 46 | live |
-| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $9.38 | -19.9% | -19.0% | -1.0% | +18.0% | 14 | live |
+| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $9.38 | -26.8% | -28.1% | +0.8% |  | 46 | live |
+| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $9.38 | -19.9% | -19.0% | -0.9% | +18.1% | 14 | live |
 | 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $9.38 | -1.1% | -1.3% | +2.0% |  | 12 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md))
 - **Latest price:** $4.81 (2026-11-30, ledger) · 1d +0.2%, 5d +5.5%, 20d +8.3% (market context, 2026-11-30)
-- **Since first found:** **+10.8%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: +5.7% vs IWM -0.8% = **+6.5 pts** vs IWM; direction +1 → excess +6.5% (45 days)
+- **Since first found:** **+10.8%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: +5.7% vs IWM -0.7% = **+6.4 pts** vs IWM; direction +1 → excess +6.4% (45 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (self 5d +5.5% vs peer median +4.4%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -35,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for SRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.81 | +10.8% | +5.7% | -0.8% | +6.5% | 45 | live |
-| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.81 | +6.0% | +5.5% | +0.6% |  | 42 | live |
+| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.81 | +10.8% | +5.7% | -0.7% | +6.4% | 45 | live |
+| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.81 | +6.0% | +5.5% | +0.7% |  | 42 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_overhang` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
 - **Latest price:** $15.53 (2026-11-30, ledger)
-- **Since first found:** **+2.9%** (found 2026-10-21 via `8k_merger_agreement` at $15.10). From the next open $15.09: +2.9% vs IWM -0.5% = **+3.4 pts** vs IWM; direction 0, tracked only (39 days)
+- **Since first found:** **+2.9%** (found 2026-10-21 via `8k_merger_agreement` at $15.10). From the next open $15.09: +2.9% vs IWM -0.4% = **+3.4 pts** vs IWM; direction 0, tracked only (39 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for SWBI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `8k_merger_agreement` | 0 | +3.9% | +2.2% | $6.6M | $15.10 | $15.09 | $15.53 | +2.9% | +2.9% | -0.5% |  | 39 | live |
+| 2026-10-21 | `8k_merger_agreement` | 0 | +3.9% | +2.2% | $6.6M | $15.10 | $15.09 | $15.53 | +2.9% | +2.9% | -0.4% |  | 39 | live |
 | 2026-10-22 | `setup_supply_overhang` | 0 | +6.5% | -5.0% | $6.7M | $14.35 | $14.30 | $15.53 | +8.2% | +8.6% | -0.5% |  | 38 | live |
-| 2026-10-28 | `activist_13d` | +1 | -6.1% | +0.1% | $7.0M | $13.89 | $14.02 | $15.53 | +11.8% | +10.8% | -3.2% | +14.0% | 32 | live |
+| 2026-10-28 | `activist_13d` | +1 | -6.1% | +0.1% | $7.0M | $13.89 | $14.02 | $15.53 | +11.8% | +10.8% | -3.1% | +13.9% | 32 | live |

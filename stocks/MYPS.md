@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `tender_issuer` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
 - **Latest price:** $5.10 (2026-11-30, ledger)
-- **Since first found:** **+31.8%** (found 2026-10-19 via `8k_reverse_split` at $3.87). From the next open $3.82: +33.5% vs IWM +0.7% = **+32.8 pts** vs IWM; direction -1 → excess -32.8% (41 days)
+- **Since first found:** **+31.8%** (found 2026-10-19 via `8k_reverse_split` at $3.87). From the next open $3.82: +33.5% vs IWM +0.8% = **+32.8 pts** vs IWM; direction -1 → excess -32.8% (41 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for MYPS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-19 | `8k_reverse_split` | -1 | -3.6% | -2.3% | $248k ⚠ | $3.87 | $3.82 | $5.10 | +31.8% | +33.5% | +0.7% | -32.8% | 41 | live |
-| 2026-11-12 | `tender_issuer_buyback` | +1 | -4.0% | +12.1% | $451k | $4.81 | $4.87 | $5.10 | +6.0% | +4.7% | -2.0% | +6.7% | 17 | live |
-| 2026-11-13 | `tender_issuer` | 0 | +2.8% | +2.5% | $458k | $4.93 | $5.09 | $5.10 | +3.5% | +0.2% | -1.0% |  | 14 | live |
+| 2026-10-19 | `8k_reverse_split` | -1 | -3.6% | -2.3% | $248k ⚠ | $3.87 | $3.82 | $5.10 | +31.8% | +33.5% | +0.8% | -32.8% | 41 | live |
+| 2026-11-12 | `tender_issuer_buyback` | +1 | -4.0% | +12.1% | $451k | $4.81 | $4.87 | $5.10 | +6.0% | +4.7% | -1.9% | +6.6% | 17 | live |
+| 2026-11-13 | `tender_issuer` | 0 | +2.8% | +2.5% | $458k | $4.93 | $5.09 | $5.10 | +3.5% | +0.2% | -0.9% |  | 14 | live |

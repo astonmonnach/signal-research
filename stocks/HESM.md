@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `deal_reaction` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
 - **Latest price:** $30.01 (2026-11-30, ledger)
-- **Since first found:** **-7.3%** (found 2026-10-12 via `deal_reaction` at $32.37). From the next open $32.27: -7.0% vs IWM -1.6% = **-5.3 pts** vs IWM; direction 0, tracked only (48 days)
+- **Since first found:** **-7.3%** (found 2026-10-12 via `deal_reaction` at $32.37). From the next open $32.27: -7.0% vs IWM -1.6% = **-5.4 pts** vs IWM; direction 0, tracked only (48 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

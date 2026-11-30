@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
 - **Latest price:** $3.00 (2026-11-30, ledger)
-- **Since first found:** **-55.1%** (found 2026-10-09 via `share_registration` at $6.68). From the next open $6.79: -55.8% vs IWM -1.8% = **-54.0 pts** vs IWM; direction -1 → excess +54.0% (49 days)
+- **Since first found:** **-55.1%** (found 2026-10-09 via `share_registration` at $6.68). From the next open $6.79: -55.8% vs IWM -1.8% = **-54.1 pts** vs IWM; direction -1 → excess +54.1% (49 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for GTBP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `share_registration` | -1 | -3.9% | +12.1% | $766k | $6.68 | $6.79 | $3.00 | -55.1% | -55.8% | -1.8% | +54.0% | 49 | live |
-| 2026-10-21 | `registration_effective` | -1 | +12.5% | -26.0% | $302k | $5.41 | $5.37 | $3.00 | -44.5% | -44.1% | -0.5% | +43.6% | 39 | live |
+| 2026-10-09 | `share_registration` | -1 | -3.9% | +12.1% | $766k | $6.68 | $6.79 | $3.00 | -55.1% | -55.8% | -1.8% | +54.1% | 49 | live |
+| 2026-10-21 | `registration_effective` | -1 | +12.5% | -26.0% | $302k | $5.41 | $5.37 | $3.00 | -44.5% | -44.1% | -0.4% | +43.7% | 39 | live |
 | 2026-10-22 | `setup_supply_resale` | 0 | -12.9% | +2.0% | $311k | $5.52 | $5.58 | $3.00 | -45.6% | -46.2% | -0.5% |  | 38 | live |
