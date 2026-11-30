@@ -101,8 +101,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $5.55 (2026-11-30, ledger) · 1d +1.3%, 5d +20.2%, 20d -16.2% (market context, 2026-11-30)
-- **Since first found:** **-32.0%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -32.0% vs IWM -2.1% = **-29.8 pts** vs IWM; direction +1 → excess -29.8% (62 days)
+- **Latest price:** $5.52 (2026-11-30, ledger) · 1d +0.9%, 5d +19.7%, 20d -16.5% (market context, 2026-11-30)
+- **Since first found:** **-32.3%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -32.3% vs IWM -2.4% = **-29.8 pts** vs IWM; direction +1 → excess -29.8% (62 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -129,5 +129,5 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.55 | -32.0% | -32.0% | -2.1% | -29.8% | 62 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.55 | -19.8% | -11.4% | -3.5% | -7.9% | 26 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.52 | -32.3% | -32.3% | -2.4% | -29.8% | 62 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.52 | -20.1% | -11.8% | -3.8% | -8.0% | 26 | live |

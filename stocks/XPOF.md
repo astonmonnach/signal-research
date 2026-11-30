@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `takeover_proposal` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $4.75 (2026-11-30, ledger) · 1d +4.3%, 5d +12.7%, 20d +6.6% (market context, 2026-11-30)
-- **Since first found:** **-1.4%** (found 2026-10-13 via `8k_strategic_review` at $4.82). From the next open $4.79: -0.8% vs IWM +0.3% = **-1.2 pts** vs IWM; direction +1 → excess -1.2% (47 days)
+- **Latest price:** $4.79 (2026-11-30, ledger) · 1d +5.0%, 5d +13.5%, 20d +7.4% (market context, 2026-11-30)
+- **Since first found:** **-0.6%** (found 2026-10-13 via `8k_strategic_review` at $4.82). From the next open $4.79: +0.0% vs IWM +0.0% = **-0.0 pts** vs IWM; direction +1 → excess -0.0% (47 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: XPOF +12.7% 5d vs peer median +5.5%; peers didn't move with it. Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** solo_move: XPOF +13.5% 5d vs peer median +5.3%; peers didn't move with it. Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -39,7 +39,7 @@ Every [ledger](../ledger/LEDGER.md) row for XPOF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_strategic_review` | +1 | +3.7% | +0.2% | $4.0M | $4.82 | $4.79 | $4.75 | -1.4% | -0.8% | +0.3% | -1.2% | 47 | live |
-| 2026-10-21 | `activist_13d` | 0 | -8.9% | -2.3% | $4.1M | $4.29 | $4.29 | $4.75 | +10.7% | +10.7% | -0.2% |  | 39 | live |
-| 2026-11-01 | `takeover_proposal` | 0 | -11.0% | +19.3% | $3.8M | $4.46 | $4.70 | $4.75 | +6.5% | +1.1% | -2.6% |  | 28 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | +13.0% | -2.4% | $3.5M | $4.42 | $4.09 | $4.75 | +7.5% | +16.1% | +0.8% | +15.3% | 24 | live |
+| 2026-10-13 | `8k_strategic_review` | +1 | +3.7% | +0.2% | $4.0M | $4.82 | $4.79 | $4.79 | -0.6% | +0.0% | +0.0% | -0.0% | 47 | live |
+| 2026-10-21 | `activist_13d` | 0 | -8.9% | -2.3% | $4.1M | $4.29 | $4.29 | $4.79 | +11.7% | +11.7% | -0.5% |  | 39 | live |
+| 2026-11-01 | `takeover_proposal` | 0 | -11.0% | +19.3% | $3.8M | $4.46 | $4.70 | $4.79 | +7.4% | +1.9% | -2.9% |  | 28 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | +13.0% | -2.4% | $3.5M | $4.42 | $4.09 | $4.79 | +8.4% | +17.1% | +0.5% | +16.6% | 24 | live |

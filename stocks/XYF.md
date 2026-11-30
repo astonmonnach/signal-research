@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md)); `going_private` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $5.07 (2026-11-30, ledger)
-- **Since first found:** **-11.7%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -12.1% vs IWM -1.1% = **-10.9 pts** vs IWM; direction +1 → excess -10.9% (21 days)
+- **Latest price:** $5.04 (2026-11-30, ledger)
+- **Since first found:** **-12.3%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -12.7% vs IWM -1.5% = **-11.2 pts** vs IWM; direction +1 → excess -11.2% (21 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -32,6 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for XYF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.07 | -11.7% | -12.1% | -1.1% | -10.9% | 21 | live |
-| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.07 | -5.0% | -3.7% | -3.1% |  | 19 | live |
-| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.07 | -2.0% | -4.4% | +3.1% |  | 7 | live |
+| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.04 | -12.3% | -12.7% | -1.5% | -11.2% | 21 | live |
+| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.04 | -5.6% | -4.4% | -3.4% |  | 19 | live |
+| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.04 | -2.7% | -5.1% | +2.8% |  | 7 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
 - **Latest price:** $1.48 (2026-11-30, ledger)
-- **Since first found:** **-68.8%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -68.9% vs IWM -1.5% = **-67.4 pts** vs IWM; direction -1 → excess +67.4% (49 days)
+- **Since first found:** **-68.7%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -68.8% vs IWM -1.8% = **-67.0 pts** vs IWM; direction -1 → excess +67.0% (49 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -36,6 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for BIAF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.48 | -68.8% | -68.9% | -1.5% | +67.4% | 49 | live |
-| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.48 | -49.6% | -50.1% | -3.3% |  | 25 | live |
-| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.48 | -10.6% | -11.6% | +3.1% | +14.7% | 7 | live |
+| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.48 | -68.7% | -68.8% | -1.8% | +67.0% | 49 | live |
+| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.48 | -49.5% | -50.0% | -3.6% |  | 25 | live |
+| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.48 | -10.3% | -11.4% | +2.8% | +14.1% | 7 | live |
