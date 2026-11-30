@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $6.38 (2026-11-27, ledger)
-- **Since first found:** **-10.0%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -10.6% vs IWM -0.9% = **-9.8 pts** vs IWM; direction -1 → excess +9.8% (32 days)
+- **Latest price:** $5.83 (2026-11-30, ledger)
+- **Since first found:** **-17.8%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -18.4% vs IWM -0.8% = **-17.5 pts** vs IWM; direction -1 → excess +17.5% (35 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for PMI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $6.38 | -10.0% | -10.6% | -0.9% | +9.8% | 32 | live |
-| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $6.38 | -0.8% | -4.6% | -1.5% |  | 31 | live |
-| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $6.38 | -18.7% | -20.2% | -1.9% | +18.4% | 14 | live |
+| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $5.83 | -17.8% | -18.4% | -0.8% | +17.5% | 35 | live |
+| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $5.83 | -9.3% | -12.9% | -1.5% |  | 34 | live |
+| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $5.83 | -25.7% | -27.1% | -1.8% | +25.3% | 17 | live |

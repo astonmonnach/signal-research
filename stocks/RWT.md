@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $2.81 (2026-11-27, ledger)
-- **Since first found:** **-9.8%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: +2.0% vs IWM -3.6% = **+5.7 pts** vs IWM; direction -1 → excess -5.7% (23 days)
+- **Latest price:** $2.68 (2026-11-30, ledger)
+- **Since first found:** **-13.8%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: -2.5% vs IWM -3.6% = **+1.1 pts** vs IWM; direction -1 → excess -1.1% (26 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -32,7 +32,7 @@ Every [ledger](../ledger/LEDGER.md) row for RWT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.81 | -9.8% | +2.0% | -3.6% | -5.7% | 23 | live |
-| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.81 | +3.1% | +2.4% | +2.1% | +0.3% | 9 | live |
-| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.81 | +4.7% | +4.3% | +4.0% |  | 7 | live |
-| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.81 | +2.4% | +2.8% | +3.7% | -0.9% | 3 | live |
+| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.68 | -13.8% | -2.5% | -3.6% | -1.1% | 26 | live |
+| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.68 | -1.5% | -2.2% | +2.1% | -4.3% | 12 | live |
+| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.68 | +0.0% | -0.4% | +4.0% |  | 10 | live |
+| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.68 | -2.2% | -1.8% | +3.7% | -5.5% | 6 | live |

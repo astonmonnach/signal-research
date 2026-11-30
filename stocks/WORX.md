@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $1.18 (2026-11-27, ledger)
-- **Since first found:** **-78.6%** (found 2026-10-05 via `8k_reverse_split` at $5.52). From the next open $5.70: -79.3% vs IWM -3.7% = **-75.6 pts** vs IWM; direction -1 → excess +75.6% (52 days)
+- **Latest price:** $1.32 (2026-11-30, ledger)
+- **Since first found:** **-76.1%** (found 2026-10-05 via `8k_reverse_split` at $5.52). From the next open $5.70: -76.8% vs IWM -3.7% = **-73.1 pts** vs IWM; direction -1 → excess +73.1% (55 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -41,6 +41,6 @@ Every [ledger](../ledger/LEDGER.md) row for WORX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_reverse_split` | -1 | +18.6% | +33.0% | $17k ⚠ | $5.52 | $5.70 | $1.18 | -78.6% | -79.3% | -3.7% | +75.6% | 52 | live |
-| 2026-10-27 | `registration_effective` | -1 | -23.5% | -6.8% | $35.2M | $1.91 | $1.98 | $1.18 | -38.2% | -40.4% | -2.3% | +38.1% | 30 | live |
-| 2026-10-28 | `setup_supply_resale` | 0 | -47.8% | +0.0% | $35.2M | $1.91 | $1.83 | $1.18 | -38.2% | -35.5% | -3.0% |  | 29 | live |
+| 2026-10-05 | `8k_reverse_split` | -1 | +18.6% | +33.0% | $17k ⚠ | $5.52 | $5.70 | $1.32 | -76.1% | -76.8% | -3.7% | +73.1% | 55 | live |
+| 2026-10-27 | `registration_effective` | -1 | -23.5% | -6.8% | $35.2M | $1.91 | $1.98 | $1.32 | -30.9% | -33.3% | -2.3% | +31.0% | 33 | live |
+| 2026-10-28 | `setup_supply_resale` | 0 | -47.8% | +0.0% | $35.2M | $1.91 | $1.83 | $1.32 | -30.9% | -27.9% | -3.0% |  | 32 | live |

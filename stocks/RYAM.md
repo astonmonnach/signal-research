@@ -101,10 +101,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $5.40 (2026-11-27, ledger) · 1d +3.2%, 5d +10.4%, 20d -19.3% (market context, 2026-11-27)
-- **Since first found:** **-33.7%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -33.7% vs IWM -2.3% = **-31.4 pts** vs IWM; direction +1 → excess -31.4% (59 days)
+- **Latest price:** $5.57 (2026-11-30, ledger) · 1d +2.0%, 5d +21.0%, 20d -15.6% (market context, 2026-11-30)
+- **Since first found:** **-31.6%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -31.6% vs IWM -2.3% = **-29.3 pts** vs IWM; direction +1 → excess -29.3% (62 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-27)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 15 Dec 2026: RYAM: company promised a clear path forward in Q4 2026
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
@@ -129,5 +129,5 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.40 | -33.7% | -33.7% | -2.3% | -31.4% | 59 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.40 | -21.9% | -13.7% | -3.6% | -10.1% | 23 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.57 | -31.6% | -31.6% | -2.3% | -29.3% | 62 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.57 | -19.3% | -10.9% | -3.6% | -7.3% | 26 | live |

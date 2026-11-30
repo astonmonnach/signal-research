@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $5.60 (2026-11-27, ledger)
-- **Since first found:** **-36.4%** (found 2026-10-28 via `linked_peer` at $8.81). From the next open $8.75: -36.0% vs IWM -3.0% = **-33.0 pts** vs IWM; direction 0, tracked only (29 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $5.53 (2026-11-30, ledger) · 1d -1.3%, 5d -8.2%, 20d -33.4% (market context, 2026-11-30)
+- **Since first found:** **-37.3%** (found 2026-10-28 via `linked_peer` at $8.81). From the next open $8.75: -36.9% vs IWM -3.0% = **-33.8 pts** vs IWM; direction 0, tracked only (32 days)
+- **Peers / sympathy:** missed_peer_move: peer median +8.9% 5d vs IBRX -8.2%; peers moved, it didn't. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-30](../scans/2026-11-30.md#press-releases)**: Press: ImmunityBio Announces Submission of Supplemental BLA to FDA for ANKTIVA Plus BCG as First-Line Treatment for… (Business Wire) ([release](http://www.businesswire.com/news/home/20261130442985/en/ImmunityBio-Announces-Submission-of-Supplemental-BLA-to-FDA-for-ANKTIVA-Plus-BCG-as-First-Line-Treatment-for-BCG-Na%C3%AFve-Non-Muscle-Invasive-Bladder-Cancer/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **IBRX** (over $2B): Oberland can take up to $400M in shares (about 6.2%, no leak-out cap). Noted, not registered. ([triage](../watch/digests/2026-11-24-triage.md))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#press-releases)**: Press: ImmunityBio Named No. 2 Fastest-Growing Technology Company in North America on the 2026 Deloitte Technology… (Business Wire) ([release](http://www.businesswire.com/news/home/20261119011953/en/ImmunityBio-Named-No.-2-Fastest-Growing-Technology-Company-in-North-America-on-the-2026-Deloitte-Technology-Fast-500%E2%84%A2/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
@@ -32,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for IBRX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -1.6% | +2.1% | $144.7M | $8.81 | $8.75 | $5.60 | -36.4% | -36.0% | -3.0% |  | 29 | live |
+| 2026-10-28 | `linked_peer` | 0 | -1.6% | +2.1% | $144.7M | $8.81 | $8.75 | $5.53 | -37.3% | -36.9% | -3.0% |  | 32 | live |
