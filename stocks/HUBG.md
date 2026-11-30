@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_peer` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $21.55 (2026-11-30, ledger)
-- **Since first found:** **-23.5%** (found 2026-10-06 via `deal_peer` at $28.16). From the next open $27.76: -22.4% vs IWM -1.6% = **-20.8 pts** vs IWM; direction 0, tracked only (54 days)
+- **Latest price:** $21.41 (2026-11-30, ledger)
+- **Since first found:** **-24.0%** (found 2026-10-06 via `deal_peer` at $28.16). From the next open $27.76: -22.9% vs IWM -1.4% = **-21.4 pts** vs IWM; direction 0, tracked only (54 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for HUBG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 | `deal_peer` | 0 | -4.9% | -2.0% | $46.1M | $28.16 | $27.76 | $21.55 | -23.5% | -22.4% | -1.6% |  | 54 | live |
+| 2026-10-06 | `deal_peer` | 0 | -4.9% | -2.0% | $46.1M | $28.16 | $27.76 | $21.41 | -24.0% | -22.9% | -1.4% |  | 54 | live |

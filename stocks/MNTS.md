@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $2.39 (2026-11-30, ledger) · 1d +3.9%, 5d +23.6%, 20d +24.2% (market context, 2026-11-30)
-- **Since first found:** **+16.6%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: +21.9% vs IWM +3.7% = **+18.2 pts** vs IWM; direction +1 → excess +18.2% (6 days)
+- **Latest price:** $2.43 (2026-11-30, ledger) · 1d +5.0%, 5d +24.9%, 20d +25.5% (market context, 2026-11-30)
+- **Since first found:** **+18.8%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: +24.2% vs IWM +3.9% = **+20.3 pts** vs IWM; direction +1 → excess +20.4% (6 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +23.6% vs peer median +15.1%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** no flag (self 5d +24.9% vs peer median +14.3%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 4 Dec 2026: MNTS: record date for the 10% rights plan (Burkle group grandfathered but blocked from buying more; UP call #19)
   - Tue 23 Feb 2027: MNTS: T026 deadline (Burkle OA3 10.6%; wrong on a close below $1.86)
@@ -33,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for MNTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $2.39 | +16.6% | +21.9% | +3.7% | +18.2% | 6 | live |
-| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $2.39 | +17.2% | +17.2% | +4.0% |  | 5 | live |
+| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $2.43 | +18.8% | +24.2% | +3.9% | +20.4% | 6 | live |
+| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $2.43 | +19.4% | +19.4% | +4.2% |  | 5 | live |

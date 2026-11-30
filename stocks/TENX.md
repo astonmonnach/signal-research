@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $1.44 (2026-11-30, ledger) · 1d +3.2%, 5d +15.6%, 20d -19.3% (market context, 2026-11-30)
-- **Since first found:** **-18.2%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -18.2% vs IWM -0.4% = **-17.8 pts** vs IWM; direction 0, tracked only (38 days)
+- **Latest price:** $1.45 (2026-11-30, ledger) · 1d +3.6%, 5d +16.0%, 20d -19.0% (market context, 2026-11-30)
+- **Since first found:** **-17.6%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -17.6% vs IWM -0.2% = **-17.4 pts** vs IWM; direction 0, tracked only (38 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: TENX +15.6% 5d vs peer median +4.3%; peers didn't move with it. Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** solo_move: TENX +16.0% 5d vs peer median +4.5%; peers didn't move with it. Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: TENX: lead-plaintiff deadline in the securities class action
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -35,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for TENX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 | `holder_buying` | 0 | +6.2% | +8.0% | $4.1M | $1.76 | $1.76 | $1.44 | -18.2% | -18.2% | -0.4% |  | 38 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | -3.7% | -9.9% | $3.5M | $1.63 | $1.64 | $1.44 | -11.7% | -12.2% | +0.7% | -12.9% | 24 | live |
+| 2026-10-22 | `holder_buying` | 0 | +6.2% | +8.0% | $4.1M | $1.76 | $1.76 | $1.45 | -17.6% | -17.6% | -0.2% |  | 38 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | -3.7% | -9.9% | $3.5M | $1.63 | $1.64 | $1.45 | -11.0% | -11.6% | +0.8% | -12.4% | 24 | live |

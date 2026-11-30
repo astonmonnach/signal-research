@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md)); `buyback` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `below_cash` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md))
-- **Latest price:** $2.46 (2026-11-30, ledger) · 1d +5.1%, 5d +13.9%, 20d -23.6% (market context, 2026-11-30)
-- **Since first found:** **-23.6%** (found 2026-10-15 via `insider_cluster` at $3.22). From the next open $3.24: -24.1% vs IWM -0.6% = **-23.5 pts** vs IWM; direction 0, tracked only (45 days)
+- **Latest price:** $2.45 (2026-11-30, ledger) · 1d +5.1%, 5d +13.9%, 20d -23.6% (market context, 2026-11-30)
+- **Since first found:** **-23.8%** (found 2026-10-15 via `insider_cluster` at $3.22). From the next open $3.24: -24.2% vs IWM -0.5% = **-23.8 pts** vs IWM; direction 0, tracked only (45 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: IMSR +13.9% 5d vs peer median -3.8%; peers didn't move with it. Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** solo_move: IMSR +13.9% 5d vs peer median -3.5%; peers didn't move with it. Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-11-30)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -40,8 +40,8 @@ Every [ledger](../ledger/LEDGER.md) row for IMSR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `insider_cluster` | 0 | -19.5% | +9.5% | $6.3M | $3.22 | $3.24 | $2.46 | -23.6% | -24.1% | -0.6% |  | 45 | live |
-| 2026-10-27 | `buyback` | 0 | +3.2% | +11.9% | $5.5M | $3.29 | $2.95 | $2.46 | -25.2% | -16.6% | -2.3% |  | 33 | live |
-| 2026-11-10 | `registration_effective` | -1 | +0.3% | -9.2% | $5.6M | $2.72 | $2.75 | $2.46 | -9.7% | -10.6% | -3.2% | +7.3% | 19 | live |
-| 2026-11-11 | `below_cash` | 0 | -4.7% | -6.1% | $5.7M | $2.56 | $2.45 | $2.46 | -3.9% | +0.4% | -2.7% |  | 18 | live |
-| 2026-11-12 | `registration_effective` | -1 | -10.8% | -2.3% | $5.5M | $2.50 | $2.50 | $2.46 | -1.6% | -1.6% | -1.8% | -0.2% | 17 | live |
+| 2026-10-15 | `insider_cluster` | 0 | -19.5% | +9.5% | $6.3M | $3.22 | $3.24 | $2.45 | -23.8% | -24.2% | -0.5% |  | 45 | live |
+| 2026-10-27 | `buyback` | 0 | +3.2% | +11.9% | $5.5M | $3.29 | $2.95 | $2.45 | -25.4% | -16.8% | -2.2% |  | 33 | live |
+| 2026-11-10 | `registration_effective` | -1 | +0.3% | -9.2% | $5.6M | $2.72 | $2.75 | $2.45 | -9.9% | -10.7% | -3.1% | +7.7% | 19 | live |
+| 2026-11-11 | `below_cash` | 0 | -4.7% | -6.1% | $5.7M | $2.56 | $2.45 | $2.45 | -4.1% | +0.2% | -2.5% |  | 18 | live |
+| 2026-11-12 | `registration_effective` | -1 | -10.8% | -2.3% | $5.5M | $2.50 | $2.50 | $2.45 | -1.8% | -1.8% | -1.7% | +0.1% | 17 | live |
