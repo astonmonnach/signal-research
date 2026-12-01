@@ -114,3 +114,27 @@ def test_register_rejects_unknown_status_and_type():
 def test_a_kill_cannot_be_an_active_avoid():
     out = register_problems([_reg(ticker="THRM", supply_type="kill", public_call_id="")], [])
     assert len(out) == 1 and "kill" in out[0]
+
+
+# Rule 2026-12-01 (AV1): a frozen test that reaches its read point can't slip silently.
+def _read(**k):
+    return dict(dict(test="T", rule="r", check="date", need="2026-11-18", status="due", scheduled="", note=""), **k)
+
+
+def test_overdue_frozen_test_is_flagged_unless_read_or_scheduled():
+    import datetime as dt
+    import check_triggers as ct
+    today = dt.date(2026, 12, 1)
+    assert len(ct.prereg_problems([_read()], {}, today)) == 1
+    assert ct.prereg_problems([_read(status="read")], {}, today) == []
+    assert ct.prereg_problems([_read(scheduled="2026-12-01")], {}, today) == []
+    assert len(ct.prereg_problems([_read(scheduled="2026-11-30")], {}, today)) == 1
+    assert ct.prereg_problems([_read(need="2027-01-29", status="waiting")], {}, today) == []
+
+
+def test_count_based_frozen_test_is_flagged_when_it_reaches_its_number():
+    import datetime as dt
+    import check_triggers as ct
+    r = [_read(check="tf1", need="40")]
+    assert ct.prereg_problems(r, {"tf1": 39}, dt.date(2026, 12, 1)) == []
+    assert len(ct.prereg_problems(r, {"tf1": 40}, dt.date(2026, 12, 1))) == 1
