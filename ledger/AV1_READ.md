@@ -34,3 +34,8 @@ Written 1 Dec 2026, about 20:00 UK. [PREREG_AV1.md](PREREG_AV1.md) says the anal
 - **The official range only just clears zero** (-1.6), and a different draw of controls can move it. A check of 200 draws was run afterwards; see below.
 - **Attrition:** 6 rows were lost on 18 Nov and 34 by 30 Nov (no prices or no controls), mostly delisted or renamed stocks. Their direction isn't known.
 - Rows share dates, and the market values come from the 10 Nov cache scaled to the entry date.
+
+## 200 draws of controls (description only, run after the read)
+Each draw took 10 controls at random from the matched stocks among the first 60 candidates (median pool 19 for the official sample, 25 for the takeable one).
+- **Official sample:** the mean ran from -18.0 to -14.1 (-15.6 with every matched control). The whole 95% range was below zero in **171 of 200** draws; its top end ran from -4.7 to +1.6. So the average barely depends on the draw, but the pass on condition 2 is not certain: about 1 draw in 7 would have failed it.
+- **Takeable stocks (25):** the mean ran from -10.7 to -5.7, and the range was below zero in **0 of 200** draws. The result for the stocks the public calls are made on is not established.
