@@ -2005,4 +2005,20 @@ DTEND;VALUE=DATE:20270105
 SUMMARY:DTI: JOIN 19:00 UK\, special meeting (virtual\; guest access not stated)
 DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1884516/000121390026123202/ea0308021-04.htm
 END:VEVENT
+BEGIN:VEVENT
+UID:9dcc06b6cae5075728f4ac10ef890a35@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SOLI (UK): JOIN 14:00 UK\, Solid State interim results (Investor Meet Company\, free\, live questions)
+DESCRIPTION:https://www.investegate.co.uk/announcement/rns/solid-state--soli/trading-update-notice-of-results-presentations/9875718
+END:VEVENT
+BEGIN:VEVENT
+UID:6c6a3491156c203ab8453f235c8028a2@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:TUN (UK): JOIN 10:00 UK\, Tungsten West interims and Q&A (Investor Meet Company\; questions by 09:00 on 6 Dec or live)
+DESCRIPTION:https://www.investegate.co.uk/announcement/rns/tungsten-west--tun/notice-of-interim-results-and-investor-meeting/9898602
+END:VEVENT
 END:VCALENDAR
