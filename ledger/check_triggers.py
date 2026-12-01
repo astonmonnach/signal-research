@@ -158,6 +158,39 @@ def buy_vs_avoid_problems(rows, reg_rows, calls, marks):
     return out
 
 
+TF1_PINNED = {"8k_merger_agreement", "merger_vote", "8k_tender_offer", "tender_issuer_buyback", "issuer_tender_intent",
+              "merger_hostile", "tender_third_party", "merger_arb", "idea_merger"}
+
+
+def tf1_judged(ledger):
+    """(pass, fail) items judged at 20 trading days in TF1's primary sample. Counts only, never results."""
+    n = [0, 0]
+    for r in ledger:
+        if (r["found"] < TF1_START or r["direction"] not in ("0", "1") or r["category"] in TF1_EXCLUDED | TF1_PINNED
+                or r["category"].startswith("setup_supply_")
+                or not all(r.get(k) for k in ("entry_open", "from_52w_high_pct", "above_50d", "pre_move_5d"))
+                or int(r.get("tdays") or 0) < 20):
+            continue
+        ok = (float(r["entry_open"]) >= 5 and float(r["from_52w_high_pct"]) > -30 and r["above_50d"] == "yes"
+              and float(r["pre_move_5d"]) > -10)
+        n[0 if ok else 1] += 1
+    return tuple(n)
+
+
+def prereg_problems(reads, counts, today):
+    """Rule 2026-12-01 (AV1): a frozen test that has reached its read point must be read, or have a read date set.
+    AV1 was due on the 18 Nov close; nothing watched for it, and four public DOWN calls followed."""
+    out = []
+    for r in reads:
+        if r["status"] == "read":
+            continue
+        hit = today.isoformat() >= r["need"] if r["check"] == "date" else counts.get(r["check"], 0) >= int(r["need"])
+        if hit and not (r["scheduled"] and r["scheduled"] >= today.isoformat()):
+            out.append(f"ledger/prereg_reads.csv {r['test']}: its read is due ({r['rule']}); run it and mark it read, or set "
+                       f"a 'scheduled' date (rule 2026-12-01)")
+    return out
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.path.insert(0, str(ROOT / "briefing"))
@@ -175,6 +208,13 @@ def main():
     marks_p = ROOT / "calls" / "marks.csv"
     marks = list(csv.DictReader(open(marks_p, encoding="utf-8"))) if marks_p.exists() else []
     found += buy_vs_avoid_problems(rows, reg, calls, marks)
+    reads = list(csv.DictReader(open(ROOT / "ledger" / "prereg_reads.csv", encoding="utf-8")))
+    fp2 = list(csv.DictReader(open(ROOT / "research" / "movers" / "fp2" / "live_signals.csv", encoding="utf-8")))
+    horizon = {c["id"]: c.get("horizon") for c in calls}
+    counts = {"tf1": min(tf1_judged(csv.DictReader(open(ROOT / "ledger" / "ledger.csv", encoding="utf-8")))),
+              "up1": sum(horizon.get(m["id"]) == "up1" and (m.get("status") or "").startswith("closed") for m in marks),
+              "fp2_S2": sum(x["signal"] == "S2" for x in fp2), "fp2_S1": sum(x["signal"] == "S1" for x in fp2)}
+    found += prereg_problems(reads, counts, dt.date.today())
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")
     sys.exit(1 if found else 0)
 
