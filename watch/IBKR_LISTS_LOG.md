@@ -143,3 +143,12 @@ read back from IBKR and equal to the register's 74 active rows.
 - **CALLED (107):** 15 -> 14. Removed IPW, GRRR, MVIS, CABO (ended 30 Nov); added SPCE, CV, OPEN. Still missing: GCTS, TE, XGN, MNTS (open public calls). Still on it: the closed calls MTUS to NIVF.
 - **Clean-up not done:** blank-name and .OLD entries on AVOID.
 - Approved by the trader in chat ("Yeah update IBKR").
+
+## 2026-12-01 (second edit)
+
+- **AVOID (114):** 411 -> 398, read back and compared entry by entry.
+  - **Removed 16 dead contracts:** 14 blank-name entries plus TRUG.OLD (928521687) and CRIS.OLD (897818830). Each returned an empty snapshot twice, checked against live controls. One was NIVF's pre-split contract (937484323); two were BFRG (608754324) and CHAI (820579948), added on 26 Nov. The other eleven weren't identified.
+  - **Added 3:** TRUG (950571083), CRIS (950571038) and ZONE (937480667).
+  - **Not done:** current contracts for register names that are now missing, such as NIVF (949792154), BFRG and CHAI. They weren't part of the approval.
+- **CALLED (107):** 14 -> 9, the open public calls only: BIAF, XRPN, GCTS, TE, XGN, MNTS, SPCE, CV, OPEN. Removed MTUS, DFNS, NCT, TMCR, OSTX, NNBR, NAUT, WORX, NIVF.
+- Approved by the trader in chat ("Yeah do all of those").
