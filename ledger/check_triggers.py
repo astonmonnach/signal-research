@@ -213,7 +213,9 @@ def main():
     horizon = {c["id"]: c.get("horizon") for c in calls}
     counts = {"tf1": min(tf1_judged(csv.DictReader(open(ROOT / "ledger" / "ledger.csv", encoding="utf-8")))),
               "up1": sum(horizon.get(m["id"]) == "up1" and (m.get("status") or "").startswith("closed") for m in marks),
-              "fp2_S2": sum(x["signal"] == "S2" for x in fp2), "fp2_S1": sum(x["signal"] == "S1" for x in fp2)}
+              "fp2_S2": sum(x["signal"] == "S2" for x in fp2), "fp2_S1": sum(x["signal"] == "S1" for x in fp2),
+              "domino1": len(list(csv.DictReader(open(ROOT / "research" / "domino" / "live_signals.csv", encoding="utf-8"))))
+              if (ROOT / "research" / "domino" / "live_signals.csv").exists() else 0}
     found += prereg_problems(reads, counts, dt.date.today())
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")
     sys.exit(1 if found else 0)
