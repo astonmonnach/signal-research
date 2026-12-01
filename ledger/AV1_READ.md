@@ -1,0 +1,16 @@
+# AV1: how the overdue read will be done (written before it is run)
+
+Written 1 Dec 2026, about 20:00 UK. [PREREG_AV1.md](PREREG_AV1.md) says the analysis runs once 30 primary rows are judged at 20 trading days. That happened on the close of **18 Nov 2026** (32 rows). Nothing in the daily checklist watched for it, so it was missed. Public DOWN calls #18, #21, #22 and #23 were logged after it was due.
+
+**What has been seen before this read:** the 10 Nov progress table (11 judged rows, mean excess -17.3 points), and on 1 Dec a comparison of avoids with IWM (not with matched controls) that showed avoids rising more than IWM from 20 to 30 Nov. No control comparison has been run since 10 Nov.
+
+**The official read** is the sample that was due:
+- Primary rows in the register as it stood in commit `58335593`, with 20 trading days complete by the 18 Nov 2026 close.
+- Controls exclude the names in that same version of the register and today's watchlist, as the script always has.
+- Pass only if all three PREREG_AV1 conditions hold: mean excess below zero; bootstrap 95% interval on the mean below zero (2,000 draws, seed 20261027); mean below zero in both halves, split at the median entry date.
+
+**Also reported, description only:** every primary row judged by the 30 Nov close, and the takeable ones alone.
+
+**Two implementation fixes, neither a change to the rules:** prices go through the split adjustment in calls/build_calls.py (NCT's 8-for-1 reads as +338% without it), and today's unfinished bar is dropped.
+
+**What follows:** the PREREG rule as written. On a fail, public AVOID calls stop until AV2. On a pass, they keep their form.
