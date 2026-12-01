@@ -62,3 +62,18 @@ This becomes a written forward rule, logged on paper from the next signal, and j
 2. List its same-industry stocks one tenth its size or smaller that were quiet that day.
 3. Keep: takeable, not China/HK, no reverse split in 90 days, scorecard 3 of 3, own volume at least 2x.
 4. Entry at the next open. Track 1, 5 and 10 days against matched controls.
+
+## Money check (added 1 Dec 2026; `money_check.py`, same in-sample trades, nothing forward looked at)
+
+181 trades, 6 Nov 2024 to 12 Aug 2026. Account split into 5 equal slots, each held 10 trading days, about 63 trades a year; order of same-day picks shuffled 300 times (median shown).
+
+| Round-trip cost | Per year | Without the single best trade (GSIT +166%) | If half the edge over controls is real |
+|---|---|---|---|
+| 1% | +20% | 0% | -2% |
+| 2% | +6% | -12% | -14% |
+| 3.5% (this account) | -12% | -27% | -29% |
+
+- **The best 10 of 181 trades are 91% of all the gain.** Without them the average trade is +0.3% before costs.
+- Average trade +3.2% before costs, 95% range about +0.5% to +5.9% (week blocks); control stocks averaged -0.1% over the same days.
+- Simply holding IWM from 7 Nov 2024 to 26 Aug 2026 made +26% (about 14% a year, price only), SPY +29%.
+- So even in its own sample, at 1% costs, it is only a few points a year better than holding IWM, and one trade is the whole difference. The forward test stays frozen and unchanged.
