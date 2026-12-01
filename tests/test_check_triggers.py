@@ -138,3 +138,13 @@ def test_count_based_frozen_test_is_flagged_when_it_reaches_its_number():
     r = [_read(check="tf1", need="40")]
     assert ct.prereg_problems(r, {"tf1": 39}, dt.date(2026, 12, 1)) == []
     assert len(ct.prereg_problems(r, {"tf1": 40}, dt.date(2026, 12, 1))) == 1
+
+
+# Rule 2026-12-01b (DOMINO-1): only passing signals count towards 60, and the forward test can't go unrun.
+def test_domino_counts_only_passing_signals_and_flags_a_stale_scan():
+    import datetime as dt
+    import check_triggers as ct
+    assert ct.domino_count([dict(passes="True"), dict(passes="False"), dict(passes="True")]) == 2
+    assert ct.domino_stale("2026-11-30", dt.date(2026, 12, 1)) == []
+    assert ct.domino_stale("2026-11-30", dt.date(2026, 12, 10)) == []
+    assert len(ct.domino_stale("2026-11-30", dt.date(2026, 12, 11))) == 1
