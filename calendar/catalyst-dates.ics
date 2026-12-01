@@ -1949,4 +1949,60 @@ DTEND;VALUE=DATE:20270203
 SUMMARY:KNOP: Series A holders may force redemption (cash at 70% or units at 80% of issue price)
 DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1564180/000110465926044664/knop-20251231x20f.htm
 END:VEVENT
+BEGIN:VEVENT
+UID:cf0fd58367a0b8a07ca366f4c5d43f18@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:PACB: JOIN 14:30 UK\, Piper Sandler fireside chat (webcast on investor.pacificbiosciences.com\; from republished releases)
+DESCRIPTION:https://finviz.com/news/424267/pacbio-to-participate-in-the-piper-sandler-38th-annual-healthcare-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:ed72ee43afbf36357e3fb160216be20f@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:FULC: JOIN 14:00 UK\, merger vote (virtual\; register by 04:59 UK on 3 Dec\; guest access not stated)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1680581/000119312526447368/d127837d424b3.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ac9696d328db028622846f3c021a5476@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:KNOP: JOIN 14:30 UK\, Q3 results call (webcast\, all interested parties invited)
+DESCRIPTION:https://www.knotoffshorepartners.com/investors/events/event-details/2026/KNOP-3rd-Quarter-2026-Earnings-Call/default.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:cd3344c6b62306a1aae2c70098f5b89b@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:XGN: JOIN 17:00 UK\, investor webcast (inside DOWN call #18's window\, which ends 18 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1274737/000127473726000063/q32026exagenearningspressr.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:93bc588e9058f41aa24be50d6d3703f8@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:KNOP: 14:00 UK annual meeting IN LONDON\, 1 Cabot Square (who may attend not stated\; re-check\, the 2025 one failed quorum)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1564180/000110465926128859/knop-ex99d1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:c2e9cfbfd0fa94ca91821bf6f98085f9@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ACB: JOIN 14:00 UK Organigram vote and 14:30 UK Aurora vote (guests listen only)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1683541/000110465926132165/tm2629946d8_ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:a92cc9dada462d7c10fc81287dd02ff8@signal-lab
+DTSTAMP:20261201T203000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:DTI: JOIN 19:00 UK\, special meeting (virtual\; guest access not stated)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1884516/000121390026123202/ea0308021-04.htm
+END:VEVENT
 END:VCALENDAR
