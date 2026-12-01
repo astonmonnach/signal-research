@@ -25,7 +25,18 @@ ROOT = Path(__file__).resolve().parents[1]
 CALLS = ROOT / "calls/CALLS.csv"
 NOTIONAL = 1000.0
 _cache = {}
-HALF_DAYS = {"2026-11-27", "2026-12-24", "2027-07-02", "2027-11-26", "2027-12-24"}   # NYSE early closes (13:00 New York)
+SETTLED_HOUR = 20   # New York. Rule 2026-12-01, see settled()
+
+
+def settled(b, ny):
+    """Drop today's bar until it is settled. Rule 2026-11-24 (NAUT): a run during the session must not treat a live
+    price as a close. Rule 2026-12-01 (ZONE): nor must a run just after it. 38 minutes after the 27 Nov 2026 early
+    close Yahoo still showed ZONE at 3.50 (final 3.55) and CABO at 2.01 (final 2.07); early ZONE and TE prices went
+    into X posts. 20:00 New York is the end of after-hours trading (a cautious choice: when Yahoo settles isn't known;
+    the 22:23 New York run that night had the final prices)."""
+    if b and b[-1][0] == ny.date() and ny.hour < SETTLED_HOUR:
+        return b[:-1]
+    return b
 
 
 def bars(t):
@@ -39,14 +50,8 @@ def bars(t):
              for ts, o, c in zip(r["timestamp"], q["open"], q["close"]) if o and c]
     except Exception:
         b = []
-    # Rule 2026-11-24 (NAUT): a run during the US session must not treat today's live price as a close,
-    # or a review date or exit line would be decided on an unfinished bar. Drop today's bar until 16:15 New York.
     from zoneinfo import ZoneInfo
-    ny = dt.datetime.now(ZoneInfo("America/New_York"))
-    # Half days (NYSE closes 13:00 New York) are final from 13:15, so Friday's weekly can run after the early close.
-    final_at = (13, 15) if ny.date().isoformat() in HALF_DAYS else (16, 15)
-    if b and b[-1][0] == ny.date() and (ny.hour, ny.minute) < final_at:
-        b = b[:-1]
+    b = settled(b, dt.datetime.now(ZoneInfo("America/New_York")))
     b = split_adjust(t, b)
     _cache[t] = b; time.sleep(0.2)
     return b
