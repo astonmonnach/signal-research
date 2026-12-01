@@ -235,11 +235,23 @@ def main():
         for c in res.columns: full[c] = res[c].values
         full.to_csv(log, index=False)
         sig = full[full.passes.astype(str) == "True"]
+        if "--blind" in a:                                                              # added 1 Dec: log signals, show no outcome before the read
+            print(f"\n===== signals logged: {len(sig)} (outcomes hidden) =====")
+            return done(a, days)
         print(f"\n===== signals logged: {len(sig)} (plus {len(full) - len(sig)} dropped at the scorecard) -> live_signals.csv =====")
         cols = [c for c in ["signal_day", "ticker", "leader", "entry_day", "entry", "days_so_far", "close_d1", "close_d5", "latest_close", "ctl_latest_close", "best_so_far", "worst_so_far"] if c in sig.columns]
         if len(sig): print(sig[cols].to_string(index=False))
     else:
         print("\nno signals in the period.")
+    done(a, days)
+
+
+def done(a, days):
+    """How far the real log has been scanned (check_triggers.py fails a run when this goes stale)."""
+    if "--check" not in a:
+        p = os.path.join(HERE, "scanned_to.txt"); last = max(days)
+        if not os.path.exists(p) or open(p).read().strip() < last:
+            open(p, "w", newline="").write(last + "\n")
 
 
 if __name__ == "__main__":

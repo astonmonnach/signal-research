@@ -191,6 +191,21 @@ def prereg_problems(reads, counts, today):
     return out
 
 
+DOMINO = ROOT / "research" / "domino"
+
+
+def domino_count(rows):
+    """Signals that count towards DOMINO-1's 60. Stocks dropped at the scorecard are logged too, and don't count."""
+    return sum(r["passes"] == "True" for r in rows)
+
+
+def domino_stale(scanned_to, today, limit=10):
+    """Rule 2026-12-01b: DOMINO-1 was frozen on 10 Oct and not run once until 1 Dec. A forward test has to be run."""
+    if (today - dt.date.fromisoformat(scanned_to)).days <= limit:
+        return []
+    return [f"DOMINO-1 last scanned {scanned_to}: pull the missing days and run it blind (checklist 8b4, rule 2026-12-01b)"]
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.path.insert(0, str(ROOT / "briefing"))
@@ -214,9 +229,9 @@ def main():
     counts = {"tf1": min(tf1_judged(csv.DictReader(open(ROOT / "ledger" / "ledger.csv", encoding="utf-8")))),
               "up1": sum(horizon.get(m["id"]) == "up1" and (m.get("status") or "").startswith("closed") for m in marks),
               "fp2_S2": sum(x["signal"] == "S2" for x in fp2), "fp2_S1": sum(x["signal"] == "S1" for x in fp2),
-              "domino1": len(list(csv.DictReader(open(ROOT / "research" / "domino" / "live_signals.csv", encoding="utf-8"))))
-              if (ROOT / "research" / "domino" / "live_signals.csv").exists() else 0}
+              "domino1": domino_count(list(csv.DictReader(open(DOMINO / "live_signals.csv", encoding="utf-8"))))}
     found += prereg_problems(reads, counts, dt.date.today())
+    found += domino_stale((DOMINO / "scanned_to.txt").read_text(encoding="utf-8").strip(), dt.date.today())
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")
     sys.exit(1 if found else 0)
 
