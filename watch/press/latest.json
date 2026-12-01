@@ -1,42 +1,34 @@
 [
  {
-  "published_utc": "2026-11-30T12:30:00Z",
+  "published_utc": "2026-11-30T21:05:00Z",
   "wire": "Business Wire",
-  "ticker": "IBRX",
-  "title": "ImmunityBio Announces Submission of Supplemental BLA to FDA for ANKTIVA Plus BCG as First-Line Treatment for BCG-Naïve Non-Muscle Invasive Bladder Cancer",
-  "link": "http://www.businesswire.com/news/home/20261130442985/en/ImmunityBio-Announces-Submission-of-Supplemental-BLA-to-FDA-for-ANKTIVA-Plus-BCG-as-First-Line-Treatment-for-BCG-Na%C3%AFve-Non-Muscle-Invasive-Bladder-Cancer/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
+  "ticker": "MP",
+  "title": "MP Materials to Participate in Deutsche Bank Annual Lithium Battery Supply Chain Conference",
+  "link": "http://www.businesswire.com/news/home/20261130743225/en/MP-Materials-to-Participate-in-Deutsche-Bank-Annual-Lithium-Battery-Supply-Chain-Conference/?feedref=JjAwJuNHiystnCoBq_hl-WM0HSwaiJOV4ew37VhmA-V_AFChGO3y0nEP3RiLje9i7fxFuNFTHSunhvli30RlBNXya2izy9YOgHlBiZQk2LP6oD-t3eB0qV-nJQ-WeFyC2oJ72yfyvUvvaxllIYV0HQ==",
   "matched_on": "manual_call"
  },
  {
-  "published_utc": "2026-11-30T12:00:00Z",
+  "published_utc": "2026-11-30T21:54:00Z",
   "wire": "PR Newswire",
-  "ticker": "LIND",
-  "title": "Lindblad Expeditions Announces Agreement to be Acquired by Advance",
-  "link": "https://www.prnewswire.com/news-releases/lindblad-expeditions-announces-agreement-to-be-acquired-by-advance-302952474.html",
-  "matched_on": "keyword:to be acquired"
+  "ticker": "ASR",
+  "title": "ASUR COMPLETES INTERNALIZATION OF TECHNICAL ASSISTANCE SERVICES",
+  "link": "https://www.prnewswire.com/news-releases/asur-completes-internalization-of-technical-assistance-services-302953060.html",
+  "matched_on": "keyword:merger agreement"
  },
  {
-  "published_utc": "2026-11-30T12:00:00Z",
-  "wire": "Business Wire",
-  "ticker": "SMMT",
-  "title": "Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months",
-  "link": "http://www.businesswire.com/news/home/20261130430288/en/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant-Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30-Improving-Median-PFS-by-4.0-Months/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
-  "matched_on": "keyword:Phase III"
- },
- {
-  "published_utc": "2026-11-30T11:00:00Z",
-  "wire": "Business Wire",
-  "ticker": "TRGP;KNTK",
-  "title": "Targa Resources Corp. to Acquire Kinetik Holdings Inc. in an Immediately Accretive Transaction",
-  "link": "http://www.businesswire.com/news/home/20261130895671/en/Targa-Resources-Corp.-to-Acquire-Kinetik-Holdings-Inc.-in-an-Immediately-Accretive-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-  "matched_on": "keyword:definitive agreement"
- },
- {
-  "published_utc": "2026-11-30T11:00:00Z",
+  "published_utc": "2026-11-30T14:00:00Z",
   "wire": "PR Newswire",
-  "ticker": "IDYA",
-  "title": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma",
-  "link": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
-  "matched_on": "keyword:PDUFA"
+  "ticker": "AGM;AGM.A",
+  "title": "Farmer Mac Announces Tender Offer for Any and All of Certain FARM Certificates",
+  "link": "https://www.prnewswire.com/news-releases/farmer-mac-announces-tender-offer-for-any-and-all-of-certain-farm-certificates-302952145.html",
+  "matched_on": "keyword:tender offer"
+ },
+ {
+  "published_utc": "2026-11-30T13:45:00Z",
+  "wire": "Business Wire",
+  "ticker": "NP",
+  "title": "Neptune Insurance Holdings Announces Acquisition of Flow Flood",
+  "link": "http://www.businesswire.com/news/home/20261130786461/en/Neptune-Insurance-Holdings-Announces-Acquisition-of-Flow-Flood/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+  "matched_on": "keyword:merger agreement"
  }
 ]
