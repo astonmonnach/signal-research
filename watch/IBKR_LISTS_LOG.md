@@ -133,3 +133,13 @@ read back from IBKR and equal to the register's 74 active rows.
 - **AVOID (114):** 325 -> 345. Each contract was matched by name before adding.
   - **Added 20** register names from the 26 Nov run: BTCY (640317452, Biotricity, OTC), DPLS (822071750, OTC), BGL (794922628, Blue Gold), SWRD (474517697), RZAI (929295843), PWCM (900205575), DARE (712857719), UPXI (732957092), VESI (947837170), LBGJ (907000939), ATTT (828939483), TGHL (809823389), JDZG (887665375), OGEN (786920001), BFRG (608754324), CISO (689013120), RYET (774860780), IMTE (659928898), CHAI (820579948), SOAR (761715312).
 - Approved by the trader in chat ("Yeah").
+
+## 2026-12-01
+
+- **AVOID (114):** 345 -> 411, read back and compared entry by entry: nothing lost, 66 added, every added symbol matched.
+  - **Added 54** takeable register names from 27 Nov and **12** from 1 Dec: SPCE (709229198), CV (796365810), SEV (822066086), VENU (744406915), ATRA (710196235), LRMR (424537791), ELDN (463646377), ALMS (712999999), GANX (477167054), NNVC (383141417), CBUS (634517119), CING (721288785), VATE (717821722), PACB (80410754), CADL (504262800), FLNT (696183679), FTFT (918664891), PTN (806021725), MGTX (320854799), CLPT (403519527), ADCT (421686551), EQ (337030468), LEGH (345828545), LWAY (4814413), RUM (586264441), GAME (913868532), GALT (105021020), GLSI (447350216), PRPO (655918944), VRCA (801782970), TIL (670171440), COYA (605552357), IMDX (644574609), DERM (526175559), GNLX (610714371), NRXP (694151583), NMAD (635067341), NXXT (939691628), SSII (625797633), MODD (868971125), WKHS (836765044), XOS (669987628), NXPL (872439869), APMD (907006199), NCPL (719710259), HOWL (484596201), AKTX (869296580), ZSTK (916532116), NEXN (761715338), UEIC (275441), BOOM (255193461), LODE (761715322), EMPD (790897413), NRC (127838774), OPEN (460320153), RBNE (947832735), ABEO (571221112), RNA (858475815), SRZN (671338667), RPGL (927670535), LFTO (852688950), REF (905562816), MAIR (873225333), RBBN (297887494), ESE (6929), CMP (27022213).
+  - NXXT now trades OTC (PINK); it stays because the symbol and company matched exactly.
+  - Not added: ZONE (register row 27 Nov) was not part of the approval. The 15 untakeable 27 Nov names and 12 untakeable 1 Dec names were not added.
+- **CALLED (107):** 15 -> 14. Removed IPW, GRRR, MVIS, CABO (ended 30 Nov); added SPCE, CV, OPEN. Still missing: GCTS, TE, XGN, MNTS (open public calls). Still on it: the closed calls MTUS to NIVF.
+- **Clean-up not done:** blank-name and .OLD entries on AVOID.
+- Approved by the trader in chat ("Yeah update IBKR").
