@@ -22,7 +22,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 
 ### Paper only: not trades we could take
 
-- **Short bets (782):** fresh share supply, reverse splits and similar. 543/782 lagged IWM (median +13.1% in our favour).
+- **Short bets (782):** fresh share supply, reverse splits and similar. 542/782 lagged IWM (median +13.0% in our favour).
   We can't short, and borrowing these is usually impossible or very expensive, so they never count as wins. What they're good for is a **don't-buy list**: the stocks these signals flag mostly go down.
 - **Long bets we couldn't take (149):** too illiquid, under $1, or a false positive that reading the filing rules out.
 
@@ -32,7 +32,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 |---|---|---|---|---|---|
 | 8k_lock_up | 0 (track) | 110 | raw -11.2% | raw -4.2% | n/a |
 | 8k_merger_agreement | 0 (track) | 368 | raw -1.6% | raw +0.0% | n/a |
-| 8k_reverse_split | -1 | 398 | -5.4% | +13.2% | 278/398 |
+| 8k_reverse_split | -1 | 398 | -5.5% | +13.1% | 277/398 |
 | 8k_special_dividend | 0 (track) | 59 | raw -8.5% | raw -4.0% | n/a |
 | 8k_spin_off | 0 (track) | 127 | raw -2.8% | raw +0.0% | n/a |
 | 8k_strategic_review | +1 | 205 | -8.8% | -5.1% | 71/205 |
@@ -102,7 +102,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 
 | category | dir | n | mean excess | right | crashed >20% by found: n · excess | spiked >50% by found: n · excess |
 |---|---|---|---|---|---|---|
-| 8k_reverse_split | -1 | 254 | -2.3% | 179/254 | 90 · -36.0% | 11 · +26.8% |
+| 8k_reverse_split | -1 | 253 | -2.4% | 178/253 | 90 · -36.0% | 11 · +26.8% |
 | 8k_strategic_review | +1 | 173 | -8.0% | 62/173 | 24 · -26.1% | 4 · -14.4% |
 | activist_13d | +1 | 121 | -3.6% | 58/121 | 23 · -6.8% | 5 · -4.7% |
 | idea_catalyst | +1 | 3 | +3.0% | 2/3 | 0 | 0 |
@@ -2345,7 +2345,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-20 | STK | 8k_special_dividend | +0 | -8.2% | -7.7% | $3.0M | 42.66 | 47.06 | 53.12 | +24.5% | +12.9% | +3.6% |  | 8 |
 | 2026-11-20 | SUNE | 8k_strategic_review | +1 | -2.6% | -10.0% | $139k ⚠ | 1.71 | 1.83 | 1.80 | +5.3% | -1.6% | +3.6% | -5.2% | 8 |
 | 2026-11-20 | SVRN | activist_13d | +1 | -12.0% | -19.8% | $1.2M | 10.75 | 12.51 | 17.92 | +66.7% | +43.2% | +3.6% | +39.7% | 8 |
-| 2026-11-20 | SXTP | 8k_reverse_split | -1 | -3.7% | -6.4% | $753k | 0.47 | 0.47 | 0.36 | -22.9% | -23.2% | +3.6% | +26.8% | 8 |
+| 2026-11-20 | SXTP | 8k_reverse_split | -1 |  |  |  ⚠ |  | 0.29 | 0.36 |  | +22.4% | +0.5% | -21.9% | 0 |
 | 2026-11-20 | TDAC | 8k_merger_agreement | +0 | +0.2% | +0.2% | $691k | 10.92 | 10.93 | 10.90 | -0.2% | -0.3% | +3.6% |  | 8 |
 | 2026-11-20 | TMGI | 8k_reverse_split | -1 | +0.0% | +0.0% | $3k ⚠ | 0.00 | 0.00 | 0.00 | +0.0% | +0.0% | +3.6% | +3.6% | 7 |
 | 2026-11-20 | TOVX | 8k_strategic_review | +1 | -20.0% | -6.3% | $968k | 3.60 | 3.00 | 2.47 | -31.2% | -17.5% | +3.6% | -21.1% | 8 |
