@@ -1,6 +1,6 @@
 test,rule,check,need,status,scheduled,note
 AV1,ledger/PREREG_AV1.md,date,2026-11-18,read,2026-12-01,"30 primary rows judged on the 18 Nov close; missed; read 1 Dec: PASS (ledger/AV1_READ.md); takeable stocks alone not established"
-TF1,ledger/PREREG_TF1.md,tf1,40,due,2026-12-02,"both groups reached 40 judged by 1 Dec (41 and 85); results not looked at"
+TF1,ledger/PREREG_TF1.md,tf1,40,read,2026-12-02,"read 2 Dec: PASS (+11.3 points, 95% +6.9 to +15.9); pass group median +1.4 after 1% costs, below zero after 3.5% (ledger/TF1_READ.md)"
 UP1,ledger/PREREG_UP1.md,up1,20,waiting,,"20 closed UP1 calls"
 FP2-S2,research/movers/PREREG_FP2.md,fp2_S2,100,waiting,,"100 forward trades"
 FP2-S1,research/movers/PREREG_FP2.md,fp2_S1,40,waiting,,"40 forward trades"

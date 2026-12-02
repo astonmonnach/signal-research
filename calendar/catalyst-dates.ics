@@ -2021,4 +2021,36 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:TUN (UK): JOIN 10:00 UK\, Tungsten West interims and Q&A (Investor Meet Company\; questions by 09:00 on 6 Dec or live)
 DESCRIPTION:https://www.investegate.co.uk/announcement/rns/tungsten-west--tun/notice-of-interim-results-and-investor-meeting/9898602
 END:VEVENT
+BEGIN:VEVENT
+UID:d7f45bb506ba06a8e7dcfdefd65a7bca@signal-lab
+DTSTAMP:20261202T151500Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:BHR: annual meeting\, proxy fight (Brancous slate of five)\; three executives bought shares 1 Dec
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1574085/000157408526000191/bhr-20261120.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:aa2c637632239149f13c683cb9b34ef3@signal-lab
+DTSTAMP:20261202T151500Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:ARX: merger vote ($20.25 cash\; buyer side holds 87.8% of votes\, so decided)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1997350/000110465926133447/tm2624408-3_defm14a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:6944044039c052855181655ac47f4972@signal-lab
+DTSTAMP:20261202T151500Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PERI: merger vote ($11.70 cash\; completion expected early 2027)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1338940/000117891326005446/exhibit_99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd9d202bdcc8150302e6ff9faf3d976@signal-lab
+DTSTAMP:20261202T151500Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:MEDS: public DOWN call #24 ends (20 trading days)
+DESCRIPTION:https://github.com/astonmonnach/signal-research/blob/main/calls/CALLS.csv
+END:VEVENT
 END:VCALENDAR
