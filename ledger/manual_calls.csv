@@ -274,3 +274,9 @@ found,source,ticker,category,direction,note
 2026-12-01,daily research 1 Dec (research/daily/2026-12-01.md),PACB,setup_supply_atm,0,$100M ATM read in depth; register only
 2026-12-01,daily research 1 Dec (research/daily/2026-12-01.md),TRIP,activist_13d,0,"Pale Fire 8.7%, 10% pill on 30 Nov; tracked"
 2026-12-01,daily research 1 Dec (research/daily/2026-12-01.md),LAB,8k_merger_agreement,0,"Treeline merger, CVR record 7 Dec; tracked"
+2026-12-02,daily research 2 Dec (research/daily/2026-12-02.md),MEDS,setup_supply_resale,0,"public DOWN call #24: resale 7.6x outstanding effective 30 Nov, ATM, going concern"
+2026-12-02,daily research 2 Dec (research/daily/2026-12-02.md),OMH,setup_supply_equity_line,0,"standby equity line at 50% of lowest close, warrants $1.30; register only (pump price path)"
+2026-12-02,daily research 2 Dec (research/daily/2026-12-02.md),BHR,insider_cluster,0,"CEO, CFO and CLO open-market buys about $378k; proxy fight, AGM 21 Dec; fails TF1 on price; tracked"
+2026-12-02,daily research 2 Dec (research/daily/2026-12-02.md),EPSN,insider_buy,0,"CEO bought 3 days running ($179k); unused $15M ATM, late 10-Q; tracked"
+2026-12-02,daily research 2 Dec (research/daily/2026-12-02.md),OXLC,activist_13d,0,"Saba 5.65% new 13D, ~42-44% NAV discount; US closed-end fund, likely not buyable from the UK; tracked"
+2026-12-02,daily research 2 Dec (research/daily/2026-12-02.md),AIRI,activist_13d,0,"merger with Tenax terminated, Star asks for a sale; not takeable ($82k a day); tracked"

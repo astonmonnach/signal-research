@@ -4,7 +4,7 @@ Every stock we commit to publicly. **Append-only:** calls are never edited or de
 
 ## Scoreboard
 
-- Calls: **23** · marked: 22 · open: 7 · closed: 15
+- Calls: **24** · marked: 22 · open: 7 · closed: 15
 - Total P&L on $1,000 per call: **$+3,747.78**
 - Average vs the market: **+15.2%** · beat it: 13/22 · t-stat 2.42 (need about 2 and 20+ calls before it means anything)
 
@@ -35,6 +35,7 @@ Every stock we commit to publicly. **Append-only:** calls are never edited or de
 | 21 | 2026-11-27 | DOWN **SPCE** | [Going-concern doubt in the Q3 10-Q; a new $250M Jefferies ATM (12 Nov), about 1.5x the ~$171M market value; sold 45.0M shares on the old ATM in nine months; plans include settling debt in shares](../research/daily/2026-11-27.md) | $1.15 (2026-11-30) | $1.17 | -1.7% | -1.4% (IWM) | +2.2% (UFO) | 1 | open |
 | 22 | 2026-11-27 | DOWN **CV** | [Going-concern doubt in the Q3 10-Q; $98.2M left on its Cantor ATM, about 31% of the ~$317M market value; cash $21.8M against about $7.2M a quarter burned; 41.1M pre-IPO shares free since January; risk: existing holders bought the September deal](../research/daily/2026-11-27.md) | $5.92 (2026-11-30) | $6.13 | -3.5% | -3.3% (IWM) | -5.8% (IHI) | 1 | open |
 | 23 | 2026-12-01 | DOWN OPEN | [A new $300M Virtu at-the-market programme (27 Nov), about 27.7% of the ~$1.08B market value; it bought back 45.3M shares at $3.49 in August; Q3 net loss $218M; risks: $910M of cash, no going-concern doubt, 27.7% of the float short](../research/daily/2026-12-01.md) | | | | | | | pending (enters next open) |
+| 24 | 2026-12-02 | DOWN MEDS | [A resale registration effective 30 Nov covers up to 34.46M shares, about 7.6x the 4.52M outstanding, mostly conversion shares from notes and preferred that convert at the lower of $6 and the prior close (floor $1); a $7.0M at-the-market programme; the 10-Q says it lacks the cash to repay its obligations, with going-concern doubt; risks: the co-CEO bought shares at $1.09 and $1.55, PIPE warrants are at $7.50, a non-binding merger letter](../research/daily/2026-12-02.md) | | | | | | | pending (enters next open) |
 
 ## Rules
 

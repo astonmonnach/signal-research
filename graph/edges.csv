@@ -280,3 +280,4 @@ date,a,b,type,detail,source
 2026-12-01,KNOP,fund:683 Capital,holder_13d,11.8% group; nominated two directors for the 22 Dec 2026 meeting,https://www.sec.gov/Archives/edgar/data/1564180/000108514626000958/xslSCHEDULE_13D_X02/primary_doc.xml
 2026-12-01,OPEN,co:Virtu Americas,counterparty,Sales agent on the $300M at-the-market programme of 27 Nov 2026,https://www.sec.gov/Archives/edgar/data/1801169/000114036126045877/ef20086554_8-k.htm
 2026-12-01,TRIP,fund:Pale Fire,holder_13d,8.7% holder; 10% rights plan adopted 30 Nov 2026,https://www.sec.gov/Archives/edgar/data/1526520/000119380526001529
+2026-11-30,MEDS,co:Axe Compute,counterparty,"convertible note of $1,363,672 issued 11 Sep 2026; conversion above the Nasdaq cap approved by written consent 19 Oct",https://www.sec.gov/Archives/edgar/data/2030763/000149315226054704/formprer14c.htm
