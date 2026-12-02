@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $50.21 (2026-11-30, ledger)
-- **Since first found:** **+12.9%** (found 2026-11-26 via `setup_supply_atm` at $44.49). From the next open $46.64: +7.7% vs IWM +0.7% = **+7.0 pts** vs IWM; direction 0, tracked only (3 days)
+- **Latest price:** $53.75 (2026-12-01, ledger)
+- **Since first found:** **+20.8%** (found 2026-11-26 via `setup_supply_atm` at $44.49). From the next open $46.64: +15.2% vs IWM +1.4% = **+13.9 pts** vs IWM; direction 0, tracked only (4 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: 8-K trigger phrase "at-the-market, sales agreement" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1487952/000143774926038325/vpg20261125_8k.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **VPG:** $200M ATM, about 38%, but cash $80.9M against $16.0M of debt. Tracked, no AVOID. ([triage](../watch/digests/2026-11-26-triage.md)) · Logged as `setup_supply_atm` (direction 0): $200M Jefferies ATM (about 38% of common at $42.39) but cash $80.9M vs $16.0M debt, so no forced selling; tracked, no AVOID; source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (- VPG: a $200M Jefferies ATM, about 38% of the common, but cash $80.9M against $16.0M of debt, so it isn't…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1487952/000143774926038321/0001437749-26-038321-index.htm))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for VPG ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `setup_supply_atm` | 0 | -12.7% | +5.0% | $17.7M | $44.49 | $46.64 | $50.21 | +12.9% | +7.7% | +0.7% |  | 3 | live |
+| 2026-11-26 | `setup_supply_atm` | 0 | -12.7% | +5.0% | $17.7M | $44.49 | $46.64 | $53.75 | +20.8% | +15.2% | +1.4% |  | 4 | live |

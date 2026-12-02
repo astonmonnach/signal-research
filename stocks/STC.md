@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $47.57 (2026-11-30, ledger)
-- **Since first found:** **+7.4%** (found 2026-10-28 via `insider_cluster` at $44.30). From the next open $44.86: +6.0% vs IWM -3.1% = **+9.2 pts** vs IWM; direction 0, tracked only (32 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $46.60 (2026-12-01, ledger) · 1d -2.0%, 5d +1.7%, 20d +1.9% (market context, 2026-12-01)
+- **Since first found:** **+5.2%** (found 2026-10-28 via `insider_cluster` at $44.30). From the next open $44.86: +3.9% vs IWM -2.4% = **+6.3 pts** vs IWM; direction 0, tracked only (33 days)
+- **Peers / sympathy:** no flag (self 5d +1.7% vs peer median -0.7%). Peer groups: SIC 6361 (3) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: STEWART INFORMATION SERVICES CORPORATION DECLARES FOURTH QUARTER DIVIDEND (PR Newswire) ([release](https://www.prnewswire.com/news-releases/stewart-information-services-corporation-declares-fourth-quarter-dividend-302954438.html))
 - **[2026-11-24](../scans/2026-11-24.md#press-releases)**: Press: Stewart Information Services Corporation Announces Participation in the KBW Virtual Title Insurance Day (Business Wire) ([release](http://www.businesswire.com/news/home/20261124371005/en/Stewart-Information-Services-Corporation-Announces-Participation-in-the-KBW-Virtual-Title-Insurance-Day/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ))
 - **[2026-11-05](../scans/2026-11-05.md#press-releases)**: Press: STEWART INFORMATION SERVICES CORPORATION APPOINTS MICHAEL BROWN AS NEW DIRECTOR (PR Newswire) ([release](https://www.prnewswire.com/news-releases/stewart-information-services-corporation-appoints-michael-brown-as-new-director-302930579.html))
 - **[2026-10-28](../scans/2026-10-28.md#new-setups)**: Logged as `insider_cluster` (direction 0): Five insiders bought about $461k on 23-26 Oct after a 17% post-Q3 drop; 0.79x book; fails TF1 on three legs; tracked, no call; source: daily research 28 Oct (research/daily/2026-10-28.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 28 Oct 2026 (- **Second order:** CMG Mortgage (private) gains a 121-person retail channel for a fee. NPB putting more…) ([note](../research/daily/2026-10-28.md))
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for STC ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `insider_cluster` | 0 | -17.1% | +1.9% | $23.1M | $44.30 | $44.86 | $47.57 | +7.4% | +6.0% | -3.1% |  | 32 | live |
+| 2026-10-28 | `insider_cluster` | 0 | -17.1% | +1.9% | $23.1M | $44.30 | $44.86 | $46.60 | +5.2% | +3.9% | -2.4% |  | 33 | live |

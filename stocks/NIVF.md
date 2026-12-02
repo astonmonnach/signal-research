@@ -6,19 +6,19 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $1.25 (2026-11-30, ledger)
-- **Since first found:** **-45.8%** (found 2026-09-29 via `registration_effective` at $2.30). From the next open $5.34: -76.6% vs IWM -2.4% = **-74.3 pts** vs IWM; direction -1 → excess +74.3% (61 days)
+- **Latest price:** $1.01 (2026-12-01, ledger)
+- **Since first found:** **-99.6%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -99.8% vs IWM -1.7% = **-98.2 pts** vs IWM; direction -1 → excess +98.2% (62 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 30 Nov 2026: NIVF: (moved) 1-for-100 reverse split effective 12:01am ET (confirmed by 6-K 25 Nov; public DOWN call #9; in ledger/corporate_actions.csv)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- **Closed this week, all DOWN calls and all right (X timing):** DFNS -66%, NCT -56%, TMCR -25%, OSTX -27%…) ([note](../research/daily/2026-11-27.md))
+- **[2026-11-30](../scans/2026-11-30.md)**: Calendar: NIVF: (moved) 1-for-100 reverse split effective 12:01am ET (confirmed by 6-K 25 Nov; public DOWN call #9; in ledger/corporate_actions.csv) ([calendar](../calendar/catalyst-dates.ics))
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000149315226054500/0001493152-26-054500-index.htm)) · Research: Research: Fri 27 Nov 2026 (- **Closed this week, all DOWN calls and all right (X timing):** DFNS -66%, NCT -56%, TMCR -25%, OSTX -27%…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: GPRO deadline (no filing yet). TRMD moved to 9 Dec (same entry, corrected). BMBL HSR (no filing). WORX and NIVF calls end at the close. ([triage](../watch/digests/2026-11-25-triage.md)) · Triage: WORX (#8) and NIVF (#9) closed right at the 25 Nov close: -38.8% and -98.4%. NIVF's 1-for-100 split is confirmed for 30 Nov. ([triage](../watch/digests/2026-11-25-triage.md)) · Press: NewGen Completes Cumulative 6% Stake in K25.ai with Implied Value of US$12 Million; Expected US$7.3 Million… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/25/3410186/0/en/newgen-completes-cumulative-6-stake-in-k25-ai-with-implied-value-of-us-12-million-expected-us-7-3-million-unrealized-gain.html)) · Research: Research: Wed 25 Nov 2026 (**Headline:** An outside buyer has turned up at a company trading at less than half its cash. Jacob Field…) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **NIVF:** split still tentative. ([triage](../watch/digests/2026-11-24-triage.md)) · Research: Research: Tue 24 Nov 2026 (- **NIVF (#9):** the 1-for-100 split is still only tentative (1 Dec); no confirming filing. **WORX (#8):**…) ([note](../research/daily/2026-11-24.md))
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: **NIVF (#9)**: 71,428,570 shares (most as pre-funded warrants) at $0.035, about $2.5M. ([triage](../watch/digests/2026-11-21-triage.md)) · Research: Research: Sat 21 Nov 2026 (**Headline:** A catch-up run covering Thursday 19 and Friday 20 Nov, a week that ended with the Nasdaq down…) ([note](../research/daily/2026-11-21.md))
@@ -42,6 +42,6 @@ Every [ledger](../ledger/LEDGER.md) row for NIVF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $850k | $2.30 | $5.34 | $1.25 | -45.8% | -76.6% | -2.4% | +74.3% | 61 | live |
-| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $1.20 | $1.13 | $1.25 | +4.2% | +10.6% | -3.1% |  | 32 | live |
-| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $0.231 | $0.224 | $1.25 | +441.1% | +458.0% | -0.9% | -458.9% | 14 | live |
+| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $1.01 | -99.6% | -99.8% | -1.7% | +98.2% | 62 | live |
+| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $1.01 | -99.2% | -99.1% | -2.4% |  | 33 | live |
+| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $1.01 | -95.6% | -95.5% | -0.2% | +95.3% | 15 | live |

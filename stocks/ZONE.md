@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md))
-- **Latest price:** $3.00 (2026-11-30, ledger) · 1d -15.5%, 5d +0.0%, 20d -21.1% (market context, 2026-11-30)
-- **Since first found:** **-47.4%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -38.9% vs IWM -3.0% = **-35.9 pts** vs IWM; direction -1 → excess +35.9% (31 days)
+- **Latest price:** $2.94 (2026-12-01, ledger) · 1d -2.0%, 5d -14.8%, 20d -28.6% (market context, 2026-12-01)
+- **Since first found:** **-48.4%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -40.1% vs IWM -2.3% = **-37.8 pts** vs IWM; direction -1 → excess +37.8% (32 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median +6.6% 5d vs ZONE +0.0%; peers moved, it didn't. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** solo_move: ZONE -14.8% 5d vs peer median +4.6%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 24 Feb 2027: ZONE: T027 deadline (Jacob Field 9.48%; UP call #20)
   - Fri 2 Apr 2027: ZONE: $100M Texas project contribution due (if unpaid, only its project interest is diluted)
@@ -19,7 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: ZONE #20 closed wrong (stop on day one). ([triage](../watch/digests/2026-11-27-triage.md)) · Research: Research: Fri 27 Nov 2026 (**Headline:** There were no new filings, because the SEC was shut for Thanksgiving, so this run read the…) ([note](../research/daily/2026-11-27.md))
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (**Headline:** Two sessions, Friday 27 and Monday 30 Nov. A group led by 683 Capital (11.8%) nominated two…) ([note](../research/daily/2026-12-01.md))
+- **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: ZONE #20 closed wrong (stop on day one). ([triage](../watch/digests/2026-11-27-triage.md)) · Research: Research: Fri 27 Nov 2026 (> **Correction, 1 Dec 2026:** ZONE's settled 27 Nov close was $3.55 (-12.1%), not $3.50 (-13.4%), and TE's…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 24 Nov; +37 older (May – Nov 2026) first picked up
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **ZONE** /: - Jacob Field holds 9.48% at about $4.00 a share, his first 13D. ([triage](../watch/digests/2026-11-25-triage.md)) · Logged as `holder_13d` (direction 0): Jacob Field first 13D 9.48%, may propose a takeover; cash about $6.91 a share vs $3.78; going concern; UP call #20 (UP1); source: daily research 25 Nov (research/daily/2026-11-25.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 25 Nov 2026 (1. ZONE: an outside buyer at less than half the cash (UP call #20)) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +9.5%, found day +4.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1956741/000121390026123820/0001213900-26-123820-index.htm))
@@ -35,6 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for ZONE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $3.00 | -47.4% | -38.9% | -3.0% | +35.9% | 31 | live |
-| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $3.00 | -16.4% | -11.2% | +3.9% | -15.2% | 5 | live |
-| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $3.00 | -20.0% | -25.7% | +0.7% |  | 3 | live |
+| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $2.94 | -48.4% | -40.1% | -2.3% | +37.8% | 32 | live |
+| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $2.94 | -18.1% | -13.0% | +4.7% | -17.7% | 6 | live |
+| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $2.94 | -21.6% | -27.2% | +1.4% |  | 4 | live |

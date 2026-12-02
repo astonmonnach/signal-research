@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $64.71 (2026-11-30, ledger)
-- **Since first found:** **+6.2%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: +4.6% vs IWM +0.6% = **+4.0 pts** vs IWM; direction 0, tracked only (13 days)
+- **Latest price:** $71.00 (2026-12-01, ledger)
+- **Since first found:** **+16.5%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: +14.8% vs IWM +1.3% = **+13.5 pts** vs IWM; direction 0, tracked only (14 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000162828026076231/0001628280-26-076231-index.htm))
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000162828026076084/0001628280-26-076084-index.htm))
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: **SEI**: Co-CEO 5,000 at $53.78, Chairman 4,000 at $53.11, President 3,000 at $53.25 on 20 Nov (no plan box), the day it fell 11%. Tracked. ([triage](../watch/digests/2026-11-21-triage.md)) · Logged as `insider_cluster` (direction 0): Co-CEO, Chairman and President bought 12,000 at $53.11-53.78 on 20 Nov (no plan box), the day it fell 11%; tracked; source: daily research 21 Nov (research/daily/2026-11-21.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sat 21 Nov 2026 (- **Holders:** BKD's Carronade 13D (board, portfolio, REIT conversion; already on Reuters; about $2.1B).…) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-20](../scans/2026-11-20.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000162828026075233/0001628280-26-075233-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000162828026075068/0001628280-26-075068-index.htm))
@@ -29,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for SEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $64.71 | +6.2% | +4.6% | +0.6% |  | 13 | live |
-| 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $64.71 | +18.4% | +4.1% | +2.8% |  | 7 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $71.00 | +16.5% | +14.8% | +1.3% |  | 14 | live |
+| 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $71.00 | +29.9% | +14.2% | +3.6% |  | 8 | live |

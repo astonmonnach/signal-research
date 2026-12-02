@@ -6,18 +6,21 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $1.81 (2026-11-30, ledger)
-- **Since first found:** **-9.9%** (found 2026-10-08 via `8k_lock_up` at $2.01). From the next open $2.03: -10.8% vs IWM -1.7% = **-9.2 pts** vs IWM; direction 0, tracked only (52 days)
+- **Latest price:** $1.84 (2026-12-01, ledger)
+- **Since first found:** **-8.5%** (found 2026-10-08 via `8k_lock_up` at $2.01). From the next open $2.03: -9.4% vs IWM -1.0% = **-8.4 pts** vs IWM; direction 0, tracked only (53 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 30 Nov 2026: DTI: seller may terminate the Saltire deal if financing is not obtained (insider cluster 9 Nov, tracked)
+  - Mon 4 Jan 2027: DTI: JOIN 19:00 UK, special meeting (virtual; guest access not stated)
+  - Fri 15 Jan 2027: DTI: earliest financing-discussion notice on the Saltire deal (moved from 30 Nov)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1884516/000119312526482000/0001193125-26-482000-index.htm)) · Calendar: DTI: seller may terminate the Saltire deal if financing is not obtained (insider cluster 9 Nov, tracked) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/1884516/999999999526003603/9999999995-26-003603-index.htm))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1884516/000119312526472309/0001193125-26-472309-index.htm))
 - **[2026-11-20](../scans/2026-11-20.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1884516/000119312526470333/0001193125-26-470333-index.htm))
@@ -38,7 +41,7 @@ Every [ledger](../ledger/LEDGER.md) row for DTI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_lock_up` | 0 | +1.9% | -14.8% | $508k | $2.01 | $2.03 | $1.81 | -9.9% | -10.8% | -1.7% |  | 52 | live |
-| 2026-11-05 | `8k_lock_up` | 0 | -11.2% | -6.0% | $446k | $1.41 | $1.39 | $1.81 | +28.4% | +30.2% | +0.6% |  | 24 | live |
-| 2026-11-11 | `insider_cluster` | 0 | +0.0% | +8.8% | $374k | $1.61 | $1.62 | $1.81 | +12.4% | +11.7% | -2.8% |  | 18 | live |
-| 2026-11-17 | `insider_cluster` | 0 | +3.2% | -5.5% | $329k | $1.54 | $1.55 | $1.81 | +17.5% | +16.8% | +2.0% |  | 12 | live |
+| 2026-10-08 | `8k_lock_up` | 0 | +1.9% | -14.8% | $508k | $2.01 | $2.03 | $1.84 | -8.5% | -9.4% | -1.0% |  | 53 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | -11.2% | -6.0% | $446k | $1.41 | $1.39 | $1.84 | +30.5% | +32.4% | +1.3% |  | 25 | live |
+| 2026-11-11 | `insider_cluster` | 0 | +0.0% | +8.8% | $374k | $1.61 | $1.62 | $1.84 | +14.3% | +13.6% | -2.1% |  | 19 | live |
+| 2026-11-17 | `insider_cluster` | 0 | +3.2% | -5.5% | $329k | $1.54 | $1.55 | $1.84 | +19.5% | +18.7% | +2.8% |  | 13 | live |

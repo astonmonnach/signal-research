@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `event_incident` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `insider_cluster` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $4.42 (2026-11-30, ledger) · 1d +6.0%, 5d +29.6%, 20d +9.9% (market context, 2026-11-30)
-- **Since first found:** **-10.3%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -11.2% vs IWM -1.6% = **-9.7 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $4.39 (2026-12-01, ledger) · 1d -0.7%, 5d +15.2%, 20d +19.3% (market context, 2026-12-01)
+- **Since first found:** **-10.9%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -11.8% vs IWM -0.9% = **-11.0 pts** vs IWM; direction 0, tracked only (49 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: BORR +29.6% 5d vs peer median +10.1%; peers didn't move with it. Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** no flag (self 5d +15.2% vs peer median +10.0%). Peer groups: SIC 1381 (7) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `4` 30 Nov · Research: Research: Tue 1 Dec 2026 (- **Insider buys (116 Form 4s, all read):** nothing to act on. WKHS, NMAD and VANI clusters fail our avoid…) ([note](../research/daily/2026-12-01.md))
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **BORR:** Troim 1,000,000 at $3.9373. Tracked (posted). ([triage](../watch/digests/2026-11-26-triage.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **BORR:** Troim 1,000,000 more at $3.9373. ([triage](../watch/digests/2026-11-25-triage.md)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1715497/000162828026075874/0001628280-26-075874-index.htm)) · Filings: `4` 25 Nov · Research: Research: Wed 25 Nov 2026 (- BORR: Troim bought another 1,000,000 at $3.9373.) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **BORR** (watchlist): Drew Holdings (Troim, a director) bought 9,000,000 at $3.3835 on 20 Nov ($30.45M, arith); 15.9%; no plan box. Now about $3.95. ([triage](../watch/digests/2026-11-24-triage.md)) · Logged as `insider_cluster` (direction 0): Drew Holdings (Troim, a director) bought 9,000,000 at $3.3835 ($30.45M, arith) on 20 Nov; 15.9%; tracked; source: daily research 24 Nov (research/daily/2026-11-24.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `SCHEDULE 13D/A` 23 Nov, `4` 23 Nov · Research: Research: Tue 24 Nov 2026 (- **BORR** (watchlist): "Drew Holdings Ltd. purchased 9,000,000 shares. at an average price of USD $3.3835"…) ([note](../research/daily/2026-11-24.md))
@@ -46,7 +48,7 @@ Every [ledger](../ledger/LEDGER.md) row for BORR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.42 | -10.3% | -11.2% | -1.6% |  | 48 | live |
-| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.42 | -7.9% | -11.6% | +0.1% | -11.7% | 47 | live |
-| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.42 | +11.6% | +11.6% | -1.6% |  | 34 | live |
-| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.42 | +11.6% | +12.5% | +3.9% |  | 5 | live |
+| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.39 | -10.9% | -11.8% | -0.9% |  | 49 | live |
+| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.39 | -8.5% | -12.2% | +0.8% | -13.0% | 48 | live |
+| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.39 | +10.9% | +10.9% | -0.9% |  | 35 | live |
+| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.39 | +10.9% | +11.7% | +4.7% |  | 6 | live |

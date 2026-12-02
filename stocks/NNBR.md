@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $2.91 (2026-11-30, ledger)
-- **Since first found:** **-13.4%** (found 2026-10-26 via `registration_effective` at $3.36). From the next open $3.41: -14.7% vs IWM -1.6% = **-13.1 pts** vs IWM; direction -1 → excess +13.1% (34 days)
+- **Latest price:** $3.33 (2026-12-01, ledger)
+- **Since first found:** **-0.9%** (found 2026-10-26 via `registration_effective` at $3.36). From the next open $3.41: -2.4% vs IWM -0.9% = **-1.5 pts** vs IWM; direction -1 → excess +1.5% (35 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Posted on X, closed:** 10, with 7 right and 3 wrong (MTUS, NNBR, ZONE). The 8 closed DOWN calls: 7 right…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-24](../scans/2026-11-24.md)**: Calendar: CALLS: review date of AVOID calls #6-7 (NNBR, NAUT) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-10-28](../scans/2026-10-28.md#press-releases)**: Press: NN, Inc. Reports Third Quarter 2026 Results (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/10/28/3390774/0/en/nn-inc-reports-third-quarter-2026-results.html)) · Research: Research: Wed 28 Oct 2026 (- **A caveat the trader should see:** both companies are tiny (market value about $2.7M and $1.4M, arith) and…) ([note](../research/daily/2026-10-28.md))
 - **[2026-10-27](../scans/2026-10-27.md#new-setups)**: Logged as `setup_supply_resale` (direction 0): PIPE resale 17.2% effective 23 Oct at holders' cost +1.8%; AVOID, public call #6; source: daily research 27 Oct (research/daily/2026-10-27.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 27 Oct 2026 (2. Two public AVOID calls: NNBR and NAUT) ([note](../research/daily/2026-10-27.md))
@@ -28,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for NNBR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `registration_effective` | -1 | -3.2% | +1.8% | $11.8M | $3.36 | $3.41 | $2.91 | -13.4% | -14.7% | -1.6% | +13.1% | 34 | live |
-| 2026-10-27 | `setup_supply_resale` | 0 | -9.2% | +4.5% | $11.3M | $3.51 | $3.60 | $2.91 | -17.1% | -19.2% | -2.4% |  | 33 | live |
+| 2026-10-26 | `registration_effective` | -1 | -3.2% | +1.8% | $11.8M | $3.36 | $3.41 | $3.33 | -0.9% | -2.4% | -0.9% | +1.5% | 35 | live |
+| 2026-10-27 | `setup_supply_resale` | 0 | -9.2% | +4.5% | $11.3M | $3.51 | $3.60 | $3.33 | -5.1% | -7.5% | -1.7% |  | 34 | live |

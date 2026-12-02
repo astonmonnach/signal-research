@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $78.14 (2026-11-30, ledger)
-- **Since first found:** **-8.0%** (found 2026-10-12 via `linked_peer` at $84.94). From the next open $86.10: -9.2% vs IWM -1.6% = **-7.7 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $78.14 (2026-12-01, ledger)
+- **Since first found:** **** (found 2026-10-12 via `linked_peer`). From the next open $79.15: -1.3% vs IWM +0.3% = **-1.6 pts** vs IWM; direction 0, tracked only (1 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -21,7 +21,7 @@ Every dated mention, newest first: S1 signals, the market-wide scan, watchlist f
 - **[2026-10-26](../scans/2026-10-26.md)**: Research: Research: Mon 26 Oct 2026 (- -10.0% Mon to $3.96, while RIG +1.9%, VAL +1.9% and NE +0.2%.) ([note](../research/daily/2026-10-26.md))
 - **[2026-10-19](../scans/2026-10-19.md)**: Research: Borr Founder Buying (VAL (Valaris)) ([note](../research/BORR-2026-10-19.html))
 - **[2026-10-15](../scans/2026-10-15.md#triage-notes)**: Triage: **RIG / VAL**, merger proxies: 15.235 RIG per VAL, meetings **24 Nov**, DOJ review closed 30 Sep. Gap 0.2% to 0.6%; needs a RIG short. ([triage](../watch/digests/2026-10-15-triage.md))
-- **[2026-10-14](../scans/2026-10-14.md#market-wide-scan)**: Market scan: merger vote (`DEFM14A`) (5d before +4.3%, found day -1.0%) ([filing](https://www.sec.gov/Archives/edgar/data/314808/000114036126039488/0001140361-26-039488-index.htm))
+- **[2026-10-14](../scans/2026-10-14.md#market-wide-scan)**: Market scan: merger vote (`DEFM14A`) ([filing](https://www.sec.gov/Archives/edgar/data/314808/000114036126039488/0001140361-26-039488-index.htm))
 - **[2026-10-12](../scans/2026-10-12.md#new-setups)**: Logged as `linked_peer` (direction 0): BORR peer (offshore driller): +2.2% from 7 Oct to 9 Oct close vs BORR +11.2%; source: daily research 12 Oct (research/daily/2026-10-12.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Mon 12 Oct 2026 (- Over the same two sessions (7 Oct close to 9 Oct close): +2.2%, +3.4%, +2.2%, +3.3%, the oil services fund…) ([note](../research/daily/2026-10-12.md))
 
 ## Performance since found
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for VAL ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | +6.7% | +1.5% | $88.3M | $84.94 | $86.10 | $78.14 | -8.0% | -9.2% | -1.6% |  | 48 | live |
-| 2026-10-14 | `merger_vote` | 0 | +4.3% | -1.0% | $85.0M | $84.73 | $83.97 | $78.14 | -7.8% | -7.0% | +0.8% |  | 46 | live |
+| 2026-10-12 | `linked_peer` | 0 |  |  |  |  | $79.15 | $78.14 |  | -1.3% | +0.3% |  | 1 | live |
+| 2026-10-14 | `merger_vote` | 0 |  |  |  |  | $79.15 | $78.14 |  | -1.3% | +0.3% |  | 1 | live |

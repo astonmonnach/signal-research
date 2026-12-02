@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $14.16 (2026-11-30, ledger)
-- **Since first found:** **+104.2%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +106.1% vs IWM +2.8% = **+103.3 pts** vs IWM; direction 0, tracked only (7 days)
+- **Latest price:** $14.83 (2026-12-01, ledger)
+- **Since first found:** **+113.8%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +115.9% vs IWM +3.6% = **+112.3 pts** vs IWM; direction 0, tracked only (8 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **OTLY (note §3):** Platin's 13D, 22.3%, bought 1.55M ADS at $12.39-13.01 during Verlinvest's $4.13 tender. +132% since 20 Nov. Tracked. ([triage](../watch/digests/2026-11-26-triage.md)) · Logged as `holder_13d` (direction 0): Platin (Goudet) switched 13G to 13D, 22.3% with converts and a swap, bought 1.55M ADS at $12.39-13.01 during Verlinvest's $4.13 tender; +132% since 20 Nov; no ceiling above $16.08; tracked; source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (3. OTLY: a big holder turns active during a lowball tender) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +75.3%, found day +26.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1843586/000110465926132204/0001104659-26-132204-index.htm))
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage, dismissed: Large caps and over-$10B names (above), SPACs (FGII, TDAC), reverse-merger paperwork (PASG, HSCS merger S-4 items, BLNE), completed-deal pro formas… ([triage](../watch/digests/2026-11-21-triage.md))
@@ -30,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for OTLY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $14.16 | +104.2% | +106.1% | +2.8% |  | 7 | live |
-| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $14.16 | -11.9% | +1.7% | +0.7% | +1.1% | 3 | live |
-| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $14.16 | -11.9% | +1.7% | +0.7% |  | 3 | live |
+| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $14.83 | +113.8% | +115.9% | +3.6% |  | 8 | live |
+| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $14.83 | -7.8% | +6.5% | +1.4% | +5.2% | 4 | live |
+| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $14.83 | -7.8% | +6.5% | +1.4% |  | 4 | live |

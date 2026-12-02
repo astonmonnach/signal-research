@@ -6,17 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $14.56 (2026-11-30, ledger) · 1d -2.2%, 5d +0.4%, 20d -7.8% (market context, 2026-11-30)
-- **Since first found:** **-10.1%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -11.9% vs IWM -3.1% = **-8.7 pts** vs IWM; direction 0, tracked only (32 days)
-- **Peers / sympathy:** no flag (self 5d +0.4% vs peer median +4.6%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-11-30)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 30 Nov 2026: NPB: CMG purchase of the retail mortgage channels expected to complete (T017)
+- **Latest price:** $14.20 (2026-12-01, ledger) · 1d -2.5%, 5d -3.9%, 20d -10.6% (market context, 2026-12-01)
+- **Since first found:** **-12.3%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -14.0% vs IWM -2.4% = **-11.6 pts** vs IWM; direction 0, tracked only (33 days)
+- **Peers / sympathy:** no flag (self 5d -3.9% vs peer median +2.0%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Triggers:** T019 SEER fired; T017 NPB and T020 XPOF expired with nothing found. T016 ULBI: offer expires…) ([note](../research/daily/2026-12-01.md))
+- **[2026-11-30](../scans/2026-11-30.md)**: Calendar: NPB: CMG purchase of the retail mortgage channels expected to complete (T017) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `4` 25 Nov
 - **[2026-11-21](../scans/2026-11-21.md)**: Research: Research: Sat 21 Nov 2026 (- T017 NPB, T019 SEER and T020 XPOF: deadlines 30 Nov.) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: T003 WHF, T014 MG ($20.19; vote 24 Nov), T016 ULBI ($15.67), T017 NPB ($14.79), T021 ACB ($4.40), T023 CCAP (insider buys, not the buyback): not… ([triage](../watch/digests/2026-11-19-triage.md))
@@ -36,4 +37,4 @@ Every [ledger](../ledger/LEDGER.md) row for NPB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $14.56 | -10.1% | -11.9% | -3.1% |  | 32 | live |
+| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $14.20 | -12.3% | -14.0% | -2.4% |  | 33 | live |

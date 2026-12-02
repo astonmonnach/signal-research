@@ -88,13 +88,13 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.00 (2026-11-30, ledger) · 1d -2.9%, 5d +0.6%, 20d +0.4% (market context, 2026-11-30)
-- **Since first found:** **+14.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +15.1% vs IWM -2.4% = **+17.5 pts** vs IWM; direction +1 → excess +17.5% (62 days)
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Latest price:** $8.07 (2026-12-01, ledger) · 1d +0.9%, 5d +0.9%, 20d -0.2% (market context, 2026-12-01)
+- **Since first found:** **+15.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +16.1% vs IWM -1.7% = **+17.8 pts** vs IWM; direction +1 → excess +17.8% (63 days)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 1 Dec 2026: WHF: $85M notes mature in December, check refinancing
   - Fri 4 Dec 2026: WHF: $10M 5.375% notes due (T003; no refinancing announced yet)
   - Tue 15 Dec 2026: WHF: $75M 4.000% notes due (T003)
+  - Tue 15 Dec 2026: WHF: redeems 100% of its $34.5M notes
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -102,6 +102,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Calendar: WHF: $85M notes mature in December, check refinancing ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-21](../scans/2026-11-21.md)**: Research: Research: Sat 21 Nov 2026 (- Also open: T003 WHF and T023 CCAP ($9.80).) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: T003 WHF, T014 MG ($20.19; vote 24 Nov), T016 ULBI ($15.67), T017 NPB ($14.79), T021 ACB ($4.40), T023 CCAP (insider buys, not the buyback): not… ([triage](../watch/digests/2026-11-19-triage.md))
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: T003 WHF: the 13 Nov 8-K redeems all $34.5M of the 7.875% 2028 notes on 15 Dec; no new financing filed yet. Not fired. ([triage](../watch/digests/2026-11-17-triage.md)) · Filings: `8-K` 13 Nov
@@ -122,4 +123,4 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.00 | +14.8% | +15.1% | -2.4% | +17.5% | 62 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.07 | +15.8% | +16.1% | -1.7% | +17.8% | 63 | live |

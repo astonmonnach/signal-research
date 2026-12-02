@@ -24,9 +24,9 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $2.40 (2026-11-30, ledger)
-- **Since first found:** **-68.8%** (found 2026-10-04 via `setup_supply_deficiency` at $7.68). From the next open $7.92: -69.7% vs IWM -3.0% = **-66.7 pts** vs IWM; direction 0, tracked only (56 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $2.85 (2026-12-01, ledger)
+- **Since first found:** **-62.9%** (found 2026-10-04 via `setup_supply_deficiency` at $7.68). From the next open $7.92: -64.0% vs IWM -2.3% = **-61.7 pts** vs IWM; direction 0, tracked only (57 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -35,6 +35,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +19.9%, found day +4.8%) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -46.4%, found day -5.6%) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000143774926036297/govx20261110_8k.htm)) · Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000143774926036546/govx20260930_10q.htm))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: share registration (S-1) (`S-1`) (5d before -18.4%, found day +2.4%) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000143774926034729/0001437749-26-034729-index.htm))
 - **[2026-10-28](../scans/2026-10-28.md#triage-notes)**: Triage: **Existing AVOIDs, still standing:** GOVX (holders approved 11.4M warrant shares and another split; Bowery took 3 of 5 seats), HCTI (1:20 split)… ([triage](../watch/digests/2026-10-28-triage.md))
@@ -47,7 +48,8 @@ Every [ledger](../ledger/LEDGER.md) row for GOVX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -10.6% | -0.6% | $111k ⚠ | $7.68 | $7.92 | $2.40 | -68.8% | -69.7% | -3.0% |  | 56 | live |
-| 2026-10-27 | `8k_reverse_split` | -1 | -14.9% | +3.6% | $273k | $4.82 | $4.97 | $2.40 | -50.2% | -51.7% | -2.4% | +49.3% | 33 | live |
-| 2026-11-04 | `share_registration` | -1 | -18.4% | +2.4% | $62k ⚠ | $4.03 | $4.03 | $2.40 | -40.5% | -40.5% | -3.6% | +36.9% | 25 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -46.4% | -5.6% | $127k ⚠ | $2.04 | $2.20 | $2.40 | +17.6% | +9.1% | -1.9% | -11.0% | 17 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -10.6% | -0.6% | $111k ⚠ | $7.68 | $7.92 | $2.85 | -62.9% | -64.0% | -2.3% |  | 57 | live |
+| 2026-10-27 | `8k_reverse_split` | -1 | -14.9% | +3.6% | $273k | $4.82 | $4.97 | $2.85 | -40.9% | -42.6% | -1.7% | +40.9% | 34 | live |
+| 2026-11-04 | `share_registration` | -1 | -18.4% | +2.4% | $62k ⚠ | $4.03 | $4.03 | $2.85 | -29.3% | -29.3% | -2.9% | +26.4% | 26 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -46.4% | -5.6% | $127k ⚠ | $2.04 | $2.20 | $2.85 | +39.7% | +29.6% | -1.2% | -30.8% | 18 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +19.9% | +4.8% | $1.3M | $2.40 | $2.35 | $2.85 | +18.8% | +21.3% | +0.5% | -20.8% | 0 | live |

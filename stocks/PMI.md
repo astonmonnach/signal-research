@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $6.09 (2026-11-30, ledger)
-- **Since first found:** **-14.1%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -14.7% vs IWM -0.9% = **-13.8 pts** vs IWM; direction -1 → excess +13.8% (35 days)
+- **Latest price:** $5.88 (2026-12-01, ledger)
+- **Since first found:** **-17.1%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -17.6% vs IWM -0.2% = **-17.4 pts** vs IWM; direction -1 → excess +17.4% (36 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: 8-K trigger phrase "auditor change (Item 4.01)" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/pmi20260831_8k.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/2030617/000143774926037258/pmi20260930_10q.htm))
 - **[2026-11-13](../scans/2026-11-13.md#triage-notes)**: Triage: **PMI** (register): the 500,000-share resale went effective 10 Nov; the notes convert at the higher of $4.00 and the close, so no discount; -19% on… ([triage](../watch/digests/2026-11-13-triage.md))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +11.8%, found day -2.4%) ([filing](https://www.sec.gov/Archives/edgar/data/2030617/999999999526003504/9999999995-26-003504-index.htm))
@@ -33,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for PMI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $6.09 | -14.1% | -14.7% | -0.9% | +13.8% | 35 | live |
-| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $6.09 | -5.3% | -9.0% | -1.6% |  | 34 | live |
-| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $6.09 | -22.4% | -23.9% | -1.9% | +22.0% | 17 | live |
+| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $5.88 | -17.1% | -17.6% | -0.2% | +17.4% | 36 | live |
+| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $5.88 | -8.6% | -12.1% | -0.9% |  | 35 | live |
+| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $5.88 | -25.1% | -26.5% | -1.2% | +25.3% | 18 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $1.48 (2026-11-30, ledger)
-- **Since first found:** **-68.7%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -68.8% vs IWM -1.8% = **-67.1 pts** vs IWM; direction -1 → excess +67.1% (49 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $2.65 (2026-12-01, ledger)
+- **Since first found:** **-43.9%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -44.2% vs IWM -1.1% = **-43.1 pts** vs IWM; direction -1 → excess +43.1% (50 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -21.1%, found day +1.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: No other open call filed anything, except a BIAF S-1/A (the same 999,673-share resale). ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: BIAF (#14): a new baby-shelf S-3, capped at under $0.92M a year. ([triage](../watch/digests/2026-11-25-triage.md)) · Research: Research: Wed 25 Nov 2026 (- **BIAF (#14):** a new S-3 replaces a shelf expiring 27 Nov. As a baby shelf it is capped at under $0.92M a…) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1712762/000149315226054052/0001493152-26-054052-index.htm))
@@ -36,6 +38,7 @@ Every [ledger](../ledger/LEDGER.md) row for BIAF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.48 | -68.7% | -68.8% | -1.8% | +67.1% | 49 | live |
-| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.48 | -49.5% | -50.0% | -3.6% |  | 25 | live |
-| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.48 | -10.3% | -11.4% | +2.8% | +14.2% | 7 | live |
+| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $2.65 | -43.9% | -44.2% | -1.1% | +43.1% | 50 | live |
+| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $2.65 | -9.6% | -10.5% | -2.9% |  | 26 | live |
+| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $2.65 | +60.6% | +58.7% | +3.6% | -55.1% | 8 | live |
+| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $2.65 | +79.0% | +79.0% | +0.5% | -78.6% | 0 | live |

@@ -6,18 +6,19 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `other` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $11.80 (2026-11-30, ledger)
-- **Since first found:** **-5.5%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -5.1% vs IWM +0.9% = **-6.1 pts** vs IWM; direction 0, tracked only (11 days)
+- **Latest price:** $12.27 (2026-12-01, ledger) · 1d +4.0%, 5d +11.8%, 20d -12.2% (market context, 2026-12-01)
+- **Since first found:** **-1.7%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -1.4% vs IWM +1.6% = **-3.0 pts** vs IWM; direction 0, tracked only (12 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 1 Dec 2026: INR: Up-C reorganization closes (TRA waived; members locked up 180 days); new INR trades 2 Dec
+- **Peers / sympathy:** no flag (self 5d +11.8% vs peer median +7.0%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Infinity Natural Resources Completes Previously Announced Corporate Reorganization (Business Wire) ([release](http://www.businesswire.com/news/home/20261201675055/en/Infinity-Natural-Resources-Completes-Previously-Announced-Corporate-Reorganization/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Calendar: INR: Up-C reorganization closes (TRA waived; members locked up 180 days); new INR trades 2 Dec ([calendar](../calendar/catalyst-dates.ics))
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2029118/000202911826000138/0002029118-26-000138-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **INR**: the Up-C structure collapses on 1 Dec; members take Class A 1:1, waive the tax-receivable agreement and accept a 180-day lock-up. -5.3%. ([triage](../watch/digests/2026-11-19-triage.md)) · Logged as `other` (direction 0): Up-C collapse: members take Class A 1:1, waive the TRA and accept a 180-day lock-up; closes 1 Dec; -5.3%; tracked; source: daily research 19 Nov (research/daily/2026-11-19.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 19 Nov 2026 (- **INR:** an Up-C collapse with the tax-receivable agreement waived, closing 1 Dec; the stock fell 5.3%.) ([note](../research/daily/2026-11-19.md))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up" (lock-up) (5d before -3.9%, found day -0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/2029118/000202911826000134/aex21inrxmasterreorganizat.htm))
 
@@ -27,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for INR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $11.80 | -5.5% | -5.1% | +0.9% |  | 11 | live |
-| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $11.80 | +0.5% | +2.0% | +3.9% |  | 10 | live |
+| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $12.27 | -1.7% | -1.4% | +1.6% |  | 12 | live |
+| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $12.27 | +4.5% | +6.0% | +4.6% |  | 11 | live |

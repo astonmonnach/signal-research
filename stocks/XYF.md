@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md)); `going_private` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $5.04 (2026-11-30, ledger)
-- **Since first found:** **-12.3%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -12.7% vs IWM -1.4% = **-11.3 pts** vs IWM; direction +1 → excess -11.3% (21 days)
+- **Latest price:** $5.11 (2026-12-01, ledger)
+- **Since first found:** **-11.1%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -11.4% vs IWM -0.7% = **-10.8 pts** vs IWM; direction +1 → excess -10.8% (22 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -19,6 +19,7 @@ _Deep dive pending._
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
 - **[2026-11-28](../scans/2026-11-28.md#press-releases)**: Press: X Financial Reports Third Quarter 2026 Unaudited Financial Results (PR Newswire, published Fri 27 Nov) ([release](https://www.prnewswire.com/news-releases/x-financial-reports-third-quarter-2026-unaudited-financial-results-302951437.html))
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1725033/000110465926132240/tm2630459d1_ex99-1.htm))
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: **XYF**: special committee formed for Mangrove's $6.03 per ADS proposal. Mangrove has 93.45% of votes; the stock is $5.18, 16.4% below (arith)… ([triage](../watch/digests/2026-11-21-triage.md)) · Logged as `going_private` (direction 0): Special committee formed for Mangrove's $6.03/ADS proposal (Mangrove 93.45% of votes); $5.18, 16.4% below (arith); non-binding; tracked; source: daily research 21 Nov (research/daily/2026-11-21.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sat 21 Nov 2026 (- **XYF:** a special committee is now weighing Mangrove's "US$6.03 in cash per ADS" proposal.) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-19](../scans/2026-11-19.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1725033/000110465926129959/tm2630265d1_6k.htm))
 - **[2026-11-17](../scans/2026-11-17.md#press-releases)**: Press: X Financial to Hold Annual General Meeting on December 24, 2026 (PR Newswire, published Mon 16 Nov) ([release](https://www.prnewswire.com/news-releases/x-financial-to-hold-annual-general-meeting-on-december-24-2026-302940252.html))
@@ -32,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for XYF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.04 | -12.3% | -12.7% | -1.4% | -11.3% | 21 | live |
-| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.04 | -5.6% | -4.4% | -3.3% |  | 19 | live |
-| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.04 | -2.7% | -5.1% | +2.8% |  | 7 | live |
+| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.11 | -11.1% | -11.4% | -0.7% | -10.8% | 22 | live |
+| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.11 | -4.3% | -3.0% | -2.6% |  | 20 | live |
+| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.11 | -1.4% | -3.8% | +3.6% |  | 8 | live |

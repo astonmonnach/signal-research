@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $1.28 (2026-11-30, ledger)
-- **Since first found:** **-68.9%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -69.2% vs IWM -0.9% = **-68.3 pts** vs IWM; direction -1 → excess +68.3% (35 days)
+- **Latest price:** $1.53 (2026-12-01, ledger)
+- **Since first found:** **-62.8%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -63.2% vs IWM -0.2% = **-63.0 pts** vs IWM; direction -1 → excess +63.0% (36 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -35,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.28 | -68.9% | -69.2% | -0.9% | +68.3% | 35 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.28 | -66.9% | -67.3% | -1.6% |  | 34 | live |
+| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.53 | -62.8% | -63.2% | -0.2% | +63.0% | 36 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.53 | -60.5% | -60.9% | -0.9% |  | 35 | live |
