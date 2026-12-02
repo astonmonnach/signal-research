@@ -152,3 +152,8 @@ read back from IBKR and equal to the register's 74 active rows.
   - **Not done:** current contracts for register names that are now missing, such as NIVF (949792154), BFRG and CHAI. They weren't part of the approval.
 - **CALLED (107):** 14 -> 9, the open public calls only: BIAF, XRPN, GCTS, TE, XGN, MNTS, SPCE, CV, OPEN. Removed MTUS, DFNS, NCT, TMCR, OSTX, NNBR, NAUT, WORX, NIVF.
 - Approved by the trader in chat ("Yeah do all of those").
+
+## 2026-12-02 (the trader said yes in chat)
+- **AVOID (114):** +OMH (918667600). MEDS (885731787) was already on it from 27 Oct. Every other instrument unchanged (checked by reading the list back).
+- **CALLED (107):** +MEDS (public DOWN call #24); -MNTS (UP #19 closed on its trailing exit, 1 Dec). Now: BIAF, XRPN, GCTS, TE, XGN, SPCE, CV, OPEN, MEDS.
+- Not done: OMH stays register-only (no public call), the trader's call.
