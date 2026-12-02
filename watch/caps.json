@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 17:25 UTC",
+ "updated": "2026-12-02 17:53 UTC",
  "buckets": {
   "micro": [
    0,
@@ -24,8 +24,8 @@
    "shares": 667200000.0,
    "shares_source": "Spun off 1:1 from CTVA on 1 Oct 2026 (CTVA cover page 667.2M); no VYLR 10-Q yet",
    "shares_date": "2026-10-01",
-   "price": 69.3550033569336,
-   "mcap": 46273658239.74609,
+   "price": 69.56999969482422,
+   "mcap": 46417103796.38672,
    "bucket": "large"
   },
   "CTVA": {
@@ -33,8 +33,8 @@
    "shares": 667323000,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-05",
-   "price": 8.09000015258789,
-   "mcap": 5398643171.825409,
+   "price": 8.095000267028809,
+   "mcap": 5401979863.194466,
    "bucket": "mid"
   },
   "THRM": {
@@ -42,8 +42,8 @@
    "shares": 54400000.0,
    "shares_source": "30.7M before + 23.7M issued to MOD holders in the RMT (Gentherm/Modine 8-K, 1-2 Oct 2026)",
    "shares_date": "2026-10-02",
-   "price": 31.149999618530273,
-   "mcap": 1694559979.2480469,
+   "price": 31.219999313354492,
+   "mcap": 1698367962.6464844,
    "bucket": "small"
   },
   "MOD": {
@@ -51,8 +51,8 @@
    "shares": 53196918,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 143.10000610351562,
-   "mcap": 7612479290.48822,
+   "price": 143.89999389648438,
+   "mcap": 7655036175.51178,
    "bucket": "mid"
   },
   "HMH": {
@@ -60,8 +60,8 @@
    "shares": 44093153.0,
    "shares_source": "Up-C: 12,201,501 Class A + 31,891,652 Class B (resale S-1, 28 Sep 2026); fully-exchanged count",
    "shares_date": "2026-09-28",
-   "price": 13.239999771118164,
-   "mcap": 583793335.6278782,
+   "price": 13.279999732971191,
+   "mcap": 585557060.0658579,
    "bucket": "small"
   },
   "TWST": {
@@ -69,8 +69,8 @@
    "shares": 68178692,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-11",
-   "price": 117.80000305175781,
-   "mcap": 8031450125.664856,
+   "price": 117.45999908447266,
+   "mcap": 8008269099.900543,
    "bucket": "mid"
   },
   "MTUS": {
@@ -78,8 +78,8 @@
    "shares": 41258894,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-31",
-   "price": 17.05500030517578,
-   "mcap": 703670449.7612152,
+   "price": 17.1299991607666,
+   "mcap": 706764819.5941582,
    "bucket": "small"
   },
   "ELMT": {
@@ -87,8 +87,8 @@
    "shares": 30660942,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-04",
-   "price": 19.75,
-   "mcap": 605553604.5,
+   "price": 19.915000915527344,
+   "mcap": 610612688.0009308,
    "bucket": "small"
   },
   "WHF": {
@@ -105,8 +105,8 @@
    "shares": 68548342,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-21",
-   "price": 93.90499877929688,
-   "mcap": 6437031971.832825,
+   "price": 93.87999725341797,
+   "mcap": 6435318158.686356,
    "bucket": "mid"
   },
   "RYAM": {
@@ -114,8 +114,8 @@
    "shares": 67644208,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-02",
-   "price": 5.195000171661377,
-   "mcap": 351411672.1718979,
+   "price": 5.239999771118164,
+   "mcap": 354455634.4374695,
    "bucket": "small"
   },
   "PUSA": {
@@ -123,8 +123,8 @@
    "shares": 162000000.0,
    "shares_source": "8-K 1 Oct 2026: ~134.6M new shares issued to Legacy Powerus holders = ~83% of the total, so ~162M implied; confirm in the next 10-Q",
    "shares_date": "2026-10-01",
-   "price": 1.534999966621399,
-   "mcap": 248669994.59266663,
+   "price": 1.5479999780654907,
+   "mcap": 250775996.4466095,
    "bucket": "micro"
   },
   "ESRT": {
@@ -132,21 +132,21 @@
    "shares": 170500000.0,
    "shares_source": "13D 5 Oct 2026: Erez 7,500,000 shares = 4.4% of Class A, so ~170.5M Class A (ESRT does not tag its share count in XBRL)",
    "shares_date": "2026-10-05",
-   "price": 5.255000114440918,
-   "mcap": 895977519.5121765,
+   "price": 5.300000190734863,
+   "mcap": 903650032.5202942,
    "bucket": "small"
   },
   "MSGK": {
    "ticker": "MSGK",
-   "price": 321.989990234375
+   "price": 322.989990234375
   },
   "BORR": {
    "ticker": "BORR",
    "shares": 307215419,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2025-12-31",
-   "price": 4.420000076293945,
-   "mcap": 1357892175.4186764,
+   "price": 4.414999961853027,
+   "mcap": 1356356063.1656618,
    "bucket": "small"
   },
   "SKYA": {
@@ -154,8 +154,8 @@
    "shares": 50854199,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-02",
-   "price": 2.890000104904175,
-   "mcap": 146968640.44481778,
+   "price": 2.8399999141693115,
+   "mcap": 144425920.7951491,
    "bucket": "micro"
   },
   "PED": {
@@ -163,8 +163,8 @@
    "shares": 13282934,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-09",
-   "price": 10.130000114440918,
-   "mcap": 134556122.94011116,
+   "price": 9.954999923706055,
+   "mcap": 132231606.95659256,
    "bucket": "micro"
   },
   "TALO": {
@@ -172,8 +172,8 @@
    "shares": 165791747,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-28",
-   "price": 15.675000190734863,
-   "mcap": 2598785665.847266,
+   "price": 15.694999694824219,
+   "mcap": 2602101418.569374,
    "bucket": "mid"
   },
   "IMSR": {
@@ -181,8 +181,8 @@
    "shares": 105988406,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-06",
-   "price": 2.6649999618530273,
-   "mcap": 282459097.9468632,
+   "price": 2.694999933242798,
+   "mcap": 285638747.09451056,
    "bucket": "micro"
   },
   "SRTA": {
@@ -190,13 +190,13 @@
    "shares": 89319857,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-26",
-   "price": 5.199999809265137,
-   "mcap": 464463239.3635893,
+   "price": 5.239999771118164,
+   "mcap": 468036030.23630714,
    "bucket": "small"
   },
   "GPRO": {
    "ticker": "GPRO",
-   "price": 0.5411999821662903
+   "price": 0.5450999736785889
   },
   "SMTI": {
    "ticker": "SMTI",
@@ -230,8 +230,8 @@
    "shares": 24312075,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 103.5199966430664,
-   "mcap": 2516785922.3859787,
+   "price": 103.83499908447266,
+   "mcap": 2524444285.3666306,
    "bucket": "mid"
   },
   "SYNA": {
@@ -239,8 +239,8 @@
    "shares": 39728516,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-29",
-   "price": 116.84500122070312,
-   "mcap": 4642078500.516724,
+   "price": 116.77999877929688,
+   "mcap": 4639496049.983276,
    "bucket": "mid"
   },
   "CSR": {
@@ -248,8 +248,8 @@
    "shares": 16823940.358,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-26",
-   "price": 56.45000076293945,
-   "mcap": 949711446.0447478,
+   "price": 56.59000015258789,
+   "mcap": 952066787.4263495,
    "bucket": "small"
   },
   "PTC": {
@@ -257,8 +257,8 @@
    "shares": 108506261,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-07-29",
-   "price": 196.49000549316406,
-   "mcap": 21320395819.932693,
+   "price": 196.4600067138672,
+   "mcap": 21317140764.556625,
    "bucket": "large"
   },
   "RXO": {
@@ -266,8 +266,8 @@
    "shares": 164951056,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-27",
-   "price": 29.334999084472656,
-   "mcap": 4838839076.742798,
+   "price": 29.375,
+   "mcap": 4845437270.0,
    "bucket": "mid"
   },
   "TCPC": {
@@ -275,21 +275,21 @@
    "shares": 83902775,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-05",
-   "price": 4.139999866485596,
-   "mcap": 347357477.297771,
+   "price": 4.156000137329102,
+   "mcap": 348699944.4222927,
    "bucket": "small"
   },
   "MDA": {
    "ticker": "MDA",
-   "price": 30.549999237060547
+   "price": 30.920000076293945
   },
   "BYRN": {
    "ticker": "BYRN",
    "shares": 23404754,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-08",
-   "price": 3.1600000858306885,
-   "mcap": 73959024.64884615,
+   "price": 3.180000066757202,
+   "mcap": 74427119.2824359,
    "bucket": "micro"
   },
   "FEAM": {
@@ -297,8 +297,8 @@
    "shares": 49634871,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-13",
-   "price": 2.569999933242798,
-   "mcap": 127561615.15651488,
+   "price": 2.5899999141693115,
+   "mcap": 128554311.62980485,
    "bucket": "micro"
   },
   "IMMR": {
@@ -306,8 +306,8 @@
    "shares": 33206041,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-09-08",
-   "price": 6.910099983215332,
-   "mcap": 229457063.35674763,
+   "price": 6.90500020980835,
+   "mcap": 229287720.07190466,
    "bucket": "micro"
   },
   "UUUU": {
@@ -315,8 +315,8 @@
    "shares": 264828000,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 6.349999904632568,
-   "mcap": 1681657774.7440338,
+   "price": 6.414999961853027,
+   "mcap": 1698871609.8976135,
    "bucket": "small"
   },
   "ALEC": {
@@ -324,13 +324,13 @@
    "shares": 148877074,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 2.805000066757202,
-   "mcap": 417600202.5086169,
+   "price": 2.809999942779541,
+   "mcap": 418344569.4211855,
    "bucket": "small"
   },
   "BMEZ": {
    "ticker": "BMEZ",
-   "price": 17.434999465942383
+   "price": 17.44499969482422
   },
   "CRMT": {
    "ticker": "CRMT",
@@ -346,21 +346,21 @@
    "shares": 110559045,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-13",
-   "price": 1.6799999475479126,
-   "mcap": 185739189.8009473,
+   "price": 1.7000000476837158,
+   "mcap": 187950381.77186608,
    "bucket": "micro"
   },
   "XPOF": {
    "ticker": "XPOF",
-   "price": 4.635000228881836
+   "price": 4.614999771118164
   },
   "DIBS": {
    "ticker": "DIBS",
    "shares": 34050988,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 5.230000019073486,
-   "mcap": 178086667.88947105,
+   "price": 5.224999904632568,
+   "mcap": 177916409.05264473,
    "bucket": "micro"
   },
   "ACB": {
@@ -368,8 +368,8 @@
    "shares": 56234231,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2025-03-31",
-   "price": 4.302000045776367,
-   "mcap": 241919664.3361988,
+   "price": 4.300000190734863,
+   "mcap": 241807204.02582836,
    "bucket": "micro"
   },
   "BMM": {
@@ -381,8 +381,8 @@
    "shares": 423868449,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2025-12-31",
-   "price": 10.154999732971191,
-   "mcap": 4304383986.409913,
+   "price": 10.050000190734863,
+   "mcap": 4259877993.2964907,
    "bucket": "mid"
   },
   "TENX": {
@@ -390,8 +390,8 @@
    "shares": 45536448,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-31",
-   "price": 1.3798999786376953,
-   "mcap": 62835743.62243652,
+   "price": 1.3849999904632568,
+   "mcap": 63067980.04573059,
    "bucket": "micro"
   },
   "DOLE": {
@@ -399,8 +399,8 @@
    "shares": 93696488,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 12.84000015258789,
-   "mcap": 1203062920.2169495,
+   "price": 12.845000267028809,
+   "mcap": 1203531413.3796616,
    "bucket": "small"
   },
   "ULBI": {
@@ -417,8 +417,8 @@
    "shares": 34581842,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-12",
-   "price": 14.109999656677246,
-   "mcap": 487949778.74726677,
+   "price": 14.21500015258789,
+   "mcap": 491580889.3067703,
    "bucket": "small"
   },
   "ARTV": {
@@ -426,8 +426,8 @@
    "shares": 49432351,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-10-30",
-   "price": 4.179999828338623,
-   "mcap": 206627218.69437456,
+   "price": 4.184999942779541,
+   "mcap": 206874386.1064582,
    "bucket": "micro"
   },
   "SEER": {
@@ -441,15 +441,15 @@
   },
   "VVR": {
    "ticker": "VVR",
-   "price": 2.845599889755249
+   "price": 2.8578999042510986
   },
   "CCAP": {
    "ticker": "CCAP",
    "shares": 36845952,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-09",
-   "price": 10.010000228881836,
-   "mcap": 368827987.95336914,
+   "price": 9.994999885559082,
+   "mcap": 368275286.0233154,
    "bucket": "small"
   },
   "KNOP": {
@@ -457,21 +457,21 @@
    "shares": 34045081,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2023-12-31",
-   "price": 9.640000343322754,
-   "mcap": 328194592.52845097,
+   "price": 9.600000381469727,
+   "mcap": 326832790.58716774,
    "bucket": "small"
   },
   "DXYZ": {
    "ticker": "DXYZ",
-   "price": 25.809999465942383
+   "price": 25.88249969482422
   },
   "MNTS": {
    "ticker": "MNTS",
    "shares": 24063401,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-18",
-   "price": 2.1649999618530273,
-   "mcap": 52097262.2470541,
+   "price": 2.184999942779541,
+   "mcap": 52578529.80808115,
    "bucket": "micro"
   },
   "ZONE": {
@@ -479,8 +479,8 @@
    "shares": 8498283,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-11-17",
-   "price": 2.809999942779541,
-   "mcap": 23880174.743724346,
+   "price": 2.7300000190734863,
+   "mcap": 23200312.752091885,
    "bucket": "micro"
   }
  }
