@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `supply_warrants` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `setup_supply_resale` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `setup_supply_eloc` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $7.76 (2026-11-30, ledger)
-- **Since first found:** **-54.6%** (found 2026-10-09 via `delisting` at $17.09). From the next open $16.68: -53.5% vs IWM -1.8% = **-51.7 pts** vs IWM; direction 0, tracked only (49 days)
+- **Latest price:** $8.00 (2026-12-01, ledger)
+- **Since first found:** **-53.2%** (found 2026-10-09 via `delisting` at $17.09). From the next open $16.68: -52.0% vs IWM -1.1% = **-51.0 pts** vs IWM; direction 0, tracked only (50 days)
   - 9 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: No filings on IPW, CABO, XRPN, GCTS, TE or XGN. ([triage](../watch/digests/2026-11-25-triage.md))
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: No filings since 18 Nov on NCT, TMCR, OSTX, NAUT, IPW, MVIS, CABO, XRPN or XGN. ([triage](../watch/digests/2026-11-21-triage.md))
@@ -44,13 +45,13 @@ Every [ledger](../ledger/LEDGER.md) row for XRPN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `delisting` | 0 | +3.3% | -29.4% | $45.4M | $17.09 | $16.68 | $7.76 | -54.6% | -53.5% | -1.8% |  | 49 | live |
-| 2026-10-20 | `registration_effective` | -1 | -9.9% | -2.5% | $51.1M | $14.85 | $14.88 | $7.76 | -47.7% | -47.9% | -1.2% | +46.7% | 40 | live |
-| 2026-10-21 | `supply_warrants` | 0 | -9.9% | +6.1% | $51.7M | $15.75 | $15.28 | $7.76 | -50.7% | -49.2% | -0.4% |  | 39 | live |
-| 2026-10-23 | `share_registration` | -1 | -3.8% | -2.6% | $52.1M | $15.06 | $14.55 | $7.76 | -48.5% | -46.7% | -0.9% | +45.7% | 35 | live |
-| 2026-10-26 | `setup_supply_resale` | 0 | -2.5% | -0.4% | $52.2M | $15.00 | $14.99 | $7.76 | -48.3% | -48.2% | -1.6% |  | 34 | live |
-| 2026-10-30 | `share_registration` | -1 | -4.9% | -3.5% | $27.5M | $14.20 | $14.03 | $7.76 | -45.4% | -44.7% | -2.9% | +41.8% | 28 | live |
-| 2026-11-02 | `registration_effective` | -1 | -5.7% | -17.6% | $22.3M | $11.70 | $12.00 | $7.76 | -33.7% | -35.3% | -2.2% | +33.1% | 27 | live |
-| 2026-11-04 | `setup_supply_eloc` | 0 | -21.5% | -11.6% | $15.9M | $10.59 | $10.51 | $7.76 | -26.7% | -26.2% | -3.6% |  | 25 | live |
-| 2026-11-10 | `registration_effective` | -1 | -11.0% | -23.5% | $10.0M | $7.96 | $8.27 | $7.76 | -2.5% | -6.2% | -3.3% | +2.9% | 19 | live |
-| 2026-11-17 | `8k_tender_offer` | 0 | -28.4% | -2.7% | $5.9M | $7.25 | $7.35 | $7.76 | +7.0% | +5.6% | +2.0% |  | 12 | live |
+| 2026-10-09 | `delisting` | 0 | +3.3% | -29.4% | $45.4M | $17.09 | $16.68 | $8.00 | -53.2% | -52.0% | -1.1% |  | 50 | live |
+| 2026-10-20 | `registration_effective` | -1 | -9.9% | -2.5% | $51.1M | $14.85 | $14.88 | $8.00 | -46.1% | -46.2% | -0.5% | +45.8% | 41 | live |
+| 2026-10-21 | `supply_warrants` | 0 | -9.9% | +6.1% | $51.7M | $15.75 | $15.28 | $8.00 | -49.2% | -47.6% | +0.3% |  | 40 | live |
+| 2026-10-23 | `share_registration` | -1 | -3.8% | -2.6% | $52.1M | $15.06 | $14.55 | $8.00 | -46.9% | -45.0% | -0.2% | +44.8% | 36 | live |
+| 2026-10-26 | `setup_supply_resale` | 0 | -2.5% | -0.4% | $52.2M | $15.00 | $14.99 | $8.00 | -46.7% | -46.6% | -0.9% |  | 35 | live |
+| 2026-10-30 | `share_registration` | -1 | -4.9% | -3.5% | $27.5M | $14.20 | $14.03 | $8.00 | -43.7% | -43.0% | -2.2% | +40.8% | 29 | live |
+| 2026-11-02 | `registration_effective` | -1 | -5.7% | -17.6% | $22.3M | $11.70 | $12.00 | $8.00 | -31.6% | -33.3% | -1.5% | +31.8% | 28 | live |
+| 2026-11-04 | `setup_supply_eloc` | 0 | -21.5% | -11.6% | $15.9M | $10.59 | $10.51 | $8.00 | -24.5% | -23.9% | -2.9% |  | 26 | live |
+| 2026-11-10 | `registration_effective` | -1 | -11.0% | -23.5% | $10.0M | $7.96 | $8.27 | $8.00 | +0.5% | -3.3% | -2.6% | +0.6% | 20 | live |
+| 2026-11-17 | `8k_tender_offer` | 0 | -28.4% | -2.7% | $5.9M | $7.25 | $7.35 | $8.00 | +10.3% | +8.8% | +2.8% |  | 13 | live |

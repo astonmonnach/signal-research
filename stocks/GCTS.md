@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $1.37 (2026-11-30, ledger)
-- **Since first found:** **+8.7%** (found 2026-11-13 via `setup_supply_atm` at $1.26). From the next open $1.23: +11.4% vs IWM -0.9% = **+12.3 pts** vs IWM; direction 0, tracked only (14 days)
+- **Latest price:** $1.46 (2026-12-01, ledger)
+- **Since first found:** **+15.9%** (found 2026-11-13 via `setup_supply_atm` at $1.26). From the next open $1.23: +18.7% vs IWM -0.2% = **+18.9 pts** vs IWM; direction 0, tracked only (15 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and wrong so far:** XGN +28.7% ($4.80 against a $4.90 exit line), GCTS +24.5%, TE +3.2%, CV +5.1%.…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- **Wrong so far:** GCTS +19%, XGN +16% (13% from its exit line) and TE +2%. IWM is up 4% since those were…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: No filings on IPW, CABO, XRPN, GCTS, TE or XGN. ([triage](../watch/digests/2026-11-25-triage.md))
@@ -33,4 +34,4 @@ Every [ledger](../ledger/LEDGER.md) row for GCTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `setup_supply_atm` | 0 | +48.1% | -18.2% | $2.6M | $1.26 | $1.23 | $1.37 | +8.7% | +11.4% | -0.9% |  | 14 | live |
+| 2026-11-13 | `setup_supply_atm` | 0 | +48.1% | -18.2% | $2.6M | $1.26 | $1.23 | $1.46 | +15.9% | +18.7% | -0.2% |  | 15 | live |

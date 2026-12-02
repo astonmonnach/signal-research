@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $32.17 (2026-11-30, ledger)
-- **Since first found:** **-0.5%** (found 2026-11-16 via `8k_lock_up` at $32.32). From the next open $31.86: +1.0% vs IWM +0.6% = **+0.4 pts** vs IWM; direction 0, tracked only (13 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $32.00 (2026-12-01, ledger)
+- **Since first found:** **-1.0%** (found 2026-11-16 via `8k_lock_up` at $32.32). From the next open $31.86: +0.4% vs IWM +1.3% = **-0.8 pts** vs IWM; direction 0, tracked only (14 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -0.1%, found day +0.3%) ([filing](https://www.sec.gov/Archives/edgar/data/1824893/999999999526003637/9999999995-26-003637-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#new-setups)**: Logged as `setup_supply_resale` (direction 0): Resale of 12.3M shares (64.5%) from a PIPE at $11.60, now $31.71; sellers long-term biotech funds; tracked, not AVOID; source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (- **Supply:** SRZN (resale of 12.3M shares, 64.5%, from a PIPE at $11.60, now $31.71; sellers are long-term…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1824893/000119312526478619/0001193125-26-478619-index.htm))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1824893/000119312526467212/0001193125-26-467212-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1824893/000119312526467393/0001193125-26-467393-index.htm))
@@ -32,5 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for SRZN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_lock_up` | 0 | +2.0% | +2.2% | $7.9M | $32.32 | $31.86 | $32.17 | -0.5% | +1.0% | +0.6% |  | 13 | live |
-| 2026-11-26 | `setup_supply_resale` | 0 | +7.8% | -1.9% | $6.4M | $31.71 | $32.06 | $32.17 | +1.4% | +0.3% | +0.7% |  | 3 | live |
+| 2026-11-16 | `8k_lock_up` | 0 | +2.0% | +2.2% | $7.9M | $32.32 | $31.86 | $32.00 | -1.0% | +0.4% | +1.3% |  | 14 | live |
+| 2026-11-26 | `setup_supply_resale` | 0 | +7.8% | -1.9% | $6.4M | $31.71 | $32.06 | $32.00 | +0.9% | -0.2% | +1.4% |  | 4 | live |
+| 2026-11-27 | `registration_effective` | -1 | -0.1% | +0.3% | $6.5M | $31.80 | $32.59 | $32.00 | +0.6% | -1.8% | +0.3% | +2.1% | 1 | live |

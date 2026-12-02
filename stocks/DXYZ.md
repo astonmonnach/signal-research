@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $25.27 (2026-11-30, ledger) · 1d +4.2%, 5d +7.1%, 20d -1.0% (market context, 2026-11-30)
-- **Since first found:** **+7.1%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +2.9% vs IWM +2.8% = **+0.1 pts** vs IWM; direction +1 → excess +0.1% (7 days)
+- **Latest price:** $25.89 (2026-12-01, ledger) · 1d +2.5%, 5d +5.8%, 20d +0.0% (market context, 2026-12-01)
+- **Since first found:** **+9.7%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +5.4% vs IWM +3.6% = **+1.9 pts** vs IWM; direction +1 → excess +1.9% (8 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 26 May 2027: DXYZ: 2027 director nomination window opens (WATCH T025, Saba 7.58%)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `4` 30 Nov, `4` 27 Nov
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000490/0001510281-26-000490-index.htm))
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000487/0001510281-26-000487-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **DXYZ:** Saba 208,774 more at $24.25 (not UK-buyable). ([triage](../watch/digests/2026-11-26-triage.md)) · Filings: `4` 25 Nov
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **DXYZ:** Saba 10.53% (about $130.2M) plus a Form 3; not UK-buyable. ([triage](../watch/digests/2026-11-25-triage.md)) · Triage: T025 DXYZ note updated (Saba 10.53%). ([triage](../watch/digests/2026-11-25-triage.md)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000482/0001510281-26-000482-index.htm)) · Filings: `SCHEDULE 13D/A` 24 Nov · Research: Research: Wed 25 Nov 2026 (- DXYZ: Saba up to 10.53% (about $130.2M), still buying at $23.95-24.37; not UK-buyable.) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: T025 DXYZ: tracked (not UK-buyable). ([triage](../watch/digests/2026-11-24-triage.md)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000106299326006269/0001062993-26-006269-index.htm)) · Filings: `SCHEDULE 13D` 20 Nov; +17 older (Aug – Nov 2026) first picked up
@@ -30,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for DXYZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.27 | +7.1% | +2.9% | +2.8% | +0.1% | 7 | live |
-| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.27 | +7.1% | +2.9% | +2.8% |  | 7 | live |
+| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.89 | +9.7% | +5.4% | +3.6% | +1.9% | 8 | live |
+| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.89 | +9.7% | +5.4% | +3.6% |  | 8 | live |

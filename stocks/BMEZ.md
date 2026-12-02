@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer_buyback` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md))
-- **Latest price:** $17.10 (2026-11-30, ledger) · 1d +1.4%, 5d +8.2%, 20d -2.6% (market context, 2026-11-30)
-- **Since first found:** **+5.0%** (found 2026-10-16 via `tender_issuer_buyback` at $16.29). From the next open $16.32: +4.8% vs IWM +0.7% = **+4.1 pts** vs IWM; direction +1 → excess +4.1% (42 days)
+- **Latest price:** $17.11 (2026-12-01, ledger) · 1d +0.1%, 5d +4.6%, 20d -1.3% (market context, 2026-12-01)
+- **Since first found:** **+5.0%** (found 2026-10-16 via `tender_issuer_buyback` at $16.29). From the next open $16.32: +4.8% vs IWM +1.4% = **+3.5 pts** vs IWM; direction +1 → excess +3.5% (43 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -31,7 +31,7 @@ Every [ledger](../ledger/LEDGER.md) row for BMEZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `tender_issuer_buyback` | +1 | +1.3% | -1.1% | $2.4M | $16.29 | $16.32 | $17.10 | +5.0% | +4.8% | +0.7% | +4.1% | 42 | live |
-| 2026-10-18 | `tender_issuer_buyback` | 0 | +1.3% | -1.1% | $2.4M | $16.29 | $16.32 | $17.10 | +5.0% | +4.8% | +0.7% |  | 42 | live |
-| 2026-11-19 | `tender_issuer_buyback` | +1 | -6.2% | -3.0% | $3.2M | $15.92 | $16.16 | $17.10 | +7.4% | +5.8% | +3.9% | +1.9% | 10 | live |
-| 2026-11-20 | `tender_issuer_buyback` | +1 | -7.9% | -0.7% | $3.3M | $15.81 | $16.00 | $17.10 | +8.2% | +6.9% | +2.8% | +4.0% | 7 | live |
+| 2026-10-16 | `tender_issuer_buyback` | +1 | +1.3% | -1.1% | $2.4M | $16.29 | $16.32 | $17.11 | +5.0% | +4.8% | +1.4% | +3.5% | 43 | live |
+| 2026-10-18 | `tender_issuer_buyback` | 0 | +1.3% | -1.1% | $2.4M | $16.29 | $16.32 | $17.11 | +5.0% | +4.8% | +1.4% |  | 43 | live |
+| 2026-11-19 | `tender_issuer_buyback` | +1 | -6.2% | -3.0% | $3.2M | $15.92 | $16.16 | $17.11 | +7.5% | +5.9% | +4.6% | +1.2% | 11 | live |
+| 2026-11-20 | `tender_issuer_buyback` | +1 | -7.9% | -0.7% | $3.3M | $15.81 | $16.00 | $17.11 | +8.2% | +6.9% | +3.6% | +3.4% | 8 | live |

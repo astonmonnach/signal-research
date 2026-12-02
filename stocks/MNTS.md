@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $2.58 (2026-11-30, ledger) · 1d +11.2%, 5d +32.3%, 20d +33.0% (market context, 2026-11-30)
-- **Since first found:** **+25.9%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: +31.6% vs IWM +3.6% = **+28.0 pts** vs IWM; direction +1 → excess +28.0% (6 days)
+- **Latest price:** $2.30 (2026-12-01, ledger) · 1d -10.8%, 5d +12.2%, 20d +26.4% (market context, 2026-12-01)
+- **Since first found:** **+12.2%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: +17.4% vs IWM +4.4% = **+13.0 pts** vs IWM; direction +1 → excess +13.0% (7 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: MNTS +32.3% 5d vs peer median +14.2%; peers didn't move with it. Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** no flag (self 5d +12.2% vs peer median +10.0%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 4 Dec 2026: MNTS: record date for the 10% rights plan (Burkle group grandfathered but blocked from buying more; UP call #19)
   - Tue 23 Feb 2027: MNTS: T026 deadline (Burkle OA3 10.6%; wrong on a close below $1.86)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028 (Business Wire) ([release](http://www.businesswire.com/news/home/20261201368029/en/Momentus-Secures-Launch-Capacity-on-SEOPS-Waymaker-1-Mission-in-2028/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: MNTS #19 +10% (X timing). ([triage](../watch/digests/2026-11-27-triage.md)) · Research: Research: Fri 27 Nov 2026 (**Headline:** There were no new filings, because the SEC was shut for Thanksgiving, so this run read the…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **MNTS (#19):**, a 10% rights plan adopted 24 Nov. - The Burkle group is grandfathered, but any further purchase triggers the plan. ([triage](../watch/digests/2026-11-26-triage.md)) · Triage: T026 MNTS: rights plan noted. More purchases are blocked; a proposal or an Item 4 change is the remaining trigger. ([triage](../watch/digests/2026-11-26-triage.md)) · Filings: `8-K` 25 Nov · Research: Research: Thu 26 Nov 2026 (1. MNTS: a poison pill against the buyer (UP call #19)) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: MNTS (#19): entered at $2.04 (open) and closed at $2.02; Burkle's Form 4s only repeat the 13D buys. ([triage](../watch/digests/2026-11-25-triage.md)) · Press: Momentus Adopts Limited Duration Shareholder Rights Agreement (Business Wire) ([release](http://www.businesswire.com/news/home/20261124603192/en/Momentus-Adopts-Limited-Duration-Shareholder-Rights-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Filings: `4` 24 Nov, `SCHEDULE 13D` 23 Nov, `10-Q` 20 Nov; +29 older (May – Nov 2026) first picked up · Research: Research: Wed 25 Nov 2026 (**Headline:** An outside buyer has turned up at a company trading at less than half its cash. Jacob Field…) ([note](../research/daily/2026-11-25.md))
@@ -33,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for MNTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $2.58 | +25.9% | +31.6% | +3.6% | +28.0% | 6 | live |
-| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $2.58 | +26.5% | +26.5% | +3.9% |  | 5 | live |
+| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $2.30 | +12.2% | +17.4% | +4.4% | +13.0% | 7 | live |
+| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $2.30 | +12.8% | +12.8% | +4.7% |  | 6 | live |

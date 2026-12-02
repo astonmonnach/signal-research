@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $10.39 (2026-11-30, ledger) · 1d +5.2%, 5d -20.3%, 20d -18.6% (market context, 2026-11-30)
-- **Since first found:** **-17.9%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -17.9% vs IWM -0.4% = **-17.4 pts** vs IWM; direction 0, tracked only (39 days)
+- **Latest price:** $10.47 (2026-12-01, ledger) · 1d +0.8%, 5d -17.4%, 20d -17.6% (market context, 2026-12-01)
+- **Since first found:** **-17.3%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -17.2% vs IWM +0.3% = **-17.5 pts** vs IWM; direction 0, tracked only (40 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CPAC -20.3% 5d vs peer median +10.0%; peers didn't move with it | missed_peer_move: peer median +10.0% 5d vs CPAC -20.3%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** solo_move: CPAC -17.4% 5d vs peer median +4.7%; peers didn't move with it. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,7 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-11-27](../scans/2026-11-27.md#watchlist-filings)**: Filings: `6-K` 27 Nov
+- **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000121390026124273/ea031367101ex99-1.htm)) · Filings: `6-K` 27 Nov
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **CPAC:** Holcim at 93.65%. ([triage](../watch/digests/2026-11-26-triage.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000121390026123830/ea031353901ex99-1.htm)) · Filings: `6-K` 25 Nov
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **CPAC:** Holcim at 93.65%, paid 24 Nov; no squeeze-out wording. ([triage](../watch/digests/2026-11-24-triage.md)) · Triage: CPAC payment (24 Nov): confirmed in the filing. ([triage](../watch/digests/2026-11-24-triage.md)) · Filings: `SC 13E3/A` ×2 23 Nov, `SCHEDULE 13D/A` 23 Nov, `6-K` 23 Nov, `4` ×2 23 Nov · Research: Research: Tue 24 Nov 2026 (- **RSSS** ($3.25 cash, 3.5% gap) fails the $150k-a-day bar. **ALTG** (Peterbilt dealers plus a Viking PIPE…) ([note](../research/daily/2026-11-24.md))
@@ -54,7 +54,7 @@ Every [ledger](../ledger/LEDGER.md) row for CPAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $10.39 | -17.9% | -17.9% | -0.4% |  | 39 | live |
-| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $10.39 | -18.6% | -18.7% | -0.5% |  | 38 | live |
-| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $10.39 | -18.1% | -18.2% | -3.7% |  | 26 | live |
-| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $10.39 | -18.1% | -17.7% | +3.6% |  | 6 | live |
+| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $10.47 | -17.3% | -17.2% | +0.3% |  | 40 | live |
+| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $10.47 | -18.0% | -18.1% | +0.2% |  | 39 | live |
+| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $10.47 | -17.5% | -17.6% | -3.0% |  | 27 | live |
+| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $10.47 | -17.4% | -17.1% | +4.4% |  | 7 | live |

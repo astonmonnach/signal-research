@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $0.923 (2026-11-30, ledger)
-- **Since first found:** **-31.6%** (found 2026-11-01 via `setup_supply_atm` at $1.35). From the next open $1.38: -33.1% vs IWM -2.9% = **-30.3 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $1.06 (2026-12-01, ledger)
+- **Since first found:** **-21.5%** (found 2026-11-01 via `setup_supply_atm` at $1.35). From the next open $1.38: -23.2% vs IWM -2.2% = **-21.0 pts** vs IWM; direction 0, tracked only (29 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **#10-13 ended, log-only (never posted on X):** IPW -26.4%, MVIS -33.3% and CABO -42.4%, right; GRRR +2.9%…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: MVIS (#12): the direct sale went to holder JG Global (17.1%); $12.5M of the convertible repaid in cash. ([triage](../watch/digests/2026-11-25-triage.md)) · Research: Research: Wed 25 Nov 2026 (- **MVIS (#12):** the 24 Nov direct sale went to an existing holder (JG Global, now 17.1%). The company also…) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **MVIS (#12)**: registered direct of 3,614,457 at $0.83 (9.8%, arith); officers bought 180,721 alongside. ([triage](../watch/digests/2026-11-24-triage.md)) · Market scan: 8-K trigger phrase "at-the-market" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/65770/000149315226054051/ex99-1.htm)) · Research: Research: Tue 24 Nov 2026 (**Headline:** Monday 23 Nov was the rebound: Nvidia's board reinstated Jensen Huang as CEO and NQ had another…) ([note](../research/daily/2026-11-24.md))
@@ -31,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for MVIS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `setup_supply_atm` | 0 | +26.3% | -6.3% | $2.0M | $1.35 | $1.38 | $0.923 | -31.6% | -33.1% | -2.9% |  | 28 | live |
+| 2026-11-01 | `setup_supply_atm` | 0 | +26.3% | -6.3% | $2.0M | $1.35 | $1.38 | $1.06 | -21.5% | -23.2% | -2.2% |  | 29 | live |

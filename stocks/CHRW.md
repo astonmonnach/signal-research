@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_acquirer` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $143.68 (2026-11-30, ledger)
-- **Since first found:** **+2.2%** (found 2026-10-05 via `8k_merger_agreement` at $140.61). From the next open $140.83: +2.0% vs IWM -3.8% = **+5.8 pts** vs IWM; direction 0, tracked only (55 days)
-  - 4 more ledger rows: see Performance since found
+- **Latest price:** $145.48 (2026-12-01, ledger)
+- **Since first found:** **+3.5%** (found 2026-10-05 via `8k_merger_agreement` at $140.61). From the next open $140.83: +3.3% vs IWM -3.1% = **+6.4 pts** vs IWM; direction 0, tracked only (56 days)
+  - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +6.6%, found day -2.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1043277/000114036126045989/ny20086156x3_8k.htm)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1043277/000114036126045996/0001140361-26-045996-index.htm))
 - **[2026-11-20](../scans/2026-11-20.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +2.6%, found day -2.9%) ([filing](https://www.sec.gov/Archives/edgar/data/1043277/000104327726000051/chrw-20261118.htm))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -7.0%, found day +0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1043277/000104327726000047/chrw-20261104.htm))
 - **[2026-10-28](../scans/2026-10-28.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +2.1%, found day -11.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1043277/000104327726000039/chrw-20261028.htm))
@@ -29,8 +30,9 @@ Every [ledger](../ledger/LEDGER.md) row for CHRW ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +7.2% | -10.8% | $271.5M | $140.61 | $140.83 | $143.68 | +2.2% | +2.0% | -3.8% |  | 55 | live |
-| 2026-10-06 | `deal_acquirer` | 0 | -5.1% | -4.0% | $288.7M | $135.05 | $135.25 | $143.68 | +6.4% | +6.2% | -1.7% |  | 54 | live |
-| 2026-10-28 | `8k_merger_agreement` | 0 | +2.1% | -11.1% | $327.8M | $127.60 | $128.71 | $143.68 | +12.6% | +11.6% | -3.1% |  | 32 | live |
-| 2026-11-04 | `8k_merger_agreement` | 0 | -7.0% | +0.2% | $277.7M | $133.84 | $134.06 | $143.68 | +7.3% | +7.2% | -3.6% |  | 25 | live |
-| 2026-11-20 | `8k_merger_agreement` | 0 | +2.6% | -2.9% | $273.6M | $134.00 | $136.47 | $143.68 | +7.2% | +5.3% | +2.8% |  | 7 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +7.2% | -10.8% | $271.5M | $140.61 | $140.83 | $145.48 | +3.5% | +3.3% | -3.1% |  | 56 | live |
+| 2026-10-06 | `deal_acquirer` | 0 | -5.1% | -4.0% | $288.7M | $135.05 | $135.25 | $145.48 | +7.7% | +7.6% | -1.0% |  | 55 | live |
+| 2026-10-28 | `8k_merger_agreement` | 0 | +2.1% | -11.1% | $327.8M | $127.60 | $128.71 | $145.48 | +14.0% | +13.0% | -2.4% |  | 33 | live |
+| 2026-11-04 | `8k_merger_agreement` | 0 | -7.0% | +0.2% | $277.7M | $133.84 | $134.06 | $145.48 | +8.7% | +8.5% | -2.9% |  | 26 | live |
+| 2026-11-20 | `8k_merger_agreement` | 0 | +2.6% | -2.9% | $273.6M | $134.00 | $136.47 | $145.48 | +8.6% | +6.6% | +3.6% |  | 8 | live |
+| 2026-11-30 | `8k_merger_agreement` | 0 | +6.6% | -2.2% | $232.9M | $143.68 | $147.06 | $145.48 | +1.2% | -1.1% | +0.5% |  | 0 | live |

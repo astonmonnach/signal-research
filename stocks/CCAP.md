@@ -6,12 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer_buyback` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $10.05 (2026-11-30, ledger) · 1d -0.7%, 5d +2.5%, 20d +8.4% (market context, 2026-11-30)
-- **Since first found:** **+8.8%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: +1.5% vs IWM -2.2% = **+3.7 pts** vs IWM; direction 0, tracked only (20 days)
+- **Latest price:** $10.15 (2026-12-01, ledger) · 1d +1.0%, 5d +2.3%, 20d +7.8% (market context, 2026-12-01)
+- **Since first found:** **+9.8%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: +2.5% vs IWM -1.5% = **+4.1 pts** vs IWM; direction 0, tracked only (21 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-11-30)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-01)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 30 Nov 2026: CCAP: record date for the final $0.03 special dividend (WATCH T023)
   - Sun 31 Jan 2027: CCAP: T023 deadline, check the buyback and Sun Life buying in the filings
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -19,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-30](../scans/2026-11-30.md)**: Calendar: CCAP: record date for the final $0.03 special dividend (WATCH T023) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **CCAP:** two officers bought 11,500. ([triage](../watch/digests/2026-11-25-triage.md))
 - **[2026-11-24](../scans/2026-11-24.md#watchlist-filings)**: Filings: `4` ×2 23 Nov
 - **[2026-11-21](../scans/2026-11-21.md)**: Research: Research: Sat 21 Nov 2026 (- Also open: T003 WHF and T023 CCAP ($9.80).) ([note](../research/daily/2026-11-21.md))
@@ -35,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for CCAP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $10.05 | +8.8% | +1.5% | -2.2% |  | 20 | live |
-| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $10.05 | -3.2% | -1.9% | -3.3% |  | 19 | live |
+| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $10.15 | +9.8% | +2.5% | -1.5% |  | 21 | live |
+| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $10.15 | -2.2% | -1.0% | -2.6% |  | 20 | live |

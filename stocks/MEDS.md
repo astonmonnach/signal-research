@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deal_dilution` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $1.17 (2026-11-30, ledger)
-- **Since first found:** **-57.5%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -56.7% vs IWM -1.2% = **-55.5 pts** vs IWM; direction 0, tracked only (40 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $1.34 (2026-12-01, ledger)
+- **Since first found:** **-51.3%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -50.4% vs IWM -0.5% = **-49.9 pts** vs IWM; direction 0, tracked only (41 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: 8-K trigger phrase "spin-off, reverse stock split, tender offer" (reverse split) (5d before +119.8%, found day -26.9%) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226054680/ex3-2.htm))
 - **[2026-11-17](../scans/2026-11-17.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226052900/0001493152-26-052900-index.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226051966/0001493152-26-051966-index.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226051830/form10-q.htm))
@@ -33,6 +34,7 @@ Every [ledger](../ledger/LEDGER.md) row for MEDS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.17 | -57.5% | -56.7% | -1.2% |  | 40 | live |
-| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.17 | -46.6% | -43.2% | -1.6% |  | 34 | live |
-| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.17 | -43.2% | -42.1% | -2.4% |  | 33 | live |
+| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.34 | -51.3% | -50.4% | -0.5% |  | 41 | live |
+| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.34 | -38.8% | -35.0% | -0.9% |  | 35 | live |
+| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.34 | -35.0% | -33.7% | -1.7% |  | 34 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $1.34 | +14.5% | +3.5% | +0.5% | -3.0% | 0 | live |
