@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md))
-- **Latest price:** $4.30 (2026-12-01, ledger) · 1d +1.6%, 5d +3.4%, 20d +1.9% (market context, 2026-12-01)
-- **Since first found:** **+8.3%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +8.0% vs IWM -0.5% = **+8.5 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $4.30 (2026-12-02, ledger) · 1d -0.0%, 5d +5.1%, 20d -16.7% (market context, 2026-12-02)
+- **Since first found:** **+8.3%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +8.0% vs IWM +0.0% = **+8.0 pts** vs IWM; direction 0, tracked only (42 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median +7.5% 5d vs ACB +3.4%; peers moved, it didn't. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** missed_peer_move: peer median +10.6% 5d vs ACB +5.1%; peers moved, it didn't. Peer groups: SIC 2833 (7) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 4 Dec 2026: ACB: Curaleaf's competing offer expires (Organigram deal pending, T021)
   - Fri 4 Dec 2026: ACB: Curaleaf's hostile exchange offer expires (11:59 pm Mountain)
@@ -51,5 +51,5 @@ Every [ledger](../ledger/LEDGER.md) row for ACB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $4.30 | +8.3% | +8.0% | -0.5% |  | 41 | live |
-| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $4.30 | -17.9% | -17.3% | -2.9% |  | 26 | live |
+| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $4.30 | +8.3% | +8.0% | +0.0% |  | 42 | live |
+| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $4.30 | -17.9% | -17.3% | -2.4% |  | 27 | live |

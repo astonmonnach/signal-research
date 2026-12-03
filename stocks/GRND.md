@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_peer` logged 2026-10-13 (nth run 13 Oct (research/BMBL-2026-10-13.html))
-- **Latest price:** $14.94 (2026-12-01, ledger) · 1d +2.0%, 5d +9.3%, 20d +17.0% (market context, 2026-12-01)
-- **Since first found:** **-3.4%** (found 2026-10-13 via `deal_peer` at $15.47). From the next open $15.39: -2.9% vs IWM +0.8% = **-3.7 pts** vs IWM; direction 0, tracked only (48 days)
-- **Peers / sympathy:** no flag (self 5d +9.3% vs peer median +5.6%). Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Latest price:** $14.75 (2026-12-02, ledger) · 1d -1.3%, 5d +8.2%, 20d +12.8% (market context, 2026-12-02)
+- **Since first found:** **-4.7%** (found 2026-10-13 via `deal_peer` at $15.47). From the next open $15.39: -4.2% vs IWM +1.3% = **-5.5 pts** vs IWM; direction 0, tracked only (49 days)
+- **Peers / sympathy:** no flag (self 5d +8.2% vs peer median +4.3%). Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Día Mundial del Sida: Grindr invierte en su barrio gay global para construir un lugar donde todos vivan con… (Business Wire) ([release](http://www.businesswire.com/news/home/20261201501559/es/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==)) · Press: Neste Dia Mundial de Luta contra a AIDS, a Grindr investe em um bairro gay global onde todos podem viver com… (Business Wire) ([release](http://www.businesswire.com/news/home/20261201056896/pt/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==)) · Press: À l’occasion de la Journée mondiale de lutte contre le sida, Grindr investit dans une communauté gay mondiale… (Business Wire) ([release](http://www.businesswire.com/news/home/20261201603635/fr/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: This World AIDS Day, Grindr Invests in a Global Gayborhood Where Everyone Can Live Free, Equal, and Healthy (Business Wire) ([release](http://www.businesswire.com/news/home/20261201381787/en/This-World-AIDS-Day-Grindr-Invests-in-a-Global-Gayborhood-Where-Everyone-Can-Live-Free-Equal-and-Healthy/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==))
 - **[2026-11-03](../scans/2026-11-03.md#press-releases)**: Press: Grindr Completes Acquisition of Freddie, Accelerating Grindr Health (Business Wire, published Mon 2 Nov) ([release](http://www.businesswire.com/news/home/20261102918068/en/Grindr-Completes-Acquisition-of-Freddie-Accelerating-Grindr-Health/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-10-13](../scans/2026-10-13.md#new-setups)**: Logged as `deal_peer` (direction 0): Bumble takeout read-across: +2.9% since 9 Oct vs XLC +1.7%; source: nth run 13 Oct (research/BMBL-2026-10-13.html) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Bumble Take-Private (Grindr (GRND)) ([note](../research/BMBL-2026-10-13.html))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for GRND ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `deal_peer` | 0 | +11.6% | +2.4% | $28.4M | $15.47 | $15.39 | $14.94 | -3.4% | -2.9% | +0.8% |  | 48 | live |
+| 2026-10-13 | `deal_peer` | 0 | +11.6% | +2.4% | $28.4M | $15.47 | $15.39 | $14.75 | -4.7% | -4.2% | +1.3% |  | 49 | live |

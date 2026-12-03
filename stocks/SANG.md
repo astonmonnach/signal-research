@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $4.62 (2026-12-01, ledger)
-- **Since first found:** **-3.1%** (found 2026-11-13 via `merger_arb` at $4.77). From the next open $4.75: -2.7% vs IWM -0.2% = **-2.5 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $4.63 (2026-12-02, ledger)
+- **Since first found:** **-2.9%** (found 2026-11-13 via `merger_arb` at $4.77). From the next open $4.75: -2.5% vs IWM +0.3% = **-2.8 pts** vs IWM; direction 0, tracked only (16 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Sangoma Technologies Corporation Files Management Information Circular Supplement (Business Wire, published Tue 1 Dec) ([release](http://www.businesswire.com/news/home/20261201838528/en/Sangoma-Technologies-Corporation-Files-Management-Information-Circular-Supplement/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-11-13](../scans/2026-11-13.md#triage-notes)**: Triage: **SANG**: BRC (B. Riley) arrangement, $4.925 cash plus 0.04767 RILY share, about $5.09 against $4.78 (6.5% gross, arith). ([triage](../watch/digests/2026-11-13-triage.md)) · Logged as `merger_arb` (direction 0): BRC (B. Riley) arrangement: $4.925 cash plus 0.04767 RILY share, about $5.09 vs $4.78 (6.5% gross, arith); vote 8 Dec, outside date 22 Jan 2027; lead, not read in full; source: daily research 13 Nov (research/daily/2026-11-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 13 Nov 2026 (- **SANG:** a 6.5% gross spread on B. Riley's cash-and-stock arrangement; vote 8 Dec. A lead, not read in…) ([note](../research/daily/2026-11-13.md))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1753368/000110465926125490/tm2629409d1_ex99-1.htm))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for SANG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `merger_arb` | 0 | +6.7% | +0.0% | $256k | $4.77 | $4.75 | $4.62 | -3.1% | -2.7% | -0.2% |  | 15 | live |
+| 2026-11-13 | `merger_arb` | 0 | +6.7% | +0.0% | $256k | $4.77 | $4.75 | $4.63 | -2.9% | -2.5% | +0.3% |  | 16 | live |

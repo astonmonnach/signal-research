@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $30.84 (2026-12-01, ledger) · 1d +3.6%, 5d +14.3%, 20d +17.7% (market context, 2026-12-01)
-- **Since first found:** **+11.9%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +13.7% vs IWM +1.5% = **+12.2 pts** vs IWM; direction +1 → excess +12.2% (47 days)
+- **Latest price:** $30.91 (2026-12-02, ledger) · 1d +0.2%, 5d +15.3%, 20d +13.1% (market context, 2026-12-02)
+- **Since first found:** **+12.1%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +13.9% vs IWM +2.0% = **+11.9 pts** vs IWM; direction +1 → excess +11.9% (48 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +14.3% vs peer median +10.0%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** no flag (self 5d +15.3% vs peer median +20.3%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 31 Aug 2027: MDA: latest end of the hedging period on CSG's cash-settled swap
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -38,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for MDA ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $30.84 | +11.9% | +13.7% | +1.5% | +12.2% | 47 | live |
-| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $30.84 | +7.6% | +7.5% | +0.0% |  | 46 | live |
+| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $30.91 | +12.1% | +13.9% | +2.0% | +11.9% | 48 | live |
+| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $30.91 | +7.8% | +7.8% | +0.5% |  | 47 | live |

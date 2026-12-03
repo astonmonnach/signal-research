@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $116.83 (2026-12-01, ledger) · 1d +0.4%, 5d -0.1%, 20d -0.5% (market context, 2026-12-01)
-- **Since first found:** **-1.9%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -2.6% vs IWM -1.0% = **-1.6 pts** vs IWM; direction 0, tracked only (53 days)
+- **Latest price:** $116.43 (2026-12-02, ledger) · 1d -0.3%, 5d -0.3%, 20d -0.8% (market context, 2026-12-02)
+- **Since first found:** **-2.2%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -2.9% vs IWM -0.5% = **-2.5 pts** vs IWM; direction 0, tracked only (54 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.1% vs peer median +2.8%). Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** missed_peer_move: peer median +10.6% 5d vs SYNA -0.3%; peers moved, it didn't. Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#watchlist-filings)**: Filings: `144` 1 Dec
 - **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `4` 30 Nov, `144` 30 Nov
 - **[2026-11-24](../scans/2026-11-24.md#watchlist-filings)**: Filings: `144` 23 Nov
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **SYNA, VCTR**: votes held 17 Nov (8-Ks filed). **LCII**: holders approved the Patrick merger on 18 Nov (20,049,918 for, 480,909 against); the… ([triage](../watch/digests/2026-11-19-triage.md)) · Filings: `4` ×4 18 Nov, `144` 18 Nov, `8-K` 17 Nov
@@ -40,8 +41,8 @@ Every [ledger](../ledger/LEDGER.md) row for SYNA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `merger_vote` | 0 | +17.8% | -0.3% | $117.3M | $119.08 | $119.95 | $116.83 | -1.9% | -2.6% | -1.0% |  | 53 | live |
-| 2026-10-10 | `merger_arb` | 0 | +12.2% | +0.6% | $126.7M | $119.82 | $119.82 | $116.83 | -2.5% | -2.5% | -1.1% |  | 50 | live |
-| 2026-10-19 | `merger_vote` | 0 | -2.2% | -0.1% | $149.6M | $117.05 | $117.20 | $116.83 | -0.2% | -0.3% | +1.5% |  | 42 | live |
-| 2026-11-05 | `8k_merger_agreement` | 0 | -0.9% | -0.9% | $135.0M | $116.40 | $116.70 | $116.83 | +0.4% | +0.1% | +1.3% |  | 25 | live |
-| 2026-11-17 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $131.0M | $117.36 | $117.54 | $116.83 | -0.5% | -0.6% | +2.8% |  | 13 | live |
+| 2026-10-08 | `merger_vote` | 0 | +17.8% | -0.3% | $117.3M | $119.08 | $119.95 | $116.43 | -2.2% | -2.9% | -0.5% |  | 54 | live |
+| 2026-10-10 | `merger_arb` | 0 | +12.2% | +0.6% | $126.7M | $119.82 | $119.82 | $116.43 | -2.8% | -2.8% | -0.5% |  | 51 | live |
+| 2026-10-19 | `merger_vote` | 0 | -2.2% | -0.1% | $149.6M | $117.05 | $117.20 | $116.43 | -0.5% | -0.7% | +2.0% |  | 43 | live |
+| 2026-11-05 | `8k_merger_agreement` | 0 | -0.9% | -0.9% | $135.0M | $116.40 | $116.70 | $116.43 | +0.0% | -0.2% | +1.8% |  | 26 | live |
+| 2026-11-17 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $131.0M | $117.36 | $117.54 | $116.43 | -0.8% | -0.9% | +3.3% |  | 14 | live |

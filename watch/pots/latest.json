@@ -3,15 +3,15 @@
   "office": "SP8000",
   "name": "National Defense Stockpile (DLA Strategic Materials)",
   "money_usd": 2000000000,
-  "ceilings_usd": 8424512481.08,
-  "ordered_usd": 1239876340.18,
-  "committed_pct": 62.0,
-  "ceiling_multiple": 4.21,
-  "idiqs": 24,
+  "ceilings_usd": 9939512481.08,
+  "ordered_usd": 1269167071.8799999,
+  "committed_pct": 63.5,
+  "ceiling_multiple": 4.97,
+  "idiqs": 27,
   "tickers": [
    "MTUS",
    "ELMT"
   ],
-  "updated": "2026-12-02 06:09 UTC"
+  "updated": "2026-12-03 09:03 UTC"
  }
 }

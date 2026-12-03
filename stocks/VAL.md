@@ -7,8 +7,8 @@ _Deep dive pending._
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
 - **Latest price:** $78.14 (2026-12-01, ledger)
-- **Since first found:** **** (found 2026-10-12 via `linked_peer`). From the next open $79.15: -1.3% vs IWM +0.3% = **-1.6 pts** vs IWM; direction 0, tracked only (1 days)
-  - 1 more ledger row: see Performance since found
+- **Since first found:** **** (found 2026-10-12 via `linked_peer`). From the next open $79.15: -1.3% vs IWM +0.8% = **-2.1 pts** vs IWM; direction 0, tracked only (1 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) ([filing](https://www.sec.gov/Archives/edgar/data/314808/000087666126000975/0000876661-26-000975-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md)**: Calendar: RIG/VAL: shareholder meetings on the all-stock merger (15.235 RIG per VAL) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-10-26](../scans/2026-10-26.md)**: Research: Research: Mon 26 Oct 2026 (- -10.0% Mon to $3.96, while RIG +1.9%, VAL +1.9% and NE +0.2%.) ([note](../research/daily/2026-10-26.md))
 - **[2026-10-19](../scans/2026-10-19.md)**: Research: Borr Founder Buying (VAL (Valaris)) ([note](../research/BORR-2026-10-19.html))
@@ -30,5 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for VAL ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 |  |  |  |  | $79.15 | $78.14 |  | -1.3% | +0.3% |  | 1 | live |
-| 2026-10-14 | `merger_vote` | 0 |  |  |  |  | $79.15 | $78.14 |  | -1.3% | +0.3% |  | 1 | live |
+| 2026-10-12 | `linked_peer` | 0 |  |  |  |  | $79.15 | $78.14 |  | -1.3% | +0.8% |  | 1 | live |
+| 2026-10-14 | `merger_vote` | 0 |  |  |  |  | $79.15 | $78.14 |  | -1.3% | +0.8% |  | 1 | live |
+| 2026-12-01 | `delisting` | 0 |  | +0.0% | $274.5M | $78.14 |  | $78.14 |  |  |  |  |  | pending |

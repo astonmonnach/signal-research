@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $2.30 (2026-12-01, ledger) · 1d -10.8%, 5d +12.2%, 20d +26.4% (market context, 2026-12-01)
-- **Since first found:** **+12.2%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: +17.4% vs IWM +4.4% = **+13.0 pts** vs IWM; direction +1 → excess +13.0% (7 days)
+- **Latest price:** $2.14 (2026-12-02, ledger) · 1d -7.0%, 5d +4.9%, 20d +15.1% (market context, 2026-12-02)
+- **Since first found:** **+4.4%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: +9.2% vs IWM +4.9% = **+4.3 pts** vs IWM; direction +1 → excess +4.3% (8 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +12.2% vs peer median +10.0%). Peer groups: SIC 3760 (7) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** missed_peer_move: peer median +18.6% 5d vs MNTS +4.9%; peers moved, it didn't. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 4 Dec 2026: MNTS: record date for the 10% rights plan (Burkle group grandfathered but blocked from buying more; UP call #19)
   - Tue 23 Feb 2027: MNTS: T026 deadline (Burkle OA3 10.6%; wrong on a close below $1.86)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md)**: Research: Research: Wed 2 Dec 2026 (- **MNTS (UP #19)** closed on its trailing exit at the 1 Dec close, $2.30, +12.75% from the $2.04 entry.) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028 (Business Wire) ([release](http://www.businesswire.com/news/home/20261201368029/en/Momentus-Secures-Launch-Capacity-on-SEOPS-Waymaker-1-Mission-in-2028/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: MNTS #19 +10% (X timing). ([triage](../watch/digests/2026-11-27-triage.md)) · Research: Research: Fri 27 Nov 2026 (**Headline:** There were no new filings, because the SEC was shut for Thanksgiving, so this run read the…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **MNTS (#19):**, a 10% rights plan adopted 24 Nov. - The Burkle group is grandfathered, but any further purchase triggers the plan. ([triage](../watch/digests/2026-11-26-triage.md)) · Triage: T026 MNTS: rights plan noted. More purchases are blocked; a proposal or an Item 4 change is the remaining trigger. ([triage](../watch/digests/2026-11-26-triage.md)) · Filings: `8-K` 25 Nov · Research: Research: Thu 26 Nov 2026 (1. MNTS: a poison pill against the buyer (UP call #19)) ([note](../research/daily/2026-11-26.md))
@@ -34,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for MNTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $2.30 | +12.2% | +17.4% | +4.4% | +13.0% | 7 | live |
-| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $2.30 | +12.8% | +12.8% | +4.7% |  | 6 | live |
+| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $2.14 | +4.4% | +9.2% | +4.9% | +4.3% | 8 | live |
+| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $2.14 | +4.9% | +4.9% | +5.2% |  | 7 | live |

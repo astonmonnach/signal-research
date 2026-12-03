@@ -21,8 +21,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.390 (2026-12-01, ledger)
-- **Since first found:** **-27.8%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -27.1% vs IWM -1.7% = **-25.4 pts** vs IWM; direction -1 → excess +25.4% (62 days)
+- **Latest price:** $0.366 (2026-12-02, ledger)
+- **Since first found:** **-32.2%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -31.6% vs IWM -1.1% = **-30.4 pts** vs IWM; direction -1 → excess +30.4% (63 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -47,7 +47,7 @@ Every [ledger](../ledger/LEDGER.md) row for FLD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.390 | -27.8% | -27.1% | -1.7% | +25.4% | 62 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.390 | -27.9% | -26.4% | -2.3% |  | 57 | live |
-| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.390 | -23.5% | -24.0% | -0.9% | +23.1% | 35 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.390 | -11.4% | -2.7% | -2.6% | +0.1% | 20 | live |
+| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.366 | -32.2% | -31.6% | -1.1% | +30.4% | 63 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.366 | -32.4% | -30.9% | -1.8% |  | 58 | live |
+| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.366 | -28.2% | -28.6% | -0.4% | +28.3% | 36 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.366 | -16.8% | -8.7% | -2.1% | +6.6% | 21 | live |
