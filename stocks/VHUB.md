@@ -25,9 +25,9 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.180 (2026-12-01, ledger)
-- **Since first found:** **-62.5%** (found 2026-10-04 via `setup_supply_deficiency` at $0.480). From the next open $0.440: -59.1% vs IWM -2.3% = **-56.8 pts** vs IWM; direction 0, tracked only (57 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $0.190 (2026-12-02, ledger)
+- **Since first found:** **-60.4%** (found 2026-10-04 via `setup_supply_deficiency` at $0.480). From the next open $0.440: -56.8% vs IWM -1.8% = **-55.0 pts** vs IWM; direction 0, tracked only (58 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -36,6 +36,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +5.3%, found day -10.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1972234/000121390026125563/ea031410501ex3-1.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1972234/000121390026120683/ea0309901-10q_venhub.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -8.7%, found day +9.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1972234/999999999526003517/9999999995-26-003517-index.htm))
 - **[2026-10-04](../scans/2026-10-04.md#new-setups)**: Logged as `setup_supply_deficiency` (direction 0): EFFECT 15 Sep + deficiency 2 Sep; $0.48; source: KNRX-like screen ([manual_calls.csv](../ledger/manual_calls.csv))
@@ -46,5 +47,6 @@ Every [ledger](../ledger/LEDGER.md) row for VHUB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -9.6% | +2.1% | $243k ⚠ | $0.480 | $0.440 | $0.180 | -62.5% | -59.1% | -2.3% |  | 57 | live |
-| 2026-11-13 | `registration_effective` | -1 | -8.7% | +9.5% | $33k ⚠ | $0.230 | $0.240 | $0.180 | -21.7% | -25.0% | -0.2% | +24.8% | 15 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -9.6% | +2.1% | $243k ⚠ | $0.480 | $0.440 | $0.190 | -60.4% | -56.8% | -1.8% |  | 58 | live |
+| 2026-11-13 | `registration_effective` | -1 | -8.7% | +9.5% | $33k ⚠ | $0.230 | $0.240 | $0.190 | -17.4% | -20.8% | +0.3% | +21.1% | 16 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.3% | -10.0% | $66k ⚠ | $0.180 | $0.180 | $0.190 | +5.6% | +5.6% | +0.6% | -5.0% | 0 | live |

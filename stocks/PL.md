@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $12.06 (2026-12-01, ledger)
-- **Since first found:** **-17.1%** (found 2026-10-15 via `linked_peer` at $14.54). From the next open $14.30: -15.7% vs IWM +0.0% = **-15.7 pts** vs IWM; direction 0, tracked only (46 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $12.04 (2026-12-02, ledger) · 1d -0.2%, 5d +13.2%, 20d -10.9% (market context, 2026-12-02)
+- **Since first found:** **-17.2%** (found 2026-10-15 via `linked_peer` at $14.54). From the next open $14.30: -15.8% vs IWM +0.5% = **-16.3 pts** vs IWM; direction 0, tracked only (47 days)
+- **Peers / sympathy:** no flag (self 5d +13.2% vs peer median +8.0%). Peer groups: SIC 3663 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Planet and Exolaunch Sign Multi-Launch Agreement (Business Wire) ([release](http://www.businesswire.com/news/home/20261202505158/en/Planet-and-Exolaunch-Sign-Multi-Launch-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-10](../scans/2026-11-10.md#press-releases)**: Press: Planet to Announce Fiscal Third Quarter 2027 Results on Thursday, December 10, 2026 (Business Wire) ([release](http://www.businesswire.com/news/home/20261110333526/en/Planet-to-Announce-Fiscal-Third-Quarter-2027-Results-on-Thursday-December-10-2026/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-09](../scans/2026-11-09.md#press-releases)**: Press: Planet and Stoke Space Sign Multi-Launch Agreement for Nova Launch Capabilities (Business Wire) ([release](http://www.businesswire.com/news/home/20261109619079/en/Planet-and-Stoke-Space-Sign-Multi-Launch-Agreement-for-Nova-Launch-Capabilities/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-04](../scans/2026-11-04.md#press-releases)**: Press: Planet Releases First Light from Pelican-12 (Business Wire) ([release](http://www.businesswire.com/news/home/20261104953655/en/Planet-Releases-First-Light-from-Pelican-12/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
@@ -29,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for PL ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -20.4% | +2.9% | $183.7M | $14.54 | $14.30 | $12.06 | -17.1% | -15.7% | +0.0% |  | 46 | live |
+| 2026-10-15 | `linked_peer` | 0 | -20.4% | +2.9% | $183.7M | $14.54 | $14.30 | $12.04 | -17.2% | -15.8% | +0.5% |  | 47 | live |

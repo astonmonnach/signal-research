@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $1.27 (2026-12-01, ledger)
-- **Since first found:** **-26.2%** (found 2026-10-28 via `linked_peer` at $1.72). From the next open $1.74: -27.0% vs IWM -2.4% = **-24.6 pts** vs IWM; direction 0, tracked only (33 days)
+- **Latest price:** $1.35 (2026-12-02, ledger)
+- **Since first found:** **-21.5%** (found 2026-10-28 via `linked_peer` at $1.72). From the next open $1.74: -22.4% vs IWM -1.9% = **-20.5 pts** vs IWM; direction 0, tracked only (34 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for NKTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -2.3% | +1.2% | $2.0M | $1.72 | $1.74 | $1.27 | -26.2% | -27.0% | -2.4% |  | 33 | live |
+| 2026-10-28 | `linked_peer` | 0 | -2.3% | +1.2% | $2.0M | $1.72 | $1.74 | $1.35 | -21.5% | -22.4% | -1.9% |  | 34 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.92 (2026-12-01, ledger)
-- **Since first found:** **-40.9%** (found 2026-10-19 via `8k_reverse_split` at $11.70). From the next open $11.60: -40.3% vs IWM +1.5% = **-41.8 pts** vs IWM; direction -1 → excess +41.8% (42 days)
-  - 5 more ledger rows: see Performance since found
+- **Latest price:** $6.79 (2026-12-02, ledger)
+- **Since first found:** **-42.0%** (found 2026-10-19 via `8k_reverse_split` at $11.70). From the next open $11.60: -41.5% vs IWM +2.0% = **-43.5 pts** vs IWM; direction -1 → excess +43.5% (43 days)
+  - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up" (lock-up) (5d before +11.2%, found day +2.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1956439/000162828026076523/pr1212026.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1956439/000162828026073927/enha-20260930.htm))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split, lock-up" (reverse split) (5d before +13.2%, found day -10.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1956439/000162828026073365/exhibit991-pressreleasex93.htm))
 - **[2026-11-11](../scans/2026-11-11.md#triage-notes)**: Triage, dismissed: CMMB (merger partner buying from the ATM), PMAX (Ault convertible holder, under $1), JAGU (strategic share swap), ENHA (controller's related-party… ([triage](../watch/digests/2026-11-11-triage.md))
@@ -33,9 +34,10 @@ Every [ledger](../ledger/LEDGER.md) row for ENHA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-19 | `8k_reverse_split` | -1 | -2.4% | -4.1% | $1.1M | $11.70 | $11.60 | $6.92 | -40.9% | -40.3% | +1.5% | +41.8% | 42 | live |
-| 2026-11-03 | `8k_reverse_split` | -1 | -32.8% | -2.9% | $965k | $7.11 | $6.99 | $6.92 | -2.7% | -1.0% | -3.0% | -2.0% | 27 | live |
-| 2026-11-05 | `8k_reverse_split` | -1 | -38.7% | +14.9% | $1.1M | $8.17 | $8.14 | $6.92 | -15.3% | -15.0% | +1.3% | +16.3% | 25 | live |
-| 2026-11-06 | `setup_supply_resale` | 0 | -36.7% | +2.4% | $1.1M | $8.37 | $8.25 | $6.92 | -17.3% | -16.1% | -0.7% |  | 22 | live |
-| 2026-11-10 | `8k_lock_up` | 0 | +15.8% | -8.6% | $924k | $7.75 | $7.83 | $6.92 | -10.7% | -11.6% | -2.6% |  | 20 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | +13.2% | -10.6% | $848k | $7.20 | $7.92 | $6.92 | -3.9% | -12.6% | -1.2% | +11.4% | 18 | live |
+| 2026-10-19 | `8k_reverse_split` | -1 | -2.4% | -4.1% | $1.1M | $11.70 | $11.60 | $6.79 | -42.0% | -41.5% | +2.0% | +43.5% | 43 | live |
+| 2026-11-03 | `8k_reverse_split` | -1 | -32.8% | -2.9% | $965k | $7.11 | $6.99 | $6.79 | -4.5% | -2.9% | -2.5% | +0.3% | 28 | live |
+| 2026-11-05 | `8k_reverse_split` | -1 | -38.7% | +14.9% | $1.1M | $8.17 | $8.14 | $6.79 | -16.9% | -16.6% | +1.8% | +18.4% | 26 | live |
+| 2026-11-06 | `setup_supply_resale` | 0 | -36.7% | +2.4% | $1.1M | $8.37 | $8.25 | $6.79 | -18.9% | -17.7% | -0.2% |  | 23 | live |
+| 2026-11-10 | `8k_lock_up` | 0 | +15.8% | -8.6% | $924k | $7.75 | $7.83 | $6.79 | -12.4% | -13.3% | -2.1% |  | 21 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | +13.2% | -10.6% | $848k | $7.20 | $7.92 | $6.79 | -5.7% | -14.3% | -0.7% | +13.6% | 19 | live |
+| 2026-12-01 | `8k_lock_up` | 0 | +11.2% | +2.4% | $680k | $6.92 | $6.84 | $6.79 | -1.9% | -0.7% | +0.6% |  | 0 | live |

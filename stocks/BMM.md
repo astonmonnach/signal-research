@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `strategic_placement` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.79 (2026-12-01, ledger) · 1d +4.5%, 5d +2.2%, 20d -27.5% (market context, 2026-12-01)
-- **Since first found:** **-35.1%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -35.6% vs IWM -0.5% = **-35.1 pts** vs IWM; direction 0, tracked only (41 days)
-- **Peers / sympathy:** missed_peer_move: peer median +5.1% 5d vs BMM +2.2%; peers moved, it didn't. Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Latest price:** $2.85 (2026-12-02, ledger) · 1d +2.0%, 5d +21.1%, 20d -18.0% (market context, 2026-12-02)
+- **Since first found:** **-33.8%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -34.3% vs IWM +0.0% = **-34.3 pts** vs IWM; direction 0, tracked only (42 days)
+- **Peers / sympathy:** solo_move: BMM +21.1% 5d vs peer median +10.2%; peers didn't move with it. Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Blue Moon Completes Sale of Blue Moon Norway to ACG Metals Limited and Sale of Nye Sulitjelma Gruver AS to… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/blue-moon-completes-sale-of-blue-moon-norway-to-acg-metals-limited-and-sale-of-nye-sulitjelma-gruver-as-to-vms-explorations-as-302954691.html)) · Filings: `6-K` 2 Dec
 - **[2026-11-24](../scans/2026-11-24.md#watchlist-filings)**: Filings: `6-K` 23 Nov · Triage, dismissed: Over-$10B names; SOAR (risk factors); CLYD (reverse merger closing); IPXG (SPAC); CNXU (director change); DFH and SGRY (note exchanges); APMD… ([triage](../watch/digests/2026-11-24-triage.md))
 - **[2026-11-23](../scans/2026-11-23.md#press-releases)**: Press: Blue Moon Receives Positive Initial Ore Sorting Results from Springer Mine (PR Newswire) ([release](https://www.prnewswire.com/news-releases/blue-moon-receives-positive-initial-ore-sorting-results-from-springer-mine-302947880.html))
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `6-K` 20 Nov
@@ -44,4 +45,4 @@ Every [ledger](../ledger/LEDGER.md) row for BMM ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.79 | -35.1% | -35.6% | -0.5% |  | 41 | live |
+| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.85 | -33.8% | -34.3% | +0.0% |  | 42 | live |

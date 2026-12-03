@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $10.98 (2026-12-01, ledger)
-- **Since first found:** **-44.1%** (found 2026-10-12 via `linked_peer` at $19.64). From the next open $19.31: -43.1% vs IWM -0.9% = **-42.3 pts** vs IWM; direction 0, tracked only (49 days)
+- **Latest price:** $12.75 (2026-12-02, ledger)
+- **Since first found:** **-35.1%** (found 2026-10-12 via `linked_peer` at $19.64). From the next open $19.31: -34.0% vs IWM -0.4% = **-33.6 pts** vs IWM; direction 0, tracked only (50 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1956955/000168316826009210/0001683168-26-009210-index.htm))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -23.4%, found day +10.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1956955/999999999526003598/9999999995-26-003598-index.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1956955/000168316826008698/0001683168-26-008698-index.htm))
 - **[2026-11-11](../scans/2026-11-11.md#triage-notes)**: Triage, dismissed: MEDS, NDRA, UMAC, PSQL: passive or lender 13Gs. ([triage](../watch/digests/2026-11-11-triage.md))
@@ -30,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for UMAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | -6.9% | -5.7% | $58.5M | $19.64 | $19.31 | $10.98 | -44.1% | -43.1% | -0.9% |  | 49 | live |
-| 2026-11-23 | `registration_effective` | -1 | -23.4% | +10.1% | $40.7M | $9.51 | $9.48 | $10.98 | +15.5% | +15.8% | +4.4% | -11.4% | 7 | live |
+| 2026-10-12 | `linked_peer` | 0 | -6.9% | -5.7% | $58.5M | $19.64 | $19.31 | $12.75 | -35.1% | -34.0% | -0.4% |  | 50 | live |
+| 2026-11-23 | `registration_effective` | -1 | -23.4% | +10.1% | $40.7M | $9.51 | $9.48 | $12.75 | +34.1% | +34.4% | +4.9% | -29.5% | 8 | live |

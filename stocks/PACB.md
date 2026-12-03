@@ -6,17 +6,17 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.60 (2026-12-01, ledger)
-- **Since first found:** found 2026-12-01 via `setup_supply_atm` at $1.60; the ledger enters it at the next session's open (pending)
+- **Latest price:** $1.71 (2026-12-02, ledger)
+- **Since first found:** **+6.9%** (found 2026-12-01 via `setup_supply_atm` at $1.60). From the next open $1.58: +8.2% vs IWM +0.6% = **+7.7 pts** vs IWM; direction 0, tracked only (0 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Wed 2 Dec 2026: PACB: JOIN 14:30 UK, Piper Sandler fireside chat (webcast on investor.pacificbiosciences.com; from republished releases)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md)**: Calendar: PACB: JOIN 14:30 UK, Piper Sandler fireside chat (webcast on investor.pacificbiosciences.com; from republished releases) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **PACB**: $100M at-the-market programme. Register, no call (reason on the row). ([triage](../watch/digests/2026-12-01-triage.md)) · Logged as `setup_supply_atm` (direction 0): $100M ATM read in depth; register only; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **The seven names left unread on Friday** (PACB, CADL, FLNT, FTFT, PTN, MGTX, CLPT) are now read; none…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- Not yet read in depth: PACB, CADL, FLNT, FTFT, PTN, MGTX, CLPT.) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1299130/000110465926125153/0001104659-26-125153-index.htm))
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for PACB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `setup_supply_atm` | 0 | +1.2% | -3.0% | $23.1M | $1.60 |  | $1.60 |  |  |  |  |  | pending |
+| 2026-12-01 | `setup_supply_atm` | 0 | +1.2% | -3.0% | $23.1M | $1.60 | $1.58 | $1.71 | +6.9% | +8.2% | +0.6% |  | 0 | live |

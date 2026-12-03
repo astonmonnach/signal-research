@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-11-01 (daily research 30 Oct, written 1 Nov (research/daily/2026-10-30.md)); `tender_issuer_buyback` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.83 (2026-12-01, ledger) · 1d +1.1%, 5d +30.7%, 20d +5.8% (market context, 2026-12-01)
-- **Since first found:** **-5.7%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: -3.2% vs IWM -2.3% = **-0.9 pts** vs IWM; direction +1 → excess -0.9% (32 days)
+- **Latest price:** $1.83 (2026-12-02, ledger) · 1d -0.0%, 5d +27.1%, 20d +5.8% (market context, 2026-12-02)
+- **Since first found:** **-5.7%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: -3.2% vs IWM -1.8% = **-1.4 pts** vs IWM; direction +1 → excess -1.4% (33 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: SEER +30.7% 5d vs peer median -0.0%; peers didn't move with it. Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** solo_move: SEER +27.1% 5d vs peer median +1.3%; peers didn't move with it. Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: SEER: $40M tender at $2.05-2.35 expires 5pm New York
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,7 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **SEER**: $40M at $2.05-2.35, expires 29 Dec. T019 fired; tracked. ([triage](../watch/digests/2026-12-01-triage.md)) · Logged as `tender_issuer_buyback` (direction 0): $40M tender at $2.05-2.35, expires 29 Dec; tracked, no call; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `SC TO-I` 30 Nov · Research: Research: Tue 1 Dec 2026 (2. SEER: the tender arrived (T019 fired; tracked, no call)) ([note](../research/daily/2026-12-01.md))
+- **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **SEER** (tracked): the Radoff-JEC group fell below 5%, selling about 1.48M shares at $1.81-1.90, below the tender's $2.05 floor. ([triage](../watch/digests/2026-12-02-triage.md)) · Filings: `SCHEDULE 13D/A` 1 Dec · Research: Research: Wed 2 Dec 2026 (3. SEER: the activist sold out below the tender floor) ([note](../research/daily/2026-12-02.md))
+- **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **SEER**: $40M at $2.05-2.35, expires 29 Dec. T019 fired; tracked. ([triage](../watch/digests/2026-12-01-triage.md)) · Logged as `tender_issuer_buyback` (direction 0): $40M tender at $2.05-2.35, expires 29 Dec; tracked, no call; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1726445/000092189526003273/0000921895-26-003273-index.htm)) · Filings: `SC TO-I` 30 Nov · Research: Research: Tue 1 Dec 2026 (2. SEER: the tender arrived (T019 fired; tracked, no call)) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I`) (5d before +3.2%, found day +26.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1726445/000119312526480850/0001193125-26-480850-index.htm))
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `4` 19 Nov · Research: Research: Sat 21 Nov 2026 (- SEER: tax sale.) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-13](../scans/2026-11-13.md#triage-notes)**: Triage: T019 SEER $1.59, T020 XPOF $4.63, T021 ACB $4.99: no new filing. ([triage](../watch/digests/2026-11-13-triage.md))
@@ -40,8 +41,8 @@ Every [ledger](../ledger/LEDGER.md) row for SEER ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_strategic_review` | +1 | -2.0% | -2.5% | $390k | $1.94 | $1.89 | $1.83 | -5.7% | -3.2% | -2.3% | -0.9% | 32 | live |
-| 2026-11-01 | `below_cash` | 0 | -1.5% | -13.4% | $411k | $1.68 | $1.68 | $1.83 | +8.9% | +8.9% | -2.2% |  | 29 | live |
-| 2026-11-02 | `activist_13d` | +1 | -14.7% | +3.0% | $378k | $1.73 | $1.75 | $1.83 | +5.8% | +4.6% | -1.5% | +6.1% | 28 | live |
-| 2026-11-30 | `tender_issuer_buyback` | +1 | +3.2% | +26.6% | $1.5M | $1.81 | $1.83 | $1.83 | +1.1% | +0.0% | +0.5% | -0.5% | 0 | live |
-| 2026-12-01 | `tender_issuer_buyback` | 0 | +33.1% | +1.1% | $1.5M | $1.83 |  | $1.83 |  |  |  |  |  | pending |
+| 2026-10-29 | `8k_strategic_review` | +1 | -2.0% | -2.5% | $390k | $1.94 | $1.89 | $1.83 | -5.7% | -3.2% | -1.8% | -1.4% | 33 | live |
+| 2026-11-01 | `below_cash` | 0 | -1.5% | -13.4% | $411k | $1.68 | $1.68 | $1.83 | +8.9% | +8.9% | -1.7% |  | 30 | live |
+| 2026-11-02 | `activist_13d` | +1 | -14.7% | +3.0% | $378k | $1.73 | $1.75 | $1.83 | +5.8% | +4.6% | -1.0% | +5.6% | 29 | live |
+| 2026-11-30 | `tender_issuer_buyback` | +1 | +3.2% | +26.6% | $1.5M | $1.81 | $1.83 | $1.83 | +1.1% | +0.0% | +1.0% | -1.0% | 1 | live |
+| 2026-12-01 | `tender_issuer_buyback` | 0 | +33.1% | +1.1% | $1.5M | $1.83 | $1.85 | $1.83 | +0.0% | -1.1% | +0.6% |  | 0 | live |

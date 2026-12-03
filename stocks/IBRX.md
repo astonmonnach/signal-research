@@ -6,8 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $5.60 (2026-12-01, ledger)
-- **Since first found:** **-36.4%** (found 2026-10-28 via `linked_peer` at $8.81). From the next open $8.75: -36.0% vs IWM -2.4% = **-33.6 pts** vs IWM; direction 0, tracked only (33 days)
+- **Latest price:** $5.82 (2026-12-02, ledger)
+- **Since first found:** **-33.9%** (found 2026-10-28 via `linked_peer` at $8.81). From the next open $8.75: -33.5% vs IWM -1.9% = **-31.6 pts** vs IWM; direction 0, tracked only (34 days)
+  - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage, dismissed: AXM (Flex spin-off, no dates), BTCS (tender for unlisted preferred), ARX (1.76% spread, vote decided), FJDI, LGHL, AVZO/RLYB, NG, ZSTK, NCEL, DSGR… ([triage](../watch/digests/2026-12-02-triage.md))
+- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -6.6%, found day -0.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm))
 - **[2026-11-30](../scans/2026-11-30.md#press-releases)**: Press: ImmunityBio Announces Submission of Supplemental BLA to FDA for ANKTIVA Plus BCG as First-Line Treatment for… (Business Wire) ([release](http://www.businesswire.com/news/home/20261130442985/en/ImmunityBio-Announces-Submission-of-Supplemental-BLA-to-FDA-for-ANKTIVA-Plus-BCG-as-First-Line-Treatment-for-BCG-Na%C3%AFve-Non-Muscle-Invasive-Bladder-Cancer/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **IBRX** (over $2B): Oberland can take up to $400M in shares (about 6.2%, no leak-out cap). Noted, not registered. ([triage](../watch/digests/2026-11-24-triage.md))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1326110/000119312526471020/0001193125-26-471020-index.htm))
@@ -33,4 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for IBRX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -1.6% | +2.1% | $144.7M | $8.81 | $8.75 | $5.60 | -36.4% | -36.0% | -2.4% |  | 33 | live |
+| 2026-10-28 | `linked_peer` | 0 | -1.6% | +2.1% | $144.7M | $8.81 | $8.75 | $5.82 | -33.9% | -33.5% | -1.9% |  | 34 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | -6.6% | -0.4% | $91.1M | $5.60 | $5.57 | $5.82 | +3.9% | +4.4% | +0.6% |  | 0 | live |

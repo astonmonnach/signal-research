@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md)); `value_gap` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $4.10 (2026-12-01, ledger) · 1d +3.3%, 5d +8.5%, 20d -2.1% (market context, 2026-12-01)
-- **Since first found:** **-4.0%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: -5.8% vs IWM -1.7% = **-4.0 pts** vs IWM; direction +1 → excess -4.0% (34 days)
+- **Latest price:** $4.13 (2026-12-02, ledger) · 1d +0.7%, 5d +5.1%, 20d -1.7% (market context, 2026-12-02)
+- **Since first found:** **-3.3%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: -5.1% vs IWM -1.2% = **-3.8 pts** vs IWM; direction +1 → excess -3.9% (35 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +8.5% vs peer median +5.3%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** solo_move: ARTV +5.1% 5d vs peer median +2.2%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **ARTV** (tracked): CEO, President and operations head leave 4 Jan 2027; enhanced severance if a transaction happens by 15 Feb 2028. ([triage](../watch/digests/2026-12-02-triage.md)) · Filings: `8-K` 1 Dec · Research: Research: Wed 2 Dec 2026 (- **ARTV:** management leaves 4 Jan; Tang Capital 5.1% (13G, missed on 1 Dec). Tracked.) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 30 Nov
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1817241/000121465926014883/0001214659-26-014883-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#watchlist-filings)**: Filings: `4` ×5 18 Nov, `8-K` 17 Nov
@@ -35,7 +36,7 @@ Every [ledger](../ledger/LEDGER.md) row for ARTV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `8k_strategic_review` | +1 | +4.6% | -30.7% | $4.6M | $4.27 | $4.35 | $4.10 | -4.0% | -5.8% | -1.7% | -4.0% | 34 | live |
-| 2026-10-28 | `below_cash` | 0 | -34.9% | +0.1% | $5.1M | $4.28 | $4.22 | $4.10 | -4.1% | -2.8% | -2.4% |  | 33 | live |
-| 2026-11-09 | `8k_strategic_review` | +1 | -1.0% | +1.7% | $5.8M | $4.22 | $4.19 | $4.10 | -2.8% | -2.1% | -1.5% | -0.6% | 21 | live |
-| 2026-11-10 | `value_gap` | 0 | +0.7% | -3.8% | $5.9M | $4.06 | $4.10 | $4.10 | +1.0% | +0.0% | -2.6% |  | 20 | live |
+| 2026-10-27 | `8k_strategic_review` | +1 | +4.6% | -30.7% | $4.6M | $4.27 | $4.35 | $4.13 | -3.3% | -5.1% | -1.2% | -3.9% | 35 | live |
+| 2026-10-28 | `below_cash` | 0 | -34.9% | +0.1% | $5.1M | $4.28 | $4.22 | $4.13 | -3.4% | -2.1% | -1.9% |  | 34 | live |
+| 2026-11-09 | `8k_strategic_review` | +1 | -1.0% | +1.7% | $5.8M | $4.22 | $4.19 | $4.13 | -2.1% | -1.4% | -1.0% | -0.4% | 22 | live |
+| 2026-11-10 | `value_gap` | 0 | +0.7% | -3.8% | $5.9M | $4.06 | $4.10 | $4.13 | +1.7% | +0.7% | -2.1% |  | 21 | live |

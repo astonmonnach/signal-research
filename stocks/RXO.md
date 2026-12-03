@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $29.38 (2026-12-01, ledger) · 1d +0.8%, 5d +2.6%, 20d +5.6% (market context, 2026-12-01)
-- **Since first found:** **+2.5%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +2.3% vs IWM -3.1% = **+5.4 pts** vs IWM; direction 0, tracked only (56 days)
+- **Latest price:** $29.27 (2026-12-02, ledger) · 1d -0.4%, 5d +1.4%, 20d +3.6% (market context, 2026-12-02)
+- **Since first found:** **+2.2%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +1.9% vs IWM -2.6% = **+4.5 pts** vs IWM; direction 0, tracked only (57 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.6% vs peer median +4.5%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** missed_peer_move: peer median +5.8% 5d vs RXO +1.4%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#watchlist-filings)**: Filings: `425` 2 Dec
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: **RXO** (watchlist) 425: CHRW refiled under HSR ("to give the US government more time"), keeping H1 2027 timing. ([triage](../watch/digests/2026-11-21-triage.md)) · Filings: `425` 20 Nov
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **MG**, **LCII**, **RXO**: proxy supplement, CFO retention bonus, CFO social post. Nothing new. LCII votes 18 Nov. ([triage](../watch/digests/2026-11-17-triage.md)) · Filings: `425` 13 Nov
 - **[2026-11-12](../scans/2026-11-12.md#watchlist-filings)**: Filings: `425` 12 Nov · Triage, dismissed: RXO 425 (podcast excerpt), VWAV non-binding LOI, ESLT contract (over $10B), NNDM AGM notice, LEU board seat, RLYB reverse split for a known merger… ([triage](../watch/digests/2026-11-12-triage.md))
@@ -33,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for RXO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.38 | +2.5% | +2.3% | -3.1% |  | 56 | live |
-| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.38 | +2.5% | +2.3% | -3.1% | +5.4% | 56 | live |
-| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $29.38 | +2.9% | +3.6% | -1.0% |  | 55 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.27 | +2.2% | +1.9% | -2.6% |  | 57 | live |
+| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.27 | +2.2% | +1.9% | -2.6% | +4.5% | 57 | live |
+| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $29.27 | +2.6% | +3.3% | -0.5% |  | 56 | live |

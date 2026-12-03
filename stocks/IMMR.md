@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $6.90 (2026-12-01, ledger) · 1d +1.2%, 5d +1.0%, 20d -2.7% (market context, 2026-12-01)
-- **Since first found:** **-6.1%** (found 2026-10-12 via `insider_buy` at $7.35). From the next open $7.33: -5.9% vs IWM -0.9% = **-5.0 pts** vs IWM; direction 0, tracked only (49 days)
-- **Peers / sympathy:** missed_peer_move: peer median +8.6% 5d vs IMMR +1.0%; peers moved, it didn't. Peer groups: SIC 3577 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Latest price:** $6.92 (2026-12-02, ledger) · 1d +0.3%, 5d +5.8%, 20d -2.5% (market context, 2026-12-02)
+- **Since first found:** **-5.8%** (found 2026-10-12 via `insider_buy` at $7.35). From the next open $7.33: -5.6% vs IWM -0.4% = **-5.2 pts** vs IWM; direction 0, tracked only (50 days)
+- **Peers / sympathy:** no flag (self 5d +5.8% vs peer median +9.8%). Peer groups: SIC 3577 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for IMMR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_buy` | 0 | +0.5% | -1.1% | $3.1M | $7.35 | $7.33 | $6.90 | -6.1% | -5.9% | -0.9% |  | 49 | live |
+| 2026-10-12 | `insider_buy` | 0 | +0.5% | -1.1% | $3.1M | $7.35 | $7.33 | $6.92 | -5.8% | -5.6% | -0.4% |  | 50 | live |

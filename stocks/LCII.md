@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `merger_arb` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $104.09 (2026-12-01, ledger) · 1d -1.0%, 5d +2.4%, 20d +2.0% (market context, 2026-12-01)
-- **Since first found:** **+31.2%** (found 2026-10-13 via `8k_merger_agreement` at $79.34). From the next open $78.65: +32.4% vs IWM +0.8% = **+31.6 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $103.30 (2026-12-02, ledger) · 1d -0.8%, 5d -0.3%, 20d +1.4% (market context, 2026-12-02)
+- **Since first found:** **+30.2%** (found 2026-10-13 via `8k_merger_agreement` at $79.34). From the next open $78.65: +31.3% vs IWM +1.3% = **+30.0 pts** vs IWM; direction 0, tracked only (49 days)
   - 8 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.4% vs peer median +2.6%). Peer groups: SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-01)
+- **Peers / sympathy:** no flag (self 5d -0.3% vs peer median +1.1%). Peer groups: SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-02)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -44,12 +44,12 @@ Every [ledger](../ledger/LEDGER.md) row for LCII ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -4.2% | +0.3% | $30.8M | $79.34 | $78.65 | $104.09 | +31.2% | +32.4% | +0.8% |  | 48 | live |
-| 2026-10-14 | `merger_arb` | 0 | -3.5% | -1.5% | $31.1M | $78.16 | $79.07 | $104.09 | +33.2% | +31.6% | +1.5% |  | 47 | live |
-| 2026-10-19 | `merger_vote` | 0 | +7.1% | -2.3% | $30.0M | $81.92 | $81.90 | $104.09 | +27.1% | +27.1% | +1.5% |  | 42 | live |
-| 2026-10-28 | `8k_merger_agreement` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $104.09 | +6.7% | +6.8% | -2.4% |  | 33 | live |
-| 2026-10-28 | `merger_arb` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $104.09 | +6.7% | +6.8% | -2.4% |  | 33 | live |
-| 2026-10-30 | `8k_merger_agreement` | 0 | +14.3% | +0.0% | $53.3M | $98.98 | $98.40 | $104.09 | +5.2% | +5.8% | -2.2% |  | 29 | live |
-| 2026-11-10 | `8k_merger_agreement` | 0 | -1.0% | -3.1% | $66.5M | $97.98 | $97.55 | $104.09 | +6.2% | +6.7% | -2.6% |  | 20 | live |
-| 2026-11-13 | `8k_merger_agreement` | 0 | -5.4% | +1.2% | $65.8M | $98.14 | $98.86 | $104.09 | +6.1% | +5.3% | -0.2% |  | 15 | live |
-| 2026-11-18 | `8k_merger_agreement` | 0 | -1.2% | +2.6% | $65.8M | $99.39 | $98.82 | $104.09 | +4.7% | +5.3% | +1.6% |  | 12 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -4.2% | +0.3% | $30.8M | $79.34 | $78.65 | $103.30 | +30.2% | +31.3% | +1.3% |  | 49 | live |
+| 2026-10-14 | `merger_arb` | 0 | -3.5% | -1.5% | $31.1M | $78.16 | $79.07 | $103.30 | +32.2% | +30.6% | +2.0% |  | 48 | live |
+| 2026-10-19 | `merger_vote` | 0 | +7.1% | -2.3% | $30.0M | $81.92 | $81.90 | $103.30 | +26.1% | +26.1% | +2.0% |  | 43 | live |
+| 2026-10-28 | `8k_merger_agreement` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $103.30 | +5.8% | +6.0% | -1.9% |  | 34 | live |
+| 2026-10-28 | `merger_arb` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $103.30 | +5.8% | +6.0% | -1.9% |  | 34 | live |
+| 2026-10-30 | `8k_merger_agreement` | 0 | +14.3% | +0.0% | $53.3M | $98.98 | $98.40 | $103.30 | +4.4% | +5.0% | -1.7% |  | 30 | live |
+| 2026-11-10 | `8k_merger_agreement` | 0 | -1.0% | -3.1% | $66.5M | $97.98 | $97.55 | $103.30 | +5.4% | +5.9% | -2.1% |  | 21 | live |
+| 2026-11-13 | `8k_merger_agreement` | 0 | -5.4% | +1.2% | $65.8M | $98.14 | $98.86 | $103.30 | +5.3% | +4.5% | +0.3% |  | 16 | live |
+| 2026-11-18 | `8k_merger_agreement` | 0 | -1.2% | +2.6% | $65.8M | $99.39 | $98.82 | $103.30 | +3.9% | +4.5% | +2.2% |  | 13 | live |

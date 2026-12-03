@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.18 (2026-12-01, ledger)
-- **Since first found:** **-18.8%** (found 2026-11-19 via `delisting` at $1.46). From the next open $1.47: -19.1% vs IWM +4.6% = **-23.7 pts** vs IWM; direction 0, tracked only (11 days)
+- **Latest price:** $1.18 (2026-12-02, ledger)
+- **Since first found:** **-19.2%** (found 2026-11-19 via `delisting` at $1.46). From the next open $1.47: -19.4% vs IWM +5.2% = **-24.6 pts** vs IWM; direction 0, tracked only (12 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for OPEN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `delisting` | 0 | -7.0% | +15.0% | $61.5M | $1.46 | $1.47 | $1.18 | -18.8% | -19.1% | +4.6% |  | 11 | live |
-| 2026-12-01 | `setup_supply_atm` | 0 | -10.7% | +1.7% | $60.2M | $1.18 |  | $1.18 |  |  |  |  |  | pending |
+| 2026-11-19 | `delisting` | 0 | -7.0% | +15.0% | $61.5M | $1.46 | $1.47 | $1.18 | -19.2% | -19.4% | +5.2% |  | 12 | live |
+| 2026-12-01 | `setup_supply_atm` | 0 | -10.7% | +1.7% | $60.2M | $1.18 | $1.17 | $1.18 | -0.4% | +0.4% | +0.6% |  | 0 | live |
