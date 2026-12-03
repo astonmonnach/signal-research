@@ -262,7 +262,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [SEVN](SEVN.md) | Jordan Matthew P. (director) bought 10,000 shares at $6.56 = $65,600 on 2026-10-30 | $6.51 (02 Dec) | -5.9% since 04 Nov | -4.2 pts | [2026-11-04](../scans/2026-11-04.md) |
 | [SGRY](SGRY.md) | Surgery Partners, Inc. | $26.42 (02 Dec) | +13.6% since 26 Oct | +14.2 pts | [2026-11-26](../scans/2026-11-26.md) |
 | [SMR](SMR.md) | NUSCALE POWER Corp | $3.84 (02 Dec) | -37.6% since 15 Oct | -36.4 pts | [2026-11-11](../scans/2026-11-11.md) |
-| [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $1.32 (02 Dec) | -87.6% since 04 Oct | -85.3 pts | [2026-11-25](../scans/2026-11-25.md) |
+| [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $1.32 (02 Dec) | live since 04 Oct | -1.9 pts | [2026-11-25](../scans/2026-11-25.md) |
 | [SRZN](SRZN.md) | Surrozen, Inc./DE | $33.38 (02 Dec) | +3.3% since 16 Nov | +2.9 pts | [2026-11-27](../scans/2026-11-27.md) |
 | [SSTI](SSTI.md) | Soundthinking, Inc. | $8.24 (18 Nov) | +0.4% since 29 Sep | +1.5 pts | [2026-12-02](../scans/2026-12-02.md) |
 | [STC](STC.md) | EPPINGER FREDERICK H (director, Chief Executive Officer) bought 3,000 shares at $44.45 = $133,350 on 2026-10-26 | $45.55 (02 Dec) | +2.8% since 28 Oct | +3.5 pts | [2026-12-01](../scans/2026-12-01.md) |
