@@ -1410,7 +1410,7 @@ UID:9c04a5175b2c8599ba69d1fe93c1bb26@signal-lab
 DTSTAMP:20261113T200000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:AIRI: (moved) special meeting on the Tenax reverse merger postponed from 18 Nov to 3 Dec (10am ET)\; the reverse split and redemption-rights dividend are off
+SUMMARY:AIRI: (cancelled) the 3 Dec special meeting on the Tenax merger falls away: AIRI terminated the merger on 1 Dec (8-K); Star Equity asks for a sale
 DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1009891/000121390026122096/ea0312829-8k_airindustries.htm
 END:VEVENT
 BEGIN:VEVENT
@@ -2052,5 +2052,29 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MEDS: public DOWN call #24 ends (20 trading days)
 DESCRIPTION:https://github.com/astonmonnach/signal-research/blob/main/calls/CALLS.csv
+END:VEVENT
+BEGIN:VEVENT
+UID:9855f55f01b369003265960424d73728@signal-lab
+DTSTAMP:20261203T170000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:OMEX: ex-date for the ORM liquidating trust units (legacy holders)\; AOM merger closing around 9 Dec
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/d359104d8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:a47bd89673eb08c3f59e09b8103109f5@signal-lab
+DTSTAMP:20261203T170000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AKAN: end of the Nasdaq equity-rule extension (AVOID register\; F-1 for convertible preferred effective 1 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1888014/000121390026122719/ea0312840-f1a3_akanda.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:1e309cc3f37f49140c88c54e23f880fb@signal-lab
+DTSTAMP:20261203T170000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:ULBI: check by 9am New York for EnerSys's tender extension (the offer expired 5pm 3 Dec unless extended)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/875657/000119312526459401/d169477dsctota.htm
 END:VEVENT
 END:VCALENDAR

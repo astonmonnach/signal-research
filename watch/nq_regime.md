@@ -1,4 +1,4 @@
-# NQ regime: 2026-12-03 10:38 UTC
+# NQ regime: 2026-12-03 16:14 UTC
 
 Last session **2026-12-02**: range **1.16%** of prior close, 18th percentile of the past year. Big day: **no**.
 

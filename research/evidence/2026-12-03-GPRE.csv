@@ -1,0 +1,6 @@
+claim,quote,url,note
+GPRE: the CEO bought on 2 Dec,"Common Stock 12/02/2026 P 4,287 A $ 11.66 230,688 D",https://www.sec.gov/Archives/edgar/data/1309402/000162828026076931/xslF345X06/wk-form4_1796304762.xml,Form 4; about $50k (arith)
+GPRE: the CFO bought on 2 Dec,"Common Stock 12/02/2026 P 1,293 A $ 11.66",https://www.sec.gov/Archives/edgar/data/1309402/000162828026076932/xslF345X06/wk-form4_1796304812.xml,Form 4; about $15k (arith)
+"GPRE: a director bought 10,000 shares on 2 Dec","Common Stock 12/02/2026 P 10,000 A $ 11.69",https://www.sec.gov/Archives/edgar/data/1309402/000162828026076934/xslF345X06/wk-form4_1796304968.xml,"Form 4; six insiders bought on 2 Dec, $452,612 in all (reader B arith from six Form 4s)"
+GPRE: the board approved selling its majority-owned subsidiary,"approved a plan to pursue a sale of the Company's majority-owned subsidiary, Fluid Quip Technologies, LLC",https://www.sec.gov/Archives/edgar/data/1309402/000162828026076129/gpre-20261106.htm,8-K 6 Nov
+Against: convertible notes outstanding,convertible notes due 2030,https://www.sec.gov/Archives/edgar/data/1309402/000162828026071356/gpre-20260930.htm,"10-Q: 5.25% notes due 2030, $200.0M (reader B)"
