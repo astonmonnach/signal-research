@@ -1,82 +1,58 @@
 [
  {
-  "published_utc": "2026-12-02T14:05:00Z",
+  "published_utc": "2026-12-03T14:30:00Z",
   "wire": "Business Wire",
-  "ticker": "PL",
-  "title": "Planet and Exolaunch Sign Multi-Launch Agreement",
-  "link": "http://www.businesswire.com/news/home/20261202505158/en/Planet-and-Exolaunch-Sign-Multi-Launch-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
+  "ticker": "OMEX",
+  "title": "Odyssey Marine Exploration Stockholders Approve Merger with American Ocean Minerals Corporation",
+  "link": "http://www.businesswire.com/news/home/20261202248241/en/Odyssey-Marine-Exploration-Stockholders-Approve-Merger-with-American-Ocean-Minerals-Corporation/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
   "matched_on": "manual_call"
  },
  {
-  "published_utc": "2026-12-02T12:00:00Z",
+  "published_utc": "2026-12-02T21:15:00Z",
   "wire": "Business Wire",
-  "ticker": "AIRI",
-  "title": "Tenax Aerospace Rejects Air Industries Group’s Purported Termination of Merger Agreement",
-  "link": "http://www.businesswire.com/news/home/20261202500916/en/Tenax-Aerospace-Rejects-Air-Industries-Group%E2%80%99s-Purported-Termination-of-Merger-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-  "matched_on": "manual_call;keyword:merger agreement"
+  "ticker": "CLF",
+  "title": "Cleveland-Cliffs Announces Planned Leadership Succession: Lourenco Goncalves to Become Executive Chairman and Celso Goncalves to Become Chief Executive Officer",
+  "link": "http://www.businesswire.com/news/home/20261202746059/en/Cleveland-Cliffs-Announces-Planned-Leadership-Succession-Lourenco-Goncalves-to-Become-Executive-Chairman-and-Celso-Goncalves-to-Become-Chief-Executive-Officer/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
+  "matched_on": "manual_call"
  },
  {
-  "published_utc": "2026-12-02T11:00:00Z",
+  "published_utc": "2026-12-03T17:00:00Z",
+  "wire": "Business Wire",
+  "ticker": "CNM",
+  "title": "Bain Capital Announces $2.05 Billion Sale of Harrington Process Solutions to Core & Main",
+  "link": "http://www.businesswire.com/news/home/20261203477035/en/Bain-Capital-Announces-2.05-Billion-Sale-of-Harrington-Process-Solutions-to-Core-Main/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
+  "matched_on": "keyword:definitive agreement"
+ },
+ {
+  "published_utc": "2026-12-03T14:00:00Z",
+  "wire": "Business Wire",
+  "ticker": "HLIO",
+  "title": "Helios Technologies Announces a $100 Million Share Repurchase Authorization Increase",
+  "link": "http://www.businesswire.com/news/home/20261203456562/en/Helios-Technologies-Announces-a-100-Million-Share-Repurchase-Authorization-Increase/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
+  "matched_on": "keyword:share repurchase"
+ },
+ {
+  "published_utc": "2026-12-03T12:00:00Z",
+  "wire": "Business Wire",
+  "ticker": "NVCR",
+  "title": "Novocure Completes Enrollment in Phase 3 KEYNOTE D58 Trial of Tumor Treating Fields and KEYTRUDA® (Pembrolizumab) for Newly Diagnosed Glioblastoma",
+  "link": "http://www.businesswire.com/news/home/20261203583871/en/Novocure-Completes-Enrollment-in-Phase-3-KEYNOTE-D58-Trial-of-Tumor-Treating-Fields-and-KEYTRUDA%C2%AE-Pembrolizumab-for-Newly-Diagnosed-Glioblastoma/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
+  "matched_on": "keyword:Phase 3"
+ },
+ {
+  "published_utc": "2026-12-03T11:30:00Z",
+  "wire": "Business Wire",
+  "ticker": "SRFM",
+  "title": "Surf Air Mobility Launches OwnerOS Commercially with Stratus 9 as First Customer",
+  "link": "http://www.businesswire.com/news/home/20261203490665/en/Surf-Air-Mobility-Launches-OwnerOS-Commercially-with-Stratus-9-as-First-Customer/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
+  "matched_on": "keyword:definitive agreement"
+ },
+ {
+  "published_utc": "2026-12-02T23:11:00Z",
   "wire": "PR Newswire",
-  "ticker": "BMM",
-  "title": "Blue Moon Completes Sale of Blue Moon Norway to ACG Metals Limited and Sale of Nye Sulitjelma Gruver AS to VMS Explorations AS",
-  "link": "https://www.prnewswire.com/news-releases/blue-moon-completes-sale-of-blue-moon-norway-to-acg-metals-limited-and-sale-of-nye-sulitjelma-gruver-as-to-vms-explorations-as-302954691.html",
-  "matched_on": "watchlist"
- },
- {
-  "published_utc": "2026-12-02T08:10:00Z",
-  "wire": "Business Wire",
-  "ticker": "GRND",
-  "title": "À l’occasion de la Journée mondiale de lutte contre le sida, Grindr investit dans une communauté gay mondiale où chacun peut vivre libre, sur un pied d’égalité et en bonne santé",
-  "link": "http://www.businesswire.com/news/home/20261201603635/fr/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==",
-  "matched_on": "manual_call"
- },
- {
-  "published_utc": "2026-12-02T08:09:00Z",
-  "wire": "Business Wire",
-  "ticker": "GRND",
-  "title": "Neste Dia Mundial de Luta contra a AIDS, a Grindr investe em um bairro gay global onde todos podem viver com liberdade, igualdade e saúde",
-  "link": "http://www.businesswire.com/news/home/20261201056896/pt/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==",
-  "matched_on": "manual_call"
- },
- {
-  "published_utc": "2026-12-02T08:09:00Z",
-  "wire": "Business Wire",
-  "ticker": "GRND",
-  "title": "Día Mundial del Sida: Grindr invierte en su barrio gay global para construir un lugar donde todos vivan con libertad, igualdad y salud",
-  "link": "http://www.businesswire.com/news/home/20261201501559/es/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==",
-  "matched_on": "manual_call"
- },
- {
-  "published_utc": "2026-12-01T22:15:00Z",
-  "wire": "Business Wire",
-  "ticker": "SANG;RIL",
-  "title": "Sangoma Technologies Corporation Files Management Information Circular Supplement",
-  "link": "http://www.businesswire.com/news/home/20261201838528/en/Sangoma-Technologies-Corporation-Files-Management-Information-Circular-Supplement/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-  "matched_on": "manual_call"
- },
- {
-  "published_utc": "2026-12-01T21:01:00Z",
-  "wire": "Business Wire",
-  "ticker": "AIRI",
-  "title": "Air Industries Group Announces Postponement of Special Meeting of Stockholders",
-  "link": "http://www.businesswire.com/news/home/20261201229076/en/Air-Industries-Group-Announces-Postponement-of-Special-Meeting-of-Stockholders/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
-  "matched_on": "manual_call"
- },
- {
-  "published_utc": "2026-12-02T14:15:00Z",
-  "wire": "Business Wire",
-  "ticker": "AVAV",
-  "title": "AV Awarded $99.8 Million U.S. Air Force Contract to Advance Space Technologies",
-  "link": "http://www.businesswire.com/news/home/20261202860823/en/AV-Awarded-99.8-Million-U.S.-Air-Force-Contract-to-Advance-Space-Technologies/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
-  "matched_on": "keyword:IDIQ;keyword:indefinite-delivery"
- },
- {
-  "published_utc": "2026-12-02T11:45:00Z",
-  "wire": "Business Wire",
-  "ticker": "PFE",
-  "title": "FDA Accepts Pfizer’s Application for LITFULO for Adults with Nonsegmental Vitiligo",
-  "link": "http://www.businesswire.com/news/home/20261201169611/en/FDA-Accepts-Pfizer%E2%80%99s-Application-for-LITFULO-for-Adults-with-Nonsegmental-Vitiligo/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
-  "matched_on": "keyword:PDUFA"
+  "ticker": "BSX",
+  "title": "Boston Scientific receives FDA approval for the SEISMIQ™ 4CE Coronary Intravascular Lithotripsy Catheter",
+  "link": "https://www.prnewswire.com/news-releases/boston-scientific-receives-fda-approval-for-the-seismiq-4ce-coronary-intravascular-lithotripsy-catheter-302956022.html",
+  "matched_on": "keyword:FDA approval"
  }
 ]
