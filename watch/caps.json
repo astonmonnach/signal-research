@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 21:50 UTC",
+ "updated": "2026-12-04 10:40 UTC",
  "buckets": {
   "micro": [
    0,
@@ -196,7 +196,7 @@
   },
   "GPRO": {
    "ticker": "GPRO",
-   "price": 0.510200023651123
+   "price": 0.5099999904632568
   },
   "SMTI": {
    "ticker": "SMTI",
@@ -337,8 +337,8 @@
    "shares": 8338478,
    "shares_source": "SEC cover page (dei)",
    "shares_date": "2026-09-09",
-   "price": 0.20999999344348907,
-   "mcap": 1751080.325328678,
+   "price": 0.2410999983549118,
+   "mcap": 2010407.0320824683,
    "bucket": "micro"
   },
   "NKLR": {
