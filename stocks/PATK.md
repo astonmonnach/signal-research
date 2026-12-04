@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $85.68 (2026-12-04, ledger) · 1d +0.8%, 5d -1.3%, 20d +3.1% (market context, 2026-12-04)
-- **Since first found:** **+33.2%** (found 2026-10-13 via `8k_merger_agreement` at $64.34). From the next open $63.10: +35.8% vs IWM +1.3% = **+34.5 pts** vs IWM; direction 0, tracked only (51 days)
+- **Latest price:** $85.55 (2026-12-04, ledger) · 1d +0.6%, 5d -1.4%, 20d +2.9% (market context, 2026-12-04)
+- **Since first found:** **+33.0%** (found 2026-10-13 via `8k_merger_agreement` at $64.34). From the next open $63.10: +35.6% vs IWM +1.6% = **+34.0 pts** vs IWM; direction 0, tracked only (51 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -1.3% vs peer median +2.7%). Peer groups: SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** no flag (self 5d -1.4% vs peer median +3.2%). Peer groups: SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -37,6 +37,6 @@ Every [ledger](../ledger/LEDGER.md) row for PATK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -3.6% | +0.2% | $40.4M | $64.34 | $63.10 | $85.68 | +33.2% | +35.8% | +1.3% |  | 51 | live |
-| 2026-10-14 | `linked_peer` | 0 | -3.5% | -1.6% | $42.5M | $63.31 | $64.28 | $85.68 | +35.3% | +33.3% | +2.0% |  | 50 | live |
-| 2026-11-18 | `8k_merger_agreement` | 0 | +0.6% | +2.6% | $62.6M | $82.31 | $81.12 | $85.68 | +4.1% | +5.6% | +2.2% |  | 15 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -3.6% | +0.2% | $40.4M | $64.34 | $63.10 | $85.55 | +33.0% | +35.6% | +1.6% |  | 51 | live |
+| 2026-10-14 | `linked_peer` | 0 | -3.5% | -1.6% | $42.5M | $63.31 | $64.28 | $85.55 | +35.1% | +33.1% | +2.3% |  | 50 | live |
+| 2026-11-18 | `8k_merger_agreement` | 0 | +0.6% | +2.6% | $62.6M | $82.31 | $81.12 | $85.55 | +3.9% | +5.5% | +2.4% |  | 15 | live |
