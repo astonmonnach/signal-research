@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md))
-- **Latest price:** $3.52 (2026-12-02, ledger)
-- **Since first found:** **+15.8%** (found 2026-11-01 via `distress` at $3.04). From the next open $3.07: +14.7% vs IWM -1.7% = **+16.3 pts** vs IWM; direction 0, tracked only (30 days)
+- **Latest price:** $2.01 (2026-12-04, ledger)
+- **Since first found:** **-33.9%** (found 2026-11-01 via `distress` at $3.04). From the next open $3.07: -34.5% vs IWM -1.6% = **-33.0 pts** vs IWM; direction 0, tracked only (32 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for BCTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `distress` | 0 | -2.9% | -8.2% | $208k | $3.04 | $3.07 | $3.52 | +15.8% | +14.7% | -1.7% |  | 30 | live |
+| 2026-11-01 | `distress` | 0 | -2.9% | -8.2% | $208k | $3.04 | $3.07 | $2.01 | -33.9% | -34.5% | -1.6% |  | 32 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $10.83 (2026-12-02, ledger)
-- **Since first found:** **+25.8%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +25.9% vs IWM +0.0% = **+25.9 pts** vs IWM; direction 0, tracked only (42 days)
+- **Latest price:** $10.25 (2026-12-04, ledger)
+- **Since first found:** **+19.1%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +19.2% vs IWM +0.1% = **+19.1 pts** vs IWM; direction 0, tracked only (44 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -31,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for ACOG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `insider_buy` | 0 | -3.8% | +1.3% | $827k | $8.61 | $8.60 | $10.83 | +25.8% | +25.9% | +0.0% |  | 42 | live |
+| 2026-10-20 | `insider_buy` | 0 | -3.8% | +1.3% | $827k | $8.61 | $8.60 | $10.25 | +19.1% | +19.2% | +0.1% |  | 44 | live |

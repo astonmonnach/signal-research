@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `event_incident` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $151.72 (2026-12-02, ledger)
-- **Since first found:** **-6.8%** (found 2026-11-13 via `event_incident` at $162.85). From the next open $159.02: -4.6% vs IWM +0.3% = **-4.9 pts** vs IWM; direction 0, tracked only (16 days)
+- **Latest price:** $137.23 (2026-12-04, ledger)
+- **Since first found:** **-15.7%** (found 2026-11-13 via `event_incident` at $162.85). From the next open $159.02: -13.7% vs IWM +0.4% = **-14.1 pts** vs IWM; direction 0, tracked only (18 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for NVDA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `event_incident` | 0 | -8.5% | -2.0% | $38539.0M | $162.85 | $159.02 | $151.72 | -6.8% | -4.6% | +0.3% |  | 16 | live |
-| 2026-11-17 | `8k_lock_up` | 0 | -12.6% | -0.4% | $42375.8M | $155.46 | $159.19 | $151.72 | -2.4% | -4.7% | +3.3% |  | 14 | live |
+| 2026-11-13 | `event_incident` | 0 | -8.5% | -2.0% | $38539.0M | $162.85 | $159.02 | $137.23 | -15.7% | -13.7% | +0.4% |  | 18 | live |
+| 2026-11-17 | `8k_lock_up` | 0 | -12.6% | -0.4% | $42375.8M | $155.46 | $159.19 | $137.23 | -11.7% | -13.8% | +3.4% |  | 16 | live |

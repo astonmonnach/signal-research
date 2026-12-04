@@ -101,10 +101,10 @@ BlackRock has no current 13G (the last was Feb 2024).
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_spinoff` logged 2026-10-01 (first trading day); `linked_peer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $70.24 (2026-12-02, ledger) · 1d +4.1%, 5d +2.4%, 20d -2.4% (market context, 2026-12-02)
-- **Since first found:** **+2.9%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: +2.2% vs IWM -1.9% = **+4.1 pts** vs IWM; direction 0, tracked only (61 days)
+- **Latest price:** $71.82 (2026-12-04, ledger) · 1d +0.5%, 5d +1.8%, 20d +4.8% (market context, 2026-12-04)
+- **Since first found:** **+5.2%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: +4.5% vs IWM -1.8% = **+6.3 pts** vs IWM; direction 0, tracked only (63 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.4% vs peer median +2.9%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-02)
+- **Peers / sympathy:** no flag (self 5d +1.8% vs peer median -0.1%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/VYLR.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -139,8 +139,8 @@ Every [ledger](../ledger/LEDGER.md) row for VYLR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-01 | `idea_spinoff` | 0 |  |  | $1025.0M | $68.26 | $68.71 | $70.24 | +2.9% | +2.2% | -1.9% |  | 61 | live |
-| 2026-10-05 | `8k_spin_off` | 0 |  | +9.0% | $1063.4M | $73.33 | $71.91 | $70.24 | -4.2% | -2.3% | -2.6% |  | 57 | live |
-| 2026-10-07 | `8k_spin_off` | 0 |  | +0.1% | $871.1M | $72.99 | $73.86 | $70.24 | -3.8% | -4.9% | +0.2% |  | 55 | live |
-| 2026-11-12 | `8k_spin_off` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $70.24 | -2.5% | -2.8% | -0.7% |  | 19 | live |
-| 2026-11-12 | `linked_peer` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $70.24 | -2.5% | -2.8% | -0.7% |  | 19 | live |
+| 2026-10-01 | `idea_spinoff` | 0 |  |  | $1025.0M | $68.26 | $68.71 | $71.82 | +5.2% | +4.5% | -1.8% |  | 63 | live |
+| 2026-10-05 | `8k_spin_off` | 0 |  | +9.0% | $1063.4M | $73.33 | $71.91 | $71.82 | -2.1% | -0.1% | -2.5% |  | 59 | live |
+| 2026-10-07 | `8k_spin_off` | 0 |  | +0.1% | $871.1M | $72.99 | $73.86 | $71.82 | -1.6% | -2.8% | +0.3% |  | 57 | live |
+| 2026-11-12 | `8k_spin_off` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $71.82 | -0.3% | -0.6% | -0.6% |  | 21 | live |
+| 2026-11-12 | `linked_peer` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $71.82 | -0.3% | -0.6% | -0.6% |  | 21 | live |

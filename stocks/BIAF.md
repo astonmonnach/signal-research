@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $2.16 (2026-12-02, ledger)
-- **Since first found:** **-54.3%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -54.5% vs IWM -0.5% = **-54.0 pts** vs IWM; direction -1 → excess +54.0% (51 days)
+- **Latest price:** $2.04 (2026-12-04, ledger)
+- **Since first found:** **-56.8%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -57.0% vs IWM -0.5% = **-56.6 pts** vs IWM; direction -1 → excess +56.6% (53 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -21.1%, found day +1.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: No other open call filed anything, except a BIAF S-1/A (the same 999,673-share resale). ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
@@ -38,7 +39,7 @@ Every [ledger](../ledger/LEDGER.md) row for BIAF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $2.16 | -54.3% | -54.5% | -0.5% | +54.0% | 51 | live |
-| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $2.16 | -26.3% | -27.0% | -2.4% |  | 27 | live |
-| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $2.16 | +30.9% | +29.3% | +4.1% | -25.2% | 9 | live |
-| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $2.16 | +46.0% | +46.0% | +1.0% | -44.9% | 1 | live |
+| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $2.04 | -56.8% | -57.0% | -0.5% | +56.6% | 53 | live |
+| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $2.04 | -30.4% | -31.1% | -2.3% |  | 29 | live |
+| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $2.04 | +23.6% | +22.2% | +4.2% | -18.0% | 11 | live |
+| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $2.04 | +37.8% | +37.8% | +1.1% | -36.7% | 3 | live |

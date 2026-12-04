@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $20.07 (2026-12-02, ledger)
-- **Since first found:** **-7.5%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: -4.4% vs IWM +1.8% = **-6.2 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $19.75 (2026-12-04, ledger)
+- **Since first found:** **-9.0%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: -6.0% vs IWM +1.9% = **-7.9 pts** vs IWM; direction 0, tracked only (17 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008336/0000919574-26-008336-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#new-setups)**: Logged as `8k_merger_agreement` (direction 0): Treeline merger, CVR record 7 Dec; tracked; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **LAB:** Treeline merger; CVR record date expected 7 Dec; the buyer, Casdin, is conflicted. Tracked.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008286/0000919574-26-008286-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **Updated (16):** ADIL/AZR, DAIO, CTW, GOSS, PRSO, BZAI, AREC, GEMI, NNOX, UZX, YMT, LAB, BLNK, VBIO, TOPS, KDK. ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **AVOID register:** 19 new rows (BTCY, DPLS, BGL, SWRD, RZAI, PWCM, DARE, UPXI, VESI, LBGJ, ATTT, TGHL…) ([note](../research/daily/2026-11-26.md))
@@ -38,7 +39,7 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $20.07 | -7.5% | -4.4% | +1.8% |  | 15 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $20.07 | -6.0% | -9.0% | +5.2% | +14.2% | 12 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $20.07 | -9.0% | -9.0% | +1.9% |  | 5 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $20.07 | -9.2% | -8.7% | +0.6% |  | 0 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $19.75 | -9.0% | -6.0% | +1.9% |  | 17 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $19.75 | -7.5% | -10.4% | +5.3% | +15.7% | 14 | live |
+| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $19.75 | -10.4% | -10.4% | +2.0% |  | 7 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $19.75 | -10.7% | -10.1% | +0.7% |  | 2 | live |

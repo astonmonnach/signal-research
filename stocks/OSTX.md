@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_warrants` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $0.953 (2026-12-02, ledger)
-- **Since first found:** **-21.2%** (found 2026-10-26 via `setup_supply_warrants` at $1.21). From the next open $1.22: -21.9% vs IWM -0.4% = **-21.5 pts** vs IWM; direction 0, tracked only (36 days)
+- **Latest price:** $0.911 (2026-12-04, ledger)
+- **Since first found:** **-24.7%** (found 2026-10-26 via `setup_supply_warrants` at $1.21). From the next open $1.22: -25.3% vs IWM -0.3% = **-25.0 pts** vs IWM; direction 0, tracked only (38 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -32,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for OSTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `setup_supply_warrants` | 0 | -5.3% | -3.2% | $1.0M | $1.21 | $1.22 | $0.953 | -21.2% | -21.9% | -0.4% |  | 36 | live |
+| 2026-10-26 | `setup_supply_warrants` | 0 | -5.3% | -3.2% | $1.0M | $1.21 | $1.22 | $0.911 | -24.7% | -25.3% | -0.3% |  | 38 | live |

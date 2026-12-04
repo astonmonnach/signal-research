@@ -25,8 +25,8 @@ Cash was $6.5M at 30 Jun against $21.7M of burn in the first half, and the compa
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $1.32 (2026-12-02, ledger)
-- **Since first found:** **** (found 2026-10-04 via `setup_supply_deficiency`). From the next open $1.34: -1.3% vs IWM +0.6% = **-1.9 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $1.29 (2026-12-04, ledger)
+- **Since first found:** **** (found 2026-10-04 via `setup_supply_deficiency`). From the next open $1.32: -2.3% vs IWM +0.1% = **-2.3 pts** vs IWM; direction 0, tracked only (0 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -36,6 +36,7 @@ Cash was $6.5M at 30 Jun against $21.7M of burn in the first half, and the compa
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1854270/000107261326000942/0001072613-26-000942-index.htm))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1854270/000114036126045721/0001140361-26-045721-index.htm))
 - **[2026-11-20](../scans/2026-11-20.md#market-wide-scan)**: Market scan: 8-K trigger phrase "going concern: ".audit scope, or accounting principles, except that such reports contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern due to the Company’s recurring losses, negative cash flows from operat"; auditor change (Item 4.01)" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1854270/000162828026075306/snti-20261117.htm))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) ([filing](https://www.sec.gov/Archives/edgar/data/1854270/000162828026074812/snti-20261118.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1854270/000110465926129785/0001104659-26-129785-index.htm))
@@ -55,8 +56,8 @@ Every [ledger](../ledger/LEDGER.md) row for SNTI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 |  |  |  |  | $1.34 | $1.32 |  | -1.3% | +0.6% |  | 0 | live |
-| 2026-10-15 | `8k_merger_agreement` | 0 |  |  |  |  | $1.34 | $1.32 |  | -1.3% | +0.6% |  | 0 | live |
-| 2026-10-26 | `8k_merger_agreement` | 0 |  |  |  |  | $1.34 | $1.32 |  | -1.3% | +0.6% |  | 0 | live |
-| 2026-10-27 | `8k_merger_agreement` | 0 |  |  |  |  | $1.34 | $1.32 |  | -1.3% | +0.6% |  | 0 | live |
-| 2026-11-18 | `8k_reverse_split` | -1 |  |  |  |  | $1.34 | $1.32 |  | -1.3% | +0.6% | +1.9% | 0 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 |  |  |  |  | $1.32 | $1.29 |  | -2.3% | +0.1% |  | 0 | live |
+| 2026-10-15 | `8k_merger_agreement` | 0 |  |  |  |  | $1.32 | $1.29 |  | -2.3% | +0.1% |  | 0 | live |
+| 2026-10-26 | `8k_merger_agreement` | 0 |  |  |  |  | $1.32 | $1.29 |  | -2.3% | +0.1% |  | 0 | live |
+| 2026-10-27 | `8k_merger_agreement` | 0 |  |  |  |  | $1.32 | $1.29 |  | -2.3% | +0.1% |  | 0 | live |
+| 2026-11-18 | `8k_reverse_split` | -1 |  |  |  |  | $1.32 | $1.29 |  | -2.3% | +0.1% | +2.3% | 0 | live |
