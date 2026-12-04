@@ -84,8 +84,8 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-02,15:46,False,LICN,Lichen International Limited Class A Ordinary Shares,S1,1.79,24667736,4141880,5.96,551280,2026-11-20,0.01,1.35,2.01,2026-12-03,0.488889,0.468889,filled
 2026-12-02,15:46,False,TRUG,TruGolf Holdings Inc. Class A Common Stock,S2,1.77,53204412,3280217,16.22,266575,2026-12-01,0.2,1.75,1.67,2026-12-03,-0.045714,-0.065714,filled
 2026-12-02,15:46,False,TRUG,TruGolf Holdings Inc. Class A Common Stock,S1,1.77,53204412,3280217,16.22,266575,2026-12-01,0.2,1.75,1.67,2026-12-03,-0.045714,-0.065714,filled
-2026-12-03,20:17,True,BSIN,Big Sky Industrial Inc. Common Stock,S2,1.26,33787469,2228920,15.16,490295,,,,,,,,open
-2026-12-03,20:17,True,DDL,Dingdong (Cayman) Limited American Depositary Shares (each t,S2,1.64,3193130,571715,5.59,625899,,,,,,,,open
-2026-12-03,20:17,True,RZAI,Roze AI Inc. Common Shares,S2,1.04,2972455,454925,6.53,455469,,,,,,,,open
-2026-12-03,20:17,True,STEM,Stem Inc. Class A Common Stock,S2,1.75,5423598,933735,5.81,481945,,,,,,,,open
-2026-12-03,20:17,True,TGEN,Tecogen Inc. Common Stock,S2,2.65,3260636,528050,6.17,404387,,,,,,,,open
+2026-12-03,20:17,True,BSIN,Big Sky Industrial Inc. Common Stock,S2,1.26,33787469,2228920,15.16,490295,,,1.23,1.23,2026-12-04,0.0,-0.02,filled
+2026-12-03,20:17,True,DDL,Dingdong (Cayman) Limited American Depositary Shares (each t,S2,1.64,3193130,571715,5.59,625899,,,1.63,1.61,2026-12-04,-0.01227,-0.03227,filled
+2026-12-03,20:17,True,RZAI,Roze AI Inc. Common Shares,S2,1.04,2972455,454925,6.53,455469,,,0.93,0.91,2026-12-04,-0.021505,-0.041505,filled
+2026-12-03,20:17,True,STEM,Stem Inc. Class A Common Stock,S2,1.75,5423598,933735,5.81,481945,,,1.55,1.55,2026-12-04,0.0,-0.02,filled
+2026-12-03,20:17,True,TGEN,Tecogen Inc. Common Stock,S2,2.65,3260636,528050,6.17,404387,,,2.59,2.48,2026-12-04,-0.042471,-0.062471,filled
