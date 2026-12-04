@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.640 (2026-12-04, ledger)
-- **Since first found:** **-99.7%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -99.9% vs IWM -1.1% = **-98.7 pts** vs IWM; direction -1 → excess +98.7% (65 days)
+- **Latest price:** $0.638 (2026-12-04, ledger)
+- **Since first found:** **-99.7%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -99.9% vs IWM -0.9% = **-99.0 pts** vs IWM; direction -1 → excess +99.0% (65 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -42,6 +42,6 @@ Every [ledger](../ledger/LEDGER.md) row for NIVF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.640 | -99.7% | -99.9% | -1.1% | +98.7% | 65 | live |
-| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.640 | -99.5% | -99.4% | -1.9% |  | 36 | live |
-| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.640 | -97.2% | -97.1% | +0.3% | +97.5% | 18 | live |
+| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.638 | -99.7% | -99.9% | -0.9% | +99.0% | 65 | live |
+| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.638 | -99.5% | -99.4% | -1.7% |  | 36 | live |
+| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.638 | -97.2% | -97.2% | +0.5% | +97.7% | 18 | live |

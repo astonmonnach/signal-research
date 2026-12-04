@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $2.32 (2026-12-04, ledger)
-- **Since first found:** **-65.2%** (found 2026-10-09 via `share_registration` at $6.68). From the next open $6.79: -65.8% vs IWM -0.5% = **-65.2 pts** vs IWM; direction -1 → excess +65.2% (53 days)
+- **Latest price:** $2.33 (2026-12-04, ledger)
+- **Since first found:** **-65.1%** (found 2026-10-09 via `share_registration` at $6.68). From the next open $6.79: -65.7% vs IWM -0.3% = **-65.4 pts** vs IWM; direction -1 → excess +65.4% (53 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for GTBP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `share_registration` | -1 | -3.9% | +12.1% | $766k | $6.68 | $6.79 | $2.32 | -65.2% | -65.8% | -0.5% | +65.2% | 53 | live |
-| 2026-10-21 | `registration_effective` | -1 | +12.5% | -26.0% | $302k | $5.41 | $5.37 | $2.32 | -57.0% | -56.7% | +0.8% | +57.5% | 43 | live |
-| 2026-10-22 | `setup_supply_resale` | 0 | -12.9% | +2.0% | $311k | $5.52 | $5.58 | $2.32 | -57.9% | -58.3% | +0.8% |  | 42 | live |
+| 2026-10-09 | `share_registration` | -1 | -3.9% | +12.1% | $766k | $6.68 | $6.79 | $2.33 | -65.1% | -65.7% | -0.3% | +65.4% | 53 | live |
+| 2026-10-21 | `registration_effective` | -1 | +12.5% | -26.0% | $302k | $5.41 | $5.37 | $2.33 | -56.9% | -56.6% | +1.0% | +57.6% | 43 | live |
+| 2026-10-22 | `setup_supply_resale` | 0 | -12.9% | +2.0% | $311k | $5.52 | $5.58 | $2.33 | -57.8% | -58.2% | +1.0% |  | 42 | live |

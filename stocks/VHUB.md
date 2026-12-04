@@ -25,8 +25,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.194 (2026-12-04, ledger)
-- **Since first found:** **-59.6%** (found 2026-10-04 via `setup_supply_deficiency` at $0.480). From the next open $0.440: -55.9% vs IWM -1.8% = **-54.1 pts** vs IWM; direction 0, tracked only (60 days)
+- **Latest price:** $0.195 (2026-12-04, ledger)
+- **Since first found:** **-59.4%** (found 2026-10-04 via `setup_supply_deficiency` at $0.480). From the next open $0.440: -55.7% vs IWM -1.5% = **-54.2 pts** vs IWM; direction 0, tracked only (60 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -47,6 +47,6 @@ Every [ledger](../ledger/LEDGER.md) row for VHUB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -9.6% | +2.1% | $243k ⚠ | $0.480 | $0.440 | $0.194 | -59.6% | -55.9% | -1.8% |  | 60 | live |
-| 2026-11-13 | `registration_effective` | -1 | -8.7% | +9.5% | $33k ⚠ | $0.230 | $0.240 | $0.194 | -15.7% | -19.2% | +0.3% | +19.5% | 18 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.3% | -10.0% | $66k ⚠ | $0.180 | $0.180 | $0.194 | +7.8% | +7.8% | +0.6% | -7.2% | 2 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -9.6% | +2.1% | $243k ⚠ | $0.480 | $0.440 | $0.195 | -59.4% | -55.7% | -1.5% |  | 60 | live |
+| 2026-11-13 | `registration_effective` | -1 | -8.7% | +9.5% | $33k ⚠ | $0.230 | $0.240 | $0.195 | -15.3% | -18.8% | +0.5% | +19.4% | 18 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.3% | -10.0% | $66k ⚠ | $0.180 | $0.180 | $0.195 | +8.2% | +8.2% | +0.8% | -7.4% | 2 | live |
