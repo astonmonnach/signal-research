@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `deal_dispute` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $6.11 (2026-12-04, ledger) · 1d -3.9%, 5d +6.9%, 20d -7.4% (market context, 2026-12-04)
-- **Since first found:** **-34.1%** (found 2026-10-13 via `8k_merger_agreement` at $9.27). From the next open $8.99: -32.1% vs IWM +1.6% = **-33.6 pts** vs IWM; direction 0, tracked only (51 days)
+- **Latest price:** $6.09 (2026-12-04, ledger) · 1d -3.7%, 5d +7.1%, 20d -7.2% (market context, 2026-12-04)
+- **Since first found:** **-34.3%** (found 2026-10-13 via `8k_merger_agreement` at $9.27). From the next open $8.99: -32.3% vs IWM +1.4% = **-33.7 pts** vs IWM; direction 0, tracked only (51 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: UUUU +6.9% 5d vs peer median +1.9%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** solo_move: UUUU +7.1% 5d vs peer median +1.6%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for UUUU ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -10.7% | -4.0% | $86.3M | $9.27 | $8.99 | $6.11 | -34.1% | -32.1% | +1.6% |  | 51 | live |
-| 2026-10-14 | `deal_dispute` | 0 | -17.7% | -10.0% | $88.6M | $8.34 | $8.10 | $6.11 | -26.8% | -24.6% | +2.3% |  | 50 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -10.7% | -4.0% | $86.3M | $9.27 | $8.99 | $6.09 | -34.3% | -32.3% | +1.4% |  | 51 | live |
+| 2026-10-14 | `deal_dispute` | 0 | -17.7% | -10.0% | $88.6M | $8.34 | $8.10 | $6.09 | -27.0% | -24.8% | +2.1% |  | 50 | live |

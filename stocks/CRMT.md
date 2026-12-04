@@ -7,9 +7,9 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `distress_avoid` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
 - **Latest price:** $0.241 (2026-12-03, ledger)
-- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +46.8% vs IWM +1.2% = **+45.6 pts** vs IWM; direction +1 → excess +45.6% (2 days)
+- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +46.8% vs IWM +1.1% = **+45.7 pts** vs IWM; direction +1 → excess +45.7% (2 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d n/a vs peer median -2.1%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-03)
+- **Peers / sympathy:** no flag (self 5d n/a vs peer median -2.3%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-03)
   - warning: only 3 daily bars (new listing?)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 21 Feb 2027: CRMT: sale deadline under the Chapter 11 plan ($2.5M for common holders; AVOID register)
@@ -46,7 +46,7 @@ Every [ledger](../ledger/LEDGER.md) row for CRMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.2% | +45.6% | 2 | live |
-| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.2% |  | 2 | live |
-| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.2% | +45.6% | 2 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.2% | +45.6% | 2 | live |
+| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.1% | +45.7% | 2 | live |
+| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.1% |  | 2 | live |
+| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.1% | +45.7% | 2 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.241 |  | +46.8% | +1.1% | +45.7% | 2 | live |
