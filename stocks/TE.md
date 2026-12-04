@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $1.57 (2026-12-02, ledger)
-- **Since first found:** **+5.4%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: +5.4% vs IWM +1.8% = **+3.5 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $1.37 (2026-12-04, ledger)
+- **Since first found:** **-8.1%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: -8.1% vs IWM +1.9% = **-10.0 pts** vs IWM; direction 0, tracked only (17 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and wrong so far:** XGN +28.7% ($4.80 against a $4.90 exit line), GCTS +24.5%, TE +3.2%, CV +5.1%.…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (> **Correction, 1 Dec 2026:** ZONE's settled 27 Nov close was $3.55 (-12.1%), not $3.50 (-13.4%), and TE's…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
@@ -35,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for TE ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | -19.1% | -22.0% | $57.2M | $1.49 | $1.49 | $1.57 | +5.4% | +5.4% | +1.8% |  | 15 | live |
-| 2026-11-17 | `setup_supply_atm` | 0 | -34.9% | -10.7% | $58.0M | $1.33 | $1.30 | $1.57 | +18.1% | +20.8% | +3.3% |  | 14 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | -19.1% | -22.0% | $57.2M | $1.49 | $1.49 | $1.37 | -8.1% | -8.1% | +1.9% |  | 17 | live |
+| 2026-11-17 | `setup_supply_atm` | 0 | -34.9% | -10.7% | $58.0M | $1.33 | $1.30 | $1.37 | +3.0% | +5.4% | +3.4% |  | 16 | live |

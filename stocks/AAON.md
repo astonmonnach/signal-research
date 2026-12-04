@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $83.12 (2026-12-02, ledger)
-- **Since first found:** **-1.5%** (found 2026-10-05 via `longterm_research` at $84.35). From the next open $85.34: -2.6% vs IWM -2.6% = **+0.0 pts** vs IWM; direction 0, tracked only (57 days)
+- **Latest price:** $77.34 (2026-12-04, ledger)
+- **Since first found:** **-8.3%** (found 2026-10-05 via `longterm_research` at $84.35). From the next open $85.34: -9.4% vs IWM -2.5% = **-6.8 pts** vs IWM; direction 0, tracked only (59 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for AAON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -6.5% | +1.3% | $95.0M | $84.35 | $85.34 | $83.12 | -1.5% | -2.6% | -2.6% |  | 57 | live |
-| 2026-11-13 | `8k_tender_offer` | 0 | +44.8% | +1.8% | $107.7M | $80.25 | $78.88 | $83.12 | +3.6% | +5.4% | +0.3% |  | 16 | live |
+| 2026-10-05 | `longterm_research` | 0 | -6.5% | +1.3% | $95.0M | $84.35 | $85.34 | $77.34 | -8.3% | -9.4% | -2.5% |  | 59 | live |
+| 2026-11-13 | `8k_tender_offer` | 0 | +44.8% | +1.8% | $107.7M | $80.25 | $78.88 | $77.34 | -3.6% | -1.9% | +0.4% |  | 18 | live |

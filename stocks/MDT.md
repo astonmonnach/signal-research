@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `exchange_offer_missed` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $94.56 (2026-12-02, ledger)
-- **Since first found:** **+7.8%** (found 2026-10-08 via `tender_issuer_buyback` at $87.75). From the next open $88.49: +6.9% vs IWM -0.5% = **+7.3 pts** vs IWM; direction +1 → excess +7.3% (54 days)
+- **Latest price:** $95.52 (2026-12-04, ledger) · 1d +2.8%, 5d +0.2%, 20d -8.8% (market context, 2026-12-04)
+- **Since first found:** **+8.8%** (found 2026-10-08 via `tender_issuer_buyback` at $87.75). From the next open $88.49: +7.9% vs IWM -0.4% = **+8.3 pts** vs IWM; direction +1 → excess +8.3% (56 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** no flag (self 5d +0.2% vs peer median +1.6%). Peer groups: SIC 3845 (8) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: Medtronic announces cash dividend for third quarter of fiscal year 2027 (PR Newswire, published Thu 3 Dec) ([release](https://www.prnewswire.com/news-releases/medtronic-announces-cash-dividend-for-third-quarter-of-fiscal-year-2027-302957269.html))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC (PR Newswire) ([release](https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html))
 - **[2026-11-24](../scans/2026-11-24.md#press-releases)**: Press: Medtronic reports second quarter fiscal 2027 results; performance reflects consistent execution across the… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio-302948866.html))
 - **[2026-11-17](../scans/2026-11-17.md#press-releases)**: Press: Medtronic announces FDA clearance of general surgery procedures for the Hugo™ robotic-assisted surgery (RAS)… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/medtronic-announces-fda-clearance-of-general-surgery-procedures-for-the-hugo-robotic-assisted-surgery-ras-system-302941366.html))
@@ -35,7 +36,7 @@ Every [ledger](../ledger/LEDGER.md) row for MDT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `tender_issuer_buyback` | +1 | -0.9% | +2.6% | $2224.0M | $87.75 | $88.49 | $94.56 | +7.8% | +6.9% | -0.5% | +7.3% | 54 | live |
-| 2026-10-10 | `exchange_offer_missed` | 0 | +1.5% | +0.8% | $2371.3M | $88.48 | $90.76 | $94.56 | +6.9% | +4.2% | -0.5% |  | 51 | live |
-| 2026-10-13 | `tender_issuer_buyback` | +1 | +4.5% | +1.2% | $2578.4M | $93.01 | $93.01 | $94.56 | +1.7% | +1.7% | +1.3% | +0.3% | 49 | live |
-| 2026-10-14 | `tender_issuer_buyback` | +1 | +6.8% | +1.3% | $2764.8M | $94.23 | $95.00 | $94.56 | +0.3% | -0.5% | +2.0% | -2.5% | 48 | live |
+| 2026-10-08 | `tender_issuer_buyback` | +1 | -0.9% | +2.6% | $2224.0M | $87.75 | $88.49 | $95.52 | +8.8% | +7.9% | -0.4% | +8.3% | 56 | live |
+| 2026-10-10 | `exchange_offer_missed` | 0 | +1.5% | +0.8% | $2371.3M | $88.48 | $90.76 | $95.52 | +8.0% | +5.2% | -0.5% |  | 53 | live |
+| 2026-10-13 | `tender_issuer_buyback` | +1 | +4.5% | +1.2% | $2578.4M | $93.01 | $93.01 | $95.52 | +2.7% | +2.7% | +1.4% | +1.3% | 51 | live |
+| 2026-10-14 | `tender_issuer_buyback` | +1 | +6.8% | +1.3% | $2764.8M | $94.23 | $95.00 | $95.52 | +1.4% | +0.6% | +2.1% | -1.6% | 50 | live |

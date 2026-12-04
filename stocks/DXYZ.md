@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $25.77 (2026-12-02, ledger) · 1d -0.5%, 5d +7.6%, 20d -3.3% (market context, 2026-12-02)
-- **Since first found:** **+9.2%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +4.9% vs IWM +4.1% = **+0.8 pts** vs IWM; direction +1 → excess +0.8% (9 days)
+- **Latest price:** $25.50 (2026-12-04, ledger) · 1d -2.2%, 5d +5.5%, 20d +11.0% (market context, 2026-12-04)
+- **Since first found:** **+8.1%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +3.8% vs IWM +4.2% = **-0.4 pts** vs IWM; direction +1 → excess -0.4% (11 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-02)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 26 May 2027: DXYZ: 2027 director nomination window opens (WATCH T025, Saba 7.58%)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,7 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-02](../scans/2026-12-02.md#watchlist-filings)**: Filings: `4` 1 Dec
+- **[2026-12-03](../scans/2026-12-03.md#watchlist-filings)**: Filings: `4` 2 Dec
+- **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000498/0001510281-26-000498-index.htm)) · Filings: `4` 1 Dec
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000496/0001510281-26-000496-index.htm)) · Filings: `4` 30 Nov, `4` 27 Nov
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000490/0001510281-26-000490-index.htm))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000487/0001510281-26-000487-index.htm))
@@ -34,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for DXYZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.77 | +9.2% | +4.9% | +4.1% | +0.8% | 9 | live |
-| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.77 | +9.2% | +4.9% | +4.1% |  | 9 | live |
+| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.50 | +8.1% | +3.8% | +4.2% | -0.4% | 11 | live |
+| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.50 | +8.1% | +3.8% | +4.2% |  | 11 | live |

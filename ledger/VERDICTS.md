@@ -4,29 +4,29 @@ Every dossier verdict, measured from the close on the day it was given against t
 
 | verdict | n | average vs benchmark | median | beat benchmark |
 |---|---|---|---|---|
-| OWN | 1 | -16.3 pts | -16.3 pts | 0/1 |
-| WATCH | 2 | -4.0 pts | -4.0 pts | 1/2 |
-| AVOID | 13 | -43.3 pts | -42.0 pts | 2/13 |
+| OWN | 1 | -15.3 pts | -15.3 pts | 0/1 |
+| WATCH | 2 | -3.3 pts | -3.3 pts | 1/2 |
+| AVOID | 13 | -29.0 pts | -43.4 pts | 3/13 |
 
 | ticker | verdict | since | move | vs benchmark |
 |---|---|---|---|---|
-| CHDN | AVOID (kill) 1/10 | 2026-10-05 | +20.4% | +20.7 pts vs MDY |
-| THRM | AVOID (kill: closed $28.61 on 19 Oct, below the $28.92 line) 5/10 | 2026-10-20 | +4.6% | +4.2 pts vs IWM |
-| ELMT | AVOID now; watch the lock-up supply 8/10 | 2026-10-05 | -6.3% | -4.1 pts vs IWM |
-| GXAI | AVOID 5/10 | 2026-10-05 | -30.0% | -27.7 pts vs IWM |
-| FLD | AVOID 6/10 | 2026-10-05 | -34.9% | -32.6 pts vs IWM |
-| DYAI | AVOID 5/10 | 2026-10-05 | -40.0% | -37.7 pts vs IWM |
-| TWST | AVOID 3/10 | 2026-10-05 | -42.4% | -42.0 pts vs MDY |
-| GOVX | AVOID 6/10 | 2026-10-05 | -46.7% | -44.5 pts vs IWM |
-| VHUB | AVOID 5/10 | 2026-10-05 | -55.8% | -53.6 pts vs IWM |
-| CYAB | AVOID 5/10 | 2026-10-05 | -76.5% | -74.2 pts vs IWM |
-| POLA | AVOID 6/10 | 2026-10-05 | -82.6% | -80.3 pts vs IWM |
+| GOVX | AVOID 6/10 | 2026-10-05 | +141.9% | +144.1 pts vs IWM |
+| CHDN | AVOID (kill) 1/10 | 2026-10-05 | +22.5% | +22.0 pts vs MDY |
+| THRM | AVOID (kill: closed $28.61 on 19 Oct, below the $28.92 line) 5/10 | 2026-10-20 | +4.9% | +4.4 pts vs IWM |
+| ELMT | AVOID now; watch the lock-up supply 8/10 | 2026-10-05 | -11.9% | -9.8 pts vs IWM |
+| GXAI | AVOID 5/10 | 2026-10-05 | -31.6% | -29.4 pts vs IWM |
+| FLD | AVOID 6/10 | 2026-10-05 | -41.0% | -38.8 pts vs IWM |
+| DYAI | AVOID 5/10 | 2026-10-05 | -45.6% | -43.4 pts vs IWM |
+| TWST | AVOID 3/10 | 2026-10-05 | -45.8% | -46.3 pts vs MDY |
+| VHUB | AVOID 5/10 | 2026-10-05 | -54.9% | -52.8 pts vs IWM |
+| POLA | AVOID 6/10 | 2026-10-05 | -68.9% | -66.7 pts vs IWM |
+| CYAB | AVOID 5/10 | 2026-10-05 | -72.2% | -70.1 pts vs IWM |
 | HCTI | AVOID 6/10 | 2026-10-05 | -97.0% | -94.8 pts vs IWM |
-| GWH | AVOID 6/10 | 2026-10-05 | -98.1% | -95.8 pts vs IWM |
-| MOD | dropped, no call 5/10 | 2026-11-05 | +56.5% | +54.0 pts vs MDY |
-| MTUS | OWN 7/10 | 2026-10-05 | -18.5% | -16.3 pts vs IWM |
-| VYLR | tracked, no call 2/10 | 2026-10-20 | -4.0% | -0.0 pts vs SPY |
-| HMH | tracked, no call 2/10 | 2026-10-20 | -27.7% | -28.1 pts vs IWM |
-| CTVA | tracked, no call 4/10 | 2026-10-20 | -36.7% | -37.2 pts vs MDY |
-| WHF | WATCH 5/10 | 2026-10-05 | +13.6% | +15.8 pts vs IWM |
-| RYAM | WATCH 6/10 | 2026-10-05 | -26.1% | -23.8 pts vs IWM |
+| GWH | AVOID 6/10 | 2026-10-05 | -98.1% | -95.9 pts vs IWM |
+| MOD | dropped, no call 5/10 | 2026-11-05 | +53.1% | +49.8 pts vs MDY |
+| MTUS | OWN 7/10 | 2026-10-05 | -17.4% | -15.3 pts vs IWM |
+| VYLR | tracked, no call 2/10 | 2026-10-20 | -1.8% | +3.2 pts vs SPY |
+| HMH | tracked, no call 2/10 | 2026-10-20 | -26.5% | -27.0 pts vs IWM |
+| CTVA | tracked, no call 4/10 | 2026-10-20 | -36.1% | -37.4 pts vs MDY |
+| WHF | WATCH 5/10 | 2026-10-05 | +13.4% | +15.5 pts vs IWM |
+| RYAM | WATCH 6/10 | 2026-10-05 | -24.2% | -22.0 pts vs IWM |

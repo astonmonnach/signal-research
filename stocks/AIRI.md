@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $2.91 (2026-12-02, ledger) · 1d -1.7%, 5d +36.0%, 20d +11.5% (market context, 2026-12-02)
-- **Since first found:** **-3.0%** (found 2026-11-10 via `8k_merger_agreement` at $3.00). From the next open $2.86: +1.8% vs IWM -2.1% = **+3.9 pts** vs IWM; direction 0, tracked only (21 days)
+- **Latest price:** $3.00 (2026-12-04, ledger)
+- **Since first found:** **+0.0%** (found 2026-11-10 via `8k_merger_agreement` at $3.00). From the next open $2.86: +4.9% vs IWM -2.0% = **+7.0 pts** vs IWM; direction 0, tracked only (23 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: AIRI +36.0% 5d vs peer median +10.4%; peers didn't move with it. Peer groups: SIC 3728 (7) ([market context](../watch/context/latest.json), 2026-12-02)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 3 Dec 2026: AIRI: (moved) special meeting on the Tenax reverse merger postponed from 18 Nov to 3 Dec (10am ET); the reverse split and redemption-rights dividend are off
+- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md)**: Calendar: AIRI: (cancelled) the 3 Dec special meeting on the Tenax merger falls away: AIRI terminated the merger on 1 Dec (8-K); Star Equity asks for a sale ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Air Industries Group Announces Postponement of Special Meeting of Stockholders (Business Wire, published Tue 1 Dec) ([release](http://www.businesswire.com/news/home/20261201229076/en/Air-Industries-Group-Announces-Postponement-of-Special-Meeting-of-Stockholders/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Press: Tenax Aerospace Rejects Air Industries Group’s Purported Termination of Merger Agreement (Business Wire) ([release](http://www.businesswire.com/news/home/20261202500916/en/Tenax-Aerospace-Rejects-Air-Industries-Group%E2%80%99s-Purported-Termination-of-Merger-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Logged as `activist_13d` (direction 0): merger with Tenax terminated, Star asks for a sale; not takeable ($82k a day); tracked; source: daily research 2 Dec (research/daily/2026-12-02.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Triage, dismissed: AIRI: merger terminated and Star asks for a sale; $82k a day, +32% on 1 Dec. Tracked. ([triage](../watch/digests/2026-12-02-triage.md))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Air Industries Group Announces Termination of Merger Agreement with Tenax Aerospace (Business Wire) ([release](http://www.businesswire.com/news/home/20261130211778/en/Air-Industries-Group-Announces-Termination-of-Merger-Agreement-with-Tenax-Aerospace/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +5.2%, found day +32.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1009891/000121390026125269/ea0313955-8k_airindustries.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1009891/000191567326000038/0001915673-26-000038-index.htm)) · Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **AIRI**: the vote was postponed to 3 Dec, and the reverse split and redemption-rights dividend are off (calendar corrected). ([triage](../watch/digests/2026-11-19-triage.md)) · Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -18.7%, found day +0.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1009891/000121390026122096/ea031282901ex99-1.htm)) · Research: Research: Thu 19 Nov 2026 (- **Calendar:** RWT 15 Dec and 31 Dec, INR 1 Dec, NUTX 30 Nov, RBCAA 11 Dec, TRMD 25 Nov, NIVF 1 Dec…) ([note](../research/daily/2026-11-19.md))
@@ -34,10 +34,10 @@ Every [ledger](../ledger/LEDGER.md) row for AIRI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `8k_merger_agreement` | 0 | +8.0% | +6.4% | $86k ⚠ | $3.00 | $2.86 | $2.91 | -3.0% | +1.8% | -2.1% |  | 21 | live |
-| 2026-11-12 | `8k_merger_agreement` | 0 | +7.4% | -5.8% | $140k ⚠ | $2.60 | $2.61 | $2.91 | +11.9% | +11.5% | -0.7% |  | 19 | live |
-| 2026-11-16 | `8k_reverse_split` | -1 | -10.7% | +3.6% | $145k ⚠ | $2.59 | $2.32 | $2.91 | +12.4% | +25.4% | +1.8% | -23.6% | 15 | live |
-| 2026-11-17 | `8k_reverse_split` | -1 | -8.2% | -5.8% | $149k ⚠ | $2.44 | $2.48 | $2.91 | +19.3% | +17.3% | +3.3% | -14.1% | 14 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -18.7% | +0.8% | $152k | $2.46 | $2.27 | $2.91 | +18.3% | +28.2% | +5.2% | -23.0% | 12 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +5.2% | +32.1% | $232k | $2.96 | $2.81 | $2.91 | -1.7% | +3.6% | +0.6% |  | 0 | live |
-| 2026-12-02 | `activist_13d` | 0 | +37.7% | -1.7% | $237k | $2.91 |  | $2.91 |  |  |  |  |  | pending |
+| 2026-11-10 | `8k_merger_agreement` | 0 | +8.0% | +6.4% | $86k ⚠ | $3.00 | $2.86 | $3.00 | +0.0% | +4.9% | -2.0% |  | 23 | live |
+| 2026-11-12 | `8k_merger_agreement` | 0 | +7.4% | -5.8% | $140k ⚠ | $2.60 | $2.61 | $3.00 | +15.4% | +14.9% | -0.6% |  | 21 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | -10.7% | +3.6% | $145k ⚠ | $2.59 | $2.32 | $3.00 | +15.8% | +29.3% | +1.9% | -27.4% | 17 | live |
+| 2026-11-17 | `8k_reverse_split` | -1 | -8.2% | -5.8% | $149k ⚠ | $2.44 | $2.48 | $3.00 | +22.9% | +21.0% | +3.4% | -17.6% | 16 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -18.7% | +0.8% | $152k | $2.46 | $2.27 | $3.00 | +21.9% | +32.2% | +5.3% | -26.9% | 14 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | +5.2% | +32.1% | $232k | $2.96 | $2.81 | $3.00 | +1.4% | +6.8% | +0.7% |  | 2 | live |
+| 2026-12-02 | `activist_13d` | 0 | +37.7% | -1.7% | $237k | $2.91 | $2.91 | $3.00 | +3.1% | +3.1% | +0.9% |  | 1 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $10.05 (2026-12-02, ledger) · 1d -4.0%, 5d -19.5%, 20d -20.8% (market context, 2026-12-02)
-- **Since first found:** **-20.6%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -20.6% vs IWM +0.8% = **-21.3 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $10.03 (2026-12-04, ledger) · 1d -0.3%, 5d +2.0%, 20d -20.8% (market context, 2026-12-04)
+- **Since first found:** **-20.8%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -20.7% vs IWM +0.9% = **-21.6 pts** vs IWM; direction 0, tracked only (43 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CPAC -19.5% 5d vs peer median +3.4%; peers didn't move with it. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-02)
+- **Peers / sympathy:** no flag (self 5d +2.0% vs peer median +0.7%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,7 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **CPAC**: Holcim bought 4,997,719 shares and owns 94.83%; a squeeze-out or delisting may follow (inference). ([triage](../watch/digests/2026-12-02-triage.md)) · Filings: `SCHEDULE 13D/A` 2 Dec
+- **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: Cementos Pacasmayo Announces Intention to Voluntarily Delist Its American Depositary Shares From the New York… (Business Wire, published Thu 3 Dec) ([release](http://www.businesswire.com/news/home/20261203051483/en/Cementos-Pacasmayo-Announces-Intention-to-Voluntarily-Delist-Its-American-Depositary-Shares-From-the-New-York-Stock-Exchange/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
+- **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **CPAC**: Holcim bought 4,997,719 shares and owns 94.83%; a squeeze-out or delisting may follow (inference). ([triage](../watch/digests/2026-12-02-triage.md)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000110465926133530/0001104659-26-133530-index.htm)) · Filings: `SCHEDULE 13D/A` 2 Dec
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000121390026124273/ea031367101ex99-1.htm)) · Filings: `6-K` 27 Nov
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **CPAC:** Holcim at 93.65%. ([triage](../watch/digests/2026-11-26-triage.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000121390026123830/ea031353901ex99-1.htm)) · Filings: `6-K` 25 Nov
@@ -55,7 +56,7 @@ Every [ledger](../ledger/LEDGER.md) row for CPAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $10.05 | -20.6% | -20.6% | +0.8% |  | 41 | live |
-| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $10.05 | -21.3% | -21.4% | +0.8% |  | 40 | live |
-| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $10.05 | -20.8% | -20.9% | -2.5% |  | 28 | live |
-| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $10.05 | -20.7% | -20.4% | +4.9% |  | 8 | live |
+| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $10.03 | -20.8% | -20.7% | +0.9% |  | 43 | live |
+| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $10.03 | -21.5% | -21.5% | +0.8% |  | 42 | live |
+| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $10.03 | -21.0% | -21.0% | -2.5% |  | 30 | live |
+| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $10.03 | -20.9% | -20.6% | +5.0% |  | 10 | live |

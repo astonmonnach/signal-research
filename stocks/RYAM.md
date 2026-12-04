@@ -101,10 +101,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $5.13 (2026-12-02, ledger) · 1d -1.4%, 5d +6.0%, 20d -25.8% (market context, 2026-12-02)
-- **Since first found:** **-37.1%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -37.1% vs IWM -1.2% = **-35.9 pts** vs IWM; direction +1 → excess -35.9% (64 days)
+- **Latest price:** $5.26 (2026-12-04, ledger) · 1d +1.4%, 5d -3.7%, 20d -18.8% (market context, 2026-12-04)
+- **Since first found:** **-35.5%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -35.5% vs IWM -1.1% = **-34.4 pts** vs IWM; direction +1 → excess -34.4% (66 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-02)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 15 Dec 2026: RYAM: company promised a clear path forward in Q4 2026
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
@@ -131,6 +131,6 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.13 | -37.1% | -37.1% | -1.2% | -35.9% | 64 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.13 | -25.8% | -18.1% | -2.5% | -15.5% | 28 | live |
-| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $5.13 | -1.4% | -1.4% | +0.6% | -1.9% | 0 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.26 | -35.5% | -35.5% | -1.1% | -34.4% | 66 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.26 | -23.9% | -16.0% | -2.5% | -13.5% | 30 | live |
+| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $5.26 | +1.1% | +1.1% | +0.7% | +0.5% | 2 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $12.09 (2026-12-02, ledger)
-- **Since first found:** **-0.9%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: -6.1% vs IWM -2.6% = **-3.5 pts** vs IWM; direction 0, tracked only (57 days)
+- **Latest price:** $11.62 (2026-12-04, ledger)
+- **Since first found:** **-4.7%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: -9.7% vs IWM -2.5% = **-7.2 pts** vs IWM; direction 0, tracked only (59 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md#press-releases)**: Press: Cleveland-Cliffs Announces Planned Leadership Succession: Lourenco Goncalves to Become Executive Chairman and… (Business Wire, published Wed 2 Dec) ([release](http://www.businesswire.com/news/home/20261202746059/en/Cleveland-Cliffs-Announces-Planned-Leadership-Succession-Lourenco-Goncalves-to-Become-Executive-Chairman-and-Celso-Goncalves-to-Become-Chief-Executive-Officer/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Two-month review: what we flagged, why, and what it did (- **The 5 Oct "long-term" names** (MTUS, MP, UAMY, VRT, AAON, CLF, PUSA, ELMT) were 13.6 points behind…) ([note](../research/review/2026-11-10/REPORT.md))
 - **[2026-11-06](../scans/2026-11-06.md#press-releases)**: Press: Cleveland-Cliffs Reaches New Four-Year Labor Agreements with United Steelworkers (Business Wire) ([release](http://www.businesswire.com/news/home/20261105708947/en/Cleveland-Cliffs-Reaches-New-Four-Year-Labor-Agreements-with-United-Steelworkers/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-10-27](../scans/2026-10-27.md#press-releases)**: Press: Cleveland-Cliffs Confirms Full Compliance with Stelco Undertakings (Business Wire, published Mon 26 Oct) ([release](http://www.businesswire.com/news/home/20261026731490/en/Cleveland-Cliffs-Confirms-Full-Compliance-with-Stelco-Undertakings/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
@@ -30,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for CLF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $12.09 | -0.9% | -6.1% | -2.6% |  | 57 | live |
+| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $11.62 | -4.7% | -9.7% | -2.5% |  | 59 | live |
