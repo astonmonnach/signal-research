@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $9.50 (2026-12-04, ledger) · 1d +2.3%, 5d +5.4%, 20d +12.2% (market context, 2026-12-04)
-- **Since first found:** **+29.8%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +7.3% vs IWM +4.3% = **+3.0 pts** vs IWM; direction 0, tracked only (11 days)
+- **Latest price:** $9.49 (2026-12-04, ledger) · 1d +2.2%, 5d +5.4%, 20d +12.1% (market context, 2026-12-04)
+- **Since first found:** **+29.7%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +7.3% vs IWM +4.2% = **+3.1 pts** vs IWM; direction 0, tracked only (11 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (self 5d +5.4% vs peer median +4.6%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -40,6 +40,6 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.50 | +29.8% | +7.3% | +4.3% |  | 11 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $9.50 | +4.5% | +0.5% | +1.2% | -0.7% | 3 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $9.50 | -1.4% | -1.9% | +0.8% |  | 2 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.49 | +29.7% | +7.3% | +4.2% |  | 11 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $9.49 | +4.5% | +0.5% | +1.1% | -0.6% | 3 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $9.49 | -1.4% | -1.9% | +0.7% |  | 2 | live |

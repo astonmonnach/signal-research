@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $9.96 (2026-12-04, ledger) · 1d -1.5%, 5d +0.8%, 20d -21.8% (market context, 2026-12-04)
-- **Since first found:** **-21.3%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -21.3% vs IWM +1.0% = **-22.3 pts** vs IWM; direction 0, tracked only (43 days)
+- **Latest price:** $10.02 (2026-12-04, ledger) · 1d -0.9%, 5d +1.4%, 20d -21.3% (market context, 2026-12-04)
+- **Since first found:** **-20.9%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -20.8% vs IWM +0.9% = **-21.7 pts** vs IWM; direction 0, tracked only (43 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.8% vs peer median +0.2%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** no flag (self 5d +1.4% vs peer median +0.0%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-04)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -56,7 +56,7 @@ Every [ledger](../ledger/LEDGER.md) row for CPAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $9.96 | -21.3% | -21.3% | +1.0% |  | 43 | live |
-| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $9.96 | -22.0% | -22.1% | +1.0% |  | 42 | live |
-| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $9.96 | -21.5% | -21.6% | -2.3% |  | 30 | live |
-| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $9.96 | -21.4% | -21.1% | +5.1% |  | 10 | live |
+| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $10.02 | -20.9% | -20.8% | +0.9% |  | 43 | live |
+| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $10.02 | -21.6% | -21.6% | +0.9% |  | 42 | live |
+| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $10.02 | -21.1% | -21.1% | -2.4% |  | 30 | live |
+| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $10.02 | -21.0% | -20.7% | +5.0% |  | 10 | live |

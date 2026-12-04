@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deal_dilution` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `setup_supply_resale` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $1.26 (2026-12-04, ledger)
-- **Since first found:** **-54.2%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -53.3% vs IWM +0.3% = **-53.6 pts** vs IWM; direction 0, tracked only (44 days)
+- **Latest price:** $1.28 (2026-12-04, ledger)
+- **Since first found:** **-53.5%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -52.6% vs IWM +0.1% = **-52.7 pts** vs IWM; direction 0, tracked only (44 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -38,9 +38,9 @@ Every [ledger](../ledger/LEDGER.md) row for MEDS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.26 | -54.2% | -53.3% | +0.3% |  | 44 | live |
-| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.26 | -42.5% | -38.8% | -0.1% |  | 38 | live |
-| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.26 | -38.8% | -37.6% | -1.0% |  | 37 | live |
-| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $1.26 | +7.7% | -2.7% | +1.2% | +3.9% | 3 | live |
-| 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $1.26 | -6.0% | +11.5% | +0.8% | -10.7% | 2 | live |
-| 2026-12-02 | `setup_supply_resale` | 0 | -19.3% | -7.5% | $17.2M | $1.24 | $1.25 | $1.26 | +1.6% | +0.8% | +1.0% |  | 1 | live |
+| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.28 | -53.5% | -52.6% | +0.1% |  | 44 | live |
+| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.28 | -41.5% | -37.9% | -0.3% |  | 38 | live |
+| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.28 | -37.9% | -36.6% | -1.1% |  | 37 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $1.28 | +9.4% | -1.2% | +1.1% | +2.3% | 3 | live |
+| 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $1.28 | -4.5% | +13.3% | +0.7% | -12.6% | 2 | live |
+| 2026-12-02 | `setup_supply_resale` | 0 | -19.3% | -7.5% | $17.2M | $1.24 | $1.25 | $1.28 | +3.2% | +2.4% | +0.9% |  | 1 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
 - **Latest price:** $4.45 (2026-12-04, ledger)
-- **Since first found:** **+0.5%** (found 2026-12-03 via `8k_merger_agreement` at $4.43). From the next open $4.43: +0.5% vs IWM +0.2% = **+0.2 pts** vs IWM; direction 0, tracked only (0 days)
+- **Since first found:** **+0.5%** (found 2026-12-03 via `8k_merger_agreement` at $4.43). From the next open $4.43: +0.5% vs IWM +0.1% = **+0.4 pts** vs IWM; direction 0, tracked only (0 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for HHS ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_merger_agreement` | 0 | +16.9% | +0.2% | $453k | $4.43 | $4.43 | $4.45 | +0.5% | +0.5% | +0.2% |  | 0 | live |
+| 2026-12-03 | `8k_merger_agreement` | 0 | +16.9% | +0.2% | $453k | $4.43 | $4.43 | $4.45 | +0.5% | +0.5% | +0.1% |  | 0 | live |

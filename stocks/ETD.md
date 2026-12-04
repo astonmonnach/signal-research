@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $14.13 (2026-12-04, ledger)
-- **Since first found:** **-21.6%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -20.4% vs IWM -1.9% = **-18.5 pts** vs IWM; direction 0, tracked only (23 days)
+- **Latest price:** $14.16 (2026-12-04, ledger)
+- **Since first found:** **-21.5%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -20.3% vs IWM -2.0% = **-18.2 pts** vs IWM; direction 0, tracked only (23 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for ETD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $14.13 | -21.6% | -20.4% | -1.9% |  | 23 | live |
+| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $14.16 | -21.5% | -20.3% | -2.0% |  | 23 | live |
