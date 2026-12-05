@@ -1,34 +1,18 @@
 [
  {
-  "published_utc": "2026-12-04T17:50:00Z",
-  "wire": "PR Newswire",
-  "ticker": "MDA",
-  "title": "MDA SPACE SUCCESSFULLY LAUNCHES SATELLITES FOR MDA CHORUS™ CONSTELLATION",
-  "link": "https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html",
-  "matched_on": "watchlist"
- },
- {
-  "published_utc": "2026-12-04T12:00:00Z",
+  "published_utc": "2026-12-04T21:00:00Z",
   "wire": "Business Wire",
-  "ticker": "ULBI;ENS",
-  "title": "EnerSys Announces Extension of Tender Offer to Acquire Ultralife",
-  "link": "http://www.businesswire.com/news/home/20261204138466/en/EnerSys-Announces-Extension-of-Tender-Offer-to-Acquire-Ultralife/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-  "matched_on": "watchlist;keyword:tender offer"
+  "ticker": "OKLO",
+  "title": "Oklo, Deep Isolation, Occlusion and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot",
+  "link": "http://www.businesswire.com/news/home/20261204477597/en/Oklo-Deep-Isolation-Occlusion-and-Zeeco-Showcase-Novel-Spent-Fuel-Disposal-Approach-in-Oklahoma-Cold-Pilot/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
+  "matched_on": "manual_call"
  },
  {
-  "published_utc": "2026-12-04T18:00:00Z",
+  "published_utc": "2026-12-04T21:30:00Z",
   "wire": "Business Wire",
-  "ticker": "GMAB;ABBV",
-  "title": "Genmab and AbbVie Provide Update on Epcoritamab Regulatory Timeline",
-  "link": "http://www.businesswire.com/news/home/20261204353536/en/Genmab-and-AbbVie-Provide-Update-on-Epcoritamab-Regulatory-Timeline/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
-  "matched_on": "keyword:Phase 3"
- },
- {
-  "published_utc": "2026-12-04T13:00:00Z",
-  "wire": "PR Newswire",
-  "ticker": "ZCMD",
-  "title": "Zhongchao Inc. Announces Pricing of $3 Million Registered Offering",
-  "link": "https://www.prnewswire.com/news-releases/zhongchao-inc-announces-pricing-of-3-million-registered-offering-302957580.html",
-  "matched_on": "keyword:definitive agreement"
+  "ticker": "MITT",
+  "title": "TPG Mortgage Investment Trust, Inc. Announces Fourth Quarter 2026 Common Dividend of $0.24 Per Share",
+  "link": "http://www.businesswire.com/news/home/20261204613185/en/TPG-Mortgage-Investment-Trust-Inc.-Announces-Fourth-Quarter-2026-Common-Dividend-of-0.24-Per-Share/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+  "matched_on": "keyword:merger agreement"
  }
 ]
