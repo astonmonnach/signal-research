@@ -6,12 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $9.49 (2026-12-04, ledger) · 1d +2.2%, 5d +5.4%, 20d +12.1% (market context, 2026-12-04)
-- **Since first found:** **+29.7%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +7.3% vs IWM +4.2% = **+3.1 pts** vs IWM; direction 0, tracked only (11 days)
+- **Latest price:** $10.02 (2026-12-07, ledger) · 1d +5.9%, 5d +10.3%, 20d +17.0% (market context, 2026-12-07)
+- **Since first found:** **+37.0%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +13.3% vs IWM +1.9% = **+11.3 pts** vs IWM; direction 0, tracked only (14 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +5.4% vs peer median +4.6%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** solo_move: KNOP +10.3% 5d vs peer median +2.3%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Fri 4 Dec 2026: KNOP: JOIN 14:30 UK, Q3 results call (webcast, all interested parties invited)
   - Tue 22 Dec 2026: KNOP: 14:00 UK annual meeting IN LONDON, 1 Cabot Square (who may attend not stated; re-check, the 2025 one failed quorum)
   - Tue 22 Dec 2026: KNOP: annual meeting, 2pm UK (WATCH T024)
   - Tue 2 Feb 2027: KNOP: Series A holders may force redemption (cash at 70% or units at 80% of issue price)
@@ -22,7 +21,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: KNOT Offshore Partners LP Earnings Release—Interim Results for the Period Ended September 30, 2026 (Business Wire, published Thu 3 Dec) ([release](http://www.businesswire.com/news/home/20261203018405/en/KNOT-Offshore-Partners-LP-Earnings-Release%E2%80%94Interim-Results-for-the-Period-Ended-September-30-2026/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
+- **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: KNOT Offshore Partners LP Earnings Release—Interim Results for the Period Ended September 30, 2026 (Business Wire, published Thu 3 Dec) ([release](http://www.businesswire.com/news/home/20261203018405/en/KNOT-Offshore-Partners-LP-Earnings-Release%E2%80%94Interim-Results-for-the-Period-Ended-September-30-2026/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Calendar: KNOP: JOIN 14:30 UK, Q3 results call (webcast, all interested parties invited) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **KNOP** (WATCH T024): 683 Capital proxy fight for 22 Dec. Not fired. ([triage](../watch/digests/2026-12-03-triage.md)) · Filings: `SCHEDULE 13D/A` 2 Dec · Research: Research: Thu 3 Dec 2026 (3. KNOP: the board fight goes to a proxy contest) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1564180/000108514626000962/0001085146-26-000962-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **KNOP**: 11.8% group, two nominees for 22 Dec. WATCH T024, not fired. ([triage](../watch/digests/2026-12-01-triage.md)) · Press: KNOT Offshore Partners LP Issues Statement Regarding 683 Capital and Affiliated Entities’ Press Release (Business Wire) ([release](http://www.businesswire.com/news/home/20261201433602/en/KNOT-Offshore-Partners-LP-Issues-Statement-Regarding-683-Capital-and-Affiliated-Entities%E2%80%99-Press-Release/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Logged as `activist_13d` (direction 0): 683 Capital group 11.8%, two nominees for the 22 Dec meeting; WATCH T024 unchanged; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `6-K` 1 Dec, `SCHEDULE 13D` 30 Nov · Research: Research: Tue 1 Dec 2026 (1. KNOP: a board fight the sponsor can't vote in (WATCH T024, unchanged)) ([note](../research/daily/2026-12-01.md))
@@ -40,6 +39,6 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.49 | +29.7% | +7.3% | +4.2% |  | 11 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $9.49 | +4.5% | +0.5% | +1.1% | -0.6% | 3 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $9.49 | -1.4% | -1.9% | +0.7% |  | 2 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.02 | +37.0% | +13.3% | +1.9% |  | 14 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.02 | +10.3% | +6.1% | -1.1% | +7.2% | 6 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.02 | +4.1% | +3.6% | -1.5% |  | 5 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $5.92 (2026-12-04, ledger)
-- **Since first found:** **-16.5%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -17.1% vs IWM +0.4% = **-17.5 pts** vs IWM; direction -1 → excess +17.5% (39 days)
+- **Latest price:** $5.95 (2026-12-07, ledger)
+- **Since first found:** **-16.1%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -16.7% vs IWM -1.8% = **-14.9 pts** vs IWM; direction -1 → excess +14.9% (42 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for PMI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $5.92 | -16.5% | -17.1% | +0.4% | +17.5% | 39 | live |
-| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $5.92 | -7.9% | -11.5% | -0.3% |  | 38 | live |
-| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $5.92 | -24.6% | -26.0% | -0.6% | +25.4% | 21 | live |
+| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $5.95 | -16.1% | -16.7% | -1.8% | +14.9% | 42 | live |
+| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $5.95 | -7.5% | -11.1% | -2.4% |  | 41 | live |
+| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $5.95 | -24.3% | -25.7% | -2.8% | +22.9% | 24 | live |

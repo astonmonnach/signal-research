@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $10.75 (2026-12-04, ledger)
-- **Since first found:** **+1579.7%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +1595.6% vs IWM +2.0% = **+1593.6 pts** vs IWM; direction 0, tracked only (46 days)
+- **Latest price:** $11.89 (2026-12-07, ledger)
+- **Since first found:** **+1757.8%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +1775.4% vs IWM -0.2% = **+1775.6 pts** vs IWM; direction 0, tracked only (49 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -31,7 +31,7 @@ Every [ledger](../ledger/LEDGER.md) row for OMEX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $10.75 | +1579.7% | +1595.6% | +2.0% |  | 46 | live |
-| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $10.75 | +21.7% | +25.3% | +5.3% |  | 9 | live |
-| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $10.75 | +1.4% | +0.2% | +0.9% |  | 1 | live |
-| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $10.75 | +6.5% | +4.0% | +0.1% |  | 0 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $11.89 | +1757.8% | +1775.4% | -0.2% |  | 49 | live |
+| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $11.89 | +34.6% | +38.6% | +3.0% |  | 12 | live |
+| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $11.89 | +12.2% | +10.8% | -1.3% |  | 4 | live |
+| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $11.89 | +17.8% | +15.0% | -2.1% |  | 3 | live |

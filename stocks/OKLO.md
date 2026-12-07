@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $21.18 (2026-12-04, ledger)
-- **Since first found:** **-29.4%** (found 2026-10-15 via `linked_peer` at $30.01). From the next open $29.40: -28.0% vs IWM +0.6% = **-28.6 pts** vs IWM; direction 0, tracked only (49 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $18.52 (2026-12-07, ledger) · 1d -6.4%, 5d -14.5%, 20d -21.5% (market context, 2026-12-07)
+- **Since first found:** **-38.3%** (found 2026-10-15 via `linked_peer` at $30.01). From the next open $29.40: -37.0% vs IWM -1.6% = **-35.4 pts** vs IWM; direction 0, tracked only (52 days)
+- **Peers / sympathy:** solo_move: OKLO -14.5% 5d vs peer median +1.0%; peers didn't move with it. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md#press-releases)**: Press: Oklo Signs First Major Isotope Supply Contracts with Zeno Power to Fuel Space Nuclear Batteries (Business Wire) ([release](http://www.businesswire.com/news/home/20261207319180/en/Oklo-Signs-First-Major-Isotope-Supply-Contracts-with-Zeno-Power-to-Fuel-Space-Nuclear-Batteries/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
+- **[2026-12-05](../scans/2026-12-05.md#press-releases)**: Press: Oklo, Deep Isolation, Occlusion and Zeeco Showcase Novel Spent Fuel Disposal Approach in Oklahoma Cold Pilot (Business Wire, published Fri 4 Dec) ([release](http://www.businesswire.com/news/home/20261204477597/en/Oklo-Deep-Isolation-Occlusion-and-Zeeco-Showcase-Novel-Spent-Fuel-Disposal-Approach-in-Oklahoma-Cold-Pilot/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-17](../scans/2026-11-17.md#market-wide-scan)**: Market scan: 8-K trigger phrase "(relevant) supply agreement: "entered into a HALEU Supply Agreement (the “Fuel Supply Agreement”) with Centrus Energy Corp. (“Centrus”) for uranium enrichment services and the s"" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm))
 - **[2026-11-11](../scans/2026-11-11.md#press-releases)**: Press: Oklo’s Groves-1 to Begin Research and Demonstration Phase after being Cleared by U.S. Department of Energy… (Business Wire) ([release](http://www.businesswire.com/news/home/20261111613764/en/Oklo%E2%80%99s-Groves-1-to-Begin-Research-and-Demonstration-Phase-after-being-Cleared-by-U.S.-Department-of-Energy-for-Unrestricted-Operations/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==)) · Research: Research: Wed 11 Nov 2026 (- **Reaction:** $2.725 on 10 Nov (-9.2%) against OKLO -6.5%, SMR -4.0%, NNE -7.2% and IWM -0.7%. On 11 Nov…) ([note](../research/daily/2026-11-11.md))
 - **[2026-11-06](../scans/2026-11-06.md#press-releases)**: Press: Oklo, U.S. Forged Rings Partner to Advance Domestic Manufacturing for Future Aurora Powerhouse Deployments (Business Wire) ([release](http://www.businesswire.com/news/home/20261106023707/en/Oklo-U.S.-Forged-Rings-Partner-to-Advance-Domestic-Manufacturing-for-Future-Aurora-Powerhouse-Deployments/?feedref=JjAwJuNHiystnCoBq_hl-eFZeJbLw_s7AdFS_OhXyUv5Oa9fTQHHD20biF0cwCi0rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3l8PgGBd63fmA1Sc5N7Hjy77nKdfLXU1CD0fwzlM5l88g==))
@@ -27,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for OKLO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -21.1% | +3.3% | $355.7M | $30.01 | $29.40 | $21.18 | -29.4% | -28.0% | +0.6% |  | 49 | live |
+| 2026-10-15 | `linked_peer` | 0 | -21.1% | +3.3% | $355.7M | $30.01 | $29.40 | $18.52 | -38.3% | -37.0% | -1.6% |  | 52 | live |

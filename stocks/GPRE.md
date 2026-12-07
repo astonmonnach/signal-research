@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $12.48 (2026-12-04, ledger) · 1d +3.6%, 5d +15.2%, 20d -8.8% (market context, 2026-12-04)
-- **Since first found:** **+12.4%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +11.6% vs IWM +1.1% = **+10.5 pts** vs IWM; direction +1 → excess +10.5% (3 days)
+- **Latest price:** $12.43 (2026-12-07, ledger) · 1d +0.2%, 5d +12.2%, 20d -5.7% (market context, 2026-12-07)
+- **Since first found:** **+11.8%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +11.0% vs IWM -1.1% = **+12.1 pts** vs IWM; direction +1 → excess +12.1% (6 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: GPRE +15.2% 5d vs peer median -0.1%; peers didn't move with it. Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** solo_move: GPRE +12.2% 5d vs peer median -2.5%; peers didn't move with it. Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -27,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for GPRE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | `8k_strategic_review` | +1 | -6.9% | +2.4% | $17.4M | $11.11 | $11.19 | $12.48 | +12.4% | +11.6% | +1.1% | +10.5% | 3 | live |
-| 2026-12-03 | `insider_cluster` | 0 | +9.6% | +2.5% | $17.9M | $12.06 | $12.19 | $12.48 | +3.5% | +2.4% | +0.1% |  | 0 | live |
+| 2026-11-30 | `8k_strategic_review` | +1 | -6.9% | +2.4% | $17.4M | $11.11 | $11.19 | $12.43 | +11.8% | +11.0% | -1.1% | +12.1% | 6 | live |
+| 2026-12-03 | `insider_cluster` | 0 | +9.6% | +2.5% | $17.9M | $12.06 | $12.17 | $12.43 | +3.0% | +2.1% | -2.1% |  | 3 | live |

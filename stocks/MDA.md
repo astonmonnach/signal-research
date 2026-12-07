@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $32.86 (2026-12-04, ledger) · 1d +3.2%, 5d +12.7%, 20d +22.4% (market context, 2026-12-04)
-- **Since first found:** **+19.2%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +21.1% vs IWM +2.1% = **+19.0 pts** vs IWM; direction +1 → excess +19.0% (50 days)
+- **Latest price:** $30.76 (2026-12-07, ledger) · 1d -3.0%, 5d +3.3%, 20d +8.2% (market context, 2026-12-07)
+- **Since first found:** **+11.6%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +13.4% vs IWM -0.1% = **+13.5 pts** vs IWM; direction +1 → excess +13.4% (53 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +12.7% vs peer median +7.2%). Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** solo_move: MDA +3.3% 5d vs peer median -0.6%; peers didn't move with it. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 31 Aug 2027: MDA: latest end of the hedging period on CSG's cash-settled swap
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: MDA SPACE SUCCESSFULLY LAUNCHES SATELLITES FOR MDA CHORUS™ CONSTELLATION (PR Newswire) ([release](https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html))
 - **[2026-11-28](../scans/2026-11-28.md#press-releases)**: Press: MDA SPACE COMPLETES ACQUISITION OF BLUE CANYON TECHNOLOGIES (PR Newswire, published Fri 27 Nov) ([release](https://www.prnewswire.com/news-releases/mda-space-completes-acquisition-of-blue-canyon-technologies-302951817.html))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **MDA:** CSG's swap on 1,737,572 shares (1.07%). ([triage](../watch/digests/2026-11-25-triage.md)) · Filings: `SCHEDULE 13D/A` 24 Nov
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1857047/000121390026123797/0001213900-26-123797-index.htm))
@@ -38,5 +39,5 @@ Every [ledger](../ledger/LEDGER.md) row for MDA ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $32.86 | +19.2% | +21.1% | +2.1% | +19.0% | 50 | live |
-| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $32.86 | +14.6% | +14.6% | +0.6% |  | 49 | live |
+| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $30.76 | +11.6% | +13.4% | -0.1% | +13.4% | 53 | live |
+| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $30.76 | +7.3% | +7.2% | -1.6% |  | 52 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $10.10 (2026-12-04, ledger)
-- **Since first found:** **+17.3%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +17.4% vs IWM +0.1% = **+17.3 pts** vs IWM; direction 0, tracked only (44 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $9.66 (2026-12-07, ledger) · 1d -3.8%, 5d -5.1%, 20d +16.8% (market context, 2026-12-07)
+- **Since first found:** **+12.2%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +12.4% vs IWM -2.0% = **+14.4 pts** vs IWM; direction 0, tracked only (47 days)
+- **Peers / sympathy:** no flag (self 5d -5.1% vs peer median +4.5%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md#press-releases)**: Press: Alpha Cognition Announces Upcoming Fireside Chat with Stonegate Capital Partners (Business Wire) ([release](http://www.businesswire.com/news/home/20261207518910/en/Alpha-Cognition-Announces-Upcoming-Fireside-Chat-with-Stonegate-Capital-Partners/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-11-16](../scans/2026-11-16.md#press-releases)**: Press: Alpha Cognition Announces Publication of U.S. Patent Application for Benzgalantamine for Treating Persistent… (Business Wire) ([release](http://www.businesswire.com/news/home/20261116172110/en/Alpha-Cognition-Announces-Publication-of-U.S.-Patent-Application-for-Benzgalantamine-for-Treating-Persistent-Post-Concussion-Symptoms/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-11-11](../scans/2026-11-11.md#press-releases)**: Press: Alpha Cognition Inc. Reports Third Quarter 2026 Financial Results and Provides Operational Update (Business Wire) ([release](http://www.businesswire.com/news/home/20261111978366/en/Alpha-Cognition-Inc.-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Operational-Update/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-11-09](../scans/2026-11-09.md#press-releases)**: Press: Alpha Cognition Strengthens Its Board of Directors with Appointment of Caren Deardorf (Business Wire) ([release](http://www.businesswire.com/news/home/20261109133062/en/Alpha-Cognition-Strengthens-Its-Board-of-Directors-with-Appointment-of-Caren-Deardorf/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
@@ -31,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for ACOG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `insider_buy` | 0 | -3.8% | +1.3% | $827k | $8.61 | $8.60 | $10.10 | +17.3% | +17.4% | +0.1% |  | 44 | live |
+| 2026-10-20 | `insider_buy` | 0 | -3.8% | +1.3% | $827k | $8.61 | $8.60 | $9.66 | +12.2% | +12.4% | -2.0% |  | 47 | live |
