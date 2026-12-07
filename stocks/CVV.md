@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `below_cash` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md)); `insider_cluster` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $4.55 (2026-12-07, ledger)
-- **Since first found:** **+26.0%** (found 2026-11-05 via `8k_strategic_review` at $3.61). From the next open $3.72: +22.3% vs IWM -0.3% = **+22.6 pts** vs IWM; direction +1 → excess +22.6% (31 days)
+- **Latest price:** $4.50 (2026-12-07, ledger)
+- **Since first found:** **+24.6%** (found 2026-11-05 via `8k_strategic_review` at $3.61). From the next open $3.72: +21.0% vs IWM -0.2% = **+21.2 pts** vs IWM; direction +1 → excess +21.2% (31 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for CVV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `8k_strategic_review` | +1 | -7.0% | -6.2% | $227k | $3.61 | $3.72 | $4.55 | +26.0% | +22.3% | -0.3% | +22.6% | 31 | live |
-| 2026-11-06 | `below_cash` | 0 | -10.6% | +10.0% | $228k | $3.97 | $4.00 | $4.55 | +14.6% | +13.8% | -2.2% |  | 28 | live |
-| 2026-11-19 | `insider_cluster` | 0 | +9.2% | -3.8% | $260k | $4.34 | $4.28 | $4.55 | +4.8% | +6.3% | +3.0% |  | 17 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | -7.0% | -6.2% | $227k | $3.61 | $3.72 | $4.50 | +24.6% | +21.0% | -0.2% | +21.2% | 31 | live |
+| 2026-11-06 | `below_cash` | 0 | -10.6% | +10.0% | $228k | $3.97 | $4.00 | $4.50 | +13.3% | +12.5% | -2.1% |  | 28 | live |
+| 2026-11-19 | `insider_cluster` | 0 | +9.2% | -3.8% | $260k | $4.34 | $4.28 | $4.50 | +3.7% | +5.1% | +3.1% |  | 17 | live |

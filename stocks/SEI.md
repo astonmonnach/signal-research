@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $65.56 (2026-12-07, ledger)
-- **Since first found:** **+7.5%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: +6.0% vs IWM -0.3% = **+6.3 pts** vs IWM; direction 0, tracked only (20 days)
+- **Latest price:** $65.44 (2026-12-07, ledger)
+- **Since first found:** **+7.3%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: +5.8% vs IWM -0.2% = **+6.0 pts** vs IWM; direction 0, tracked only (20 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for SEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $65.56 | +7.5% | +6.0% | -0.3% |  | 20 | live |
-| 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $65.56 | +19.9% | +5.4% | +1.9% |  | 14 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $65.44 | +7.3% | +5.8% | -0.2% |  | 20 | live |
+| 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $65.44 | +19.7% | +5.2% | +2.0% |  | 14 | live |

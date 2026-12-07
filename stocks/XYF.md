@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `merger_arb` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md)); `going_private` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
 - **Latest price:** $5.04 (2026-12-07, ledger)
-- **Since first found:** **-12.3%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -12.7% vs IWM -2.2% = **-10.4 pts** vs IWM; direction +1 → excess -10.4% (28 days)
+- **Since first found:** **-12.4%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -12.7% vs IWM -2.1% = **-10.5 pts** vs IWM; direction +1 → excess -10.6% (28 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for XYF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.04 | -12.3% | -12.7% | -2.2% | -10.4% | 28 | live |
-| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.04 | -5.6% | -4.4% | -4.2% |  | 26 | live |
-| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.04 | -2.7% | -5.1% | +1.9% |  | 14 | live |
+| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.04 | -12.4% | -12.7% | -2.1% | -10.6% | 28 | live |
+| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.04 | -5.7% | -4.4% | -4.1% |  | 26 | live |
+| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.04 | -2.8% | -5.1% | +2.0% |  | 14 | live |
