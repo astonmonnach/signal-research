@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
 - **Latest price:** $1.25 (2026-12-07, ledger) · 1d -6.0%, 5d -13.2%, 20d -26.0% (market context, 2026-12-07)
-- **Since first found:** **-29.0%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -29.0% vs IWM -1.2% = **-27.8 pts** vs IWM; direction 0, tracked only (45 days)
+- **Since first found:** **-29.0%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -29.0% vs IWM -1.2% = **-27.7 pts** vs IWM; direction 0, tracked only (45 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** solo_move: TENX -13.2% 5d vs peer median +2.4%; peers didn't move with it. Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):

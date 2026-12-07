@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_contract_press` logged 2026-10-05 (press release (Business Wire)); `holder_13g_supply` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
 - **Latest price:** $1.64 (2026-12-07, ledger) · 1d +1.2%, 5d +17.1%, 20d +7.2% (market context, 2026-12-07)
-- **Since first found:** **-43.4%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -45.5% vs IWM -4.5% = **-41.0 pts** vs IWM; direction +1 → excess -41.0% (62 days)
+- **Since first found:** **-43.4%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -45.5% vs IWM -4.6% = **-40.9 pts** vs IWM; direction +1 → excess -41.0% (62 days)
   - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** solo_move: PUSA +17.1% 5d vs peer median +1.8%; peers didn't move with it. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -55,9 +55,9 @@ Every [ledger](../ledger/LEDGER.md) row for PUSA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `idea_contract_press` | +1 | -15.1% | -8.4% | $3.0M | $2.89 | $3.01 | $1.64 | -43.4% | -45.5% | -4.5% | -41.0% | 62 | live |
+| 2026-10-05 | `idea_contract_press` | +1 | -15.1% | -8.4% | $3.0M | $2.89 | $3.01 | $1.64 | -43.4% | -45.5% | -4.6% | -41.0% | 62 | live |
 | 2026-10-08 | `activist_13d` | +1 | -34.7% | +0.6% | $3.5M | $2.55 | $2.58 | $1.64 | -35.7% | -36.4% | -2.4% | -34.0% | 59 | live |
-| 2026-10-12 | `holder_13g_supply` | 0 | -18.2% | -11.0% | $3.6M | $2.30 | $2.30 | $1.64 | -28.7% | -28.7% | -2.3% |  | 55 | live |
+| 2026-10-12 | `holder_13g_supply` | 0 | -18.2% | -11.0% | $3.6M | $2.30 | $2.30 | $1.64 | -28.7% | -28.7% | -2.4% |  | 55 | live |
 | 2026-10-13 | `activist_13d` | +1 | -20.6% | -1.3% | $3.7M | $2.27 | $2.21 | $1.64 | -27.8% | -25.8% | -0.7% | -25.1% | 54 | live |
 | 2026-10-16 | `8k_merger_agreement` | 0 | -12.9% | -7.2% | $3.7M | $2.06 | $2.04 | $1.64 | -20.4% | -19.6% | -0.1% |  | 49 | live |
 | 2026-10-29 | `registration_effective` | -1 | -11.3% | +0.6% | $2.9M | $1.81 | $1.77 | $1.64 | -9.4% | -7.3% | -3.7% | +3.6% | 38 | live |

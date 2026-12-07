@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
 - **Latest price:** $0.658 (2026-12-07, ledger)
-- **Since first found:** **-49.4%** (found 2026-10-28 via `linked_peer` at $1.30). From the next open $1.33: -50.5% vs IWM -3.9% = **-46.7 pts** vs IWM; direction 0, tracked only (39 days)
+- **Since first found:** **-49.4%** (found 2026-10-28 via `linked_peer` at $1.30). From the next open $1.33: -50.5% vs IWM -3.9% = **-46.6 pts** vs IWM; direction 0, tracked only (39 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

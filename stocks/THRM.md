@@ -106,7 +106,7 @@
 - **Latest price:** $28.05 (2026-12-07, ledger) · 1d -8.8%, 5d -8.3%, 20d -4.8% (market context, 2026-12-07)
 - **Since first found:** **-11.2%** (found 2026-09-29 via `idea_merger` at $33.92). From the next open $34.08: -11.6% vs IWM -3.1% = **-8.5 pts** vs IWM; direction 0, tracked only (68 days). Includes +$2.07 cash (special_dividend)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: THRM -8.3% 5d vs peer median -1.4%; peers didn't move with it. Peer groups: auto parts (6), SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** solo_move: THRM -8.3% 5d vs peer median -1.5%; peers didn't move with it. Peer groups: auto parts (6), SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
