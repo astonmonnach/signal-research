@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $18.52 (2026-12-07, ledger) · 1d -6.4%, 5d -14.5%, 20d -21.5% (market context, 2026-12-07)
-- **Since first found:** **-38.3%** (found 2026-10-15 via `linked_peer` at $30.01). From the next open $29.40: -37.0% vs IWM -1.6% = **-35.4 pts** vs IWM; direction 0, tracked only (52 days)
-- **Peers / sympathy:** solo_move: OKLO -14.5% 5d vs peer median +1.0%; peers didn't move with it. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Latest price:** $18.52 (2026-12-07, ledger) · 1d -6.3%, 5d -14.4%, 20d -21.4% (market context, 2026-12-07)
+- **Since first found:** **-38.3%** (found 2026-10-15 via `linked_peer` at $30.01). From the next open $29.40: -37.0% vs IWM -1.5% = **-35.5 pts** vs IWM; direction 0, tracked only (52 days)
+- **Peers / sympathy:** solo_move: OKLO -14.4% 5d vs peer median +1.3%; peers didn't move with it. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for OKLO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -21.1% | +3.3% | $355.7M | $30.01 | $29.40 | $18.52 | -38.3% | -37.0% | -1.6% |  | 52 | live |
+| 2026-10-15 | `linked_peer` | 0 | -21.1% | +3.3% | $355.7M | $30.01 | $29.40 | $18.52 | -38.3% | -37.0% | -1.5% |  | 52 | live |

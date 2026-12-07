@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $9.66 (2026-12-07, ledger) · 1d -3.8%, 5d -5.1%, 20d +16.8% (market context, 2026-12-07)
-- **Since first found:** **+12.2%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +12.4% vs IWM -2.0% = **+14.4 pts** vs IWM; direction 0, tracked only (47 days)
-- **Peers / sympathy:** no flag (self 5d -5.1% vs peer median +4.5%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Latest price:** $9.61 (2026-12-07, ledger) · 1d -4.5%, 5d -5.8%, 20d +15.9% (market context, 2026-12-07)
+- **Since first found:** **+11.6%** (found 2026-10-20 via `insider_buy` at $8.61). From the next open $8.60: +11.7% vs IWM -1.9% = **+13.7 pts** vs IWM; direction 0, tracked only (47 days)
+- **Peers / sympathy:** no flag (self 5d -5.8% vs peer median +4.5%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -32,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for ACOG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `insider_buy` | 0 | -3.8% | +1.3% | $827k | $8.61 | $8.60 | $9.66 | +12.2% | +12.4% | -2.0% |  | 47 | live |
+| 2026-10-20 | `insider_buy` | 0 | -3.8% | +1.3% | $827k | $8.61 | $8.60 | $9.61 | +11.6% | +11.7% | -1.9% |  | 47 | live |
