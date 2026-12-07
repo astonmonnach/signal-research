@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for CVV ([rules](../ledger/RULES.md)): f
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-05 | `8k_strategic_review` | +1 | -7.0% | -6.2% | $227k | $3.61 | $3.72 | $4.50 | +24.6% | +21.0% | -0.2% | +21.2% | 31 | live |
-| 2026-11-06 | `below_cash` | 0 | -10.6% | +10.0% | $228k | $3.97 | $4.00 | $4.50 | +13.3% | +12.5% | -2.1% |  | 28 | live |
+| 2026-11-06 | `below_cash` | 0 | -10.6% | +10.0% | $228k | $3.97 | $4.00 | $4.50 | +13.3% | +12.5% | -2.2% |  | 28 | live |
 | 2026-11-19 | `insider_cluster` | 0 | +9.2% | -3.8% | $260k | $4.34 | $4.28 | $4.50 | +3.7% | +5.1% | +3.1% |  | 17 | live |

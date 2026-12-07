@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.18 | -71.3% | -71.6% | -1.7% | +69.9% | 42 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.18 | -69.5% | -69.8% | -2.3% |  | 41 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $1.18 | -22.9% | -3.7% | -1.4% | +2.3% | 5 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.18 | -69.5% | -69.8% | -2.4% |  | 41 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $1.18 | -22.9% | -3.7% | -1.4% | +2.2% | 5 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `insider_cluster` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
 - **Latest price:** $3.96 (2026-12-07, ledger)
-- **Since first found:** **-0.4%** (found 2026-11-26 via `insider_cluster` at $3.97). From the next open $4.09: -3.2% vs IWM -0.1% = **-3.1 pts** vs IWM; direction 0, tracked only (10 days)
+- **Since first found:** **-0.4%** (found 2026-11-26 via `insider_cluster` at $3.97). From the next open $4.09: -3.2% vs IWM -0.1% = **-3.0 pts** vs IWM; direction 0, tracked only (10 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

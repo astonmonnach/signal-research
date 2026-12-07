@@ -9,7 +9,7 @@ _Deep dive pending._
 - **Latest price:** $12.41 (2026-12-07, ledger) · 1d -0.2%, 5d +11.7%, 20d -6.2% (market context, 2026-12-07)
 - **Since first found:** **+11.7%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +10.9% vs IWM -1.0% = **+11.9 pts** vs IWM; direction +1 → excess +11.9% (6 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: GPRE +11.7% 5d vs peer median -2.5%; peers didn't move with it. Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** solo_move: GPRE +11.7% 5d vs peer median -2.6%; peers didn't move with it. Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

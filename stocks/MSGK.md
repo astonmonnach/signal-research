@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $326.49 (2026-12-07, ledger) · 1d +1.2%, 5d +2.6%, 20d +4.9% (market context, 2026-12-07)
-- **Since first found:** **+4.9%** (found 2026-11-06 via `8k_spin_off` at $311.22). From the next open $312.01: +4.6% vs IWM -2.1% = **+6.8 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $326.56 (2026-12-07, ledger) · 1d +1.2%, 5d +2.6%, 20d +4.9% (market context, 2026-12-07)
+- **Since first found:** **+4.9%** (found 2026-11-06 via `8k_spin_off` at $311.22). From the next open $312.01: +4.7% vs IWM -2.2% = **+6.8 pts** vs IWM; direction 0, tracked only (28 days)
 - **Peers / sympathy:** no flag (self 5d +2.6% vs peer median +4.0%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 8 Dec 2026: MSGK: annual meeting (MSG Knickerbockers, formerly MSGS)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for MSGK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `8k_spin_off` | 0 | +2.3% | -1.9% | $145.3M | $311.22 | $312.01 | $326.49 | +4.9% | +4.6% | -2.1% |  | 28 | live |
+| 2026-11-06 | `8k_spin_off` | 0 | +2.3% | -1.9% | $145.3M | $311.22 | $312.01 | $326.56 | +4.9% | +4.7% | -2.2% |  | 28 | live |

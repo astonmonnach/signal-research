@@ -7,9 +7,9 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md)); `buyback` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `below_cash` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md))
 - **Latest price:** $2.74 (2026-12-07, ledger) · 1d -1.8%, 5d +10.0%, 20d -3.5% (market context, 2026-12-07)
-- **Since first found:** **-14.9%** (found 2026-10-15 via `insider_cluster` at $3.22). From the next open $3.24: -15.4% vs IWM -1.5% = **-14.0 pts** vs IWM; direction 0, tracked only (52 days)
+- **Since first found:** **-14.9%** (found 2026-10-15 via `insider_cluster` at $3.22). From the next open $3.24: -15.4% vs IWM -1.5% = **-13.9 pts** vs IWM; direction 0, tracked only (52 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -12.6% 5d vs IMSR +10.0%; peers moved, it didn't. Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** missed_peer_move: peer median -12.9% 5d vs IMSR +10.0%; peers moved, it didn't. Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

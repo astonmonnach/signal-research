@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_deal_dilution` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `setup_supply_resale` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
 - **Latest price:** $1.23 (2026-12-07, ledger)
-- **Since first found:** **-55.3%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -54.4% vs IWM -1.9% = **-52.5 pts** vs IWM; direction 0, tracked only (47 days)
+- **Since first found:** **-55.3%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -54.4% vs IWM -2.0% = **-52.5 pts** vs IWM; direction 0, tracked only (47 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -38,8 +38,8 @@ Every [ledger](../ledger/LEDGER.md) row for MEDS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.23 | -55.3% | -54.4% | -1.9% |  | 47 | live |
-| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.23 | -43.8% | -40.3% | -2.3% |  | 41 | live |
+| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.23 | -55.3% | -54.4% | -2.0% |  | 47 | live |
+| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.23 | -43.8% | -40.3% | -2.4% |  | 41 | live |
 | 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.23 | -40.3% | -39.1% | -3.2% |  | 40 | live |
 | 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $1.23 | +5.1% | -5.0% | -1.0% | +4.0% | 6 | live |
 | 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $1.23 | -8.2% | +8.8% | -1.4% | -10.3% | 5 | live |
