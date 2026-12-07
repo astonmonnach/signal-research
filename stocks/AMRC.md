@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md))
-- **Latest price:** $23.31 (2026-12-04, ledger)
-- **Since first found:** **-12.1%** (found 2026-11-11 via `linked_peer` at $26.51). From the next open $25.53: -8.7% vs IWM -1.5% = **-7.2 pts** vs IWM; direction 0, tracked only (22 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $21.57 (2026-12-07, ledger) · 1d -7.1%, 5d -2.1%, 20d -0.3% (market context, 2026-12-07)
+- **Since first found:** **-18.6%** (found 2026-11-11 via `linked_peer` at $26.51). From the next open $25.53: -15.5% vs IWM -3.6% = **-11.9 pts** vs IWM; direction 0, tracked only (25 days)
+- **Peers / sympathy:** no flag (self 5d -2.1% vs peer median -0.3%). Peer groups: SIC 1700 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md#press-releases)**: Press: Ameresco and Klickitat Valley Health to Host Ribbon Cutting to Celebrate Completion of Solar Carport and… (Business Wire) ([release](http://www.businesswire.com/news/home/20261207307905/en/Ameresco-and-Klickitat-Valley-Health-to-Host-Ribbon-Cutting-to-Celebrate-Completion-of-Solar-Carport-and-Ground-Source-Heat-Pump-Projects/?feedref=JjAwJuNHiystnCoBq_hl-WM0HSwaiJOV4ew37VhmA-V_AFChGO3y0nEP3RiLje9i7fxFuNFTHSunhvli30RlBNXya2izy9YOgHlBiZQk2LP6oD-t3eB0qV-nJQ-WeFyC2oJ72yfyvUvvaxllIYV0HQ==))
 - **[2026-11-11](../scans/2026-11-11.md#new-setups)**: Logged as `linked_peer` (direction 0): IMSR link (customer: Aberdeen Proving Ground project); AMRC +23.0% on 10 Nov on its own Q3 results; source: daily research 11 Nov (research/daily/2026-11-11.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 11 Nov 2026 (- **Linked names:** AMRC (customer: the Aberdeen Proving Ground selection; AMRC +23.0% on 10 Nov on its own…) ([note](../research/daily/2026-11-11.md))
 
 ## Performance since found
@@ -24,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for AMRC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-11 | `linked_peer` | 0 | +24.0% | -4.0% | $14.5M | $26.51 | $25.53 | $23.31 | -12.1% | -8.7% | -1.5% |  | 22 | live |
+| 2026-11-11 | `linked_peer` | 0 | +24.0% | -4.0% | $14.5M | $26.51 | $25.53 | $21.57 | -18.6% | -15.5% | -3.6% |  | 25 | live |

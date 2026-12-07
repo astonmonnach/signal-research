@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md))
-- **Latest price:** $3.38 (2026-12-04, ledger) · 1d +3.2%, 5d +22.2%, 20d +62.0% (market context, 2026-12-04)
-- **Since first found:** **+83.7%** (found 2026-10-16 via `8k_tender_offer` at $1.84). From the next open $1.85: +82.7% vs IWM +2.0% = **+80.7 pts** vs IWM; direction 0, tracked only (46 days)
+- **Latest price:** $3.25 (2026-12-07, ledger) · 1d -0.8%, 5d +15.0%, 20d +42.6% (market context, 2026-12-07)
+- **Since first found:** **+76.6%** (found 2026-10-16 via `8k_tender_offer` at $1.84). From the next open $1.85: +75.7% vs IWM -0.2% = **+75.9 pts** vs IWM; direction 0, tracked only (49 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: ALEC +22.2% 5d vs peer median +9.1%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-04)
+- **Peers / sympathy:** solo_move: ALEC +15.0% 5d vs peer median +4.5%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-07)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -32,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for ALEC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_tender_offer` | 0 | -5.4% | -3.7% | $13.6M | $1.84 | $1.85 | $3.38 | +83.7% | +82.7% | +2.0% |  | 46 | live |
-| 2026-10-18 | `below_cash` | 0 | -5.4% | -3.7% | $13.6M | $1.84 | $1.85 | $3.38 | +83.7% | +82.7% | +2.0% |  | 46 | live |
+| 2026-10-16 | `8k_tender_offer` | 0 | -5.4% | -3.7% | $13.6M | $1.84 | $1.85 | $3.25 | +76.6% | +75.7% | -0.2% |  | 49 | live |
+| 2026-10-18 | `below_cash` | 0 | -5.4% | -3.7% | $13.6M | $1.84 | $1.85 | $3.25 | +76.6% | +75.7% | -0.2% |  | 49 | live |

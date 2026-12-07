@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $1.26 (2026-12-04, ledger)
-- **Since first found:** **-56.4%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -55.3% vs IWM +1.4% = **-56.7 pts** vs IWM; direction -1 → excess +56.7% (51 days)
+- **Latest price:** $1.20 (2026-12-07, ledger)
+- **Since first found:** **-58.5%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -57.5% vs IWM -0.8% = **-56.7 pts** vs IWM; direction -1 → excess +56.7% (54 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for TNON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.26 | -56.4% | -55.3% | +1.4% | +56.7% | 51 | live |
-| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.26 | -42.7% | -42.7% | +0.4% |  | 39 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.26 | -29.6% | -28.0% | -0.6% | +27.4% | 21 | live |
+| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.20 | -58.5% | -57.5% | -0.8% | +56.7% | 54 | live |
+| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.20 | -45.5% | -45.5% | -1.8% |  | 42 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.20 | -33.0% | -31.4% | -2.8% | +28.7% | 24 | live |

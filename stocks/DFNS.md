@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $1.21 (2026-12-04, ledger)
-- **Since first found:** **-70.6%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -70.9% vs IWM +0.4% = **-71.3 pts** vs IWM; direction -1 → excess +71.3% (39 days)
+- **Latest price:** $1.17 (2026-12-07, ledger)
+- **Since first found:** **-71.6%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -71.9% vs IWM -1.8% = **-70.1 pts** vs IWM; direction -1 → excess +70.2% (42 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -36,6 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.21 | -70.6% | -70.9% | +0.4% | +71.3% | 39 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.21 | -68.7% | -69.0% | -0.3% |  | 38 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $1.21 | -20.9% | -1.2% | +0.7% | +1.9% | 2 | live |
+| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.17 | -71.6% | -71.9% | -1.8% | +70.2% | 42 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.17 | -69.8% | -70.2% | -2.4% |  | 41 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $1.17 | -23.7% | -4.7% | -1.5% | +3.2% | 5 | live |
