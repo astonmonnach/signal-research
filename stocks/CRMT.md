@@ -9,7 +9,7 @@ _Deep dive pending._
 - **Latest price:** $0.310 (2026-12-07, ledger)
 - **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +88.8% vs IWM -1.4% = **+90.2 pts** vs IWM; direction +1 → excess +90.2% (6 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d n/a vs peer median +0.6%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** no flag (self 5d n/a vs peer median +0.5%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-07)
   - warning: only 5 daily bars (new listing?)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 21 Feb 2027: CRMT: sale deadline under the Chapter 11 plan ($2.5M for common holders; AVOID register)

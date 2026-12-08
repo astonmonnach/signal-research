@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md))
-- **Latest price:** $2.87 (2026-12-08, ledger) · 1d +2.9%, 5d -12.0%, 20d -27.0% (market context, 2026-12-08)
-- **Since first found:** **-40.7%** (found 2026-10-18 via `insider_buy` at $4.84). From the next open $5.04: -43.1% vs IWM -0.5% = **-42.5 pts** vs IWM; direction 0, tracked only (50 days)
-- **Peers / sympathy:** solo_move: BYRN -12.0% 5d vs peer median -3.0%; peers didn't move with it. Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Latest price:** $2.87 (2026-12-08, ledger) · 1d +2.7%, 5d -12.1%, 20d -27.1% (market context, 2026-12-08)
+- **Since first found:** **-40.8%** (found 2026-10-18 via `insider_buy` at $4.84). From the next open $5.04: -43.1% vs IWM -0.5% = **-42.6 pts** vs IWM; direction 0, tracked only (50 days)
+- **Peers / sympathy:** solo_move: BYRN -12.1% 5d vs peer median -3.1%; peers didn't move with it. Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -30,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for BYRN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-18 | `insider_buy` | 0 | +1.1% | +1.3% | $2.9M | $4.84 | $5.04 | $2.87 | -40.7% | -43.1% | -0.5% |  | 50 | live |
+| 2026-10-18 | `insider_buy` | 0 | +1.1% | +1.3% | $2.9M | $4.84 | $5.04 | $2.87 | -40.8% | -43.1% | -0.5% |  | 50 | live |

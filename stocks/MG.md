@@ -9,7 +9,7 @@ _Deep dive pending._
 - **Latest price:** $20.31 (2026-12-08, ledger) · 1d +0.1%, 5d -0.0%, 20d +0.6% (market context, 2026-12-08)
 - **Since first found:** **-1.8%** (found 2026-10-15 via `merger_vote` at $20.67). From the next open $20.99: -3.3% vs IWM -1.9% = **-1.4 pts** vs IWM; direction 0, tracked only (53 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.0% vs peer median +1.0%). Peer groups: SIC 8711 (7) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (self 5d -0.0% vs peer median +1.9%). Peer groups: SIC 8711 (7) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

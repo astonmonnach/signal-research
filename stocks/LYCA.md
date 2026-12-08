@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $38.60 (2026-12-08, ledger)
-- **Since first found:** **+28.6%** (found 2026-10-23 via `ipo_priced` at $30.00). From the next open $23.73: +62.6% vs IWM -2.1% = **+64.8 pts** vs IWM; direction 0, tracked only (43 days)
+- **Latest price:** $38.53 (2026-12-08, ledger)
+- **Since first found:** **+28.4%** (found 2026-10-23 via `ipo_priced` at $30.00). From the next open $23.73: +62.4% vs IWM -2.1% = **+64.5 pts** vs IWM; direction 0, tracked only (43 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,6 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for LYCA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `ipo_priced` | 0 |  |  | $68.5M | $30.00 | $23.73 | $38.60 | +28.6% | +62.6% | -2.1% |  | 43 | live |
-| 2026-10-23 | `registration_effective` | -1 |  |  | $68.5M | $30.00 | $23.73 | $38.60 | +28.6% | +62.6% | -2.1% | -64.8% | 43 | live |
-| 2026-10-28 | `linked_peer` | 0 |  | -4.1% | $29.6M | $25.05 | $25.25 | $38.60 | +54.1% | +52.9% | -4.3% |  | 40 | live |
+| 2026-10-23 | `ipo_priced` | 0 |  |  | $68.5M | $30.00 | $23.73 | $38.53 | +28.4% | +62.4% | -2.1% |  | 43 | live |
+| 2026-10-23 | `registration_effective` | -1 |  |  | $68.5M | $30.00 | $23.73 | $38.53 | +28.4% | +62.4% | -2.1% | -64.5% | 43 | live |
+| 2026-10-28 | `linked_peer` | 0 |  | -4.1% | $29.6M | $25.05 | $25.25 | $38.53 | +53.8% | +52.6% | -4.3% |  | 40 | live |

@@ -88,8 +88,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.30 (2026-12-08, ledger) · 1d -0.6%, 5d +3.0%, 20d +2.6% (market context, 2026-12-08)
-- **Since first found:** **+19.1%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +19.4% vs IWM -3.5% = **+23.0 pts** vs IWM; direction +1 → excess +23.0% (70 days)
+- **Latest price:** $8.31 (2026-12-08, ledger) · 1d -0.7%, 5d +2.9%, 20d +2.5% (market context, 2026-12-08)
+- **Since first found:** **+19.1%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +19.5% vs IWM -3.5% = **+23.0 pts** vs IWM; direction +1 → excess +23.0% (70 days)
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 15 Dec 2026: WHF: $75M 4.000% notes due (T003)
@@ -123,4 +123,4 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.30 | +19.1% | +19.4% | -3.5% | +23.0% | 70 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.31 | +19.1% | +19.5% | -3.5% | +23.0% | 70 | live |

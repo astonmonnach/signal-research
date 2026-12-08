@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
 - **Latest price:** $4.42 (2026-12-08, ledger)
-- **Since first found:** **-0.1%** (found 2026-12-03 via `8k_merger_agreement` at $4.43). From the next open $4.43: -0.1% vs IWM -2.4% = **+2.3 pts** vs IWM; direction 0, tracked only (4 days)
+- **Since first found:** **-0.1%** (found 2026-12-03 via `8k_merger_agreement` at $4.43). From the next open $4.43: -0.1% vs IWM -2.4% = **+2.2 pts** vs IWM; direction 0, tracked only (4 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
