@@ -6,24 +6,26 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md))
-- **Latest price:** $3.99 (2026-12-08, ledger) · 1d -3.9%, 5d -7.2%, 20d -22.7% (market context, 2026-12-08)
-- **Since first found:** **+0.5%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +0.2% vs IWM -2.3% = **+2.6 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $4.03 (2026-12-08, ledger) · 1d -2.6%, 5d -6.0%, 20d -21.7% (market context, 2026-12-08)
+- **Since first found:** **+1.6%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +1.4% vs IWM -2.2% = **+3.6 pts** vs IWM; direction 0, tracked only (48 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: ACB -7.2% 5d vs peer median -1.9%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: ACB -6.0% 5d vs peer median -2.0%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 23 Dec 2026: ACB/OGI: shareholder meetings on the Organigram deal (proxy cut-offs 21 Dec; T021)
   - Wed 23 Dec 2026: ACB/OGI: target date for both shareholder meetings on the Organigram arrangement (T021)
   - Wed 23 Dec 2026: ACB: JOIN 14:00 UK Organigram vote and 14:30 UK Aurora vote (guests listen only)
   - Wed 23 Dec 2026: ACB: special meeting on the Organigram arrangement confirmed (virtual; T021)
   - Wed 6 Jan 2027: ACB: earliest closing of the Organigram arrangement
+  - Mon 25 Jan 2027: ACB: (moved) Curaleaf's competing offer now expires 11:59 pm Mountain 25 Jan 2027, extended 4 Dec, terms unchanged (T021)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SC14D9F/A` 7 Dec, `6-K` 7 Dec, `425` 4 Dec · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-07](../scans/2026-12-07.md#press-releases)**: Press: Organigram Global Receives Clearance from German Regulatory Authority for Organigram’s Acquisition of Aurora… (Business Wire) ([release](http://www.businesswire.com/news/home/20261207440742/en/Organigram-Global-Receives-Clearance-from-German-Regulatory-Authority-for-Organigram%E2%80%99s-Acquisition-of-Aurora-Boards-Unanimously-Recommend-Shareholders-Vote-FOR-the-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
-- **[2026-12-04](../scans/2026-12-04.md)**: Calendar: ACB: Curaleaf's competing offer expires (Organigram deal pending, T021) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: ACB: Curaleaf's hostile exchange offer expires (11:59 pm Mountain) ([calendar](../calendar/catalyst-dates.ics))
+- **[2026-12-04](../scans/2026-12-04.md)**: Calendar: ACB: (moved) Curaleaf's offer was extended on 4 Dec to 25 Jan 2027, see that day ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `6-K` 1 Dec
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **ACB/OGI:** meetings 23 Dec; about 9% gross. T021. ([triage](../watch/digests/2026-11-26-triage.md)) · Triage: T021 ACB: meetings 23 Dec. ([triage](../watch/digests/2026-11-26-triage.md)) · Filings: `SC14D9F/A` 25 Nov, `6-K` ×2 25 Nov · Research: Research: Thu 26 Nov 2026 (- **Deals:** PERI (Affle $11.70 cash, 3.9% gross, about 0.4% after costs; vote 31 Dec, go-shop to about 11…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#press-releases)**: Press: Organigram and Aurora File Joint Management Information Circular in Support of Arrangement Agreement to… (Business Wire) ([release](http://www.businesswire.com/news/home/20261125239057/en/Organigram-and-Aurora-File-Joint-Management-Information-Circular-in-Support-of-Arrangement-Agreement-to-Establish-a-Global-Cannabis-Leader/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1683541/000110465926132165/tm2629946d8_ex99-1.htm))
@@ -52,5 +54,5 @@ Every [ledger](../ledger/LEDGER.md) row for ACB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $3.99 | +0.5% | +0.2% | -2.3% |  | 48 | live |
-| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $3.99 | -23.9% | -23.3% | -4.7% |  | 33 | live |
+| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $4.03 | +1.6% | +1.4% | -2.2% |  | 48 | live |
+| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $4.03 | -23.0% | -22.4% | -4.6% |  | 33 | live |

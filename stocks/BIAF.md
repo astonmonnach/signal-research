@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $1.87 (2026-12-08, ledger)
-- **Since first found:** **-60.4%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -60.6% vs IWM -2.9% = **-57.7 pts** vs IWM; direction -1 → excess +57.7% (57 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $1.86 (2026-12-08, ledger)
+- **Since first found:** **-60.6%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -60.8% vs IWM -2.8% = **-58.0 pts** vs IWM; direction -1 → excess +58.0% (57 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +71.2%, found day -19.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1712762/999999999526003696/9999999995-26-003696-index.htm))
 - **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -21.1%, found day +1.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1712762/999999999526003646/9999999995-26-003646-index.htm))
@@ -39,7 +40,8 @@ Every [ledger](../ledger/LEDGER.md) row for BIAF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.87 | -60.4% | -60.6% | -2.9% | +57.7% | 57 | live |
-| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.87 | -36.2% | -36.8% | -4.7% |  | 33 | live |
-| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.87 | +13.3% | +12.0% | +1.6% | -10.3% | 15 | live |
-| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $1.87 | +26.4% | +26.4% | -1.4% | -27.7% | 7 | live |
+| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.86 | -60.6% | -60.8% | -2.8% | +58.0% | 57 | live |
+| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.86 | -36.5% | -37.2% | -4.6% |  | 33 | live |
+| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.86 | +12.7% | +11.4% | +1.7% | -9.6% | 15 | live |
+| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $1.86 | +25.7% | +25.7% | -1.3% | -27.0% | 7 | live |
+| 2026-12-04 | `registration_effective` | -1 | +71.2% | -19.2% | $8.7M | $2.02 | $2.36 | $1.86 | -7.9% | -21.2% | -1.5% | +19.6% | 1 | live |

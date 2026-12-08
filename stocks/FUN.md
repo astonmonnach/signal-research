@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $11.03 (2026-12-08, ledger)
-- **Since first found:** **-5.0%** (found 2026-11-16 via `activist_13d` at $11.61). From the next open $11.55: -4.5% vs IWM -0.6% = **-3.9 pts** vs IWM; direction +1 → excess -3.9% (21 days)
+- **Latest price:** $11.02 (2026-12-08, ledger)
+- **Since first found:** **-5.1%** (found 2026-11-16 via `activist_13d` at $11.61). From the next open $11.55: -4.6% vs IWM -0.5% = **-4.1 pts** vs IWM; direction +1 → excess -4.1% (21 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **FUN**: H Partners bought another $4.08M (3 Dec scan) and $1.84M (4 Dec scan); 8.4%. TF1 fails (54.9% below the high). Tracked. ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (- **Tracked insider buys that fail TF1:** FIVN (CEO $1.5M, missed on 1 Dec, already +13.9%), KRT (CEO…) ([note](../research/daily/2026-12-08.md))
+- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1999001/000199900126000129/0001999001-26-000129-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1999001/000091957426008370/0000919574-26-008370-index.htm))
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1999001/000199900126000127/0001999001-26-000127-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md)**: Research: Research: Tue 24 Nov 2026 (- **WIX:** ValueAct 7% plus swaps; capital allocation, dividends and M&A; about $2.7B, +5.7% on the first…) ([note](../research/daily/2026-11-24.md))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1999001/000199900126000124/0001999001-26-000124-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **FUN**: director Jaffer (H Partners) bought another 550,000 at $11.13-11.91; H Partners now 7,725,000. ([triage](../watch/digests/2026-11-19-triage.md)) · Research: Research: Thu 19 Nov 2026 (- **Insider picks overall:** still 0 for 2 on calls, and the review found insider clusters lag similar…) ([note](../research/daily/2026-11-19.md))
@@ -33,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for FUN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `activist_13d` | +1 | +15.5% | +0.5% | $56.6M | $11.61 | $11.55 | $11.03 | -5.0% | -4.5% | -0.6% | -3.9% | 21 | live |
-| 2026-11-17 | `activist_13d` | 0 | +7.9% | -5.6% | $56.4M | $10.96 | $10.79 | $11.03 | +0.6% | +2.2% | +0.8% |  | 20 | live |
+| 2026-11-16 | `activist_13d` | +1 | +15.5% | +0.5% | $56.6M | $11.61 | $11.55 | $11.02 | -5.1% | -4.6% | -0.5% | -4.1% | 21 | live |
+| 2026-11-17 | `activist_13d` | 0 | +7.9% | -5.6% | $56.4M | $10.96 | $10.79 | $11.02 | +0.6% | +2.1% | +0.9% |  | 20 | live |

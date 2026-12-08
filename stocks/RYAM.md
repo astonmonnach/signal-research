@@ -101,8 +101,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $5.14 (2026-12-08, ledger) · 1d -2.2%, 5d -1.1%, 20d -9.6% (market context, 2026-12-08)
-- **Since first found:** **-36.9%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -36.9% vs IWM -3.5% = **-33.3 pts** vs IWM; direction +1 → excess -33.4% (70 days)
+- **Latest price:** $5.11 (2026-12-08, ledger) · 1d -2.6%, 5d -1.4%, 20d -9.9% (market context, 2026-12-08)
+- **Since first found:** **-37.2%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -37.2% vs IWM -3.4% = **-33.8 pts** vs IWM; direction +1 → excess -33.8% (70 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -114,6 +114,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 7 Dec
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **RYAM** (WATCH T001): review now "targeted to conclude in the first quarter of 2027"; board observers for Nantahala and Condire with a standstill. ([triage](../watch/digests/2026-12-02-triage.md)) · Filings: `8-K` 1 Dec · Research: Research: Wed 2 Dec 2026 (- **RYAM (WATCH T001):** the review is now "targeted to conclude in the first quarter of 2027", so the…) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: RYAM Appoints Detlef von Sehrwald of Condire Management and Jonathan Buba of Nantahala Capital, Both Top-Ten… (Business Wire) ([release](http://www.businesswire.com/news/home/20261201659193/en/RYAM-Appoints-Detlef-von-Sehrwald-of-Condire-Management-and-Jonathan-Buba-of-Nantahala-Capital-Both-Top-Ten-Shareholders-as-Board-Observers/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Market scan: 8-K trigger phrase "strategic alternatives, strategic review" (strategic review / alternatives) (5d before +19.7%, found day -5.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1597672/000114036126046395/ef20086946_8k.htm)) · Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Every event, at its actual time (RYAM (WATCH 05/10): peak +5.3% on 12 Oct (session 5), low -19.6% on 09 Nov, now -18.5%) ([note](../research/review/2026-11-10/EVENTS.md)) · Research: Two-month review, part 2: peaks and what happened at actual times (05/10 RYAM $6.98 +5.3% 12 Oct (5) -6.2% -19.6% 9 Nov -18.5% -22.6%) ([note](../research/review/2026-11-10/TIMES.md)) · Research: Two-month review: what we flagged, why, and what it did (5. **Nearly every big move came on a scheduled news day.** MOD, HMH, RYAM and MTUS lost most of their fall in…) ([note](../research/review/2026-11-10/REPORT.md))
@@ -131,6 +132,6 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.14 | -36.9% | -36.9% | -3.5% | -33.4% | 70 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.14 | -25.5% | -17.8% | -4.8% | -13.0% | 34 | live |
-| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $5.14 | -1.1% | -1.1% | -1.8% | +0.8% | 6 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.11 | -37.2% | -37.2% | -3.4% | -33.8% | 70 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.11 | -26.0% | -18.3% | -4.8% | -13.5% | 34 | live |
+| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $5.11 | -1.6% | -1.6% | -1.7% | +0.1% | 6 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $2.06 (2026-12-08, ledger)
-- **Since first found:** **-48.2%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -42.1% vs IWM -1.6% = **-40.5 pts** vs IWM; direction -1 → excess +40.5% (5 days)
+- **Latest price:** $2.08 (2026-12-08, ledger)
+- **Since first found:** **-47.7%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -41.6% vs IWM -1.5% = **-40.1 pts** vs IWM; direction -1 → excess +40.1% (5 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **AKAN**: priced 4 Dec, $12M of preferred with a $0.612 floor (up to 8.2x the shares). Register row updated. ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (- **New register rows:** VIVK (converting notes plus a 270M-share equity line; at the $1 line), BNGO ($25M…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **AKAN**: F-1 effective 1 Dec for preferred converting into up to 24.4M shares (about 10x outstanding); going concern. Register only until sold. ([triage](../watch/digests/2026-12-03-triage.md)) · Logged as `setup_supply_convertible_preferred` (direction 0): F-1 effective 1 Dec: up to 24.4M conversion shares (~10x outstanding); going concern; register only until the preferred is sold; source: daily research 3 Dec (research/daily/2026-12-03.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 3 Dec 2026 (2. AKAN: a registration for ten times the shares, but nothing sold yet) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +75.6%, found day -12.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1888014/999999999526003669/9999999995-26-003669-index.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **Repeat movers:** AKAN (4th time in the log), LVWR (3rd), BENF (2nd). ([triage](../watch/digests/2026-11-25-triage.md)) · Triage: **The ten:** JAGX +109% (manufacturing news on its split day), AKAN +102% (no news), BENF +101% (a debt lawsuit), LVWR +91% (no news), APUS +54%… ([triage](../watch/digests/2026-11-25-triage.md))
@@ -29,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for AKAN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $2.06 | -48.2% | -42.1% | -1.6% | +40.5% | 5 | live |
-| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $2.06 | -33.1% | -6.8% | -2.4% |  | 4 | live |
+| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $2.08 | -47.7% | -41.6% | -1.5% | +40.1% | 5 | live |
+| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $2.08 | -32.5% | -5.9% | -2.3% |  | 4 | live |

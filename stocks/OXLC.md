@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $5.43 (2026-12-08, ledger)
-- **Since first found:** **+5.3%** (found 2026-12-01 via `activist_13d` at $5.16). From the next open $5.25: +3.5% vs IWM -1.8% = **+5.3 pts** vs IWM; direction +1 → excess +5.3% (6 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $5.44 (2026-12-08, ledger)
+- **Since first found:** **+5.5%** (found 2026-12-01 via `activist_13d` at $5.16). From the next open $5.25: +3.6% vs IWM -1.7% = **+5.3 pts** vs IWM; direction +1 → excess +5.3% (6 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before +7.8%, found day +4.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1495222/000135445726001136/0001354457-26-001136-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **OXLC**: Saba new 13D at 5.65%, bought 5 Nov to 1 Dec at $4.85-5.14; Item 4 names the discount to NAV and "timing of any potential liquidation"… ([triage](../watch/digests/2026-12-02-triage.md)) · Logged as `activist_13d` (direction 0): Saba 5.65% new 13D, ~42-44% NAV discount; US closed-end fund, likely not buyable from the UK; tracked; source: daily research 2 Dec (research/daily/2026-12-02.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 2 Dec 2026 (- **OXLC:** Saba new 13D at a 42-44% discount to NAV; a US closed-end fund, most likely not buyable from the…) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +3.4%, found day +1.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1495222/000106299326006364/0001062993-26-006364-index.htm))
 
@@ -26,5 +27,6 @@ Every [ledger](../ledger/LEDGER.md) row for OXLC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `activist_13d` | +1 | +3.4% | +1.0% | $12.6M | $5.16 | $5.25 | $5.43 | +5.3% | +3.5% | -1.8% | +5.3% | 6 | live |
-| 2026-12-02 | `activist_13d` | 0 | +0.6% | +4.3% | $12.7M | $5.38 | $5.39 | $5.43 | +1.0% | +0.8% | -1.6% |  | 5 | live |
+| 2026-12-01 | `activist_13d` | +1 | +3.4% | +1.0% | $12.6M | $5.16 | $5.25 | $5.44 | +5.5% | +3.6% | -1.7% | +5.3% | 6 | live |
+| 2026-12-02 | `activist_13d` | 0 | +0.6% | +4.3% | $12.7M | $5.38 | $5.39 | $5.44 | +1.1% | +1.0% | -1.5% |  | 5 | live |
+| 2026-12-03 | `delisting` | 0 | +7.8% | +4.8% | $12.7M | $5.64 | $5.70 | $5.44 | -3.5% | -4.5% | -2.3% |  | 4 | live |

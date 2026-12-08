@@ -6,13 +6,14 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $10.32 (2026-12-08, ledger) · 1d +2.8%, 5d +7.0%, 20d +17.7% (market context, 2026-12-08)
-- **Since first found:** **+41.0%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +16.6% vs IWM +1.6% = **+15.0 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $10.31 (2026-12-08, ledger) · 1d +2.9%, 5d +7.1%, 20d +17.8% (market context, 2026-12-08)
+- **Since first found:** **+40.9%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +16.5% vs IWM +1.7% = **+14.8 pts** vs IWM; direction 0, tracked only (15 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: KNOP +7.0% 5d vs peer median -0.1%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: KNOP +7.1% 5d vs peer median +0.1%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: KNOP: 14:00 UK annual meeting IN LONDON, 1 Cabot Square (who may attend not stated; re-check, the 2025 one failed quorum)
   - Tue 22 Dec 2026: KNOP: annual meeting, 2pm UK (WATCH T024)
+  - Wed 30 Dec 2026: KNOP: Eli Knutsen dropdown ($114.5M from the sponsor) expected to close (WATCH T024)
   - Tue 2 Feb 2027: KNOP: Series A holders may force redemption (cash at 70% or units at 80% of issue price)
   - Thu 18 Feb 2027: KNOP: T024 deadline, 90 days after KNOT paid $12.50 for Astaris's units
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -21,7 +22,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-08](../scans/2026-12-08.md#press-releases)**: Press: KNOT Offshore Partners LP Issues Statement Regarding 683 Capital and Affiliated Entities’ Proxy Solicitation (Business Wire, published Mon 7 Dec) ([release](http://www.businesswire.com/news/home/20261207137970/en/KNOT-Offshore-Partners-LP-Issues-Statement-Regarding-683-Capital-and-Affiliated-Entities%E2%80%99-Proxy-Solicitation/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: KNOP: 683 Capital started its BLUE proxy card on 4 Dec; the Eli Knutsen dropdown ($114.5M) closes about 30 Dec. Calendar added. ([triage](../watch/digests/2026-12-08-triage.md)) · Press: KNOT Offshore Partners LP Issues Statement Regarding 683 Capital and Affiliated Entities’ Proxy Solicitation (Business Wire, published Mon 7 Dec) ([release](http://www.businesswire.com/news/home/20261207137970/en/KNOT-Offshore-Partners-LP-Issues-Statement-Regarding-683-Capital-and-Affiliated-Entities%E2%80%99-Proxy-Solicitation/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Filings: `6-K` 7 Dec, `SCHEDULE 13D/A` 7 Dec, `6-K` 3 Dec · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: KNOT Offshore Partners LP Earnings Release—Interim Results for the Period Ended September 30, 2026 (Business Wire, published Thu 3 Dec) ([release](http://www.businesswire.com/news/home/20261203018405/en/KNOT-Offshore-Partners-LP-Earnings-Release%E2%80%94Interim-Results-for-the-Period-Ended-September-30-2026/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Calendar: KNOP: JOIN 14:30 UK, Q3 results call (webcast, all interested parties invited) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **KNOP** (WATCH T024): 683 Capital proxy fight for 22 Dec. Not fired. ([triage](../watch/digests/2026-12-03-triage.md)) · Filings: `SCHEDULE 13D/A` 2 Dec · Research: Research: Thu 3 Dec 2026 (3. KNOP: the board fight goes to a proxy contest) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1564180/000108514626000962/0001085146-26-000962-index.htm))
@@ -40,6 +41,6 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.32 | +41.0% | +16.6% | +1.6% |  | 15 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.32 | +13.5% | +9.2% | -1.4% | +10.6% | 7 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.32 | +7.2% | +6.6% | -1.8% |  | 6 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.31 | +40.9% | +16.5% | +1.7% |  | 15 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.31 | +13.4% | +9.1% | -1.3% | +10.4% | 7 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.31 | +7.1% | +6.5% | -1.7% |  | 6 | live |

@@ -6,17 +6,20 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `event_incident` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $130.44 (2026-12-08, ledger)
-- **Since first found:** **-19.9%** (found 2026-11-13 via `event_incident` at $162.85). From the next open $159.02: -18.0% vs IWM -2.1% = **-15.9 pts** vs IWM; direction 0, tracked only (22 days)
+- **Latest price:** $129.79 (2026-12-08, ledger)
+- **Since first found:** **-20.3%** (found 2026-11-13 via `event_incident` at $162.85). From the next open $159.02: -18.4% vs IWM -2.0% = **-16.4 pts** vs IWM; direction 0, tracked only (22 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
+- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Wed 9 Dec 2026: NVDA: 10-Q due by the end of the late-filing extension (NT 10-Q 4 Dec: board investigation, material weaknesses; 5-day extension, arith)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: NVDA NT 10-Q (4 Dec): board investigation of the CEO's ties to a former Megaspeed executive, material weaknesses, re-checking controlled shipments in… ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
+- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md)**: Research: Research: Tue 24 Nov 2026 (- **NVDA:** the board "reinstated Jen-Hsun Huang as NVIDIA's President, Chief Executive Officer" on 22 Nov…) ([note](../research/daily/2026-11-24.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **NVDA**: Q3 revenue $115.8B (+103%), Data Center $107.6B; Q4 guide $130.0B ±3% with no China. Fell 2.9% on 18 Nov to $150.96; $148.38 today. ([triage](../watch/digests/2026-11-19-triage.md)) · Press: NVIDIA Announces Upcoming Event for Financial Community (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/19/3407166/0/en/nvidia-announces-upcoming-event-for-financial-community.html)) · Research: Research: Thu 19 Nov 2026 (- **NVDA:** Q3 $115.8B, Data Center $107.6B, Q4 guide $130.0B ±3% excluding China; -2.9% on 18 Nov.) ([note](../research/daily/2026-11-19.md))
 - **[2026-11-18](../scans/2026-11-18.md#press-releases)**: Press: Cantor Sets the Record Straight on Nvidia: Positions Are Hedges in Connection with Client Transactions, Not… (Business Wire) ([release](http://www.businesswire.com/news/home/20261118432563/en/Cantor-Sets-the-Record-Straight-on-Nvidia-Positions-Are-Hedges-in-Connection-with-Client-Transactions-Not-Material-Proprietary-Investments/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ)) · Press: NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout (GlobeNewswire, published Tue 17 Nov) ([release](https://www.globenewswire.com/news-release/2026/11/17/3405251/0/en/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout.html))
@@ -29,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for NVDA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `event_incident` | 0 | -8.5% | -2.0% | $38539.0M | $162.85 | $159.02 | $130.44 | -19.9% | -18.0% | -2.1% |  | 22 | live |
-| 2026-11-17 | `8k_lock_up` | 0 | -12.6% | -0.4% | $42375.8M | $155.46 | $159.19 | $130.44 | -16.1% | -18.1% | +0.8% |  | 20 | live |
+| 2026-11-13 | `event_incident` | 0 | -8.5% | -2.0% | $38539.0M | $162.85 | $159.02 | $129.79 | -20.3% | -18.4% | -2.0% |  | 22 | live |
+| 2026-11-17 | `8k_lock_up` | 0 | -12.6% | -0.4% | $42375.8M | $155.46 | $159.19 | $129.79 | -16.5% | -18.5% | +0.9% |  | 20 | live |

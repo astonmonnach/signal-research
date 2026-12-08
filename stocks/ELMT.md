@@ -104,10 +104,10 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `longterm_research` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $17.58 (2026-12-08, ledger) · 1d +0.0%, 5d -12.5%, 20d -20.3% (market context, 2026-12-08)
-- **Since first found:** **-10.5%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: -8.6% vs IWM -3.5% = **-5.0 pts** vs IWM; direction +1 → excess -5.0% (71 days)
+- **Latest price:** $17.64 (2026-12-08, ledger) · 1d +0.8%, 5d -11.8%, 20d -19.7% (market context, 2026-12-08)
+- **Since first found:** **-10.2%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: -8.3% vs IWM -3.4% = **-4.8 pts** vs IWM; direction +1 → excess -4.8% (71 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ELMT -12.5% 5d vs peer median +1.6%; peers didn't move with it. Peer groups: defence metals (4), SIC 3490 (7) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: ELMT -11.8% 5d vs peer median +1.3%; peers didn't move with it. Peer groups: defence metals (4), SIC 3490 (7) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -115,6 +115,7 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: ELMT: a director sold 177,641 shares on 2-7 Dec (not under a plan); -12.1%. T007 already fired. Note. ([triage](../watch/digests/2026-12-08-triage.md)) · Filings: `4` 8 Dec, `4` 4 Dec
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **ELMT** (watchlist): resale of 7,567,341 warrant shares held by the Department of War (5,675,506 at $0.001, 1,891,835 at $15.92), exercisable only… ([triage](../watch/digests/2026-12-02-triage.md)) · Market scan: registration declared effective (`EFFECT`) (5d before +9.8%, found day -0.4%) ([filing](https://www.sec.gov/Archives/edgar/data/2101698/999999999526003671/9999999995-26-003671-index.htm)) · Filings: `4` 2 Dec, `EFFECT` 1 Dec, `424B3` 1 Dec
 - **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `4` 27 Nov
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **Other:** ELMT resale S-1 (warrant shares not exercisable until Sep 2027); DMAC and KYMR priced offerings; PULM equity deficiency. ([triage](../watch/digests/2026-11-25-triage.md)) · Filings: `8-K` 24 Nov, `S-1` 24 Nov
@@ -145,8 +146,8 @@ Every [ledger](../ledger/LEDGER.md) row for ELMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-25 | `s1_dod_contract` | +1 | -10.2% | -0.5% | $26.4M | $19.64 | $19.23 | $17.58 | -10.5% | -8.6% | -3.5% | -5.0% | 71 | live |
-| 2026-10-05 | `longterm_research` | 0 | +12.7% | -3.8% | $29.1M | $21.29 | $21.63 | $17.58 | -17.4% | -18.7% | -4.9% |  | 63 | live |
-| 2026-11-10 | `longterm_research` | 0 | -0.6% | -11.9% | $10.6M | $19.38 | $20.29 | $17.58 | -9.3% | -13.4% | -4.5% |  | 27 | live |
-| 2026-11-24 | `share_registration` | -1 | -4.2% | -6.3% | $10.0M | $17.09 | $16.25 | $17.58 | +2.9% | +8.2% | +2.7% | -5.5% | 13 | live |
-| 2026-12-02 | `registration_effective` | -1 | +9.8% | -0.4% | $11.0M | $19.94 | $20.00 | $17.58 | -11.8% | -12.1% | -1.6% | +10.5% | 5 | live |
+| 2026-09-25 | `s1_dod_contract` | +1 | -10.2% | -0.5% | $26.4M | $19.64 | $19.23 | $17.64 | -10.2% | -8.3% | -3.4% | -4.8% | 71 | live |
+| 2026-10-05 | `longterm_research` | 0 | +12.7% | -3.8% | $29.1M | $21.29 | $21.63 | $17.64 | -17.1% | -18.4% | -4.8% |  | 63 | live |
+| 2026-11-10 | `longterm_research` | 0 | -0.6% | -11.9% | $10.6M | $19.38 | $20.29 | $17.64 | -9.0% | -13.1% | -4.3% |  | 27 | live |
+| 2026-11-24 | `share_registration` | -1 | -4.2% | -6.3% | $10.0M | $17.09 | $16.25 | $17.64 | +3.2% | +8.6% | +2.8% | -5.7% | 13 | live |
+| 2026-12-02 | `registration_effective` | -1 | +9.8% | -0.4% | $11.0M | $19.94 | $20.00 | $17.64 | -11.5% | -11.8% | -1.5% | +10.3% | 5 | live |
