@@ -1,0 +1,4 @@
+claim,quote,url,note
+WQEY: a deal to sell up to $17M of new shares (4 Dec),"Up to $17,000,000 of Ordinary Shares",https://www.sec.gov/Archives/edgar/data/1738699/000121390026126945/ea0313474-424b5_wiseqey.htm,"424B5 accepted 4 Dec 22:02 UTC (5:02pm ET); at-the-market agreement with Maxim dated 4 Dec"
+WQEY: closed at $11.00 on 3 Dec,"The last reported sale price of our Ordinary Shares on Nasdaq on December 3, 2026 was $11.00 per share",https://www.sec.gov/Archives/edgar/data/1738699/000121390026126945/ea0313474-424b5_wiseqey.htm,"25 Nov close $5.36 (IBKR daily bars), +105.2% in five sessions (arith; 26 Nov was a holiday)"
+WQEY: public float was $52.2M in October,"public float, was $52,181,838",https://www.sec.gov/Archives/edgar/data/1738699/000121390026126945/ea0313474-424b5_wiseqey.htm,"$17M is 32.6% of it (arith); the NSA quote is in research/evidence/2026-12-05-PQC.csv (checked by hand)"
