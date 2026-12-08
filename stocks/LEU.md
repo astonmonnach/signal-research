@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $76.39 (2026-12-08, ledger)
-- **Since first found:** **-39.9%** (found 2026-10-15 via `linked_peer` at $127.01). From the next open $123.65: -38.2% vs IWM -1.8% = **-36.5 pts** vs IWM; direction 0, tracked only (53 days)
+- **Latest price:** $76.68 (2026-12-08, ledger)
+- **Since first found:** **-39.6%** (found 2026-10-15 via `linked_peer` at $127.01). From the next open $123.65: -38.0% vs IWM -1.8% = **-36.2 pts** vs IWM; direction 0, tracked only (53 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for LEU ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -18.5% | +5.9% | $111.7M | $127.01 | $123.65 | $76.39 | -39.9% | -38.2% | -1.8% |  | 53 | live |
+| 2026-10-15 | `linked_peer` | 0 | -18.5% | +5.9% | $111.7M | $127.01 | $123.65 | $76.68 | -39.6% | -38.0% | -1.8% |  | 53 | live |

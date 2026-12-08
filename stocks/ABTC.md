@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
 - **Latest price:** $4.97 (2026-12-08, ledger)
-- **Since first found:** **-20.3%** (found 2026-11-04 via `8k_reverse_split` at $6.24). From the next open $6.09: -18.3% vs IWM -4.6% = **-13.7 pts** vs IWM; direction -1 → excess +13.7% (33 days)
+- **Since first found:** **-20.4%** (found 2026-11-04 via `8k_reverse_split` at $6.24). From the next open $6.09: -18.5% vs IWM -4.7% = **-13.8 pts** vs IWM; direction -1 → excess +13.8% (33 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -27,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for ABTC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | -14.7% | -5.6% | $7.1M | $6.24 | $6.09 | $4.97 | -20.3% | -18.3% | -4.6% | +13.7% | 33 | live |
-| 2026-12-08 | `setup_supply_atm` | 0 | +22.1% | +1.1% | $8.7M | $4.97 |  | $4.97 |  |  |  |  |  | pending |
+| 2026-11-04 | `8k_reverse_split` | -1 | -14.7% | -5.6% | $7.1M | $6.24 | $6.09 | $4.97 | -20.4% | -18.5% | -4.7% | +13.8% | 33 | live |
+| 2026-12-08 | `setup_supply_atm` | 0 | +22.1% | +0.9% | $8.7M | $4.97 |  | $4.97 |  |  |  |  |  | pending |
