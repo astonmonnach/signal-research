@@ -6,19 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $20.23 (2026-12-07, ledger)
-- **Since first found:** **-6.8%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: -3.7% vs IWM -0.2% = **-3.4 pts** vs IWM; direction 0, tracked only (20 days)
+- **Latest price:** $22.37 (2026-12-08, ledger)
+- **Since first found:** **+3.1%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +6.5% vs IWM -0.6% = **+7.1 pts** vs IWM; direction 0, tracked only (21 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 7 Dec 2026: LAB: CVR special dividend record date (paid 11 Dec if the Treeline merger closes; AVOID register)
-  - Mon 7 Dec 2026: LAB: expected CVR record date (Treeline merger)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md)**: Calendar: LAB: CVR special dividend record date (paid 11 Dec if the Treeline merger closes; AVOID register) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: LAB: expected CVR record date (Treeline merger) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008336/0000919574-26-008336-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#new-setups)**: Logged as `8k_merger_agreement` (direction 0): Treeline merger, CVR record 7 Dec; tracked; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **LAB:** Treeline merger; CVR record date expected 7 Dec; the buyer, Casdin, is conflicted. Tracked.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008286/0000919574-26-008286-index.htm))
@@ -39,7 +38,7 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $20.23 | -6.8% | -3.7% | -0.2% |  | 20 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $20.23 | -5.2% | -8.2% | +3.1% | +11.3% | 17 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $20.23 | -8.2% | -8.2% | -0.1% |  | 10 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $20.23 | -8.5% | -7.9% | -1.4% |  | 5 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $22.37 | +3.1% | +6.5% | -0.6% |  | 21 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $22.37 | +4.8% | +1.4% | +2.7% | +1.2% | 18 | live |
+| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $22.37 | +1.4% | +1.4% | -0.5% |  | 11 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $22.37 | +1.2% | +1.8% | -1.8% |  | 6 | live |

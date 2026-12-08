@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $15.67 (2026-12-07, ledger) · 1d -0.2%, 5d +0.4%, 20d +0.1% (market context, 2026-12-07)
-- **Since first found:** **+0.4%** (found 2026-10-28 via `8k_merger_agreement` at $15.61). From the next open $15.61: +0.4% vs IWM -3.9% = **+4.3 pts** vs IWM; direction 0, tracked only (39 days)
+- **Latest price:** $15.70 (2026-12-08, ledger) · 1d +0.2%, 5d +0.5%, 20d +0.1% (market context, 2026-12-08)
+- **Since first found:** **+0.6%** (found 2026-10-28 via `8k_merger_agreement` at $15.61). From the next open $15.61: +0.6% vs IWM -4.3% = **+4.8 pts** vs IWM; direction 0, tracked only (40 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.4% vs peer median -3.2%). Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** no flag (self 5d +0.5% vs peer median -3.0%). Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -43,7 +43,7 @@ Every [ledger](../ledger/LEDGER.md) row for ULBI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `8k_merger_agreement` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.67 | +0.4% | +0.4% | -3.9% |  | 39 | live |
-| 2026-10-28 | `merger_arb` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.67 | +0.4% | +0.4% | -3.9% |  | 39 | live |
-| 2026-10-28 | `tender_third_party` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.67 | +0.4% | +0.4% | -3.9% |  | 39 | live |
-| 2026-11-13 | `tender_third_party` | 0 | +1.0% | -0.3% | $4.3M | $15.73 | $15.71 | $15.67 | -0.4% | -0.2% | -1.7% |  | 21 | live |
+| 2026-10-28 | `8k_merger_agreement` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.70 | +0.6% | +0.6% | -4.3% |  | 40 | live |
+| 2026-10-28 | `merger_arb` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.70 | +0.6% | +0.6% | -4.3% |  | 40 | live |
+| 2026-10-28 | `tender_third_party` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.70 | +0.6% | +0.6% | -4.3% |  | 40 | live |
+| 2026-11-13 | `tender_third_party` | 0 | +1.0% | -0.3% | $4.3M | $15.73 | $15.71 | $15.70 | -0.2% | -0.1% | -2.1% |  | 22 | live |

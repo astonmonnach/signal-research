@@ -4,6 +4,7 @@ One file per date with everything the pipeline found that day: S1 contract signa
 
 | date | S1 signals (DoD awards) | watchlist filings | market-wide items | press (watch / keyword) | new setups | triage (worth / dismissed) |
 |---|---|---|---|---|---|---|
+| [Tue 8 Dec 2026](2026-12-08.md) | – | – | – | 5 / 2 | – | – |
 | [Mon 7 Dec 2026](2026-12-07.md) | – | – | – | 4 / 9 | – | – |
 | [Sat 5 Dec 2026](2026-12-05.md) | – | – | – | 1 / 1 | – | – |
 | [Fri 4 Dec 2026](2026-12-04.md) | – | – | – | 7 / 5 | – | – |

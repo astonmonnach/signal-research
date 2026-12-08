@@ -22,8 +22,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.334 (2026-12-07, ledger)
-- **Since first found:** **-35.2%** (found 2026-10-04 via `setup_supply_deficiency` at $0.516). From the next open $0.491: -31.9% vs IWM -3.7% = **-28.2 pts** vs IWM; direction 0, tracked only (63 days)
+- **Latest price:** $0.327 (2026-12-08, ledger)
+- **Since first found:** **-36.7%** (found 2026-10-04 via `setup_supply_deficiency` at $0.516). From the next open $0.491: -33.5% vs IWM -4.1% = **-29.4 pts** vs IWM; direction 0, tracked only (64 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -40,4 +40,4 @@ Every [ledger](../ledger/LEDGER.md) row for GXAI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -11.1% | -2.8% | $143k ⚠ | $0.516 | $0.491 | $0.334 | -35.2% | -31.9% | -3.7% |  | 63 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -11.1% | -2.8% | $143k ⚠ | $0.516 | $0.491 | $0.327 | -36.7% | -33.5% | -4.1% |  | 64 | live |

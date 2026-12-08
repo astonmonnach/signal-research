@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.63 (2026-12-07, ledger)
-- **Since first found:** **+1.9%** (found 2026-12-01 via `setup_supply_atm` at $1.60). From the next open $1.58: +3.2% vs IWM -1.4% = **+4.6 pts** vs IWM; direction 0, tracked only (5 days)
+- **Latest price:** $1.66 (2026-12-08, ledger)
+- **Since first found:** **+4.1%** (found 2026-12-01 via `setup_supply_atm` at $1.60). From the next open $1.58: +5.4% vs IWM -1.8% = **+7.2 pts** vs IWM; direction 0, tracked only (6 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for PACB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `setup_supply_atm` | 0 | +1.2% | -3.0% | $23.1M | $1.60 | $1.58 | $1.63 | +1.9% | +3.2% | -1.4% |  | 5 | live |
+| 2026-12-01 | `setup_supply_atm` | 0 | +1.2% | -3.0% | $23.1M | $1.60 | $1.58 | $1.66 | +4.1% | +5.4% | -1.8% |  | 6 | live |

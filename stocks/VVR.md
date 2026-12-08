@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $2.82 (2026-12-07, ledger) · 1d +0.4%, 5d -0.3%, 20d -2.8% (market context, 2026-12-07)
-- **Since first found:** **-1.4%** (found 2026-11-04 via `activist_13d` at $2.86). From the next open $2.84: -0.7% vs IWM -4.3% = **+3.6 pts** vs IWM; direction +1 → excess +3.6% (32 days)
+- **Latest price:** $2.81 (2026-12-08, ledger) · 1d +0.0%, 5d -0.3%, 20d -2.8% (market context, 2026-12-08)
+- **Since first found:** **-1.7%** (found 2026-11-04 via `activist_13d` at $2.86). From the next open $2.84: -1.0% vs IWM -4.7% = **+3.7 pts** vs IWM; direction +1 → excess +3.7% (33 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 2 Mar 2027: VVR: Rule 14a-8 proposal deadline for the 2027 meeting (Saba 13D, T022)
   - Thu 6 May 2027: VVR: advance-notice window for nominations closes (T022 deadline)
@@ -33,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for VVR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `activist_13d` | +1 | -1.1% | +1.4% | $2.8M | $2.86 | $2.84 | $2.82 | -1.4% | -0.7% | -4.3% | +3.6% | 32 | live |
-| 2026-11-05 | `activist_13d` | 0 | +1.1% | -0.3% | $2.8M | $2.85 | $2.86 | $2.82 | -1.1% | -1.4% | -0.2% |  | 31 | live |
-| 2026-11-06 | `activist_13d` | 0 | -1.0% | +1.8% | $3.0M | $2.90 | $2.89 | $2.82 | -2.8% | -2.4% | -2.2% |  | 28 | live |
+| 2026-11-04 | `activist_13d` | +1 | -1.1% | +1.4% | $2.8M | $2.86 | $2.84 | $2.81 | -1.7% | -1.0% | -4.7% | +3.7% | 33 | live |
+| 2026-11-05 | `activist_13d` | 0 | +1.1% | -0.3% | $2.8M | $2.85 | $2.86 | $2.81 | -1.4% | -1.7% | -0.6% |  | 32 | live |
+| 2026-11-06 | `activist_13d` | 0 | -1.0% | +1.8% | $3.0M | $2.90 | $2.89 | $2.81 | -3.0% | -2.7% | -2.6% |  | 29 | live |
