@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d_not_activism` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `insider_cluster` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $2.12 (2026-12-07, ledger) · 1d -12.9%, 5d +7.3%, 20d +11.3% (market context, 2026-12-07)
-- **Since first found:** **-35.8%** (found 2026-10-08 via `activist_13d` at $3.31). From the next open $3.26: -34.8% vs IWM -2.4% = **-32.4 pts** vs IWM; direction +1 → excess -32.4% (59 days)
+- **Latest price:** $2.03 (2026-12-08, ledger) · 1d -4.5%, 5d -14.7%, 20d +4.6% (market context, 2026-12-08)
+- **Since first found:** **-38.7%** (found 2026-10-08 via `activist_13d` at $3.31). From the next open $3.26: -37.7% vs IWM -2.8% = **-34.9 pts** vs IWM; direction +1 → excess -34.9% (60 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: FEAM +7.3% 5d vs peer median -0.2%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-07)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 7 Dec 2026: FEAM: annual meeting (equity plan share increase)
+- **Peers / sympathy:** solo_move: FEAM -14.7% 5d vs peer median -1.7%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md)**: Calendar: FEAM: annual meeting (equity plan share increase) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `4` 20 Nov · Research: Research: Sat 21 Nov 2026 (- FEAM: CEO, 514 shares.) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-20](../scans/2026-11-20.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1888654/000191153726000011/0001911537-26-000011-index.htm))
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **FEAM** (watchlist): "there continues to exist substantial doubt". The scan wrongly listed it as "an earlier doubt is said to be over" (fixed, rule… ([triage](../watch/digests/2026-11-17-triage.md)) · Triage: **New AVOID register rows (11):** TE (public #17), CTGO, STEM, NFE, OPTX, TCRT, FEAM (takeable); SOS, FRTT, LINK, ENLV (not takeable). ([triage](../watch/digests/2026-11-17-triage.md)) · Filings: `10-Q` 16 Nov · Research: Research: Tue 17 Nov 2026 (**Headline:** A catch-up run covering Friday 13 and Monday 16 Nov. **T1 Energy (TE) is public AVOID #17**: it…) ([note](../research/daily/2026-11-17.md))
@@ -37,6 +37,6 @@ Every [ledger](../ledger/LEDGER.md) row for FEAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `activist_13d` | +1 | -7.7% | +6.4% | $3.4M | $3.31 | $3.26 | $2.12 | -35.8% | -34.8% | -2.4% | -32.4% | 59 | live |
-| 2026-10-12 | `holder_13d_not_activism` | 0 | -6.2% | -8.2% | $3.9M | $3.34 | $3.32 | $2.12 | -36.4% | -36.0% | -2.4% |  | 55 | live |
-| 2026-10-14 | `insider_cluster` | 0 | -12.8% | -6.7% | $3.8M | $3.06 | $3.00 | $2.12 | -30.6% | -29.2% | +0.0% |  | 53 | live |
+| 2026-10-08 | `activist_13d` | +1 | -7.7% | +6.4% | $3.4M | $3.31 | $3.26 | $2.03 | -38.7% | -37.7% | -2.8% | -34.9% | 60 | live |
+| 2026-10-12 | `holder_13d_not_activism` | 0 | -6.2% | -8.2% | $3.9M | $3.34 | $3.32 | $2.03 | -39.2% | -38.9% | -2.7% |  | 56 | live |
+| 2026-10-14 | `insider_cluster` | 0 | -12.8% | -6.7% | $3.8M | $3.06 | $3.00 | $2.03 | -33.7% | -32.3% | -0.4% |  | 54 | live |

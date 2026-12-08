@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d_not_activism` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $3.76 (2026-12-07, ledger)
-- **Since first found:** **-7.2%** (found 2026-10-26 via `activist_13d` at $4.05). From the next open $4.25: -11.5% vs IWM -2.4% = **-9.2 pts** vs IWM; direction +1 → excess -9.2% (41 days)
+- **Latest price:** $3.79 (2026-12-08, ledger)
+- **Since first found:** **-6.4%** (found 2026-10-26 via `activist_13d` at $4.05). From the next open $4.25: -10.8% vs IWM -2.7% = **-8.1 pts** vs IWM; direction +1 → excess -8.1% (42 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -26,5 +26,5 @@ Every [ledger](../ledger/LEDGER.md) row for AZUL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `activist_13d` | +1 | -8.2% | -32.6% | $1.1M | $4.05 | $4.25 | $3.76 | -7.2% | -11.5% | -2.4% | -9.2% | 41 | live |
-| 2026-10-27 | `holder_13d_not_activism` | 0 | -37.5% | -14.6% | $1.3M | $3.46 | $3.47 | $3.76 | +8.7% | +8.4% | -3.2% |  | 40 | live |
+| 2026-10-26 | `activist_13d` | +1 | -8.2% | -32.6% | $1.1M | $4.05 | $4.25 | $3.79 | -6.4% | -10.8% | -2.7% | -8.1% | 42 | live |
+| 2026-10-27 | `holder_13d_not_activism` | 0 | -37.5% | -14.6% | $1.3M | $3.46 | $3.47 | $3.79 | +9.5% | +9.2% | -3.6% |  | 41 | live |

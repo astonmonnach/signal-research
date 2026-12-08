@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-11-01 (daily research 30 Oct, written 1 Nov (research/daily/2026-10-30.md)); `tender_issuer_buyback` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.83 (2026-12-07, ledger) · 1d -0.8%, 5d +0.8%, 20d +12.0% (market context, 2026-12-07)
-- **Since first found:** **-5.9%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: -3.4% vs IWM -3.7% = **+0.3 pts** vs IWM; direction +1 → excess +0.3% (38 days)
+- **Latest price:** $1.85 (2026-12-08, ledger) · 1d +1.1%, 5d +0.8%, 20d +9.8% (market context, 2026-12-08)
+- **Since first found:** **-4.9%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: -2.4% vs IWM -4.1% = **+1.7 pts** vs IWM; direction +1 → excess +1.7% (39 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.8% vs peer median +0.5%). Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** no flag (self 5d +0.8% vs peer median +1.9%). Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: SEER: $40M tender at $2.05-2.35 expires 5pm New York
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -41,8 +41,8 @@ Every [ledger](../ledger/LEDGER.md) row for SEER ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_strategic_review` | +1 | -2.0% | -2.5% | $390k | $1.94 | $1.89 | $1.83 | -5.9% | -3.4% | -3.7% | +0.3% | 38 | live |
-| 2026-11-01 | `below_cash` | 0 | -1.5% | -13.4% | $411k | $1.68 | $1.68 | $1.83 | +8.6% | +8.6% | -3.6% |  | 35 | live |
-| 2026-11-02 | `activist_13d` | +1 | -14.7% | +3.0% | $378k | $1.73 | $1.75 | $1.83 | +5.5% | +4.3% | -3.0% | +7.3% | 34 | live |
-| 2026-11-30 | `tender_issuer_buyback` | +1 | +3.2% | +26.6% | $1.5M | $1.81 | $1.83 | $1.83 | +0.8% | -0.3% | -1.0% | +0.7% | 6 | live |
-| 2026-12-01 | `tender_issuer_buyback` | 0 | +33.1% | +1.1% | $1.5M | $1.83 | $1.85 | $1.83 | -0.3% | -1.4% | -1.4% |  | 5 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | -2.0% | -2.5% | $390k | $1.94 | $1.89 | $1.85 | -4.9% | -2.4% | -4.1% | +1.7% | 39 | live |
+| 2026-11-01 | `below_cash` | 0 | -1.5% | -13.4% | $411k | $1.68 | $1.68 | $1.85 | +9.8% | +9.8% | -4.0% |  | 36 | live |
+| 2026-11-02 | `activist_13d` | +1 | -14.7% | +3.0% | $378k | $1.73 | $1.75 | $1.85 | +6.7% | +5.4% | -3.4% | +8.8% | 35 | live |
+| 2026-11-30 | `tender_issuer_buyback` | +1 | +3.2% | +26.6% | $1.5M | $1.81 | $1.83 | $1.85 | +1.9% | +0.8% | -1.4% | +2.2% | 7 | live |
+| 2026-12-01 | `tender_issuer_buyback` | 0 | +33.1% | +1.1% | $1.5M | $1.83 | $1.85 | $1.85 | +0.8% | -0.3% | -1.8% |  | 6 | live |

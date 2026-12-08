@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `below_cash` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $1.07 (2026-12-07, ledger)
-- **Since first found:** **-18.9%** (found 2026-11-06 via `below_cash` at $1.32). From the next open $1.32: -18.9% vs IWM -2.2% = **-16.8 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $1.03 (2026-12-08, ledger)
+- **Since first found:** **-22.0%** (found 2026-11-06 via `below_cash` at $1.32). From the next open $1.32: -22.0% vs IWM -2.6% = **-19.4 pts** vs IWM; direction 0, tracked only (29 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for NNDM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `below_cash` | 0 | -9.7% | +5.2% | $1.8M | $1.32 | $1.32 | $1.07 | -18.9% | -18.9% | -2.2% |  | 28 | live |
+| 2026-11-06 | `below_cash` | 0 | -9.7% | +5.2% | $1.8M | $1.32 | $1.32 | $1.03 | -22.0% | -22.0% | -2.6% |  | 29 | live |

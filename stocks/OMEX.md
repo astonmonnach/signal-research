@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $11.40 (2026-12-07, ledger)
-- **Since first found:** **+1681.2%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +1698.1% vs IWM -0.1% = **+1698.2 pts** vs IWM; direction 0, tracked only (49 days)
+- **Latest price:** $12.49 (2026-12-08, ledger)
+- **Since first found:** **+1851.3%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +1869.8% vs IWM -0.5% = **+1870.3 pts** vs IWM; direction 0, tracked only (50 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 7 Dec 2026: OMEX: ex-date for the ORM liquidating trust units (legacy holders); AOM merger closing around 9 Dec
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md)**: Calendar: OMEX: ex-date for the ORM liquidating trust units (legacy holders); AOM merger closing around 9 Dec ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **OMEX**: AOM merger approved, closing about 9 Dec, trust ex-date 7 Dec. ([triage](../watch/digests/2026-12-03-triage.md)) · Press: Odyssey Marine Exploration Stockholders Approve Merger with American Ocean Minerals Corporation (Business Wire) ([release](http://www.businesswire.com/news/home/20261202248241/en/Odyssey-Marine-Exploration-Stockholders-Approve-Merger-with-American-Ocean-Minerals-Corporation/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Logged as `8k_merger_agreement` (direction 0): AOM merger approved, closing ~9 Dec; trust-unit ex-date 7 Dec; lock-ups end ~Feb-Mar 2027 (arith); tracked; source: daily research 3 Dec (research/daily/2026-12-03.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 3 Dec 2026 (- **OMEX:** holders approved the AOM merger (closing around 9 Dec; legacy holders keep 7.5%, arith).…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before +23.7%, found day +11.0%) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/d359104d8k.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **OMEX:** existing holders will own 6.6% after the merger (supply). ([triage](../watch/digests/2026-11-25-triage.md))
@@ -31,7 +31,7 @@ Every [ledger](../ledger/LEDGER.md) row for OMEX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $11.40 | +1681.2% | +1698.1% | -0.1% |  | 49 | live |
-| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $11.40 | +29.1% | +32.9% | +3.1% |  | 12 | live |
-| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $11.40 | +7.5% | +6.2% | -1.2% |  | 4 | live |
-| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $11.40 | +13.0% | +10.2% | -2.0% |  | 3 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $12.49 | +1851.3% | +1869.8% | -0.5% |  | 50 | live |
+| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $12.49 | +41.4% | +45.5% | +2.7% |  | 13 | live |
+| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $12.49 | +17.8% | +16.4% | -1.6% |  | 5 | live |
+| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $12.49 | +23.8% | +20.8% | -2.4% |  | 4 | live |

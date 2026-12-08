@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $81.51 (2026-12-07, ledger)
-- **Since first found:** **-3.4%** (found 2026-10-05 via `longterm_research` at $84.35). From the next open $85.34: -4.5% vs IWM -4.6% = **+0.1 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $84.57 (2026-12-08, ledger)
+- **Since first found:** **+0.3%** (found 2026-10-05 via `longterm_research` at $84.35). From the next open $85.34: -0.9% vs IWM -4.9% = **+4.0 pts** vs IWM; direction 0, tracked only (63 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#press-releases)**: Press: The Aaon Group Announces Completion of Prior $100 Million Share Repurchase Program and Approval of Additional… (PR Newswire, published Mon 7 Dec) ([release](https://www.prnewswire.com/news-releases/the-aaon-group-announces-completion-of-prior-100-million-share-repurchase-program-and-approval-of-additional-400-million-share-repurchase-program-302959606.html))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: 8-K trigger phrase "tender offer" (tender offer) (5d before +44.8%, found day +1.8%) ([filing](https://www.sec.gov/Archives/edgar/data/824142/000162828026073758/aaon-2ndarloanagreementfin.htm))
 - **[2026-11-10](../scans/2026-11-10.md#press-releases)**: Press: The Aaon Group Announces Quarterly Cash Dividend (PR Newswire) ([release](https://www.prnewswire.com/news-releases/the-aaon-group-announces-quarterly-cash-dividend-302934292.html)) · Research: Two-month review: what we flagged, why, and what it did (- **The 5 Oct "long-term" names** (MTUS, MP, UAMY, VRT, AAON, CLF, PUSA, ELMT) were 13.6 points behind…) ([note](../research/review/2026-11-10/REPORT.md))
 - **[2026-11-09](../scans/2026-11-09.md#market-wide-scan)**: Market scan: 8-K trigger phrase "non-reliance on past accounts (Item 4.02)" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/824142/000082414226000083/aaon-20261109.htm))
@@ -29,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for AAON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -6.5% | +1.3% | $95.0M | $84.35 | $85.34 | $81.51 | -3.4% | -4.5% | -4.6% |  | 62 | live |
-| 2026-11-13 | `8k_tender_offer` | 0 | +44.8% | +1.8% | $107.7M | $80.25 | $78.88 | $81.51 | +1.6% | +3.3% | -1.7% |  | 21 | live |
+| 2026-10-05 | `longterm_research` | 0 | -6.5% | +1.3% | $95.0M | $84.35 | $85.34 | $84.57 | +0.3% | -0.9% | -4.9% |  | 63 | live |
+| 2026-11-13 | `8k_tender_offer` | 0 | +44.8% | +1.8% | $107.7M | $80.25 | $78.88 | $84.57 | +5.4% | +7.2% | -2.1% |  | 22 | live |

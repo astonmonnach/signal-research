@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $2.12 (2026-12-07, ledger)
-- **Since first found:** **-46.7%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -40.5% vs IWM -1.2% = **-39.2 pts** vs IWM; direction -1 → excess +39.2% (4 days)
+- **Latest price:** $2.06 (2026-12-08, ledger)
+- **Since first found:** **-48.2%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -42.1% vs IWM -1.6% = **-40.5 pts** vs IWM; direction -1 → excess +40.5% (5 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for AKAN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $2.12 | -46.7% | -40.5% | -1.2% | +39.2% | 4 | live |
-| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $2.12 | -31.2% | -4.1% | -2.0% |  | 3 | live |
+| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $2.06 | -48.2% | -42.1% | -1.6% | +40.5% | 5 | live |
+| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $2.06 | -33.1% | -6.8% | -2.4% |  | 4 | live |

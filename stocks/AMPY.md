@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $3.36 (2026-12-07, ledger)
-- **Since first found:** **-22.6%** (found 2026-10-14 via `linked_peer` at $4.34). From the next open $4.34: -22.6% vs IWM +0.0% = **-22.6 pts** vs IWM; direction 0, tracked only (53 days)
+- **Latest price:** $3.33 (2026-12-08, ledger)
+- **Since first found:** **-23.4%** (found 2026-10-14 via `linked_peer` at $4.34). From the next open $4.34: -23.4% vs IWM -0.4% = **-23.0 pts** vs IWM; direction 0, tracked only (54 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -26,5 +26,5 @@ Every [ledger](../ledger/LEDGER.md) row for AMPY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `linked_peer` | 0 | +2.9% | -5.9% | $2.1M | $4.34 | $4.34 | $3.36 | -22.6% | -22.6% | +0.0% |  | 53 | live |
-| 2026-11-09 | `8k_strategic_review` | +1 | -22.0% | -3.9% | $2.5M | $3.20 | $3.63 | $3.36 | +5.0% | -7.4% | -3.0% | -4.5% | 27 | live |
+| 2026-10-14 | `linked_peer` | 0 | +2.9% | -5.9% | $2.1M | $4.34 | $4.34 | $3.33 | -23.4% | -23.4% | -0.4% |  | 54 | live |
+| 2026-11-09 | `8k_strategic_review` | +1 | -22.0% | -3.9% | $2.5M | $3.20 | $3.63 | $3.33 | +3.9% | -8.4% | -3.4% | -5.0% | 28 | live |
