@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `other` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $11.91 (2026-12-08, ledger)
-- **Since first found:** **-4.6%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -4.3% vs IWM -0.3% = **-4.0 pts** vs IWM; direction 0, tracked only (19 days)
+- **Latest price:** $11.90 (2026-12-08, ledger)
+- **Since first found:** **-4.7%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -4.3% vs IWM -0.1% = **-4.2 pts** vs IWM; direction 0, tracked only (19 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: INR 13D/As: sponsor registration rights plus an S-3 filed 1 Dec (Quantum 17%, Carnelian 5.3%). Future resale supply; note. ([triage](../watch/digests/2026-12-08-triage.md))
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/2029118/000119312526487079/0001193125-26-487079-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before +11.7%, found day +2.5%) ([filing](https://www.sec.gov/Archives/edgar/data/2029118/000087666126000981/0000876661-26-000981-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Infinity Natural Resources Completes Previously Announced Corporate Reorganization (Business Wire) ([release](http://www.businesswire.com/news/home/20261201675055/en/Infinity-Natural-Resources-Completes-Previously-Announced-Corporate-Reorganization/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/2029118/000162828026076515/0001628280-26-076515-index.htm)) · Calendar: INR: Up-C reorganization closes (TRA waived; members locked up 180 days); new INR trades 2 Dec ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2029118/000202911826000138/0002029118-26-000138-index.htm))
@@ -29,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for INR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $11.91 | -4.6% | -4.3% | -0.3% |  | 19 | live |
-| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $11.91 | +1.4% | +2.9% | +2.7% |  | 18 | live |
-| 2026-12-02 | `delisting` | 0 | +11.7% | +2.5% | $3.8M | $12.58 | $12.52 | $11.91 | -5.3% | -4.9% | -1.6% |  | 5 | live |
+| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $11.90 | -4.7% | -4.3% | -0.1% |  | 19 | live |
+| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $11.90 | +1.4% | +2.9% | +2.8% |  | 18 | live |
+| 2026-12-02 | `delisting` | 0 | +11.7% | +2.5% | $3.8M | $12.58 | $12.52 | $11.90 | -5.4% | -5.0% | -1.5% |  | 5 | live |

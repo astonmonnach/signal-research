@@ -86,9 +86,9 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-30 (watchlist)
-- **Latest price:** $111.93 (2026-12-08, ledger) · 1d +3.3%, 5d -2.4%, 20d -17.0% (market context, 2026-12-08)
-- **Since first found:** **-42.1%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -42.0% vs IWM -2.5% = **-39.5 pts** vs IWM; direction 0, tracked only (68 days)
-- **Peers / sympathy:** no flag (self 5d -2.4% vs peer median +3.9%). Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Latest price:** $113.42 (2026-12-08, ledger) · 1d +4.2%, 5d -1.5%, 20d -16.3% (market context, 2026-12-08)
+- **Since first found:** **-41.3%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -41.3% vs IWM -2.4% = **-38.8 pts** vs IWM; direction 0, tracked only (68 days)
+- **Peers / sympathy:** no flag (self 5d -1.5% vs peer median +4.1%). Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -96,6 +96,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 7 Dec, `4` 7 Dec, `144` ×4 7 Dec, `144` 3 Dec
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `4` ×6 25 Nov
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **TWST:** the CAO sold 8,275 at $104.03. **PTC:** Form 144 from vested stock. ([triage](../watch/digests/2026-11-25-triage.md)) · Filings: `4` 24 Nov, `144` 24 Nov
 - **[2026-11-24](../scans/2026-11-24.md#watchlist-filings)**: Filings: `4` 23 Nov, `144` ×6 23 Nov
@@ -128,4 +129,4 @@ Every [ledger](../ledger/LEDGER.md) row for TWST ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-30 | `idea_overhang` | 0 | +13.1% | +3.8% | $350.5M | $193.24 | $193.10 | $111.93 | -42.1% | -42.0% | -2.5% |  | 68 | live |
+| 2026-09-30 | `idea_overhang` | 0 | +13.1% | +3.8% | $350.5M | $193.24 | $193.10 | $113.42 | -41.3% | -41.3% | -2.4% |  | 68 | live |

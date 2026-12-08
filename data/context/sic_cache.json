@@ -42705,8 +42705,10 @@
    "sic": "7372"
   },
   "1533615": {
-   "fetched": "2026-10-07",
-   "sic": "6798"
+   "fetched": "2026-12-08",
+   "name": "Chiron Real Estate Inc.",
+   "sic": "6798",
+   "sic_description": "Real Estate Investment Trusts"
   },
   "1533758": {
    "fetched": "2026-10-19",
@@ -45053,8 +45055,10 @@
    "sic": "1400"
   },
   "1591670": {
-   "fetched": "2026-10-07",
-   "sic": "6798"
+   "fetched": "2026-12-08",
+   "name": "Farmland Partners Inc.",
+   "sic": "6798",
+   "sic_description": "Real Estate Investment Trusts"
   },
   "1591768": {
    "fetched": "2026-11-09",
@@ -49661,8 +49665,10 @@
    "sic": "2836"
   },
   "1711375": {
-   "fetched": "2026-10-23",
-   "sic": "3241"
+   "fetched": "2026-12-08",
+   "name": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+   "sic": "3241",
+   "sic_description": "Cement, Hydraulic"
   },
   "1711485": {
    "fetched": "2026-10-08",
@@ -49917,8 +49923,10 @@
    "sic": "6798"
   },
   "1717547": {
-   "fetched": "2026-10-07",
-   "sic": "6798"
+   "fetched": "2026-12-08",
+   "name": "BrightSpire Capital, Inc.",
+   "sic": "6798",
+   "sic_description": "Real Estate Investment Trusts"
   },
   "1718108": {
    "fetched": "2026-10-04",
@@ -54975,8 +54983,10 @@
    "sic": "8742"
   },
   "1854587": {
-   "fetched": "2026-10-08",
-   "sic": "7372"
+   "fetched": "2026-12-08",
+   "name": "Cellebrite DI Ltd.",
+   "sic": "7372",
+   "sic_description": "Services-Prepackaged Software"
   },
   "1854640": {
    "fetched": "2026-10-27",

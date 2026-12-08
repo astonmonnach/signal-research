@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $29.31 (2026-12-08, ledger)
-- **Since first found:** **-26.4%** (found 2026-11-05 via `8k_lock_up` at $39.84). From the next open $39.12: -25.1% vs IWM -0.6% = **-24.5 pts** vs IWM; direction 0, tracked only (32 days)
+- **Latest price:** $29.43 (2026-12-08, ledger)
+- **Since first found:** **-26.1%** (found 2026-11-05 via `8k_lock_up` at $39.84). From the next open $39.12: -24.8% vs IWM -0.5% = **-24.3 pts** vs IWM; direction 0, tracked only (32 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for CVI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `8k_lock_up` | 0 | -24.6% | -7.4% | $86.8M | $39.84 | $39.12 | $29.31 | -26.4% | -25.1% | -0.6% |  | 32 | live |
-| 2026-11-06 | `setup_supply_resale` | 0 | -29.9% | -4.3% | $91.0M | $38.13 | $38.40 | $29.31 | -23.1% | -23.7% | -2.5% |  | 29 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | -24.6% | -7.4% | $86.8M | $39.84 | $39.12 | $29.43 | -26.1% | -24.8% | -0.5% |  | 32 | live |
+| 2026-11-06 | `setup_supply_resale` | 0 | -29.9% | -4.3% | $91.0M | $38.13 | $38.40 | $29.43 | -22.8% | -23.4% | -2.4% |  | 29 | live |

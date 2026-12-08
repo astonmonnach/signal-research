@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $9.20 (2026-12-08, ledger) · 1d -2.0%, 5d -2.3%, 20d -36.6% (market context, 2026-12-08)
-- **Since first found:** **-28.2%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -29.4% vs IWM -0.4% = **-29.1 pts** vs IWM; direction 0, tracked only (54 days)
+- **Latest price:** $9.19 (2026-12-08, ledger) · 1d -2.1%, 5d -2.4%, 20d -36.7% (market context, 2026-12-08)
+- **Since first found:** **-28.3%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -29.5% vs IWM -0.3% = **-29.2 pts** vs IWM; direction 0, tracked only (54 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -2.3% vs peer median -2.3%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (self 5d -2.4% vs peer median -1.9%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` 7 Dec, `8-K` 7 Dec, `4` 3 Dec
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1141197/000165495426010351/0001654954-26-010351-index.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **PED:** Juniper bought 22,000 from two sellers (one the CFO) at $10.57. ([triage](../watch/digests/2026-11-25-triage.md)) · Filings: `4` ×5 24 Nov · Research: Research: Wed 25 Nov 2026 (- PED: its sponsor Juniper bought 22,000 from two sellers, including the CFO, at $10.57.) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1141197/000121390026123737/0001213900-26-123737-index.htm)) · Filings: `4` 23 Nov
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1141197/000165495426010060/0001654954-26-010060-index.htm))
@@ -41,6 +43,6 @@ Every [ledger](../ledger/LEDGER.md) row for PED ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $9.20 | -28.2% | -29.4% | -0.4% |  | 54 | live |
-| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $9.20 | -21.4% | -20.6% | -2.1% | +18.5% | 22 | live |
-| 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $9.20 | -3.0% | -3.2% | +0.8% |  | 20 | live |
+| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $9.19 | -28.3% | -29.5% | -0.3% |  | 54 | live |
+| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $9.19 | -21.5% | -20.6% | -2.0% | +18.7% | 22 | live |
+| 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $9.19 | -3.1% | -3.3% | +0.9% |  | 20 | live |

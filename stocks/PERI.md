@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `merger_arb` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
 - **Latest price:** $11.34 (2026-12-08, ledger)
-- **Since first found:** **+0.7%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: +1.1% vs IWM -0.5% = **+1.7 pts** vs IWM; direction 0, tracked only (11 days)
+- **Since first found:** **+0.7%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: +1.2% vs IWM -0.4% = **+1.6 pts** vs IWM; direction 0, tracked only (11 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 11 Dec 2026: PERI: go-shop ends (40 days from 1 Nov; arith); Affle $11.70 cash, tracked
@@ -31,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for PERI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.34 | +0.7% | +1.1% | -0.5% |  | 11 | live |
+| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.34 | +0.7% | +1.2% | -0.4% |  | 11 | live |

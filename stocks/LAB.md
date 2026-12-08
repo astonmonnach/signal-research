@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $21.99 (2026-12-08, ledger)
-- **Since first found:** **+1.3%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +4.7% vs IWM -0.6% = **+5.3 pts** vs IWM; direction 0, tracked only (21 days)
+- **Latest price:** $21.67 (2026-12-08, ledger)
+- **Since first found:** **-0.2%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +3.2% vs IWM -0.5% = **+3.7 pts** vs IWM; direction 0, tracked only (21 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,7 +17,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **LAB**: the Treeline merger completed on 8 Dec; trades as **TRLN** from 9 Dec. The conditional AVOID is now live. ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (**Headline:** A catch-up run covering the Thursday 3 Dec and Friday 4 Dec filings. There is no new public…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-07](../scans/2026-12-07.md)**: Calendar: LAB: CVR special dividend record date (paid 11 Dec if the Treeline merger closes; AVOID register) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: LAB: expected CVR record date (Treeline merger) ([calendar](../calendar/catalyst-dates.ics))
+- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008374/0000919574-26-008374-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008336/0000919574-26-008336-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#new-setups)**: Logged as `8k_merger_agreement` (direction 0): Treeline merger, CVR record 7 Dec; tracked; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **LAB:** Treeline merger; CVR record date expected 7 Dec; the buyer, Casdin, is conflicted. Tracked.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008286/0000919574-26-008286-index.htm))
@@ -38,7 +40,7 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $21.99 | +1.3% | +4.7% | -0.6% |  | 21 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $21.99 | +3.0% | -0.3% | +2.7% | +3.0% | 18 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $21.99 | -0.3% | -0.3% | -0.5% |  | 11 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $21.99 | -0.5% | +0.1% | -1.8% |  | 6 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $21.67 | -0.2% | +3.2% | -0.5% |  | 21 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $21.67 | +1.5% | -1.8% | +2.8% | +4.5% | 18 | live |
+| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $21.67 | -1.8% | -1.8% | -0.4% |  | 11 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $21.67 | -2.0% | -1.4% | -1.7% |  | 6 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $6.62 (2026-12-08, ledger)
-- **Since first found:** **-5.0%** (found 2026-11-25 via `activist_13d` at $6.97). From the next open $7.09: -6.6% vs IWM -0.5% = **-6.1 pts** vs IWM; direction +1 → excess -6.1% (11 days)
+- **Latest price:** $6.60 (2026-12-08, ledger)
+- **Since first found:** **-5.3%** (found 2026-11-25 via `activist_13d` at $6.97). From the next open $7.09: -6.9% vs IWM -0.4% = **-6.5 pts** vs IWM; direction +1 → excess -6.5% (11 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2094433/000119312526487249/0001193125-26-487249-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **RMIX (note §2):** eight insiders bought about $2.05M on 17-20 Nov after a 37% results-day fall. The scanner missed it. Tracked, no call. ([triage](../watch/digests/2026-11-26-triage.md)) · Logged as `insider_cluster` (direction 0): 8 insiders bought about $2.05M on 17-20 Nov at $5.51-7.52 after a 37% results-day drop and a guidance cut; SunTx controls 67.4% of the vote; 52.3M-share resale prospectus; scanner missed it (rule 2026-11-26); tracked; source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (2. A scanner miss, and the cluster it hid: RMIX) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +15.9%, found day -0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/2094433/000119312526476713/0001193125-26-476713-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2094433/000119312526476191/0001193125-26-476191-index.htm))
@@ -32,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for RMIX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-25 | `activist_13d` | +1 | +15.9% | -0.6% | $7.9M | $6.97 | $7.09 | $6.62 | -5.0% | -6.6% | -0.5% | -6.1% | 11 | live |
-| 2026-11-26 | `insider_cluster` | 0 | +15.9% | -0.6% | $7.9M | $6.97 | $7.09 | $6.62 | -5.0% | -6.6% | -0.5% |  | 11 | live |
+| 2026-11-25 | `activist_13d` | +1 | +15.9% | -0.6% | $7.9M | $6.97 | $7.09 | $6.60 | -5.3% | -6.9% | -0.4% | -6.5% | 11 | live |
+| 2026-11-26 | `insider_cluster` | 0 | +15.9% | -0.6% | $7.9M | $6.97 | $7.09 | $6.60 | -5.3% | -6.9% | -0.4% |  | 11 | live |

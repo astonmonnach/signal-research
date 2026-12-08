@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md))
-- **Latest price:** $2.19 (2026-12-08, ledger)
-- **Since first found:** **-28.0%** (found 2026-11-01 via `distress` at $3.04). From the next open $3.07: -28.7% vs IWM -4.0% = **-24.7 pts** vs IWM; direction 0, tracked only (36 days)
+- **Latest price:** $2.20 (2026-12-08, ledger)
+- **Since first found:** **-27.5%** (found 2026-11-01 via `distress` at $3.04). From the next open $3.07: -28.2% vs IWM -3.9% = **-24.3 pts** vs IWM; direction 0, tracked only (36 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1610820/000149315226055254/0001493152-26-055254-index.htm))
 - **[2026-11-01](../scans/2026-11-01.md#new-setups)**: Logged as `distress` (direction 0): Going concern repeated from FY2025, now a critical audit matter; AVOID register only; source: daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md) ([manual_calls.csv](../ledger/manual_calls.csv))
 - **[2026-10-29](../scans/2026-10-29.md#triage-notes)**: Triage: **BCTX**: going concern repeated from FY2025; now a critical audit matter. AVOID (register). ([triage](../watch/digests/2026-10-29-triage.md)) · Research: Research: Thu 29 Oct 2026 (- BCTX: going concern, but the FY2025 10-K had the same sentence word for word, so it is not new distress.…) ([note](../research/daily/2026-10-29.md))
 - **[2026-10-28](../scans/2026-10-28.md#market-wide-scan)**: Market scan: uncategorised (`10-K`) ([filing](https://www.sec.gov/Archives/edgar/data/1610820/000149315226049041/form10-k.htm))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for BCTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `distress` | 0 | -2.9% | -8.2% | $208k | $3.04 | $3.07 | $2.19 | -28.0% | -28.7% | -4.0% |  | 36 | live |
+| 2026-11-01 | `distress` | 0 | -2.9% | -8.2% | $208k | $3.04 | $3.07 | $2.20 | -27.5% | -28.2% | -3.9% |  | 36 | live |

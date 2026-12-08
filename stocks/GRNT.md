@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `linked_peer` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
 - **Latest price:** $5.36 (2026-12-08, ledger)
-- **Since first found:** **+8.4%** (found 2026-10-14 via `linked_peer` at $4.94). From the next open $5.00: +7.1% vs IWM -0.4% = **+7.5 pts** vs IWM; direction 0, tracked only (54 days)
+- **Since first found:** **+8.6%** (found 2026-10-14 via `linked_peer` at $4.94). From the next open $5.00: +7.3% vs IWM -0.3% = **+7.6 pts** vs IWM; direction 0, tracked only (54 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: GRNT 13D/A: Grey Rock handed 15.5M shares (11.7%) to its fund investors on 24 Nov and 1 Dec. One-off, already -6.9%. Tracked, no call. ([triage](../watch/digests/2026-12-08-triage.md))
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1928446/000162828026076958/0001628280-26-076958-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1928446/000110465926134355/0001104659-26-134355-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1928446/000162828026076527/0001628280-26-076527-index.htm))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1928446/000162828026076080/0001628280-26-076080-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **GRNT:** Grey Rock handed 14M shares (10.6%) to its partners (supply overhang). ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **Holders:** VISN (a fourth insider, about $1.25M in all; tracked), MX (CEO still buying; cash $86.9M vs an…) ([note](../research/daily/2026-11-26.md))
@@ -31,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for GRNT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `linked_peer` | 0 | +10.4% | -2.9% | $5.7M | $4.94 | $5.00 | $5.36 | +8.4% | +7.1% | -0.4% |  | 54 | live |
+| 2026-10-14 | `linked_peer` | 0 | +10.4% | -2.9% | $5.7M | $4.94 | $5.00 | $5.36 | +8.6% | +7.3% | -0.3% |  | 54 | live |

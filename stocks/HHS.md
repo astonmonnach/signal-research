@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
 - **Latest price:** $4.42 (2026-12-08, ledger)
-- **Since first found:** **-0.1%** (found 2026-12-03 via `8k_merger_agreement` at $4.43). From the next open $4.43: -0.1% vs IWM -2.4% = **+2.2 pts** vs IWM; direction 0, tracked only (4 days)
+- **Since first found:** **-0.1%** (found 2026-12-03 via `8k_merger_agreement` at $4.43). From the next open $4.43: -0.1% vs IWM -2.3% = **+2.1 pts** vs IWM; direction 0, tracked only (4 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,7 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **HHS**: Stran $4.60 cash, 4.1% spread, $2.3M liability cap, untakeable. ([triage](../watch/digests/2026-12-03-triage.md)) · Logged as `8k_merger_agreement` (direction 0): Stran $4.60 cash, 4.1% spread, buyer liability capped at $2.3M; $59k a day; tracked; source: daily research 3 Dec (research/daily/2026-12-03.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 3 Dec 2026 (- **HHS:** Stran's $4.60 cash deal, 4.1% spread, but Stran's liability is capped at $2.3M and HHS trades $59k…) ([note](../research/daily/2026-12-03.md))
+- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/45919/000092189526003309/0000921895-26-003309-index.htm))
+- **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **HHS**: Stran $4.60 cash, 4.1% spread, $2.3M liability cap, untakeable. ([triage](../watch/digests/2026-12-03-triage.md)) · Logged as `8k_merger_agreement` (direction 0): Stran $4.60 cash, 4.1% spread, buyer liability capped at $2.3M; $59k a day; tracked; source: daily research 3 Dec (research/daily/2026-12-03.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: 8-K trigger phrase "agreement and plan of merger, go-shop, reverse stock split, lock-up, tender offer" (8k merger agreement) (5d before +16.9%, found day +0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/45919/000162828026077017/hhs-20261203.htm)) · Research: Research: Thu 3 Dec 2026 (- **HHS:** Stran's $4.60 cash deal, 4.1% spread, but Stran's liability is capped at $2.3M and HHS trades $59k…) ([note](../research/daily/2026-12-03.md))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/45919/000162828026073587/hrth-20260930.htm))
 
 ## Performance since found
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for HHS ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_merger_agreement` | 0 | +16.9% | +0.2% | $453k | $4.43 | $4.43 | $4.42 | -0.1% | -0.1% | -2.4% |  | 4 | live |
+| 2026-12-03 | `8k_merger_agreement` | 0 | +16.9% | +0.2% | $453k | $4.43 | $4.43 | $4.42 | -0.1% | -0.1% | -2.3% |  | 4 | live |

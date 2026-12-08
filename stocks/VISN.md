@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `insider_buy` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
 - **Latest price:** $4.03 (2026-12-08, ledger)
-- **Since first found:** **-5.1%** (found 2026-11-13 via `insider_buy` at $4.24). From the next open $4.14: -2.8% vs IWM -2.1% = **-0.7 pts** vs IWM; direction 0, tracked only (22 days)
+- **Since first found:** **-4.8%** (found 2026-11-13 via `insider_buy` at $4.24). From the next open $4.14: -2.5% vs IWM -2.0% = **-0.6 pts** vs IWM; direction 0, tracked only (22 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 1 Feb 2027: VISN: CEO Chuck Treadway steps down
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for VISN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `insider_buy` | 0 | -26.0% | +6.0% | $41.8M | $4.24 | $4.14 | $4.03 | -5.1% | -2.8% | -2.1% |  | 22 | live |
+| 2026-11-13 | `insider_buy` | 0 | -26.0% | +6.0% | $41.8M | $4.24 | $4.14 | $4.03 | -4.8% | -2.5% | -2.0% |  | 22 | live |

@@ -7,9 +7,9 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `distress_avoid` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
 - **Latest price:** $0.310 (2026-12-07, ledger)
-- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +88.8% vs IWM -1.4% = **+90.2 pts** vs IWM; direction +1 → excess +90.2% (6 days)
+- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +88.8% vs IWM -1.3% = **+90.1 pts** vs IWM; direction +1 → excess +90.1% (6 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d n/a vs peer median +0.5%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-07)
+- **Peers / sympathy:** no flag (self 5d n/a vs peer median +0.6%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-07)
   - warning: only 5 daily bars (new listing?)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 21 Feb 2027: CRMT: sale deadline under the Chapter 11 plan ($2.5M for common holders; AVOID register)
@@ -19,6 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `8-K` 3 Dec
+- **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/exh_991.htm))
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `8-K/A` 25 Nov
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **Register updates:** CRMT (Chapter 11 on 24 Nov, $2.5M for common holders), DGNX, DAIC, POLA, EONR, BURU, EDVA. ([triage](../watch/digests/2026-11-24-triage.md)) · Press: America’s Car-Mart Secures $60 million in New Capital and Committed Buyer to Strengthen Business and Continue… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/24/3409247/9718/en/america-s-car-mart-secures-60-million-in-new-capital-and-committed-buyer-to-strengthen-business-and-continue-serving-customers.html)) · Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000117184326007671/exh_991.htm)) · Filings: `8-K` 24 Nov · Research: Research: Tue 24 Nov 2026 (- **AVOID register:** 8 new rows, 327 active: BNAI (going concern plus warrants; takeable, but no ongoing…) ([note](../research/daily/2026-11-24.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **CRMT** (register): the waiver now runs only to 22 Nov. ([triage](../watch/digests/2026-11-19-triage.md)) · Filings: `8-K` 19 Nov
@@ -46,7 +48,7 @@ Every [ledger](../ledger/LEDGER.md) row for CRMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.4% | +90.2% | 6 | live |
-| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.4% |  | 6 | live |
-| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.4% | +90.2% | 6 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.4% | +90.2% | 6 | live |
+| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.3% | +90.1% | 6 | live |
+| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.3% |  | 6 | live |
+| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.3% | +90.1% | 6 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.310 |  | +88.8% | -1.3% | +90.1% | 6 | live |
