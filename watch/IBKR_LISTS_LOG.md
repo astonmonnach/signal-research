@@ -157,3 +157,23 @@ read back from IBKR and equal to the register's 74 active rows.
 - **AVOID (114):** +OMH (918667600). MEDS (885731787) was already on it from 27 Oct. Every other instrument unchanged (checked by reading the list back).
 - **CALLED (107):** +MEDS (public DOWN call #24); -MNTS (UP #19 closed on its trailing exit, 1 Dec). Now: BIAF, XRPN, GCTS, TE, XGN, SPCE, CV, OPEN, MEDS.
 - Not done: OMH stays register-only (no public call), the trader's call.
+
+## 2026-12-08 (the trader said yes in chat: "Yeah update IBKR")
+- **AVOID (114):** 399 -> 405. I read the list back and compared it entry by entry: nothing was lost and 6 were added. Each contract was matched by company name before it was added.
+  - **Added:**
+    - LAB (949786041, Standard BioTools). It becomes TRLN from 9 Dec after the Treeline merger. Check after the rename that IBKR kept the same contract and didn't issue a new one.
+    - CHRN (879876039, Chronoscale)
+    - ABTC (897816277, American Bitcoin)
+    - VIVK (950571088, Vivakor)
+    - BNGO (756907447, Bionano)
+    - FTHM (437449291, Fathom). It now trades on PINK, so it could be added after all.
+  - **Not done:** ten entries now show blank names, including 809823389 (TGHL), 786920001 (OGEN) and 927670535 (RPGL). They weren't part of this approval.
+- **Gov Filings (100):** 35 -> 38.
+  - **Added:**
+    - LOMA (294363537, the Loma Negra ADR)
+    - XRN (808300520, Chiron Real Estate)
+    - FPI (148163094, Farmland Partners)
+- **STRAT activist (112):** 8 -> 10.
+  - **Added:**
+    - CLBT (511811243, Cellebrite)
+    - BRSP (496997968, BrightSpire Capital)
