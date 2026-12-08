@@ -57,6 +57,11 @@
     "DXYZ",
     "MNTS",
     "ZONE",
-    "GPRE"
+    "GPRE",
+    "LOMA",
+    "XRN",
+    "FPI",
+    "CLBT",
+    "BRSP"
   ]
 }

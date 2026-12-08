@@ -206,6 +206,38 @@ def domino_stale(scanned_to, today, limit=10):
     return [f"DOMINO-1 last scanned {scanned_to}: pull the missing days and run it blind (checklist 8b4, rule 2026-12-01b)"]
 
 
+BUY_LINE = re.compile(r"^- \*\*(.+?)\*\* .*? bought [\d,]+ shares at \$[\d.,]+ = \$([\d,]+)(.*)$", re.M)
+
+
+def triage_coverage_problems(scans, triages, since=dt.date(2026, 12, 1), min_usd=250_000, window=7):
+    """Rule 2026-12-08 (FIVN): the 30 Nov scan listed the Five9 CEO's $1.5M buy and the 1 Dec triage never mentioned it.
+    Every insider buy of min_usd or more in a market scan (watch/market/<date>.md) must be named in a triage file
+    (watch/digests/<date>-triage.md) dated within `window` days after the scan: read or dismissed, but never silent.
+    Lines the scanner tags as a plan buy or a mis-entered price don't need one. scans/triages: {date: text}."""
+    out = []
+    for day, text in sorted(scans.items()):
+        if day < since:
+            continue
+        later = " ".join(t for d, t in triages.items() if day <= d <= day + dt.timedelta(days=window))
+        for m in BUY_LINE.finditer(text):
+            sym, usd, tail = m.group(1), float(m.group(2).replace(",", "")), m.group(3)
+            if usd < min_usd or "10b5-1 plan" in tail or "looks mis-entered" in tail:
+                continue
+            if not any(re.search(rf"\b{re.escape(s)}\b", later) for s in sym.split("/")):
+                out.append(f"{sym}: ${usd:,.0f} insider buy in the {day} scan has no triage line within {window} days (rule 2026-12-08, FIVN)")
+    return out
+
+
+def _dated_texts(folder, suffix=""):
+    texts = {}
+    for f in folder.glob(f"*{suffix}.md"):
+        try:
+            texts[dt.date.fromisoformat(f.stem[:10])] = f.read_text(encoding="utf-8")
+        except ValueError:
+            continue
+    return texts
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.path.insert(0, str(ROOT / "briefing"))
@@ -232,6 +264,7 @@ def main():
               "domino1": domino_count(list(csv.DictReader(open(DOMINO / "live_signals.csv", encoding="utf-8"))))}
     found += prereg_problems(reads, counts, dt.date.today())
     found += domino_stale((DOMINO / "scanned_to.txt").read_text(encoding="utf-8").strip(), dt.date.today())
+    found += triage_coverage_problems(_dated_texts(ROOT / "watch" / "market"), _dated_texts(ROOT / "watch" / "digests", "-triage"))
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")
     sys.exit(1 if found else 0)
 

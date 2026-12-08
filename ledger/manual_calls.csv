@@ -286,3 +286,19 @@ found,source,ticker,category,direction,note
 2026-12-03,daily research 3 Dec (research/daily/2026-12-03.md),AKAN,setup_supply_convertible_preferred,0,"F-1 effective 1 Dec: up to 24.4M conversion shares (~10x outstanding); going concern; register only until the preferred is sold"
 2026-12-03,daily research 3 Dec (research/daily/2026-12-03.md),OMEX,8k_merger_agreement,0,"AOM merger approved, closing ~9 Dec; trust-unit ex-date 7 Dec; lock-ups end ~Feb-Mar 2027 (arith); tracked"
 2026-12-03,daily research 3 Dec (research/daily/2026-12-03.md),HHS,8k_merger_agreement,0,"Stran $4.60 cash, 4.1% spread, buyer liability capped at $2.3M; $59k a day; tracked"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),LOMA,insider_buy,0,Director Mindlin (right of first offer on the controller's stake) bought about $3.14M of ADS 3-4 Dec; company buying ADRs; TF1 pass; tracked T029
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),XRN,insider_cluster,0,Three insiders about $1.43M 2-4 Dec after +21.6% on the $365M deal; $288.0M ATM left; tracked T030
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),CLBT,activist_13d,0,"Pertento 5.4% new 13D asks for a sale review; TF1 fail; tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),BRSP,activist_13d,0,"Cottonwood 9.0% nominates five directors; dividend cut 37.5%; TF1 fail (under $5); tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),FPI,8k_strategic_review,0,"New strategic review that could include a sale; +11.9% on 4 Dec; TF1 pass on 7 Dec but live below the 50-day on 8 Dec; tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),KRT,insider_buy,0,"CEO about $1.14M; TF1 fail; tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),ADEA,insider_cluster,0,"Two directors $261k; TF1 fail; tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),FIVN,insider_buy,0,"CEO $1.495M on 27 Nov (missed on 1 Dec) plus a director $289k; already +13.9%; TF1 fail; tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),ECVT,insider_cluster,0,"Four directors about $411k after the CEO left; TF1 fail; tracked, no call"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),CODX,setup_supply_convertible_resale,0,"Resale of 39.6M conversion shares effective 2 Dec; register only (tiny company, already -38%)"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),VIVK,setup_supply_convertible_resale,0,Converting notes at 80% of the lowest VWAP plus a 270M-share equity line to come; register only
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),BNGO,setup_supply_pipe,0,$25M PIPE at $0.871 with a resale registration due about 19 Jan; register only
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),CHRN,setup_supply_resale,0,Resales of 100.6M of 164.96M shares; Applied Digital holds 95.7% of votes; register only
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),ABTC,setup_supply_atm,0,"$2.1B ATM, $144.7M sold in nine months; Hut 8 about 63%; register only"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),GPRO,8k_merger_agreement,0,"Proxy: cash now about $0.99, meeting 4 Jan 2027; under $1; tracked"
+2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),MYPS,tender_issuer_buyback,0,"Dutch auction $4.30-5.50 to 10 Dec; treated as a dividend, so a UK holder nets below the market price; tracked, no call"

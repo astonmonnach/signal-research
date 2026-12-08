@@ -282,3 +282,14 @@ date,a,b,type,detail,source
 2026-12-01,TRIP,fund:Pale Fire,holder_13d,8.7% holder; 10% rights plan adopted 30 Nov 2026,https://www.sec.gov/Archives/edgar/data/1526520/000119380526001529
 2026-11-30,MEDS,co:Axe Compute,counterparty,"convertible note of $1,363,672 issued 11 Sep 2026; conversion above the Nasdaq cap approved by written consent 19 Oct",https://www.sec.gov/Archives/edgar/data/2030763/000149315226054704/formprer14c.htm
 2026-11-06,GPRE,co:Fluid Quip Technologies,subsidiary,majority-owned subsidiary the board approved selling (6 Nov),https://www.sec.gov/Archives/edgar/data/1309402/000162828026076129/gpre-20261106.htm
+2026-12-08,LOMA,co:InterCement Participacoes,holder_13d,"indirect controller, 52.14% of votes; creditor-owned since Apr 2026; sale procedure to 30 Sep 2028",https://www.sec.gov/Archives/edgar/data/1711375/000171137526000023/a5lnhr-cambiodecontrolen.htm
+2026-12-08,CLBT,fund:Pertento Partners,holder_13d,5.4%; asks for a sale review,https://www.sec.gov/Archives/edgar/data/1854587/000091957426008372/primary_doc.xml
+2026-12-08,BRSP,fund:Cottonwood,holder_13d,9.0%; nominated five directors for 2027,https://www.sec.gov/Archives/edgar/data/1717547/000092189526003299/primary_doc.xml
+2026-12-08,RYAM,fund:Condire Management,holder_13d,9.4%; board observer on the strategic review,https://www.sec.gov/Archives/edgar/data/1597672/000110465926135349/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-08,LOMA,person:Marcos Mindlin,counterparty,"director; bought 345,917 ADS 3-4 Dec; right of first offer on the controller's sale",https://www.sec.gov/Archives/edgar/data/1711375/000171137526000030/loma-20251231.htm
+2026-12-08,CHRN,APLD,subsidiary,Applied Digital holds about 95.7% of the votes; 38.6M shares in the resale,https://www.sec.gov/Archives/edgar/data/1549084/000149315226055462/forms-3.htm
+2026-12-08,ABTC,HUT,subsidiary,"Hut 8 holds the Class B (about 63%, arith); bought ABTC's hosting sites",https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm
+2026-12-08,CODX,fund:J.J. Astor,counterparty,lender: convertible notes at 90% of the lowest VWAP; 39.6M resale shares,https://www.sec.gov/Archives/edgar/data/1692415/000149315226055164/form424b3.htm
+2026-12-08,LAB,TRLN,merger,Treeline reverse merger completed 8 Dec; trades as TRLN from 9 Dec,https://www.sec.gov/Archives/edgar/data/1162194/000119312526490415/d11490dex991.htm
+2026-12-08,WHF,co:Macquarie,counterparty,"lender: up to $150M bridge, matures 1 Mar 2027, guaranteed by H.I.G.",https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-20261201x8k.htm
+2026-12-08,KNOP,co:Eli Knutsen,asset_deal,"$114.5M dropdown from the sponsor, expected to close 30 Dec",https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/knop-ex99d1.htm

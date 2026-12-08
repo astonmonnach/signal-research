@@ -148,3 +148,17 @@ def test_domino_counts_only_passing_signals_and_flags_a_stale_scan():
     assert ct.domino_stale("2026-11-30", dt.date(2026, 12, 1)) == []
     assert ct.domino_stale("2026-11-30", dt.date(2026, 12, 10)) == []
     assert len(ct.domino_stale("2026-11-30", dt.date(2026, 12, 11))) == 1
+
+
+def test_big_insider_buy_needs_a_triage_line_within_a_week():
+    """Rule 2026-12-08 (FIVN): the 30 Nov scan listed the CEO's $1.5M buy; no triage line followed."""
+    import datetime as dt
+    import check_triggers as ct
+    scan = ("- **FIVN** Mathradas Amit (Chief Executive Officer) bought 61,957 shares at $24.13 = $1,495,022 on 2026-11-27 `4` [Form 4](x)\n"
+            "- **TINY** A (director) bought 100 shares at $10.00 = $1,000 on 2026-12-01 `4` [Form 4](x)\n"
+            "- **PLAN** B (director) bought 50,000 shares at $10.00 = $500,000 on 2026-12-01 `4` [Form 4](x) _(bought under a 10b5-1 plan: pre-arranged, not counted in clusters)_\n")
+    scans = {dt.date(2026, 12, 1): scan}
+    assert len(ct.triage_coverage_problems(scans, {})) == 1                                    # FIVN only
+    assert ct.triage_coverage_problems(scans, {dt.date(2026, 12, 8): "FIVN: dismissed"}) == []
+    assert len(ct.triage_coverage_problems(scans, {dt.date(2026, 12, 9): "FIVN: late"})) == 1   # outside the week
+    assert ct.triage_coverage_problems({dt.date(2026, 11, 30): scan}, {}) == []                # before the rule

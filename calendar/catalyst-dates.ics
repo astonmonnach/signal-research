@@ -674,8 +674,8 @@ UID:a1f46e10266ce6498856bb82f8f672b9@signal-lab
 DTSTAMP:20261020T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:ACB: Curaleaf's hostile exchange offer expires (11:59 pm Mountain)
-DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1756770/000175677026000130/curaleafchallengesaurora.htm
+SUMMARY:ACB: (moved) Curaleaf's offer was extended on 4 Dec to 25 Jan 2027\, see that day
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1683541/000110465926134818/tm2631230d4_425.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:c6b870242717f1a51db115509ed0b3fd@signal-lab
@@ -912,10 +912,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0ba861e96a694daf2fdcd063cc6cf26b@signal-lab
 DTSTAMP:20261028T160000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:ULBI: EnerSys $16.00 cash tender expires 5pm New York (HSR and UK NSIA conditions) - EnerSys now expects closing in Q1 2027\, so expect an extension
-DESCRIPTION:https://www.sec.gov/Archives/edgar/data/875657/000119312526435071/d153599dex99a1a.htm
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:ULBI: (moved) EnerSys $16.00 cash tender now expires 5pm New York 30 Dec\, extended 4 Dec for UK and US antitrust clearance\; about 65.4% tendered
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/875657/000119312526487689/d174304dsctota.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:70d9b196d061ced3f5c7be287ed3dc17@signal-lab
@@ -1072,10 +1072,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fc948c99e58f01fe48eb0f9442e04afb@signal-lab
 DTSTAMP:20261104T190000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:ACB: Curaleaf's competing offer expires (Organigram deal pending\, T021)
-DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1683541/000110465926113908/tm2623363d19_ex99-1.htm
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ACB: (moved) Curaleaf's competing offer now expires 11:59 pm Mountain 25 Jan 2027\, extended 4 Dec\, terms unchanged (T021)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1683541/000110465926134818/tm2631230d4_425.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ec4d7738f83d544ede532960097dff4c@signal-lab
@@ -2056,10 +2056,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9855f55f01b369003265960424d73728@signal-lab
 DTSTAMP:20261203T170000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:OMEX: ex-date for the ORM liquidating trust units (legacy holders)\; AOM merger closing around 9 Dec
-DESCRIPTION:https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/d359104d8k.htm
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:OMEX: (moved) trust record date for the ORM liquidating trust units\; Nasdaq set no ex-date (4 Dec 8-K/A)\; AOM merger closing on or around 9 Dec\, then trades as AOMC
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/d188735d8ka.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:a47bd89673eb08c3f59e09b8103109f5@signal-lab
@@ -2076,5 +2076,69 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ULBI: check by 9am New York for EnerSys's tender extension (the offer expired 5pm 3 Dec unless extended)
 DESCRIPTION:https://www.sec.gov/Archives/edgar/data/875657/000119312526459401/d169477dsctota.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ed570a6afbf55568c5794a6eced098f3@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:NVDA: 10-Q due by the end of the late-filing extension (NT 10-Q 4 Dec: board investigation\, material weaknesses\; 5-day extension\, arith)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:5b50bea30f64b9045e8a0005078a57ce@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:CPAC: company intends to file Form 25 to delist the ADSs from the NYSE (on or about 14 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1221029/000121390026126432/ea031445701ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:c7000b43fe18264cba1289104df27204@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:CPAC: expected last NYSE trading day for the ADSs (delisting effective on or about 28 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1221029/000121390026126432/ea031445701ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5b550bd6a50d52247917f4e50b9a75@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:KNOP: Eli Knutsen dropdown ($114.5M from the sponsor) expected to close (WATCH T024)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/knop-ex99d1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:547f5cb03930b57f41180c2c56e7e1e1@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:GPRO: special meeting on the takeover\; cash part now expected about $0.99 after the working-capital adjustment (was $1.14) plus 0.1 share\; commitment letter lapses 31 Dec unless extended
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1500435/000162828026077117/a2026definitiveproxystatem.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ace54b5ffeabb6f3b260985e6ca9bada@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:ALTG: special meeting vote on up to 58.2M new shares for the Peterbilt dealer deal and PIPE at $6.33 (resale supply after closing)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1759824/000119312526487033/altg-20261203.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:dd0804305b622e3585e973127ed1073a@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:KBR: Trinzic (TZIC) spin-off anticipated to complete\, subject to final board approval
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/ef20087048_ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:b517832c2f50e8c3a97fb570ff87f16f@signal-lab
+DTSTAMP:20261208T170000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:BNGO: about the last day to file the PIPE resale registration (30 business days after the 3 Dec closing\, arith\; AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm
 END:VEVENT
 END:VCALENDAR
