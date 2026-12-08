@@ -83,3 +83,36 @@ def test_security_titles():
     assert scan_market.not_open_market("Units", "")                 # ANVS: a share plus a warrant from the company
     assert not scan_market.not_open_market("Common Units", "")      # an MLP's common units are its equity
     assert not scan_market.not_open_market("Class A Common Stock", "")
+
+
+def test_debt_exchange_dividend_reinvestment_and_note_conversion_are_not_buys(monkeypatch, tmp_path):
+    """Rule 2026-12-08: COSM, JMSB and FBDT were listed as buys in the 3 Dec scan."""
+    lines = run(monkeypatch, [
+        form4("SIOKAS", [("Common Stock", "P", 60219, 2.74, "A")], "Pursuant to a debt exchange agreement by and between the CEO and the Company"),
+        form4("KINNEY", [("Common Stock", "P", 2407, 22.54, "A")], "Reinvestment of cash dividends."),
+        form4("BASOLIS", [("Common Stock", "P", 2000000, 1.00, "A")], "Shares of common stock issued upon conversion of a Senior Secured Convertible Promissory Note"),
+    ], tmp_path)
+    assert not any(line.startswith("- **") for line in lines)
+    assert any("Not counted as buys: 3 code-P rows" in line for line in lines)
+
+
+def test_shares_bought_with_warrants_the_same_day_are_not_market_buys(monkeypatch, tmp_path):
+    doc = form4("BASOLIS", [("Common Stock", "P", 2000000, 1.00, "A", "2026-11-30")]).decode()
+    doc = doc.replace("</nonDerivativeTable>", """</nonDerivativeTable><derivativeTable><derivativeTransaction>
+      <securityTitle><value>Common Stock Purchase Warrant</value></securityTitle>
+      <transactionDate><value>2026-11-30</value></transactionDate>
+      <transactionAmounts><transactionShares><value>2000000</value></transactionShares>
+      <transactionAcquiredDisposedCode><value>A</value></transactionAcquiredDisposedCode></transactionAmounts>
+      </derivativeTransaction></derivativeTable>""")
+    lines = run(monkeypatch, [doc.encode()], tmp_path)
+    assert not any(line.startswith("- **") for line in lines)
+
+
+def test_plan_buys_and_mis_entered_prices_are_tagged_and_make_no_cluster(monkeypatch, tmp_path):
+    plan = form4("PLAN BUYER", [("Common Stock", "P", 20000, 4.00, "A")]).decode().replace(
+        "<issuer>", "<aff10b5One>true</aff10b5One><issuer>").encode()
+    typo = form4("MINDLIN", [("American Depositary Shares", "P", 319.031, 90900, "A")])   # LOMA, 4 Dec 2026
+    lines = run(monkeypatch, [plan, typo], tmp_path)
+    assert any("10b5-1 plan" in line for line in lines)
+    assert any("looks mis-entered" in line for line in lines)
+    assert "- Clusters: none" in lines

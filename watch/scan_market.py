@@ -705,7 +705,11 @@ def dilution(day, filings, tickers, relevant):
 NOT_COMMON = re.compile(r"prefer|warrant|\bnotes?\b|debenture|\brights?\b", re.I)
 NOT_MARKET = re.compile(r"underwritten (?:public )?offering|registered direct|private placement|"
                         r"(?:directly )?from the (?:issuer|company)\b|dividend reinvestment|\bDRIP\b|"
-                        r"combined (?:purchase |offering )?price|purchased in (?:the|an|this|a) (?:public )?offering|subscription agreement", re.I)
+                        r"combined (?:purchase |offering )?price|purchased in (?:the|an|this|a) (?:public )?offering|subscription agreement|"
+                        # rule 2026-12-08: COSM (CEO's shares from a debt exchange), JMSB ("Reinvestment of cash dividends")
+                        # and FBDT (note conversion) were coded P and listed as buys on 3 Dec
+                        r"reinvestment of (?:cash )?dividends|debt exchange|exchange agreement|upon (?:the )?conversion of", re.I)
+MAX_SANE_PRICE = 5000   # rule 2026-12-08, LOMA: a filer typed 319,031 ADS at $9.09 as "319.031" at "90900", read as a $31.4M buy
 
 
 def not_open_market(title, notes):
@@ -760,11 +764,21 @@ def insider_buys(form4, tickers, relevant, day):
             elif code == "G" and (t.findtext("transactionAmounts/transactionAcquiredDisposedCode/value") or "").strip() == "D":
                 gifted[d] += amt
         foot = {f.get("id"): " ".join("".join(f.itertext()).split()) for f in doc.iter("footnote")}
+        # Shares bought together with warrants on the same day came from the company, not the market (FBDT, 3 Dec 2026:
+        # 2,000,000 shares plus 2,000,000 warrants at $1.00).
+        warrant_days = {(t.findtext("transactionDate/value") or "").strip()[:10]
+                        for t in doc.findall("derivativeTable/derivativeTransaction")
+                        if re.search(r"warrant", t.findtext("securityTitle/value") or "", re.I)
+                        and (t.findtext("transactionAmounts/transactionAcquiredDisposedCode/value") or "").strip() == "A"}
+        plan = yes(doc.findtext("aff10b5One")) or any("10b5-1" in v for v in foot.values())
         for t in doc.findall("nonDerivativeTable/nonDerivativeTransaction"):
             n = num(t.findtext("transactionAmounts/transactionShares/value"))
             if (t.findtext("transactionCoding/transactionCode") or "").strip() != "P" or not n:
                 continue
             tday = (t.findtext("transactionDate/value") or "").strip()[:10]
+            if tday in warrant_days:
+                not_market += 1
+                continue
             if sold[tday] >= n:
                 sold[tday] -= n
                 continue
@@ -806,11 +820,13 @@ def insider_buys(form4, tickers, relevant, day):
                     roles.append((r.findtext("otherText") or "").strip() or "other")
             who.append(quote(o.findtext("reportingOwnerId/rptOwnerName") or "?", 60) + (f" ({quote(', '.join(roles), 80)})" if roles else ""))
         avg = value / priced if priced else None
+        bad_price = bool(avg and avg > MAX_SANE_PRICE)
         # One joint purchase reported by two owners (SYNX, 6 Nov 2026: a CEO and his wife) is one buyer, not a cluster.
         tx = (issuer, last, shares, round(avg or 0, 4))
         twin = seen_tx.get(tx)
         seen_tx.setdefault(tx, acc)
-        if (net_value >= CLUSTER_MIN_USD or not priced) and not twin:   # tiny plan-style buys ($100 of stock) don't make a cluster (rule 2026-10-19)
+        # Plan buys (LEE, API, UXIN on 3 Dec 2026) are pre-arranged and mis-entered prices are not real values: neither makes a cluster.
+        if (net_value >= CLUSTER_MIN_USD or not priced) and not twin and not plan and not bad_price:   # tiny plan-style buys ($100 of stock) don't make a cluster (rule 2026-10-19)
             people[symbols([issuer], tickers)].add((quote(doc.findtext("reportingOwner/reportingOwnerId/rptOwnerName") or acc, 60).upper(), last or str(day)))
         cost = "with no price in the form (usually a private deal, not a market buy: read the footnotes)"   # NFE, 15 Sep 2026
         if avg:
@@ -819,7 +835,9 @@ def insider_buys(form4, tickers, relevant, day):
                              f"bought {shares:,.0f} shares {cost}{f' on {last}' if last else ''} `4` [Form 4]({index_url(path)})"
                              + (f" _(the same form also sold {left:,.0f} more shares: net {shares - left:+,.0f})_" if left else "")
                              + (f" _(and gave away {gave:,.0f} shares as gifts, not sales)_" if gave else "")
-                             + (" _(same purchase as another Form 4 today: a joint holding, one buyer)_" if twin else "")))
+                             + (" _(same purchase as another Form 4 today: a joint holding, one buyer)_" if twin else "")
+                             + (" _(bought under a 10b5-1 plan: pre-arranged, not counted in clusters)_" if plan else "")
+                             + (" _(the price in the form looks mis-entered: read the filing before using the value)_" if bad_price else "")))
     lines = [line for _, line in sorted(buys)]
     if lines:
         for f in sorted(OUT.glob("*.md")):   # earlier buy lines: "- **SYM** NAME (roles) ... bought N shares ... on YYYY-MM-DD"
