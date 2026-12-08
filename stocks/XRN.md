@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $33.27 (2026-12-08, ledger) · 1d -0.2%, 5d +6.0%, 20d +22.4% (market context, 2026-12-08)
-- **Since first found:** **+5.2%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +6.4% vs IWM -4.6% = **+11.0 pts** vs IWM; direction -1 → excess -11.0% (33 days)
+- **Latest price:** $33.25 (2026-12-08, ledger) · 1d +0.1%, 5d +6.3%, 20d +22.7% (market context, 2026-12-08)
+- **Since first found:** **+5.1%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +6.4% vs IWM -4.7% = **+11.1 pts** vs IWM; direction -1 → excess -11.1% (33 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: XRN +6.0% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: XRN +6.3% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -28,6 +28,6 @@ Every [ledger](../ledger/LEDGER.md) row for XRN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $33.27 | +5.2% | +6.4% | -4.6% | -11.0% | 33 | live |
-| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $33.27 | +25.2% | +24.3% | -3.0% | -27.2% | 25 | live |
-| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.1% | $7.2M | $33.27 |  | $33.27 |  |  |  |  |  | pending |
+| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $33.25 | +5.1% | +6.4% | -4.7% | -11.1% | 33 | live |
+| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $33.25 | +25.1% | +24.2% | -3.0% | -27.2% | 25 | live |
+| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.2M | $33.25 |  | $33.25 |  |  |  |  |  | pending |

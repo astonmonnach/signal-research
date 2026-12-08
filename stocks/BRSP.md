@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $3.31 (2026-12-08, ledger) · 1d +2.8%, 5d +1.2%, 20d -1.8% (market context, 2026-12-08)
-- **Since first found:** **-18.0%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -15.5% vs IWM -3.4% = **-12.1 pts** vs IWM; direction +1 → excess -12.1% (69 days)
+- **Latest price:** $3.31 (2026-12-08, ledger) · 1d +2.6%, 5d +1.1%, 20d -1.9% (market context, 2026-12-08)
+- **Since first found:** **-18.0%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -15.5% vs IWM -3.5% = **-12.0 pts** vs IWM; direction +1 → excess -12.0% (69 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.2% vs peer median +1.1%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (self 5d +1.1% vs peer median +1.1%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for BRSP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.31 | -18.0% | -15.5% | -3.4% | -12.1% | 69 | live |
-| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.6% | $6.9M | $3.31 |  | $3.31 |  |  |  |  |  | pending |
+| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.31 | -18.0% | -15.5% | -3.5% | -12.0% | 69 | live |
+| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.6% | $7.0M | $3.31 |  | $3.31 |  |  |  |  |  | pending |

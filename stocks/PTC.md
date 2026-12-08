@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md)); `merger_arb` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $196.95 (2026-12-08, ledger) · 1d +0.5%, 5d +0.3%, 20d +0.6% (market context, 2026-12-08)
-- **Since first found:** **+2.4%** (found 2026-10-05 via `8k_merger_agreement` at $192.26). From the next open $193.00: +2.0% vs IWM -4.8% = **+6.9 pts** vs IWM; direction 0, tracked only (63 days)
+- **Latest price:** $196.90 (2026-12-08, ledger) · 1d +0.4%, 5d +0.3%, 20d +0.5% (market context, 2026-12-08)
+- **Since first found:** **+2.4%** (found 2026-10-05 via `8k_merger_agreement` at $192.26). From the next open $193.00: +2.0% vs IWM -4.9% = **+6.9 pts** vs IWM; direction 0, tracked only (63 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.3% vs peer median +0.6%). Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (self 5d +0.3% vs peer median +0.4%). Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 17 Dec 2026: PTC: vote on Schneider $205 cash (11am ET); HSR, CFIUS and foreign approvals; closing by Q3 2027
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -40,8 +40,8 @@ Every [ledger](../ledger/LEDGER.md) row for PTC ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +4.3% | +33.5% | $507.7M | $192.26 | $193.00 | $196.95 | +2.4% | +2.0% | -4.8% |  | 63 | live |
-| 2026-10-06 | `merger_arb` | 0 | +37.6% | +0.4% | $566.3M | $193.00 | $193.20 | $196.95 | +2.0% | +1.9% | -2.7% |  | 62 | live |
-| 2026-11-03 | `merger_vote` | 0 | +0.0% | -0.1% | $556.3M | $194.06 | $194.84 | $196.95 | +1.5% | +1.1% | -4.8% |  | 34 | live |
-| 2026-11-13 | `merger_vote` | 0 | +0.8% | -0.1% | $355.4M | $196.00 | $196.05 | $196.95 | +0.5% | +0.5% | -2.0% |  | 22 | live |
-| 2026-11-17 | `merger_arb` | 0 | +0.3% | -0.4% | $342.4M | $195.64 | $195.75 | $196.95 | +0.7% | +0.6% | +0.9% |  | 20 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +4.3% | +33.5% | $507.7M | $192.26 | $193.00 | $196.90 | +2.4% | +2.0% | -4.9% |  | 63 | live |
+| 2026-10-06 | `merger_arb` | 0 | +37.6% | +0.4% | $566.3M | $193.00 | $193.20 | $196.90 | +2.0% | +1.9% | -2.8% |  | 62 | live |
+| 2026-11-03 | `merger_vote` | 0 | +0.0% | -0.1% | $556.3M | $194.06 | $194.84 | $196.90 | +1.5% | +1.1% | -4.8% |  | 34 | live |
+| 2026-11-13 | `merger_vote` | 0 | +0.8% | -0.1% | $355.4M | $196.00 | $196.05 | $196.90 | +0.5% | +0.4% | -2.0% |  | 22 | live |
+| 2026-11-17 | `merger_arb` | 0 | +0.3% | -0.4% | $342.4M | $195.64 | $195.75 | $196.90 | +0.6% | +0.6% | +0.9% |  | 20 | live |

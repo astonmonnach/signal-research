@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $6.39 (2026-12-08, ledger)
-- **Since first found:** **-48.1%** (found 2026-10-29 via `8k_strategic_review` at $12.30). From the next open $12.09: -47.2% vs IWM -4.0% = **-43.2 pts** vs IWM; direction +1 → excess -43.2% (39 days)
+- **Latest price:** $6.40 (2026-12-08, ledger)
+- **Since first found:** **-48.0%** (found 2026-10-29 via `8k_strategic_review` at $12.30). From the next open $12.09: -47.1% vs IWM -4.1% = **-43.0 pts** vs IWM; direction +1 → excess -43.0% (39 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,7 +28,7 @@ Every [ledger](../ledger/LEDGER.md) row for MNRO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_strategic_review` | +1 | +0.5% | -14.0% | $10.6M | $12.30 | $12.09 | $6.39 | -48.1% | -47.2% | -4.0% | -43.2% | 39 | live |
-| 2026-11-04 | `8k_strategic_review` | +1 | -17.9% | +4.1% | $12.4M | $12.11 | $12.23 | $6.39 | -47.3% | -47.8% | -4.6% | -43.2% | 33 | live |
-| 2026-11-05 | `activist_13d` | 0 | -15.3% | -6.6% | $12.5M | $11.31 | $11.30 | $6.39 | -43.5% | -43.5% | -0.5% |  | 32 | live |
-| 2026-11-23 | `8k_strategic_review` | +1 | -9.4% | -11.8% | $14.5M | $8.38 | $8.38 | $6.39 | -23.8% | -23.8% | +2.5% | -26.3% | 14 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | +0.5% | -14.0% | $10.6M | $12.30 | $12.09 | $6.40 | -48.0% | -47.1% | -4.1% | -43.0% | 39 | live |
+| 2026-11-04 | `8k_strategic_review` | +1 | -17.9% | +4.1% | $12.4M | $12.11 | $12.23 | $6.40 | -47.1% | -47.7% | -4.7% | -43.0% | 33 | live |
+| 2026-11-05 | `activist_13d` | 0 | -15.3% | -6.6% | $12.5M | $11.31 | $11.30 | $6.40 | -43.4% | -43.4% | -0.6% |  | 32 | live |
+| 2026-11-23 | `8k_strategic_review` | +1 | -9.4% | -11.8% | $14.5M | $8.38 | $8.38 | $6.40 | -23.6% | -23.6% | +2.4% | -26.1% | 14 | live |

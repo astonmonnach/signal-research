@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $10.31 (2026-12-08, ledger) · 1d +2.9%, 5d +7.1%, 20d +17.8% (market context, 2026-12-08)
-- **Since first found:** **+40.9%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +16.5% vs IWM +1.7% = **+14.8 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $10.28 (2026-12-08, ledger) · 1d +2.6%, 5d +6.8%, 20d +17.5% (market context, 2026-12-08)
+- **Since first found:** **+40.5%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +16.2% vs IWM +1.7% = **+14.5 pts** vs IWM; direction 0, tracked only (15 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: KNOP +7.1% 5d vs peer median +0.1%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: KNOP +6.8% 5d vs peer median +0.1%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: KNOP: 14:00 UK annual meeting IN LONDON, 1 Cabot Square (who may attend not stated; re-check, the 2025 one failed quorum)
   - Tue 22 Dec 2026: KNOP: annual meeting, 2pm UK (WATCH T024)
@@ -41,6 +41,6 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.31 | +40.9% | +16.5% | +1.7% |  | 15 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.31 | +13.4% | +9.1% | -1.3% | +10.4% | 7 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.31 | +7.1% | +6.5% | -1.7% |  | 6 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.28 | +40.5% | +16.2% | +1.7% |  | 15 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.28 | +13.2% | +8.8% | -1.4% | +10.2% | 7 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.28 | +6.8% | +6.2% | -1.8% |  | 6 | live |

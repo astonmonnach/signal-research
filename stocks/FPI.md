@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_strategic_review` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.55 (2026-12-08, ledger) · 1d -5.7%, 5d -5.5%, 20d +7.9% (market context, 2026-12-08)
-- **Since first found:** **+3.9%** (found 2026-12-03 via `8k_strategic_review` at $9.19). From the next open $9.60: -0.6% vs IWM -2.3% = **+1.7 pts** vs IWM; direction +1 → excess +1.7% (4 days)
+- **Latest price:** $9.53 (2026-12-08, ledger) · 1d -5.8%, 5d -5.5%, 20d +7.8% (market context, 2026-12-08)
+- **Since first found:** **+3.8%** (found 2026-12-03 via `8k_strategic_review` at $9.19). From the next open $9.60: -0.7% vs IWM -2.4% = **+1.7 pts** vs IWM; direction +1 → excess +1.7% (4 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** solo_move: FPI -5.5% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -26,5 +26,5 @@ Every [ledger](../ledger/LEDGER.md) row for FPI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -4.5% | -1.8% | $8.7M | $9.19 | $9.60 | $9.55 | +3.9% | -0.6% | -2.3% | +1.7% | 4 | live |
-| 2026-12-08 | `8k_strategic_review` | 0 | +3.6% | -5.8% | $9.6M | $9.55 |  | $9.55 |  |  |  |  |  | pending |
+| 2026-12-03 | `8k_strategic_review` | +1 | -4.5% | -1.8% | $8.7M | $9.19 | $9.60 | $9.53 | +3.8% | -0.7% | -2.4% | +1.7% | 4 | live |
+| 2026-12-08 | `8k_strategic_review` | 0 | +3.6% | -5.9% | $9.7M | $9.53 |  | $9.53 |  |  |  |  |  | pending |
