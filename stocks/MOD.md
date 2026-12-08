@@ -94,10 +94,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-30 (X post 30 Sep); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $205.55 (2026-12-08, ledger) · 1d +8.6%, 5d +41.3%, 20d +93.4% (market context, 2026-12-08)
-- **Since first found:** **+16.3%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +16.1% vs IWM -2.5% = **+18.6 pts** vs IWM; direction 0, tracked only (68 days). Includes +0.44619 THRM (spin)
+- **Latest price:** $205.68 (2026-12-08, ledger) · 1d +8.5%, 5d +41.2%, 20d +93.3% (market context, 2026-12-08)
+- **Since first found:** **+16.4%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +16.1% vs IWM -2.5% = **+18.6 pts** vs IWM; direction 0, tracked only (68 days). Includes +0.44619 THRM (spin)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: MOD +41.3% 5d vs peer median -4.6%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: MOD +41.2% 5d vs peer median -4.5%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -134,11 +134,11 @@ Every [ledger](../ledger/LEDGER.md) row for MOD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-30 | `idea_merger` | 0 | -6.2% | +1.9% | $249.7M | $187.20 | $187.65 | $205.55 | +16.3% | +16.1% | -2.5% |  | 68 | live |
-| 2026-10-05 | `longterm_research` | 0 | -10.0% | +2.6% | $251.6M | $182.91 | $188.00 | $205.55 | +12.4% | +9.3% | -4.9% |  | 63 | live |
-| 2026-10-07 | `8k_merger_agreement` | 0 | +3.4% | -0.2% | $257.5M | $189.44 | $185.66 | $205.55 | +8.5% | +10.7% | -2.2% |  | 61 | live |
-| 2026-11-03 | `8k_spin_off` | 0 | -5.3% | +1.7% | $227.1M | $125.45 | $115.50 | $205.55 | +63.9% | +78.0% | -4.9% |  | 34 | live |
-| 2026-11-16 | `8k_spin_off` | 0 | +40.4% | -3.8% | $317.2M | $130.55 | $133.12 | $205.55 | +57.5% | +54.4% | -0.6% |  | 21 | live |
-| 2026-11-18 | `8k_spin_off` | 0 | +25.9% | +6.3% | $337.0M | $137.88 | $139.94 | $205.55 | +49.1% | +46.9% | -0.3% |  | 19 | live |
+| 2026-09-30 | `idea_merger` | 0 | -6.2% | +1.9% | $249.7M | $187.20 | $187.65 | $205.68 | +16.4% | +16.1% | -2.5% |  | 68 | live |
+| 2026-10-05 | `longterm_research` | 0 | -10.0% | +2.6% | $251.6M | $182.91 | $188.00 | $205.68 | +12.4% | +9.4% | -4.9% |  | 63 | live |
+| 2026-10-07 | `8k_merger_agreement` | 0 | +3.4% | -0.2% | $257.5M | $189.44 | $185.66 | $205.68 | +8.6% | +10.8% | -2.1% |  | 61 | live |
+| 2026-11-03 | `8k_spin_off` | 0 | -5.3% | +1.7% | $227.1M | $125.45 | $115.50 | $205.68 | +64.0% | +78.1% | -4.8% |  | 34 | live |
+| 2026-11-16 | `8k_spin_off` | 0 | +40.4% | -3.8% | $317.2M | $130.55 | $133.12 | $205.68 | +57.5% | +54.5% | -0.6% |  | 21 | live |
+| 2026-11-18 | `8k_spin_off` | 0 | +25.9% | +6.3% | $337.0M | $137.88 | $139.94 | $205.68 | +49.2% | +47.0% | -0.3% |  | 19 | live |
 
 _Corporate-action adjustment: +0.44619 THRM (spin)._

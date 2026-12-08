@@ -9,7 +9,7 @@ _Deep dive pending._
 - **Latest price:** $1.85 (2026-12-08, ledger) · 1d +1.1%, 5d +0.8%, 20d +9.8% (market context, 2026-12-08)
 - **Since first found:** **-4.9%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: -2.4% vs IWM -4.1% = **+1.7 pts** vs IWM; direction +1 → excess +1.7% (39 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.8% vs peer median +1.9%). Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (self 5d +0.8% vs peer median +1.7%). Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-08)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: SEER: $40M tender at $2.05-2.35 expires 5pm New York
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

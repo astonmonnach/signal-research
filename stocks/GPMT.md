@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `below_cash` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
 - **Latest price:** $1.05 (2026-12-08, ledger)
-- **Since first found:** **-77.2%** (found 2026-11-04 via `8k_reverse_split` at $4.61). From the next open $4.21: -75.1% vs IWM -4.7% = **-70.3 pts** vs IWM; direction -1 → excess +70.3% (33 days)
+- **Since first found:** **-77.2%** (found 2026-11-04 via `8k_reverse_split` at $4.61). From the next open $4.21: -75.1% vs IWM -4.7% = **-70.4 pts** vs IWM; direction -1 → excess +70.3% (33 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)

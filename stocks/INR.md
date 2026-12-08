@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `other` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $12.00 (2026-12-08, ledger)
-- **Since first found:** **-3.9%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -3.5% vs IWM -0.3% = **-3.3 pts** vs IWM; direction 0, tracked only (19 days)
+- **Latest price:** $11.91 (2026-12-08, ledger)
+- **Since first found:** **-4.6%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -4.3% vs IWM -0.3% = **-4.0 pts** vs IWM; direction 0, tracked only (19 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for INR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $12.00 | -3.9% | -3.5% | -0.3% |  | 19 | live |
-| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $12.00 | +2.2% | +3.7% | +2.7% |  | 18 | live |
-| 2026-12-02 | `delisting` | 0 | +11.7% | +2.5% | $3.8M | $12.58 | $12.52 | $12.00 | -4.6% | -4.2% | -1.6% |  | 5 | live |
+| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $11.91 | -4.6% | -4.3% | -0.3% |  | 19 | live |
+| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $11.91 | +1.4% | +2.9% | +2.7% |  | 18 | live |
+| 2026-12-02 | `delisting` | 0 | +11.7% | +2.5% | $3.8M | $12.58 | $12.52 | $11.91 | -5.3% | -4.9% | -1.6% |  | 5 | live |
