@@ -1,18 +1,50 @@
 [
  {
-  "published_utc": "2026-12-08T14:35:00Z",
-  "wire": "PR Newswire",
-  "ticker": "TENX",
-  "title": "TENAX THERAPEUTICS, INC. (NASDAQ: TENX) CLASS ACTION DEADLINE APPROACHING: Berger Montague Advises Investors to Inquire About a Securities Fraud Class Action by December 28, 2026",
-  "link": "https://www.prnewswire.com/news-releases/tenax-therapeutics-inc-nasdaq-tenx-class-action-deadline-approaching-berger-montague-advises-investors-to-inquire-about-a-securities-fraud-class-action-by-december-28-2026-302960369.html",
+  "published_utc": "2026-12-08T22:23:00Z",
+  "wire": "Business Wire",
+  "ticker": "KNOP",
+  "title": "KNOT Offshore Partners LP Updates 2026 Annual Meeting Date",
+  "link": "http://www.businesswire.com/news/home/20261208091739/en/KNOT-Offshore-Partners-LP-Updates-2026-Annual-Meeting-Date/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s",
   "matched_on": "watchlist"
  },
  {
-  "published_utc": "2026-12-08T13:00:00Z",
+  "published_utc": "2026-12-08T21:30:00Z",
+  "wire": "Business Wire",
+  "ticker": "SANG",
+  "title": "Sangoma Technologies Corporation Obtains Shareholder Approval for Plan of Arrangement with BRC Group Holdings, Inc.",
+  "link": "http://www.businesswire.com/news/home/20261208179090/en/Sangoma-Technologies-Corporation-Obtains-Shareholder-Approval-for-Plan-of-Arrangement-with-BRC-Group-Holdings-Inc./?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+  "matched_on": "manual_call"
+ },
+ {
+  "published_utc": "2026-12-08T22:41:00Z",
+  "wire": "Business Wire",
+  "ticker": "NU",
+  "title": "Nu Holdings Authorizes New Share Repurchase Program of up to US$2.0 Billion",
+  "link": "http://www.businesswire.com/news/home/20261208927764/en/Nu-Holdings-Authorizes-New-Share-Repurchase-Program-of-up-to-US2.0-Billion/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
+  "matched_on": "keyword:share repurchase"
+ },
+ {
+  "published_utc": "2026-12-08T22:35:00Z",
   "wire": "PR Newswire",
-  "ticker": "MDA",
-  "title": "MDA SPACE AND CANADIAN SPACE AGENCY REPURPOSE CANADARM3 TECHNOLOGIES TO DELIVER ROBOTICS TO THE MOON",
-  "link": "https://www.prnewswire.com/news-releases/mda-space-and-canadian-space-agency-repurpose-canadarm3-technologies-to-deliver-robotics-to-the-moon-302959797.html",
-  "matched_on": "watchlist"
+  "ticker": "SJM",
+  "title": "The J. M. Smucker Company Announces Pricing Terms of Cash Tender Offers for its Senior Notes",
+  "link": "https://www.prnewswire.com/news-releases/the-j-m-smucker-company-announces-pricing-terms-of-cash-tender-offers-for-its-senior-notes-302961154.html",
+  "matched_on": "keyword:tender offer"
+ },
+ {
+  "published_utc": "2026-12-08T22:06:00Z",
+  "wire": "Business Wire",
+  "ticker": "BY",
+  "title": "Byline Bancorp, Inc. Announces Approval of New Stock Repurchase Program",
+  "link": "http://www.businesswire.com/news/home/20261208047675/en/Byline-Bancorp-Inc.-Announces-Approval-of-New-Stock-Repurchase-Program/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
+  "matched_on": "keyword:stock repurchase"
+ },
+ {
+  "published_utc": "2026-12-08T21:01:00Z",
+  "wire": "Business Wire",
+  "ticker": "SBCF",
+  "title": "Seacoast Banking Corporation of Florida Announces Share Repurchase Program Renewal",
+  "link": "http://www.businesswire.com/news/home/20261208711541/en/Seacoast-Banking-Corporation-of-Florida-Announces-Share-Repurchase-Program-Renewal/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
+  "matched_on": "keyword:share repurchase"
  }
 ]
