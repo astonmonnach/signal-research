@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-09T22:28:30Z",
- "runtime_s": 160.9,
+ "generated_utc": "2026-12-09T22:47:14Z",
+ "runtime_s": 109.9,
  "commodities": [
   {
    "symbol": "HRC=F",
@@ -342,11 +342,11 @@
    "symbol": "DX-Y.NYB",
    "name": "US Dollar Index",
    "theme": "dollar",
-   "last": 104.6,
-   "chg_1d": -0.13,
-   "chg_5d": -0.23,
-   "chg_20d": 2.32,
-   "z_1d": -0.42,
+   "last": 104.576,
+   "chg_1d": -0.16,
+   "chg_5d": -0.25,
+   "chg_20d": 2.29,
+   "z_1d": -0.5,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-09",
@@ -7977,22 +7977,92 @@
      "chg_5d": -0.23,
      "chg_20d": 11.08,
      "excluded": null
+    },
+    {
+     "ticker": "CMBT",
+     "name": "CMB.TECH NV",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": -4.08,
+     "chg_5d": 4.16,
+     "chg_20d": 15.86,
+     "excluded": null
+    },
+    {
+     "ticker": "STNG",
+     "name": "Scorpio Tankers Inc.",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": 0.57,
+     "chg_5d": 3.42,
+     "chg_20d": 2.86,
+     "excluded": null
+    },
+    {
+     "ticker": "ZIM",
+     "name": "ZIM Integrated Shipping Services Ltd.",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": 0.49,
+     "chg_5d": 5.55,
+     "chg_20d": 16.33,
+     "excluded": null
+    },
+    {
+     "ticker": "DHT",
+     "name": "DHT Holdings, Inc.",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": -1.56,
+     "chg_5d": 0.71,
+     "chg_20d": 9.08,
+     "excluded": null
+    },
+    {
+     "ticker": "SBLK",
+     "name": "Star Bulk Carriers Corp.",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": -2.09,
+     "chg_5d": 2.81,
+     "chg_20d": 2.85,
+     "excluded": null
+    },
+    {
+     "ticker": "ECO",
+     "name": "Okeanis Eco Tankers Corp.",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": -1.0,
+     "chg_5d": 2.9,
+     "chg_20d": 5.46,
+     "excluded": null
+    },
+    {
+     "ticker": "DAC",
+     "name": "Danaos Corp",
+     "group": "SIC 4412",
+     "source": "sic",
+     "chg_1d": -0.5,
+     "chg_5d": 4.63,
+     "chg_20d": 3.43,
+     "excluded": null
     }
    ],
-   "peer_median_1d": -5.53,
-   "peer_median_5d": -0.23,
-   "peer_median_20d": 11.08,
+   "peer_median_1d": -1.28,
+   "peer_median_5d": 3.16,
+   "peer_median_20d": 7.27,
    "peer_median_basis": "sic",
    "peer_groups": {
     "SIC 4412": {
-     "n": 1,
-     "median_1d": -5.53,
-     "median_5d": -0.23,
-     "median_20d": 11.08
+     "n": 8,
+     "median_1d": -1.28,
+     "median_5d": 3.16,
+     "median_20d": 7.27
     }
    },
-   "sic_peer_median_5d": -0.23,
-   "sympathy_flag": "solo_move: TRMD +5.8% 5d vs peer median -0.2%; peers didn't move with it",
+   "sic_peer_median_5d": 3.16,
+   "sympathy_flag": null,
    "warnings": []
   },
   "RWAY": {
@@ -8063,14 +8133,102 @@
      }
     }
    ],
-   "peers": [],
-   "peer_median_1d": null,
-   "peer_median_5d": null,
-   "peer_median_20d": null,
-   "peer_median_basis": null,
-   "peer_groups": {},
-   "sic_peer_median_5d": null,
-   "sympathy_flag": null,
+   "peers": [
+    {
+     "ticker": "LLY",
+     "name": "ELI LILLY & Co",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -1.15,
+     "chg_5d": -0.2,
+     "chg_20d": -1.72,
+     "excluded": null
+    },
+    {
+     "ticker": "JNJ",
+     "name": "JOHNSON & JOHNSON",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -0.47,
+     "chg_5d": -0.36,
+     "chg_20d": -5.06,
+     "excluded": null
+    },
+    {
+     "ticker": "ABBV",
+     "name": "AbbVie Inc.",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.22,
+     "chg_5d": 1.87,
+     "chg_20d": -0.8,
+     "excluded": null
+    },
+    {
+     "ticker": "AZN",
+     "name": "ASTRAZENECA PLC",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.16,
+     "chg_5d": 1.1,
+     "chg_20d": 0.91,
+     "excluded": null
+    },
+    {
+     "ticker": "ABT",
+     "name": "ABBOTT LABORATORIES",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -2.41,
+     "chg_5d": -0.94,
+     "chg_20d": -4.87,
+     "excluded": null
+    },
+    {
+     "ticker": "BMY",
+     "name": "BRISTOL MYERS SQUIBB CO",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.43,
+     "chg_5d": -1.16,
+     "chg_20d": -0.72,
+     "excluded": null
+    },
+    {
+     "ticker": "GSK",
+     "name": "GSK plc",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -1.97,
+     "chg_5d": 1.52,
+     "chg_20d": 0.27,
+     "excluded": null
+    },
+    {
+     "ticker": "ONC",
+     "name": "BeOne Medicines Ltd.",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.13,
+     "chg_5d": 2.98,
+     "chg_20d": 5.98,
+     "excluded": null
+    }
+   ],
+   "peer_median_1d": -0.17,
+   "peer_median_5d": 0.45,
+   "peer_median_20d": -0.76,
+   "peer_median_basis": "sic",
+   "peer_groups": {
+    "SIC 2834": {
+     "n": 8,
+     "median_1d": -0.17,
+     "median_5d": 0.45,
+     "median_20d": -0.76
+    }
+   },
+   "sic_peer_median_5d": 0.45,
+   "sympathy_flag": "solo_move: HURA -7.4% 5d vs peer median +0.5%; peers didn't move with it",
    "warnings": []
   },
   "IONS": {
@@ -8090,13 +8248,101 @@
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
-   "peers": [],
-   "peer_median_1d": null,
-   "peer_median_5d": null,
-   "peer_median_20d": null,
-   "peer_median_basis": null,
-   "peer_groups": {},
-   "sic_peer_median_5d": null,
+   "peers": [
+    {
+     "ticker": "LLY",
+     "name": "ELI LILLY & Co",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -1.15,
+     "chg_5d": -0.2,
+     "chg_20d": -1.72,
+     "excluded": null
+    },
+    {
+     "ticker": "JNJ",
+     "name": "JOHNSON & JOHNSON",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -0.47,
+     "chg_5d": -0.36,
+     "chg_20d": -5.06,
+     "excluded": null
+    },
+    {
+     "ticker": "ABBV",
+     "name": "AbbVie Inc.",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.22,
+     "chg_5d": 1.87,
+     "chg_20d": -0.8,
+     "excluded": null
+    },
+    {
+     "ticker": "AZN",
+     "name": "ASTRAZENECA PLC",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.16,
+     "chg_5d": 1.1,
+     "chg_20d": 0.91,
+     "excluded": null
+    },
+    {
+     "ticker": "ABT",
+     "name": "ABBOTT LABORATORIES",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -2.41,
+     "chg_5d": -0.94,
+     "chg_20d": -4.87,
+     "excluded": null
+    },
+    {
+     "ticker": "BMY",
+     "name": "BRISTOL MYERS SQUIBB CO",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.43,
+     "chg_5d": -1.16,
+     "chg_20d": -0.72,
+     "excluded": null
+    },
+    {
+     "ticker": "GSK",
+     "name": "GSK plc",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": -1.97,
+     "chg_5d": 1.52,
+     "chg_20d": 0.27,
+     "excluded": null
+    },
+    {
+     "ticker": "ONC",
+     "name": "BeOne Medicines Ltd.",
+     "group": "SIC 2834",
+     "source": "sic",
+     "chg_1d": 0.13,
+     "chg_5d": 2.98,
+     "chg_20d": 5.98,
+     "excluded": null
+    }
+   ],
+   "peer_median_1d": -0.17,
+   "peer_median_5d": 0.45,
+   "peer_median_20d": -0.76,
+   "peer_median_basis": "sic",
+   "peer_groups": {
+    "SIC 2834": {
+     "n": 8,
+     "median_1d": -0.17,
+     "median_5d": 0.45,
+     "median_20d": -0.76
+    }
+   },
+   "sic_peer_median_5d": 0.45,
    "sympathy_flag": null,
    "warnings": []
   }
@@ -8104,7 +8350,6 @@
  "notes": [
   "No free tungsten, antimony, molybdenum or HF-1 price exists in this feed. Themes that need them point at labelled proxies (XME/REMX mining ETFs; HRC=F/SLX general steel), not prices.",
   "Futures (=F) are Yahoo's front-month continuous series; a contract roll can show as an artificial 1-day jump. ^TNX is the 10y yield in % points (chg is % change of the yield).",
-  "Time budget (160s) reached; some peers were skipped this run",
   "Peer median uses curated peers when there are any, else same-SIC peers. SIC peers come from EDGAR's company browse by SIC (largest listed first, max 8); they're a best-effort industry read, not hand-picked comparables.",
   "sympathy_flag: solo_move = ticker 5d move >2x its peer median and >=3%; missed_peer_move = peer median beyond +-5% over 5d while the ticker did under half of it or went the other way."
  ]
