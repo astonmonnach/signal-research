@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deal_dilution` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `setup_supply_resale` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $1.30 (2026-12-08, ledger)
-- **Since first found:** **-52.7%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -51.9% vs IWM -2.3% = **-49.5 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $1.28 (2026-12-09, ledger)
+- **Since first found:** **-53.5%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -52.6% vs IWM -1.6% = **-51.0 pts** vs IWM; direction 0, tracked only (49 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md)**: Research: Research: Wed 9 Dec 2026 (- **Register:** 36 new rows and 16 updates (494 active). The takeable new names are UROY, GLOO, CMCT, INDP…) ([note](../research/daily/2026-12-09.md))
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "at-the-market, sales agreement" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **MEDS** (#24): $2M licence fee to REBOOT. ([triage](../watch/digests/2026-12-03-triage.md)) · Research: Research: Thu 3 Dec 2026 (- **MEDS (#24, entered today):** a 2 Dec 8-K licence from REBOOT Health AI with "an aggregate nonrefundable…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **MEDS** DataMeds AI: resale registration effective 30 Nov for up to 34,462,057 shares, about 7.6x the 4,515,862 outstanding (arith); $7.0M ATM… ([triage](../watch/digests/2026-12-02-triage.md)) · Logged as `setup_supply_resale` (direction 0): public DOWN call #24: resale 7.6x outstanding effective 30 Nov, ATM, going concern; source: daily research 2 Dec (research/daily/2026-12-02.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 2 Dec 2026 (1. MEDS: a resale 7.6 times the shares outstanding, now effective) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -12.7%, found day +14.5%) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/999999999526003651/9999999995-26-003651-index.htm))
@@ -38,9 +40,9 @@ Every [ledger](../ledger/LEDGER.md) row for MEDS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.30 | -52.7% | -51.9% | -2.3% |  | 48 | live |
-| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.30 | -40.6% | -36.9% | -2.7% |  | 42 | live |
-| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.30 | -36.9% | -35.6% | -3.5% |  | 41 | live |
-| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $1.30 | +11.1% | +0.4% | -1.4% | -1.7% | 7 | live |
-| 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $1.30 | -3.0% | +15.0% | -1.8% | -16.8% | 6 | live |
-| 2026-12-02 | `setup_supply_resale` | 0 | -19.3% | -7.5% | $17.2M | $1.24 | $1.25 | $1.30 | +4.8% | +4.0% | -1.6% |  | 5 | live |
+| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $1.28 | -53.5% | -52.6% | -1.6% |  | 49 | live |
+| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $1.28 | -41.5% | -37.9% | -2.0% |  | 43 | live |
+| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $1.28 | -37.9% | -36.6% | -2.8% |  | 42 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $1.28 | +9.4% | -1.2% | -0.6% | +0.5% | 8 | live |
+| 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $1.28 | -4.5% | +13.3% | -1.1% | -14.3% | 7 | live |
+| 2026-12-02 | `setup_supply_resale` | 0 | -19.3% | -7.5% | $17.2M | $1.24 | $1.25 | $1.28 | +3.2% | +2.4% | -0.9% |  | 6 | live |

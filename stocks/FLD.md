@@ -21,9 +21,9 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.256 (2026-12-08, ledger)
-- **Since first found:** **-52.6%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -52.1% vs IWM -3.5% = **-48.7 pts** vs IWM; direction -1 → excess +48.7% (69 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $0.262 (2026-12-09, ledger)
+- **Since first found:** **-51.5%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -51.0% vs IWM -2.8% = **-48.2 pts** vs IWM; direction -1 → excess +48.2% (70 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -32,6 +32,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -14.1%, found day -21.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490244/fld-20261204.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000091957426007780/0000919574-26-007780-index.htm))
 - **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -16.2%, found day -4.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526455432/fld-ex99_1.htm))
 - **[2026-10-27](../scans/2026-10-27.md#triage-notes)**: Triage: **AVOID, not called:** MEDS (non-binding dilution LOI). SNTI and FLD AVOIDs stand. ([triage](../watch/digests/2026-10-27-triage.md))
@@ -47,7 +48,8 @@ Every [ledger](../ledger/LEDGER.md) row for FLD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.256 | -52.6% | -52.1% | -3.5% | +48.7% | 69 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.256 | -52.7% | -51.7% | -4.1% |  | 64 | live |
-| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.256 | -49.8% | -50.1% | -2.7% | +47.4% | 42 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.256 | -41.8% | -36.1% | -4.4% | +31.7% | 27 | live |
+| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.262 | -51.5% | -51.0% | -2.8% | +48.2% | 70 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.262 | -51.5% | -50.5% | -3.4% |  | 65 | live |
+| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.262 | -48.6% | -48.9% | -2.0% | +46.9% | 43 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.262 | -40.4% | -34.6% | -3.7% | +30.9% | 28 | live |
+| 2026-12-08 | `8k_reverse_split` | -1 | -14.1% | -21.2% | $89k ⚠ | $0.260 | $0.273 | $0.262 | +0.8% | -4.1% | +0.7% | +4.8% | 0 | live |

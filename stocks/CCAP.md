@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer_buyback` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $9.66 (2026-12-08, ledger) · 1d +2.8%, 5d -5.0%, 20d +4.4% (market context, 2026-12-08)
-- **Since first found:** **+4.5%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: -2.4% vs IWM -3.3% = **+0.9 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $9.73 (2026-12-09, ledger) · 1d +0.6%, 5d -2.0%, 20d -6.3% (market context, 2026-12-09)
+- **Since first found:** **+5.3%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: -1.7% vs IWM -2.6% = **+0.9 pts** vs IWM; direction 0, tracked only (29 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 31 Jan 2027: CCAP: T023 deadline, check the buyback and Sun Life buying in the filings
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for CCAP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $9.66 | +4.5% | -2.4% | -3.3% |  | 28 | live |
-| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $9.66 | -6.9% | -5.8% | -4.4% |  | 27 | live |
+| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $9.73 | +5.3% | -1.7% | -2.6% |  | 29 | live |
+| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $9.73 | -6.3% | -5.1% | -3.7% |  | 28 | live |

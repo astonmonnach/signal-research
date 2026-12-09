@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $1.08 (2026-12-08, ledger)
-- **Since first found:** **-73.8%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -74.2% vs IWM -2.1% = **-72.1 pts** vs IWM; direction -1 → excess +72.1% (43 days)
+- **Latest price:** $1.12 (2026-12-09, ledger)
+- **Since first found:** **-72.8%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -73.1% vs IWM -1.4% = **-71.7 pts** vs IWM; direction -1 → excess +71.7% (44 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -36,6 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.08 | -73.8% | -74.2% | -2.1% | +72.1% | 43 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.08 | -72.2% | -72.5% | -2.7% |  | 42 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $1.08 | -29.7% | -12.2% | -1.8% | +10.5% | 6 | live |
+| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $1.12 | -72.8% | -73.1% | -1.4% | +71.7% | 44 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $1.12 | -71.1% | -71.4% | -2.0% |  | 43 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $1.12 | -26.8% | -8.6% | -1.1% | +7.5% | 7 | live |

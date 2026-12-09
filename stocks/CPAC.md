@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $8.36 (2026-12-08, ledger) · 1d -5.1%, 5d -20.1%, 20d -34.7% (market context, 2026-12-08)
-- **Since first found:** **-34.0%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -33.9% vs IWM -1.6% = **-32.3 pts** vs IWM; direction 0, tracked only (47 days)
+- **Latest price:** $7.84 (2026-12-09, ledger) · 1d -5.9%, 5d -22.0%, 20d -39.1% (market context, 2026-12-09)
+- **Since first found:** **-38.1%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -38.0% vs IWM -0.9% = **-37.2 pts** vs IWM; direction 0, tracked only (48 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CPAC -20.1% 5d vs peer median -1.3%; peers didn't move with it. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: CPAC -22.0% 5d vs peer median +2.5%; peers didn't move with it. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 14 Dec 2026: CPAC: company intends to file Form 25 to delist the ADSs from the NYSE (on or about 14 Dec)
   - Thu 24 Dec 2026: CPAC: expected last NYSE trading day for the ADSs (delisting effective on or about 28 Dec)
@@ -19,7 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: CPAC: Form 25 on or about 14 Dec, last NYSE trading day about 24 Dec. Calendar added. ([triage](../watch/digests/2026-12-08-triage.md)) · Filings: `6-K` 8 Dec, `6-K` 3 Dec · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **TATT** ($136M placement at $32.50, one-off), **BSP** ($1.30B at $40, one-off), **CPAC** (old SMV disclosure; NYSE delisting about 24 Dec). Noted. ([triage](../watch/digests/2026-12-09-triage.md)) · Filings: +2 older (Sep – Oct 2026) first picked up
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: CPAC: Form 25 on or about 14 Dec, last NYSE trading day about 24 Dec. Calendar added. ([triage](../watch/digests/2026-12-08-triage.md)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000121390026127540/ea031316801ex99-1.htm)) · Filings: `6-K` 8 Dec, `6-K` 3 Dec · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: Cementos Pacasmayo Announces Intention to Voluntarily Delist Its American Depositary Shares From the New York… (Business Wire, published Thu 3 Dec) ([release](http://www.businesswire.com/news/home/20261203051483/en/Cementos-Pacasmayo-Announces-Intention-to-Voluntarily-Delist-Its-American-Depositary-Shares-From-the-New-York-Stock-Exchange/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **CPAC**: Holcim bought 4,997,719 shares and owns 94.83%; a squeeze-out or delisting may follow (inference). ([triage](../watch/digests/2026-12-02-triage.md)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000110465926133530/0001104659-26-133530-index.htm)) · Filings: `SCHEDULE 13D/A` 2 Dec
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1221029/000121390026124273/ea031367101ex99-1.htm)) · Filings: `6-K` 27 Nov
@@ -59,7 +60,7 @@ Every [ledger](../ledger/LEDGER.md) row for CPAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $8.36 | -34.0% | -33.9% | -1.6% |  | 47 | live |
-| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $8.36 | -34.5% | -34.6% | -1.6% |  | 46 | live |
-| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $8.36 | -34.1% | -34.2% | -4.8% |  | 34 | live |
-| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $8.36 | -34.1% | -33.8% | +2.4% |  | 14 | live |
+| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $7.84 | -38.1% | -38.0% | -0.9% |  | 48 | live |
+| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $7.84 | -38.6% | -38.6% | -0.9% |  | 47 | live |
+| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $7.84 | -38.2% | -38.3% | -4.1% |  | 35 | live |
+| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $7.84 | -38.2% | -37.9% | +3.2% |  | 15 | live |

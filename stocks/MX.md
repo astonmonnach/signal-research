@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md))
-- **Latest price:** $2.16 (2026-12-08, ledger)
-- **Since first found:** **-19.1%** (found 2026-10-14 via `registration_effective` at $2.67). From the next open $2.63: -17.9% vs IWM -0.3% = **-17.5 pts** vs IWM; direction -1 → excess +17.5% (54 days)
+- **Latest price:** $2.25 (2026-12-09, ledger)
+- **Since first found:** **-15.7%** (found 2026-10-14 via `registration_effective` at $2.67). From the next open $2.63: -14.4% vs IWM +0.4% = **-14.8 pts** vs IWM; direction -1 → excess +14.8% (55 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1325702/000119312526490214/0001193125-26-490214-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **MX:** the CEO is still buying (40,000 at $2.16); cash $86.9M against $83M. Tracked. ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **Holders:** VISN (a fourth insider, about $1.25M in all; tracked), MX (CEO still buying; cash $86.9M vs an…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1325702/000119312526476734/0001193125-26-476734-index.htm))
 - **[2026-11-17](../scans/2026-11-17.md)**: Research: Research: Tue 17 Nov 2026 (- **Insider buying, tracked only:** DTI (seven buys by five insiders in a month; the latest at $1.70-1.78…) ([note](../research/daily/2026-11-17.md))
@@ -31,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for MX ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `registration_effective` | -1 | -17.2% | -6.0% | $6.4M | $2.67 | $2.63 | $2.16 | -19.1% | -17.9% | -0.3% | +17.5% | 54 | live |
-| 2026-11-11 | `insider_buy` | 0 | +0.4% | +17.0% | $2.3M | $2.96 | $2.78 | $2.16 | -27.0% | -22.3% | -3.9% |  | 26 | live |
+| 2026-10-14 | `registration_effective` | -1 | -17.2% | -6.0% | $6.4M | $2.67 | $2.63 | $2.25 | -15.7% | -14.4% | +0.4% | +14.8% | 55 | live |
+| 2026-11-11 | `insider_buy` | 0 | +0.4% | +17.0% | $2.3M | $2.96 | $2.78 | $2.25 | -24.0% | -19.1% | -3.2% |  | 27 | live |

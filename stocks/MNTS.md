@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $1.72 (2026-12-08, ledger) · 1d -9.0%, 5d -25.6%, 20d -14.5% (market context, 2026-12-08)
-- **Since first found:** **-16.1%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: -12.2% vs IWM +2.4% = **-14.7 pts** vs IWM; direction +1 → excess -14.7% (14 days)
+- **Latest price:** $1.67 (2026-12-09, ledger) · 1d -2.9%, 5d -22.0%, 20d -12.1% (market context, 2026-12-09)
+- **Since first found:** **-18.5%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: -14.8% vs IWM +3.2% = **-18.0 pts** vs IWM; direction +1 → excess -18.0% (15 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: MNTS -25.6% 5d vs peer median -1.9%; peers didn't move with it. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: MNTS -22.0% 5d vs peer median +1.8%; peers didn't move with it. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 23 Feb 2027: MNTS: T026 deadline (Burkle OA3 10.6%; wrong on a close below $1.86)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md)**: Research: Research: Wed 9 Dec 2026 (**Headline:** This run covers the Monday 7 Dec and Tuesday 8 Dec filings. EDGAR's daily index for both days…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-04](../scans/2026-12-04.md)**: Calendar: MNTS: record date for the 10% rights plan (Burkle group grandfathered but blocked from buying more; UP call #19) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-02](../scans/2026-12-02.md)**: Research: Research: Wed 2 Dec 2026 (- **MNTS (UP #19)** closed on its trailing exit at the 1 Dec close, $2.30, +12.75% from the $2.04 entry.) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028 (Business Wire) ([release](http://www.businesswire.com/news/home/20261201368029/en/Momentus-Secures-Launch-Capacity-on-SEOPS-Waymaker-1-Mission-in-2028/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Research: Research: Tue 1 Dec 2026 (- **Open and right so far:** BIAF -43.5%, XRPN -24.9% (both end 3 Dec), MNTS +22.3%.) ([note](../research/daily/2026-12-01.md))
@@ -35,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for MNTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $1.72 | -16.1% | -12.2% | +2.4% | -14.7% | 14 | live |
-| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $1.72 | -15.7% | -15.7% | +2.8% |  | 13 | live |
+| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $1.67 | -18.5% | -14.8% | +3.2% | -18.0% | 15 | live |
+| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $1.67 | -18.1% | -18.1% | +3.5% |  | 14 | live |

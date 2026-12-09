@@ -89,10 +89,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-29 (watchlist thread (X 29 Sep)); `supply_effective` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `insider_buy` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $12.80 (2026-12-08, ledger) · 1d +3.4%, 5d +1.6%, 20d +19.3% (market context, 2026-12-08)
-- **Since first found:** **-33.6%** (found 2026-09-28 via `share_registration` at $19.28). From the next open $18.87: -32.2% vs IWM -3.5% = **-28.7 pts** vs IWM; direction -1 → excess +28.7% (70 days)
+- **Latest price:** $13.17 (2026-12-09, ledger) · 1d +3.2%, 5d +3.3%, 20d +24.6% (market context, 2026-12-09)
+- **Since first found:** **-31.7%** (found 2026-09-28 via `share_registration` at $19.28). From the next open $18.87: -30.2% vs IWM -2.8% = **-27.4 pts** vs IWM; direction -1 → excess +27.4% (71 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.6% vs peer median +0.2%). Peer groups: oilfield equipment (5), SIC 3533 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** no flag (self 5d +3.3% vs peer median +2.0%). Peer groups: oilfield equipment (5), SIC 3533 (8) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -100,6 +100,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **HMH**: T. Rowe 12.3% of Class A (passive). Noted. TWST, BYRN, FEAM, PED, TENX: dismissed. ([triage](../watch/digests/2026-12-09-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 7 Dec
 - **[2026-11-30](../scans/2026-11-30.md)**: Calendar: Re-check the 29 Sep catalyst scan (2 months) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `4` 19 Nov
@@ -128,8 +129,8 @@ Every [ledger](../ledger/LEDGER.md) row for HMH ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `share_registration` | -1 | +1.6% | +0.6% | $3.7M | $19.28 | $18.87 | $12.80 | -33.6% | -32.2% | -3.5% | +28.7% | 70 | live |
-| 2026-09-29 | `idea_overhang` | -1 | +3.6% | -7.8% | $3.9M | $17.77 | $17.77 | $12.80 | -28.0% | -28.0% | -3.5% | +24.5% | 69 | live |
-| 2026-10-21 | `registration_effective` | -1 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $12.80 | -28.6% | -28.8% | -1.6% | +27.2% | 47 | live |
-| 2026-10-21 | `supply_effective` | 0 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $12.80 | -28.6% | -28.8% | -1.6% |  | 47 | live |
-| 2026-11-19 | `insider_buy` | 0 | -5.8% | +1.4% | $4.2M | $11.20 | $10.96 | $12.80 | +14.3% | +16.8% | +2.7% |  | 18 | live |
+| 2026-09-28 | `share_registration` | -1 | +1.6% | +0.6% | $3.7M | $19.28 | $18.87 | $13.17 | -31.7% | -30.2% | -2.8% | +27.4% | 71 | live |
+| 2026-09-29 | `idea_overhang` | -1 | +3.6% | -7.8% | $3.9M | $17.77 | $17.77 | $13.17 | -25.9% | -25.9% | -2.8% | +23.1% | 70 | live |
+| 2026-10-21 | `registration_effective` | -1 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $13.17 | -26.6% | -26.8% | -0.9% | +25.9% | 48 | live |
+| 2026-10-21 | `supply_effective` | 0 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $13.17 | -26.6% | -26.8% | -0.9% |  | 48 | live |
+| 2026-11-19 | `insider_buy` | 0 | -5.8% | +1.4% | $4.2M | $11.20 | $10.96 | $13.17 | +17.6% | +20.2% | +3.5% |  | 19 | live |

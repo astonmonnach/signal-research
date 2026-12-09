@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $6.40 (2026-12-08, ledger)
-- **Since first found:** **-48.0%** (found 2026-10-29 via `8k_strategic_review` at $12.30). From the next open $12.09: -47.1% vs IWM -4.1% = **-43.0 pts** vs IWM; direction +1 → excess -43.0% (39 days)
+- **Latest price:** $6.40 (2026-12-09, ledger)
+- **Since first found:** **-48.0%** (found 2026-10-29 via `8k_strategic_review` at $12.30). From the next open $12.09: -47.1% vs IWM -3.4% = **-43.7 pts** vs IWM; direction +1 → excess -43.7% (40 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **MNRO** 13D/A: Icahn sold 2,800,000 to a market maker at $7.00 on 4 Dec, leaving 2,278,573 (about 7.27%). Register (holder selling), no call. ([triage](../watch/digests/2026-12-09-triage.md)) · Research: Research: Wed 9 Dec 2026 (- **Register:** 36 new rows and 16 updates (494 active). The takeable new names are UROY, GLOO, CMCT, INDP…) ([note](../research/daily/2026-12-09.md))
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/876427/000153949726003274/0001539497-26-003274-index.htm))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before -9.4%, found day -11.8%) ([filing](https://www.sec.gov/Archives/edgar/data/876427/000119312526471010/d125105dex991.htm))
 - **[2026-11-05](../scans/2026-11-05.md#triage-notes)**: Triage: **MNRO, LFCR, GPMT**: tracked, no call (research note, Also found). ([triage](../watch/digests/2026-11-05-triage.md)) · Logged as `activist_13d` (direction 0): Rights plan extended to Nov 2027 for the strategic review; Icahn ~16%, Gabelli 10.65%; no dated trigger; tracked; source: daily research 5 Nov (research/daily/2026-11-05.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 5 Nov 2026 (- **MNRO:** the rights plan was extended to 1 Nov 2027 "to support the Company's ongoing review of strategic…) ([note](../research/daily/2026-11-05.md))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before -17.9%, found day +4.1%) ([filing](https://www.sec.gov/Archives/edgar/data/876427/000119312526447246/d459293d8k.htm))
@@ -28,7 +30,7 @@ Every [ledger](../ledger/LEDGER.md) row for MNRO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_strategic_review` | +1 | +0.5% | -14.0% | $10.6M | $12.30 | $12.09 | $6.40 | -48.0% | -47.1% | -4.1% | -43.0% | 39 | live |
-| 2026-11-04 | `8k_strategic_review` | +1 | -17.9% | +4.1% | $12.4M | $12.11 | $12.23 | $6.40 | -47.1% | -47.7% | -4.7% | -43.0% | 33 | live |
-| 2026-11-05 | `activist_13d` | 0 | -15.3% | -6.6% | $12.5M | $11.31 | $11.30 | $6.40 | -43.4% | -43.4% | -0.6% |  | 32 | live |
-| 2026-11-23 | `8k_strategic_review` | +1 | -9.4% | -11.8% | $14.5M | $8.38 | $8.38 | $6.40 | -23.6% | -23.6% | +2.4% | -26.1% | 14 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | +0.5% | -14.0% | $10.6M | $12.30 | $12.09 | $6.40 | -48.0% | -47.1% | -3.4% | -43.7% | 40 | live |
+| 2026-11-04 | `8k_strategic_review` | +1 | -17.9% | +4.1% | $12.4M | $12.11 | $12.23 | $6.40 | -47.1% | -47.7% | -4.0% | -43.7% | 34 | live |
+| 2026-11-05 | `activist_13d` | 0 | -15.3% | -6.6% | $12.5M | $11.31 | $11.30 | $6.40 | -43.4% | -43.4% | +0.2% |  | 33 | live |
+| 2026-11-23 | `8k_strategic_review` | +1 | -9.4% | -11.8% | $14.5M | $8.38 | $8.38 | $6.40 | -23.6% | -23.6% | +3.2% | -26.8% | 15 | live |

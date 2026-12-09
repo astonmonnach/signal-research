@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $5.43 (2026-12-08, ledger)
-- **Since first found:** **+5.3%** (found 2026-12-01 via `activist_13d` at $5.16). From the next open $5.25: +3.5% vs IWM -1.8% = **+5.3 pts** vs IWM; direction +1 → excess +5.3% (6 days)
+- **Latest price:** $5.55 (2026-12-09, ledger)
+- **Since first found:** **+7.7%** (found 2026-12-01 via `activist_13d` at $5.16). From the next open $5.25: +5.8% vs IWM -1.1% = **+6.9 pts** vs IWM; direction +1 → excess +6.9% (7 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -27,6 +27,6 @@ Every [ledger](../ledger/LEDGER.md) row for OXLC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `activist_13d` | +1 | +3.4% | +1.0% | $12.6M | $5.16 | $5.25 | $5.43 | +5.3% | +3.5% | -1.8% | +5.3% | 6 | live |
-| 2026-12-02 | `activist_13d` | 0 | +0.6% | +4.3% | $12.7M | $5.38 | $5.39 | $5.43 | +1.0% | +0.8% | -1.6% |  | 5 | live |
-| 2026-12-03 | `delisting` | 0 | +7.8% | +4.8% | $12.7M | $5.64 | $5.70 | $5.43 | -3.6% | -4.7% | -2.4% |  | 4 | live |
+| 2026-12-01 | `activist_13d` | +1 | +3.4% | +1.0% | $12.6M | $5.16 | $5.25 | $5.55 | +7.7% | +5.8% | -1.1% | +6.9% | 7 | live |
+| 2026-12-02 | `activist_13d` | 0 | +0.6% | +4.3% | $12.7M | $5.38 | $5.39 | $5.55 | +3.2% | +3.1% | -0.9% |  | 6 | live |
+| 2026-12-03 | `delisting` | 0 | +7.8% | +4.8% | $12.7M | $5.64 | $5.70 | $5.55 | -1.5% | -2.5% | -1.6% |  | 5 | live |

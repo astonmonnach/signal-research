@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $4.97 (2026-12-08, ledger)
-- **Since first found:** **-20.4%** (found 2026-11-04 via `8k_reverse_split` at $6.24). From the next open $6.09: -18.5% vs IWM -4.7% = **-13.8 pts** vs IWM; direction -1 → excess +13.8% (33 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $5.51 (2026-12-09, ledger)
+- **Since first found:** **-11.7%** (found 2026-11-04 via `8k_reverse_split` at $6.24). From the next open $6.09: -9.5% vs IWM -4.0% = **-5.5 pts** vs IWM; direction -1 → excess +5.5% (34 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,7 +17,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **ABTC**: director Mateen $2.12M; cluster $6.43M. $2.1B ATM, Hut 8 about 63%. AVOID register stays (holder test fails). ([triage](../watch/digests/2026-12-09-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **ABTC**: directors $4.04M and $269k, then a 13D at 6.1%. Live $2.1B ATM; Hut 8 holds about 63%. AVOID, register only. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `setup_supply_atm` (direction 0): $2.1B ATM, $144.7M sold in nine months; Hut 8 about 63%; register only; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **New register rows:** VIVK (converting notes plus a 270M-share equity line; at the $1 line), BNGO ($25M…) ([note](../research/daily/2026-12-08.md))
+- **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +24.1%, found day +4.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1755953/000119312526490053/0001193125-26-490053-index.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1755953/000119312526490050/0001193125-26-490050-index.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -14.7%, found day -5.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1755953/000119312526447441/abtc-ex99_1.htm))
 
@@ -27,5 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for ABTC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | -14.7% | -5.6% | $7.1M | $6.24 | $6.09 | $4.97 | -20.4% | -18.5% | -4.7% | +13.8% | 33 | live |
-| 2026-12-08 | `setup_supply_atm` | 0 | +22.1% | +0.9% | $8.7M | $4.97 |  | $4.97 |  |  |  |  |  | pending |
+| 2026-11-04 | `8k_reverse_split` | -1 | -14.7% | -5.6% | $7.1M | $6.24 | $6.09 | $5.51 | -11.7% | -9.5% | -4.0% | +5.5% | 34 | live |
+| 2026-12-07 | `activist_13d` | +1 | +24.1% | +4.0% | $8.7M | $4.92 | $5.20 | $5.51 | +12.0% | +6.0% | +0.2% | +5.8% | 1 | live |
+| 2026-12-08 | `setup_supply_atm` | 0 | +22.1% | +0.4% | $8.7M | $4.94 | $5.25 | $5.51 | +11.5% | +5.0% | +0.7% |  | 0 | live |

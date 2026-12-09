@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.322 (2026-12-08, ledger)
-- **Since first found:** **-99.9%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -99.9% vs IWM -3.5% = **-96.5 pts** vs IWM; direction -1 → excess +96.5% (69 days)
+- **Latest price:** $0.330 (2026-12-09, ledger)
+- **Since first found:** **-99.9%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -99.9% vs IWM -2.8% = **-97.2 pts** vs IWM; direction -1 → excess +97.2% (70 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026127649/ea031480601ex3-1.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026126297/0001213900-26-126297-index.htm))
 - **[2026-11-30](../scans/2026-11-30.md)**: Calendar: NIVF: (moved) 1-for-100 reverse split effective 12:01am ET (confirmed by 6-K 25 Nov; public DOWN call #9; in ledger/corporate_actions.csv) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000149315226054500/0001493152-26-054500-index.htm)) · Research: Research: Fri 27 Nov 2026 (- **Closed this week, all DOWN calls and all right (X timing):** DFNS -66%, NCT -56%, TMCR -25%, OSTX -27%…) ([note](../research/daily/2026-11-27.md))
@@ -43,6 +44,6 @@ Every [ledger](../ledger/LEDGER.md) row for NIVF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.322 | -99.9% | -99.9% | -3.5% | +96.5% | 69 | live |
-| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.322 | -99.7% | -99.7% | -4.2% |  | 40 | live |
-| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.322 | -98.6% | -98.6% | -2.0% | +96.5% | 22 | live |
+| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.330 | -99.9% | -99.9% | -2.8% | +97.2% | 70 | live |
+| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.330 | -99.7% | -99.7% | -3.5% |  | 41 | live |
+| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.330 | -98.6% | -98.5% | -1.3% | +97.2% | 23 | live |

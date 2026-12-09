@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $21.80 (2026-12-08, ledger)
-- **Since first found:** **+0.5%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +3.8% vs IWM -0.6% = **+4.4 pts** vs IWM; direction 0, tracked only (21 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $19.95 (2026-11-18, ledger)
+- **Since first found:** **-8.2%** (found 2026-11-16 via `8k_merger_agreement` at $21.73). From the next open $21.12: -5.5% vs IWM +0.1% = **-5.7 pts** vs IWM; direction 0, tracked only (1 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,17 +17,18 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **LAB**: the Treeline merger completed on 8 Dec; trades as **TRLN** from 9 Dec. The conditional AVOID is now live. ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (**Headline:** A catch-up run covering the Thursday 3 Dec and Friday 4 Dec filings. There is no new public…) ([note](../research/daily/2026-12-08.md))
-- **[2026-12-07](../scans/2026-12-07.md)**: Calendar: LAB: CVR special dividend record date (paid 11 Dec if the Treeline merger closes; AVOID register) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: LAB: expected CVR record date (Treeline merger) ([calendar](../calendar/catalyst-dates.ics))
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **LAB/TRLN**: Casdin $1.60M before the 7 Dec CVR record date; a conflicted deal party. Conditional AVOID stands. ([triage](../watch/digests/2026-12-09-triage.md))
+- **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **LAB**: the Treeline merger completed on 8 Dec; trades as **TRLN** from 9 Dec. The conditional AVOID is now live. ([triage](../watch/digests/2026-12-08-triage.md)) · Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -18.9%, found day +5.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526490415/d11490d8k.htm)) · Research: Research: Tue 8 Dec 2026 (**Headline:** A catch-up run covering the Thursday 3 Dec and Friday 4 Dec filings. There is no new public…) ([note](../research/daily/2026-12-08.md))
+- **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008383/0000919574-26-008383-index.htm)) · Calendar: LAB: CVR special dividend record date (paid 11 Dec if the Treeline merger closes; AVOID register) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: LAB: expected CVR record date (Treeline merger) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008374/0000919574-26-008374-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008336/0000919574-26-008336-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#new-setups)**: Logged as `8k_merger_agreement` (direction 0): Treeline merger, CVR record 7 Dec; tracked; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **LAB:** Treeline merger; CVR record date expected 7 Dec; the buyer, Casdin, is conflicted. Tracked.) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008286/0000919574-26-008286-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **Updated (16):** ADIL/AZR, DAIO, CTW, GOSS, PRSO, BZAI, AREC, GEMI, NNOX, UZX, YMT, LAB, BLNK, VBIO, TOPS, KDK. ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **AVOID register:** 19 new rows (BTCY, DPLS, BGL, SWRD, RZAI, PWCM, DARE, UPXI, VESI, LBGJ, ATTT, TGHL…) ([note](../research/daily/2026-11-26.md))
-- **[2026-11-25](../scans/2026-11-25.md#press-releases)**: Press: Standard BioTools Announces 1-for-35 Reverse Stock Split and Special Dividend of Contingent Value Rights in… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/25/3410172/0/en/standard-biotools-announces-1-for-35-reverse-stock-split-and-special-dividend-of-contingent-value-rights-in-connection-with-proposed-merger-with-treeline-biosciences.html)) · Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split, special dividend" (8k merger agreement) (5d before +18.5%, found day -1.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000114036126045589/ef20086510_ex99-1.htm))
+- **[2026-11-25](../scans/2026-11-25.md#press-releases)**: Press: Standard BioTools Announces 1-for-35 Reverse Stock Split and Special Dividend of Contingent Value Rights in… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/25/3410172/0/en/standard-biotools-announces-1-for-35-reverse-stock-split-and-special-dividend-of-contingent-value-rights-in-connection-with-proposed-merger-with-treeline-biosciences.html)) · Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split, special dividend" (8k merger agreement) (5d before -18.9%, found day +5.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000114036126045589/ef20086510_ex99-1.htm))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008232/0000919574-26-008232-index.htm))
-- **[2026-11-19](../scans/2026-11-19.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -10.9%, found day +7.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000114036126044934/ef20085888_8k.htm))
-- **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +10.9%, found day -12.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000114036126044219/ef20085684_8k.htm))
+- **[2026-11-19](../scans/2026-11-19.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -18.9%, found day +5.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000114036126044934/ef20085888_8k.htm))
+- **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +11.2%, found day -12.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000114036126044219/ef20085684_8k.htm))
 - **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526450238/0001193125-26-450238-index.htm))
 - **[2026-10-30](../scans/2026-10-30.md)**: Research: Research: Fri 30 Oct 2026 (- LAB's discount widened to 0.52x once its cash went into a reverse merger.) ([note](../research/daily/2026-10-30.md))
 - **[2026-10-23](../scans/2026-10-23.md)**: Research: Research: Fri 23 Oct 2026 (- **LAB** (Standard BioTools): the reverse merger with Treeline issues 4.8x the current shares. AVOID after…) ([note](../research/daily/2026-10-23.md))
@@ -40,7 +41,8 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $21.80 | +0.5% | +3.8% | -0.6% |  | 21 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $21.80 | +2.1% | -1.1% | +2.7% | +3.9% | 18 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $21.80 | -1.1% | -1.1% | -0.5% |  | 11 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $21.80 | -1.4% | -0.8% | -1.8% |  | 6 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +11.2% | -12.2% | $531k | $21.73 | $21.12 | $19.95 | -8.2% | -5.5% | +0.1% |  | 1 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
+| 2026-11-25 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
+| 2026-12-01 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
+| 2026-12-08 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |

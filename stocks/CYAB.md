@@ -26,8 +26,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $1.35 (2026-12-08, ledger)
-- **Since first found:** **-77.6%** (found 2026-10-04 via `setup_supply_deficiency` at $6.00). From the next open $6.00: -77.6% vs IWM -4.1% = **-73.5 pts** vs IWM; direction 0, tracked only (64 days)
+- **Latest price:** $1.58 (2026-12-09, ledger)
+- **Since first found:** **-73.7%** (found 2026-10-04 via `setup_supply_deficiency` at $6.00). From the next open $6.00: -73.7% vs IWM -3.4% = **-70.3 pts** vs IWM; direction 0, tracked only (65 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -53,9 +53,9 @@ Every [ledger](../ledger/LEDGER.md) row for CYAB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -12.5% | -4.8% | $2.5M | $6.00 | $6.00 | $1.35 | -77.6% | -77.6% | -4.1% |  | 64 | live |
-| 2026-10-08 | `share_registration` | -1 | -9.5% | -10.5% | $2.6M | $5.10 | $5.10 | $1.35 | -73.6% | -73.6% | -2.8% | +70.8% | 60 | live |
-| 2026-10-19 | `registration_effective` | -1 | -26.3% | +7.1% | $1.2M | $4.50 | $4.50 | $1.35 | -70.1% | -70.1% | -0.4% | +69.7% | 49 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 | -18.2% | -11.1% | $259k | $2.40 | $2.40 | $1.35 | -44.0% | -44.0% | -4.4% | +39.5% | 27 | live |
-| 2026-11-16 | `8k_reverse_split` | -1 | +0.0% | +55.6% | $6.2M | $4.20 | $3.00 | $1.35 | -68.0% | -55.2% | -0.6% | +54.6% | 21 | live |
-| 2026-11-18 | `8k_reverse_split` | -1 | +25.0% | -20.0% | $6.4M | $2.40 | $2.10 | $1.35 | -44.0% | -36.0% | -0.2% | +35.7% | 19 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -12.5% | -4.8% | $2.5M | $6.00 | $6.00 | $1.58 | -73.7% | -73.7% | -3.4% |  | 65 | live |
+| 2026-10-08 | `share_registration` | -1 | -9.5% | -10.5% | $2.6M | $5.10 | $5.10 | $1.58 | -69.0% | -69.0% | -2.1% | +67.0% | 61 | live |
+| 2026-10-19 | `registration_effective` | -1 | -26.3% | +7.1% | $1.2M | $4.50 | $4.50 | $1.58 | -64.9% | -64.9% | +0.3% | +65.2% | 50 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -18.2% | -11.1% | $259k | $2.40 | $2.40 | $1.58 | -34.2% | -34.2% | -3.7% | +30.4% | 28 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +0.0% | +55.6% | $6.2M | $4.20 | $3.00 | $1.58 | -62.4% | -47.3% | +0.1% | +47.5% | 22 | live |
+| 2026-11-18 | `8k_reverse_split` | -1 | +25.0% | -20.0% | $6.4M | $2.40 | $2.10 | $1.58 | -34.2% | -24.8% | +0.5% | +25.3% | 20 | live |
