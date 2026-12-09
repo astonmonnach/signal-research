@@ -50,7 +50,8 @@
         "GPRE",
         "LOMA",
         "XRN",
-        "FPI"
+        "FPI",
+        "TISI"
       ]
     },
     {
@@ -59,7 +60,9 @@
       "ibkr": "STRAT overhang",
       "about": "Registered share supply (resale S-1s, lock-up expiries) waiting to hit the market. The test: buy only after the supply has been absorbed.",
       "tickers": [
-        "HMH"
+        "HMH",
+        "UROY",
+        "TRMD"
       ]
     },
     {
@@ -90,7 +93,8 @@
         "MNTS",
         "ZONE",
         "CLBT",
-        "BRSP"
+        "BRSP",
+        "RWAY"
       ]
     },
     {
@@ -111,7 +115,8 @@
         "CSR",
         "ACB",
         "CPAC",
-        "ULBI"
+        "ULBI",
+        "FCFS"
       ]
     }
   ]

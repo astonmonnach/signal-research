@@ -1,0 +1,8 @@
+claim,quote,url,note
+TISI: the CFO bought on the market 17-25 Nov (filed 7 Dec),"11/25/2026 P 6,000 A $ 24.83",https://www.sec.gov/Archives/edgar/data/318833/000214186626000008/xslF345X06/wk-form4_1796673084.xml,"same form: first buy 1,980 at $23.25 on 17 Nov; $840,697 in total (reader B1, arith); filed late"
+"TISI: the CEO bought 4,200 at $22.88 on 16 Nov","11/16/2026 P 4,200 A $ 22.88",https://www.sec.gov/Archives/edgar/data/318833/000178281026000011/xslF345X06/wk-form4_1795023088.xml,
+"TISI: the CEO bought 6,000 at $25.00 on 19 Nov","11/19/2026 P 6,000 A $ 25.00",https://www.sec.gov/Archives/edgar/data/318833/000178281026000013/xslF345X06/wk-form4_1795188753.xml,
+TISI: about 4.61M shares outstanding,"4,609,901",https://www.sec.gov/Archives/edgar/data/318833/000031883326000062/tisi-20260930.htm,"(arith) x $26.00 close 8 Dec = about $120M"
+TISI: management says liquidity covers the next twelve months,"sufficient to fund our operations, service our indebtedness, and maintain compliance with our debt covenants for the next twelve months",https://www.sec.gov/Archives/edgar/data/318833/000031883326000062/tisi-20260930.htm,"'at-the-market', 'sales agreement', 'equity line' and 'going concern' not found in the 10-Q (reader B1)"
+TISI: Stellex holds 35.1%,"35.1 %",https://www.sec.gov/Archives/edgar/data/318833/000149315226036886/xslSCHEDULE_13D_X02/primary_doc.xml,
+TISI: warrants held by Stellex at $23.00,"Tranche A",https://www.sec.gov/Archives/edgar/data/318833/000031883326000062/tisi-20260930.htm,"10-Q warrant table: APSC and Corre 500,000 each at $15.00, Stellex Tranche A 982,371 at $23.00; about 1.98M shares, 43% of the share count (reader B1, arith)"
