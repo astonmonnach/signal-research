@@ -100,3 +100,7 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-08,06:32,False,POAS,Phaos Technology Holdings (Cayman) Limited Class A Ordinary ,S1,2.11,50803441,9809795,5.18,530529,2026-10-12,0.066667,,,,,,open
 2026-12-08,06:32,False,WFF,WF Holding Limited Ordinary Shares,S2,1.18,166746677,10497715,15.88,1207829,2026-10-30,0.04,,,,,,open
 2026-12-08,06:32,False,WFF,WF Holding Limited Ordinary Shares,S1,1.18,166746677,10497715,15.88,1207829,2026-10-30,0.04,,,,,,open
+2026-12-09,04:18,False,GNLX,Genelux Corporation Common Stock,S2,1.54,2213425,407205,5.44,526457,,,,,,,,open
+2026-12-09,04:18,False,IMUX,Immunic Inc. Common Stock,S2,1.08,29546106,1810280,16.32,2182749,,,,,,,,open
+2026-12-09,04:18,False,IVA,Inventiva S.A. American Depository Shares,S2,2.97,27041335,4136140,6.54,11093359,,,,,,,,open
+2026-12-09,04:18,False,STAK,STAK Inc. Class A Ordinary Shares,S2,1.425,37131233,5519490,6.73,5348381,,,,,,,,open
