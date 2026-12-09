@@ -293,3 +293,8 @@ date,a,b,type,detail,source
 2026-12-08,LAB,TRLN,merger,Treeline reverse merger completed 8 Dec; trades as TRLN from 9 Dec,https://www.sec.gov/Archives/edgar/data/1162194/000119312526490415/d11490dex991.htm
 2026-12-08,WHF,co:Macquarie,counterparty,"lender: up to $150M bridge, matures 1 Mar 2027, guaranteed by H.I.G.",https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-20261201x8k.htm
 2026-12-08,KNOP,co:Eli Knutsen,asset_deal,"$114.5M dropdown from the sponsor, expected to close 30 Dec",https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/knop-ex99d1.htm
+2026-12-09,FCFS,RFX,merger,Chess Bidco (FirstCash) 675p cash scheme for Ramsdens; CMA Phase 1 to 22 Dec,https://www.sec.gov/Archives/edgar/data/840489/000084048926000108/fcfs12082026exhibit991.htm
+2026-12-09,FCFS,co:H&T Group,subsidiary,"FirstCash owns H&T, the UK pawnbroker",https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex99-1.htm
+2026-12-09,HAFN,TRMD,holder_13d,"Hafnia holds 20,356,061 TORM shares (19.81%) and distributes them to its holders; ex-date 18 Dec",https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/ef20087356_ex99-1.htm
+2026-12-09,fund:Stellex,TISI,holder_13d,Stellex 35.1% of Team Inc plus Tranche A warrants at $23.00,https://www.sec.gov/Archives/edgar/data/318833/000149315226036886/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-09,UEC,UROY,holder_13d,Uranium Energy 7.7% of Uranium Royalty (13D); resale S-1 locked to about 23 Jan,https://www.sec.gov/Archives/edgar/data/2143673/000149315226045386/forms-1.htm

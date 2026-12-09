@@ -214,14 +214,41 @@ def main():
         scan(day)
 
 
+_FULL_INDEX = {}
+
+
+def full_index_day(day):
+    """The day's rows from the quarterly full index, in the daily index's date format (YYYYMMDD).
+
+    Rule 2026-12-09: EDGAR's daily index can lag by days (on 9 Dec the folder still ended at 4 Dec), while the
+    quarterly full index is rebuilt nightly and already listed 7 and 8 Dec. A missing daily index made the 8 Dec run
+    skip the 7 Dec session, so fall back to the full index instead of skipping the day."""
+    qtr = (day.month - 1) // 3 + 1
+    key = (day.year, qtr)
+    if key not in _FULL_INDEX:
+        _FULL_INDEX[key] = fetch(f"https://www.sec.gov/Archives/edgar/full-index/{day.year}/QTR{qtr}/"
+                                 f"form.idx").decode("latin-1")
+    iso, compact = day.isoformat(), f"{day:%Y%m%d}"
+    rows = [line.replace(iso, compact) for line in _FULL_INDEX[key].splitlines()
+            if len(line.split()) >= 5 and line.split()[-2] == iso]
+    return "\n".join(rows)
+
+
 def scan(day):
     qtr = (day.month - 1) // 3 + 1
     try:
         idx = fetch(f"https://www.sec.gov/Archives/edgar/daily-index/{day.year}/QTR{qtr}/"
                     f"form.{day:%Y%m%d}.idx").decode("latin-1")
     except Exception as e:
-        print(f"No daily index for {day} (weekend, holiday, or not posted yet): {e}")
-        return
+        try:
+            idx = full_index_day(day)
+        except Exception as e2:
+            idx, e = "", f"{e}; full index: {e2}"
+        if not idx.strip():
+            print(f"No daily index for {day} (weekend, holiday, or not posted yet): {e}")
+            return
+        print(f"Daily index for {day} not posted ({e}); using the quarterly full index "
+              f"({len(idx.splitlines())} rows, rule 2026-12-09).")
 
     tickers = defaultdict(list)
     for v in json.loads(fetch("https://www.sec.gov/files/company_tickers.json")).values():
@@ -702,13 +729,20 @@ def dilution(day, filings, tickers, relevant):
     return (lines + left_out(left) if lines else []) + notes
 
 
-NOT_COMMON = re.compile(r"prefer|warrant|\bnotes?\b|debenture|\brights?\b", re.I)
+NOT_COMMON = re.compile(r"prefer|warrant|\bnotes?\b|debenture|\brights?\b|(?<!american )depositary shares?", re.I)   # FGBI 7 Dec
 NOT_MARKET = re.compile(r"underwritten (?:public )?offering|registered direct|private placement|"
                         r"(?:directly )?from the (?:issuer|company)\b|dividend reinvestment|\bDRIP\b|"
                         r"combined (?:purchase |offering )?price|purchased in (?:the|an|this|a) (?:public )?offering|subscription agreement|"
                         # rule 2026-12-08: COSM (CEO's shares from a debt exchange), JMSB ("Reinvestment of cash dividends")
                         # and FBDT (note conversion) were coded P and listed as buys on 3 Dec
-                        r"reinvestment of (?:cash )?dividends|debt exchange|exchange agreement|upon (?:the )?conversion of", re.I)
+                        r"reinvestment of (?:cash )?dividends|debt exchange|exchange agreement|upon (?:the )?conversion of|"
+                        # rule 2026-12-09: on 7-8 Dec FRME (a 401(k) plan purchase at 23% above the market), BWFG (five
+                        # deferred-compensation plan buys at one price, shown as a cluster), NTRP (bought in the company's own
+                        # "at the market" offering), GLP (units bought to satisfy incentive awards) and SSII (shares paid
+                        # for with unpaid salary) were listed as buys
+                        r"401\(k\)|deferred compensation plan|employee stock purchase plan|\bESPP\b|"
+                        r"\"?at[- ]the[- ]market\"? offering|satisf(?:y|ying) obligations (?:pursuant to|under) (?:the )?awards?|"
+                        r"satisfaction of \$?[\d,.]+ (?:in )?(?:accrued|unpaid)|accrued but unpaid compensation", re.I)
 MAX_SANE_PRICE = 5000   # rule 2026-12-08, LOMA: a filer typed 319,031 ADS at $9.09 as "319.031" at "90900", read as a $31.4M buy
 
 

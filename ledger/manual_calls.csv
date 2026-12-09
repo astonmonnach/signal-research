@@ -302,3 +302,12 @@ found,source,ticker,category,direction,note
 2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),ABTC,setup_supply_atm,0,"$2.1B ATM, $144.7M sold in nine months; Hut 8 about 63%; register only"
 2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),GPRO,8k_merger_agreement,0,"Proxy: cash now about $0.99, meeting 4 Jan 2027; under $1; tracked"
 2026-12-08,daily research 8 Dec (research/daily/2026-12-08.md),MYPS,tender_issuer_buyback,0,"Dutch auction $4.30-5.50 to 10 Dec; treated as a dividend, so a UK holder nets below the market price; tracked, no call"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),RFX,mergerarb_uk_scheme,0,"Ramsdens: FirstCash 675p cash scheme, CMA Phase 1 decision 22 Dec, long-stop 31 May 2027; 7.5% gap at 628p (arith); tracked merger arb, T031 (logged under FCFS)"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),TISI,insider_cluster,0,"CFO, CEO and a director bought about $1.1M on 16-25 Nov (CFO filed late, 7 Dec); TF1 passes; $310M of debt and in-the-money warrants for 43% of shares; tracked, no call"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),XRN,insider_cluster,0,"T030 fired: the $365M deal closed 7 Dec on cash, the revolver and a $130M term loan due 4 Mar 2027; no stock sold; tracked, no call"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),TRMD,holder_distribution,0,"Hafnia hands all 20,356,061 TORM shares (19.81%) to its holders; NYSE ex-date 18 Dec, delivery about 5 Jan; tracked supply, no call (one-off)"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),UROY,setup_supply_overhang,0,"Bridge loan due 31 Jan 2027, going concern, resale S-1 for 60% locked to about 23 Jan; AVOID register; T032; possible #25"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),RWAY,13d_activist,0,"Frischer's first 13D (over 5% via buybacks), reserves board representation and strategic transactions; 52% of NAV; TF1 fails; tracked"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),MNDO,8k_merger_agreement,0,"Enghouse $1.30 cash, vote 12 Jan, 4.0% gap; not takeable ($127k a day); Israeli withholding paperwork; tracked"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),CMCT,setup_supply_convertible_preferred,0,"Preferred redemptions payable in shares (~$66M vs ~$16M market value, arith); register only (tiny)"
+2026-12-09,daily research 9 Dec (research/daily/2026-12-09.md),KNOP,13d_activist,0,683 Capital proxy fight; meeting moved to 29 Dec; T024 not fired
