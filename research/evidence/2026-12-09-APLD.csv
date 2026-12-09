@@ -1,0 +1,16 @@
+claim,quote,url,note
+APLD: 302.4M shares at 6 Oct 2026,"302,387,140 shares of common stock",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,
+APLD: 94.2M shares in Oct 2022,"94,238,937",https://www.sec.gov/Archives/edgar/data/1144879/000114487922000052/apld-20220831.htm,"302.4 / 94.2 = 3.2x in four years (arith); 279.7M in Oct 2025 (10-Q 0001144879-25-000069), +8.1% in a year (arith)"
+APLD: revenue last quarter vs a year earlier,"Total revenue 341,875 80,934",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,"quarter ended 31 Aug 2026 vs 31 Aug 2025, $ thousands; 4.2x (arith)"
+APLD: interest expense jumped,"Interest expense 77,383 8,013",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,"$ thousands, same quarters"
+APLD: loss to common shareholders last quarter,"Net loss attributable to common stockholders $ ( 237,082 )",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,"$ thousands"
+APLD: long-term debt at 31 Aug 2026,"Long-term debt 6,263,947",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,"$ thousands; 4,959,516 at 31 May"
+APLD: cash at 31 Aug 2026,"Cash and cash equivalents",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,"$2,949.9M per XBRL (CashAndCashEquivalentsAtCarryingValue)"
+APLD: Series G sold and converted last quarter,"issued and sold 283,250 shares of Series G Preferred Stock for gross proceeds of $ 275.0 million",https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm,
+APLD: $1.035B of Series G still available,"there is $1,035,000,000 of remaining availability",https://www.sec.gov/Archives/edgar/data/1144879/000149315226054002/form8-k.htm,"commitment raised from $2.0B to $2.5B on 24 Nov"
+APLD: Series G converts below market,"95% of the lowest daily Volume Weighted Average Price for each of the five trading days",https://www.sec.gov/Archives/edgar/data/1144879/000164117225008007/form8-k.htm,"floor $4.25, can be cut to $1.34; bought at a 4% original issue discount. At ~$12.27 (95% of $12.92) $1.035B = ~84M shares, ~28% of 302.4M (arith, if all drawn and converted at that price)"
+APLD: $1.49B secured notes priced 8 Dec,"issue price of 95.607%",https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm,"8.500% senior secured notes due 2031, issued by subsidiary APLD ComputeCo 4"
+APLD: Delta Forge 1 leased to Meta,"currently leased to a subsidiary of Meta Platforms",https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/form8-k.htm,
+APLD: president bought 75k shares 27 Nov,"P 75,000 A $ 12.91",https://www.sec.gov/Archives/edgar/data/1144879/000190044526000008/xslF345X06/wk-form4_1796077595.xml,"Jason Zhang, President; ~$0.97M (arith)"
+APLD: director bought 20k shares 30 Nov,"P 20,000 A $ 13.79",https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/xslF345X06/wk-form4_1796163144.xml,"Douglas Miller, director; ~$0.28M (arith)"
+APLD: director's sale was to cover tax,"Sale conducted by the Reporting Person to assist in covering tax obligations",https://www.sec.gov/Archives/edgar/data/1144879/000116681626000011/xslF345X06/wk-form4_1796078363.xml,"Richard Nottenburg, 93,750 shares at $12.51"
