@@ -102,6 +102,11 @@ These rules exist because each one caught a mistake that a clean-looking analysi
     (a local nth-order-pipeline/METHOD.md). Log the call with a control ticker in
     `ledger/` so it gets marked against the market from the next session's open.
     Kills get logged too.
+12. **Financing terms come from the latest filing, not the first one.** A conversion price, floor,
+    discount or cap is quoted from the latest 10-K/10-Q description, after checking every 8-K with
+    Item 5.03 or 1.01 since the deal began for amendments. APLD's Series G (9 Dec 2026): the May 2025
+    8-K said 95% of the lowest VWAP; five amendments later the board sets a floor for each draw, so the
+    true wording is "up to 5%".
 
 ### Updated not-lazy checklist (all of these, every time)
 - Primary filing **and** the company's own press release opened?
@@ -112,6 +117,7 @@ These rules exist because each one caught a mistake that a clean-looking analysi
 - Corporate actions added back?
 - Pre-move, found-day move and liquidity checked?
 - Gates and score recorded, and logged in the ledger with a control?
+- Any financing term quoted from the latest 10-K/10-Q, with later amendments checked?
 - Long-term idea? LT1–LT6 checked and recorded, and the verdict is one of candidate / watch / already run / kill?
 
 ## Long-term mode: gates LT1–LT6 (v3, added 2026-10-05)
