@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_equity_line` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $2.35 (2026-12-07, ledger)
-- **Since first found:** **-79.1%** (found 2026-12-01 via `registration_effective` at $11.22). From the next open $10.04: -76.6% vs IWM -1.8% = **-74.8 pts** vs IWM; direction -1 → excess +74.8% (5 days)
+- **Latest price:** $1.54 (2026-12-08, ledger)
+- **Since first found:** **** (found 2026-12-01 via `registration_effective`). From the next open $2.89: -46.7% vs IWM -0.9% = **-45.8 pts** vs IWM; direction -1 → excess +45.8% (1 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -20,7 +20,7 @@ Every dated mention, newest first: S1 signals, the market-wide scan, watchlist f
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **OMH**: now trades as OMSW; no new financing filing. Register row updated. ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (- **New register rows:** VIVK (converting notes plus a 270M-share equity line; at the $1 line), BNGO ($25M…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (- **Why no call today:** no pricing filing shows the preferred sold (EDGAR full-text search 28 Nov to 3 Dec…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **OMH** Ohmyswift (6-K filer): $40M standby equity line at the lower of $1.26 and 50% of the lowest close in 180 days, $36.5M left; 3M warrants at… ([triage](../watch/digests/2026-12-02-triage.md)) · Logged as `setup_supply_equity_line` (direction 0): standby equity line at 50% of lowest close, warrants $1.30; register only (pump price path); source: daily research 2 Dec (research/daily/2026-12-02.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 2 Dec 2026 (- **OMH:** a $40M equity line priced at half the lowest close, plus $1.30 warrants and a going-concern risk…) ([note](../research/daily/2026-12-02.md))
-- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +18.9%, found day +162.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.htm)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.htm))
+- **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/1944902/999999999526003649/9999999995-26-003649-index.htm)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1944902/000121390026125231/0001213900-26-125231-index.htm))
 - **[2026-11-11](../scans/2026-11-11.md)**: Research: Daily gainers, first read at 20 sessions: what happened next (checked 11 Nov 2026) (11-04 1 OMH +432% no_news $15.55 30.0 no +3.4% -14.1% +4.2% / -45.3% / -17.0% n/a n/a n/a +6.8%) ([note](../research/movers/outcomes-2026-11-11.md))
 - **[2026-11-05](../scans/2026-11-05.md)**: Research: Research: Thu 5 Nov 2026 (- **Movers log (4 Nov):** OMH +432.5% (no news), CMTG +66.7%, CRIS +55.5%, PMAX +54.1%, CRCT +48.7%, LYEL…) ([note](../research/daily/2026-11-05.md))
 - **[2026-10-16](../scans/2026-10-16.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1944902/000121390026110319/ea0308849-6k_ohmyhome.htm))
@@ -32,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for OMH ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `registration_effective` | -1 | +18.9% | +162.1% | $235.0M | $11.22 | $10.04 | $2.35 | -79.1% | -76.6% | -1.8% | +74.8% | 5 | live |
-| 2026-12-02 | `setup_supply_equity_line` | 0 | +157.3% | -64.2% | $240.8M | $4.02 | $4.11 | $2.35 | -41.5% | -42.8% | -1.6% |  | 4 | live |
+| 2026-12-01 | `registration_effective` | -1 |  |  |  |  | $2.89 | $1.54 |  | -46.7% | -0.9% | +45.8% | 1 | live |
+| 2026-12-02 | `setup_supply_equity_line` | 0 |  |  |  |  | $2.89 | $1.54 |  | -46.7% | -0.9% |  | 1 | live |

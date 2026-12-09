@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer_buyback` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $2.16 (2026-12-08, ledger)
-- **Since first found:** **-1.4%** (found 2026-11-26 via `tender_issuer_buyback` at $2.19). From the next open $2.33: -7.3% vs IWM -0.5% = **-6.8 pts** vs IWM; direction 0, tracked only (11 days)
+- **Latest price:** $2.20 (2026-12-09, ledger)
+- **Since first found:** **+0.5%** (found 2026-11-26 via `tender_issuer_buyback` at $2.19). From the next open $2.33: -5.6% vs IWM +0.2% = **-5.8 pts** vs IWM; direction 0, tracked only (12 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1829794/000092189526003319/0000921895-26-003319-index.htm))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: **Holders selling (register):** NEXN, UEIC, BOOM, LODE, EMPD, NRC. ([triage](../watch/digests/2026-11-27-triage.md)) · Research: Research: Fri 27 Nov 2026 (- Holders selling: NEXN, UEIC, BOOM, LODE, EMPD, NRC.) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md#new-setups)**: Logged as `tender_issuer_buyback` (direction 0): Buyback 1.2M shares at $2.02 in the week to 20 Nov, about $46-49M left vs about $61M market value; director bought $535k; bitcoin count not yet read; tracked; source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (- **EMPD:** buyback of 1.2M shares at $2.02 in the week to 20 Nov, with about $46-49M left (the release and…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1829794/000168316826009142/0001683168-26-009142-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1829794/000092189526003258/0000921895-26-003258-index.htm))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for EMPD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `tender_issuer_buyback` | 0 | +8.1% | +2.8% | $869k | $2.19 | $2.33 | $2.16 | -1.4% | -7.3% | -0.5% |  | 11 | live |
+| 2026-11-26 | `tender_issuer_buyback` | 0 | +8.1% | +2.8% | $869k | $2.19 | $2.33 | $2.20 | +0.5% | -5.6% | +0.2% |  | 12 | live |

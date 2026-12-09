@@ -94,10 +94,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-30 (X post 30 Sep); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $205.67 (2026-12-08, ledger) · 1d +8.8%, 5d +41.5%, 20d +93.8% (market context, 2026-12-08)
-- **Since first found:** **+16.4%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +16.1% vs IWM -2.5% = **+18.6 pts** vs IWM; direction 0, tracked only (68 days). Includes +0.44619 THRM (spin)
+- **Latest price:** $251.00 (2026-12-09, ledger) · 1d +22.7%, 5d +75.4%, 20d +143.5% (market context, 2026-12-09)
+- **Since first found:** **+40.6%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +40.3% vs IWM -1.8% = **+42.1 pts** vs IWM; direction 0, tracked only (69 days). Includes +0.44619 THRM (spin)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: MOD +41.5% 5d vs peer median -3.9%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: MOD +75.4% 5d vs peer median -3.1%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -105,6 +105,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **MOD**: Samsung "$267.35 in cash", about $14.5B, mid-2027 close, $525M fees both ways. +32.6% and +8.2% already; over $10B. ([triage](../watch/digests/2026-12-09-triage.md)) · Filings: `DEFA14A` ×6 9 Dec, `8-K` 9 Dec · Research: Research: Wed 9 Dec 2026 (- **MOD:** Samsung pays "$267.35 in cash" (about $14.5B, mid-2027). Already +43% in two days; over $10B…) ([note](../research/daily/2026-12-09.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **MOD** (watchlist): investor day under the new name Modexus; FY29 revenue $5.7-7.7B and a $500M buyback; +6.3% on 18 Nov to $137.88. ([triage](../watch/digests/2026-11-19-triage.md)) · Press: Modexus Solutions Outlines Next Phase of Growth and Introduces New Long-Term Financial Targets at 2026… (PR Newswire, published Wed 18 Nov) ([release](https://www.prnewswire.com/news-releases/modexus-solutions-outlines-next-phase-of-growth-and-introduces-new-long-term-financial-targets-at-2026-investor-day-302943173.html)) · Filings: `8-K` 18 Nov, `4` 17 Nov
 - **[2026-11-18](../scans/2026-11-18.md#press-releases)**: Press: Modexus Solutions Announces $500 Million Share Repurchase Program (PR Newswire) ([release](https://www.prnewswire.com/news-releases/modexus-solutions-announces-500-million-share-repurchase-program-302943169.html)) · Market scan: 8-K trigger phrase "spin-off" (spin-off) (5d before +25.9%, found day +6.3%) ([filing](https://www.sec.gov/Archives/edgar/data/67347/000110465926129392/mod-ex99d1.htm)) · Calendar: MOD Investor Day (continuing business outlook) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-17](../scans/2026-11-17.md#watchlist-filings)**: Filings: `8-K` 16 Nov
@@ -134,11 +135,11 @@ Every [ledger](../ledger/LEDGER.md) row for MOD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-30 | `idea_merger` | 0 | -6.2% | +1.9% | $249.7M | $187.20 | $187.65 | $205.67 | +16.4% | +16.1% | -2.5% |  | 68 | live |
-| 2026-10-05 | `longterm_research` | 0 | -10.0% | +2.6% | $251.6M | $182.91 | $188.00 | $205.67 | +12.4% | +9.4% | -4.9% |  | 63 | live |
-| 2026-10-07 | `8k_merger_agreement` | 0 | +3.4% | -0.2% | $257.5M | $189.44 | $185.66 | $205.67 | +8.6% | +10.8% | -2.1% |  | 61 | live |
-| 2026-11-03 | `8k_spin_off` | 0 | -5.3% | +1.7% | $227.1M | $125.45 | $115.50 | $205.67 | +64.0% | +78.1% | -4.8% |  | 34 | live |
-| 2026-11-16 | `8k_spin_off` | 0 | +40.4% | -3.8% | $317.2M | $130.55 | $133.12 | $205.67 | +57.5% | +54.5% | -0.6% |  | 21 | live |
-| 2026-11-18 | `8k_spin_off` | 0 | +25.9% | +6.3% | $337.0M | $137.88 | $139.94 | $205.67 | +49.2% | +47.0% | -0.2% |  | 19 | live |
+| 2026-09-30 | `idea_merger` | 0 | -6.2% | +1.9% | $249.7M | $187.20 | $187.65 | $251.00 | +40.6% | +40.3% | -1.8% |  | 69 | live |
+| 2026-10-05 | `longterm_research` | 0 | -10.0% | +2.6% | $251.6M | $182.91 | $188.00 | $251.00 | +37.2% | +33.5% | -4.2% |  | 64 | live |
+| 2026-10-07 | `8k_merger_agreement` | 0 | +3.4% | -0.2% | $257.5M | $189.44 | $185.66 | $251.00 | +32.5% | +35.2% | -1.4% |  | 62 | live |
+| 2026-11-03 | `8k_spin_off` | 0 | -5.3% | +1.7% | $227.1M | $125.45 | $115.50 | $251.00 | +100.1% | +117.3% | -4.1% |  | 35 | live |
+| 2026-11-16 | `8k_spin_off` | 0 | +40.4% | -3.8% | $317.2M | $130.55 | $133.12 | $251.00 | +92.3% | +88.5% | +0.1% |  | 22 | live |
+| 2026-11-18 | `8k_spin_off` | 0 | +25.9% | +6.3% | $337.0M | $137.88 | $139.94 | $251.00 | +82.0% | +79.4% | +0.5% |  | 20 | live |
 
 _Corporate-action adjustment: +0.44619 THRM (spin)._

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $4.77 (2026-12-08, ledger)
-- **Since first found:** **-14.8%** (found 2026-10-12 via `linked_peer` at $5.60). From the next open $5.64: -15.4% vs IWM -2.7% = **-12.7 pts** vs IWM; direction 0, tracked only (56 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $4.92 (2026-12-09, ledger)
+- **Since first found:** **-12.1%** (found 2026-10-12 via `linked_peer` at $5.60). From the next open $5.64: -12.8% vs IWM -2.0% = **-10.8 pts** vs IWM; direction 0, tracked only (57 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **RIG**: director Mohn 1,000,000 at $4.89; over $10B after the Valaris deal. Dismissed. ([triage](../watch/digests/2026-12-09-triage.md))
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1451505/000172963826000007/0001729638-26-000007-index.htm))
+- **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -6.6%, found day -0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1451505/000091957426008379/0000919574-26-008379-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md)**: Calendar: RIG/VAL: shareholder meetings on the all-stock merger (15.235 RIG per VAL) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-10-26](../scans/2026-10-26.md)**: Research: Research: Mon 26 Oct 2026 (- -10.0% Mon to $3.96, while RIG +1.9%, VAL +1.9% and NE +0.2%.) ([note](../research/daily/2026-10-26.md))
 - **[2026-10-19](../scans/2026-10-19.md#press-releases)**: Press: Transocean Ltd. Announces Contract Awards Totaling $550 Million (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/10/19/3383180/0/en/transocean-ltd-announces-contract-awards-totaling-550-million.html)) · Research: Borr Founder Buying (It is handing back its own spike. From 2 to 9 October, when he bought 6.75M shares and was 16% to 20% of each…) ([note](../research/BORR-2026-10-19.html))
@@ -33,5 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for RIG ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | +6.6% | +1.6% | $221.6M | $5.60 | $5.64 | $4.77 | -14.8% | -15.4% | -2.7% |  | 56 | live |
-| 2026-10-14 | `merger_vote` | 0 | +4.6% | -1.2% | $211.8M | $5.58 | $5.61 | $4.77 | -14.5% | -15.0% | -0.3% |  | 54 | live |
+| 2026-10-12 | `linked_peer` | 0 | +6.6% | +1.6% | $221.6M | $5.60 | $5.64 | $4.92 | -12.1% | -12.8% | -2.0% |  | 57 | live |
+| 2026-10-14 | `merger_vote` | 0 | +4.6% | -1.2% | $211.8M | $5.58 | $5.61 | $4.92 | -11.8% | -12.3% | +0.4% |  | 55 | live |
+| 2026-12-07 | `activist_13d` | +1 | -6.6% | -0.2% | $309.5M | $4.83 | $4.82 | $4.92 | +1.9% | +2.1% | +0.2% | +1.9% | 1 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $2.41 (2026-12-08, ledger)
-- **Since first found:** **-16.4%** (found 2026-10-27 via `setup_supply_atm` at $2.89). From the next open $3.00: -19.5% vs IWM -3.5% = **-16.0 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $2.27 (2026-12-09, ledger)
+- **Since first found:** **-21.4%** (found 2026-10-27 via `setup_supply_atm` at $2.89). From the next open $3.00: -24.3% vs IWM -2.8% = **-21.5 pts** vs IWM; direction 0, tracked only (42 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -32,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for NAUT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `setup_supply_atm` | 0 | -7.2% | +18.4% | $28.0M | $2.89 | $3.00 | $2.41 | -16.4% | -19.5% | -3.5% |  | 41 | live |
+| 2026-10-27 | `setup_supply_atm` | 0 | -7.2% | +18.4% | $28.0M | $2.89 | $3.00 | $2.27 | -21.4% | -24.3% | -2.8% |  | 42 | live |

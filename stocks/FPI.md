@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_strategic_review` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.53 (2026-12-08, ledger) · 1d -5.8%, 5d -5.5%, 20d +7.8% (market context, 2026-12-08)
-- **Since first found:** **+3.8%** (found 2026-12-03 via `8k_strategic_review` at $9.19). From the next open $9.60: -0.7% vs IWM -2.4% = **+1.7 pts** vs IWM; direction +1 → excess +1.7% (4 days)
+- **Latest price:** $10.22 (2026-12-09, ledger) · 1d +7.5%, 5d +9.2%, 20d +16.1% (market context, 2026-12-09)
+- **Since first found:** **+11.2%** (found 2026-12-03 via `8k_strategic_review` at $9.19). From the next open $9.60: +6.5% vs IWM -1.6% = **+8.1 pts** vs IWM; direction +1 → excess +8.1% (5 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: FPI -5.5% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-08)
+- **Peers / sympathy:** solo_move: FPI +9.2% 5d vs peer median +0.4%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#watchlist-filings)**: Filings: `8-K` 3 Dec; +37 older (May – Oct 2026) first picked up
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: LOMA, XRN, CLBT, BRSP, FPI: see research/daily/2026-12-08.md. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `8k_strategic_review` (direction 0): New strategic review that could include a sale; +11.9% on 4 Dec; TF1 pass on 7 Dec but live below the 50-day on 8 Dec; tracked, no call; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **FPI: new strategic review.** It "could include the sale of the Company or some or all of its assets", but…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives, strategic review" (strategic review / alternatives) (5d before -4.5%, found day -1.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1591670/000110465926134391/tm2631249d1_8k.htm))
 
@@ -26,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for FPI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -4.5% | -1.8% | $8.7M | $9.19 | $9.60 | $9.53 | +3.8% | -0.7% | -2.4% | +1.7% | 4 | live |
-| 2026-12-08 | `8k_strategic_review` | 0 | +3.6% | -5.9% | $9.7M | $9.53 |  | $9.53 |  |  |  |  |  | pending |
+| 2026-12-03 | `8k_strategic_review` | +1 | -4.5% | -1.8% | $8.7M | $9.19 | $9.60 | $10.22 | +11.2% | +6.5% | -1.6% | +8.1% | 5 | live |
+| 2026-12-08 | `8k_strategic_review` | 0 | +3.6% | -6.1% | $9.8M | $9.51 | $9.48 | $10.22 | +7.5% | +7.8% | +0.7% |  | 0 | live |
