@@ -9,7 +9,7 @@ _Deep dive pending._
 - **Latest price:** $37.57 (2026-12-09, ledger) · 1d +0.1%, 5d +5.8%, 20d +9.5% (market context, 2026-12-09)
 - **Since first found:** **+16.6%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +17.4% vs IWM +3.5% = **+13.9 pts** vs IWM; direction 0, tracked only (19 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: TRMD +5.8% 5d vs peer median -0.2%; peers didn't move with it. Peer groups: SIC 4412 (1) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (self 5d +5.8% vs peer median +3.2%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-09)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 9 Dec 2026: TRMD: decided 9 Dec - Hafnia hands all 20,356,061 TORM shares (about 19.8%) to its own holders (supply)
   - Fri 18 Dec 2026: TRMD: Hafnia ex-date on NYSE for the TORM share distribution (19.8% of TORM; record date 18 Dec)
