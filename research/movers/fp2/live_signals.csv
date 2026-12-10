@@ -104,3 +104,11 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-09,04:18,False,IMUX,Immunic Inc. Common Stock,S2,1.08,29546106,1810280,16.32,2182749,,,,,,,,open
 2026-12-09,04:18,False,IVA,Inventiva S.A. American Depository Shares,S2,2.97,27041335,4136140,6.54,11093359,,,,,,,,open
 2026-12-09,04:18,False,STAK,STAK Inc. Class A Ordinary Shares,S2,1.425,37131233,5519490,6.73,5348381,,,,,,,,open
+2026-12-10,08:34,False,CODX,Co-Diagnostics Inc. Common Stock,S2,1.33,69926943,3780896,18.49,318657,2026-11-24,0.04,,,,,,open
+2026-12-10,08:34,False,CODX,Co-Diagnostics Inc. Common Stock,S1,1.33,69926943,3780896,18.49,318657,2026-11-24,0.04,,,,,,open
+2026-12-10,08:34,False,GDHG,Golden Heaven Group Holdings Ltd. Class A Ordinary Shares,S2,2.05,14886405,1069787,13.92,1681391,2026-11-30,0.0125,,,,,,open
+2026-12-10,08:34,False,GDHG,Golden Heaven Group Holdings Ltd. Class A Ordinary Shares,S1,2.05,14886405,1069787,13.92,1681391,2026-11-30,0.0125,,,,,,open
+2026-12-10,08:34,False,MOBX,Mobix Labs Inc. Class A Common Stock,S2,1.745,144206878,7423167,19.43,323260,2026-11-17,0.142857,,,,,,open
+2026-12-10,08:34,False,MOBX,Mobix Labs Inc. Class A Common Stock,S1,1.745,144206878,7423167,19.43,323260,2026-11-17,0.142857,,,,,,open
+2026-12-10,08:34,False,NRO,Neuberger Real Estate Securities Income Fund Inc. Common Sto,S2,2.535,1908486,237630,8.03,352462,,,,,,,,open
+2026-12-10,08:34,False,WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,S2,1.795,20710546,4119965,5.03,8394042,,,,,,,,open
