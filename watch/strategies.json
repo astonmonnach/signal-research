@@ -51,7 +51,8 @@
         "LOMA",
         "XRN",
         "FPI",
-        "TISI"
+        "TISI",
+        "DEI"
       ]
     },
     {
@@ -90,11 +91,12 @@
         "DOLE",
         "VVR",
         "KNOP",
-        "MNTS",
         "ZONE",
         "CLBT",
         "BRSP",
-        "RWAY"
+        "RWAY",
+        "SAMG",
+        "EVF"
       ]
     },
     {
@@ -116,7 +118,8 @@
         "ACB",
         "CPAC",
         "ULBI",
-        "FCFS"
+        "FCFS",
+        "NUS"
       ]
     }
   ]

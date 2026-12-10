@@ -1,15 +1,15 @@
 sample,found,ticker,category,entry_date,iwm_prev5_pct,group,exit_date,stock_pct,iwm_pct,vs_iwm,status
 C,2026-12-01,OPEN,public call #23,2026-12-02,3.68,other,2026-12-08,-8.94,-1.77,-7.16,done
-C,2026-12-02,MEDS,public call #24,2026-12-03,3.68,other,,,,,open
-P,2026-12-02,AKAN,registration_effective,2026-12-03,3.68,other,,,,,open
+C,2026-12-02,MEDS,public call #24,2026-12-03,3.68,other,2026-12-09,2.4,-0.86,3.26,done
+P,2026-12-02,AKAN,registration_effective,2026-12-03,3.68,other,2026-12-09,-50.0,-0.86,-49.14,done
 P,2026-12-02,BOW,registration_effective,2026-12-03,3.68,other,,,,,open
-P,2026-12-02,ELMT,registration_effective,2026-12-03,3.68,other,,,,,open
-P,2026-12-02,LFTO,registration_effective,2026-12-03,3.68,other,,,,,open
-P,2026-12-02,SLE,8k_reverse_split,2026-12-03,3.68,other,,,,,open
-S,2026-12-02,MEDS,ongoing_supply,2026-12-03,3.68,other,,,,,open
-S,2026-12-02,OMH,ongoing_supply,2026-12-03,3.68,other,,,,,open
-P,2026-12-02,VIVS,8k_reverse_split,2026-12-03,3.68,other,,,,,open
-P,2026-12-02,VWAV,8k_reverse_split,2026-12-03,3.68,other,,,,,open
+P,2026-12-02,ELMT,registration_effective,2026-12-03,3.68,other,2026-12-09,-9.7,-0.86,-8.84,done
+P,2026-12-02,LFTO,registration_effective,2026-12-03,3.68,other,2026-12-09,2.86,-0.86,3.71,done
+P,2026-12-02,SLE,8k_reverse_split,2026-12-03,3.68,other,2026-12-09,-10.39,-0.86,-9.53,done
+S,2026-12-02,MEDS,ongoing_supply,2026-12-03,3.68,other,2026-12-09,2.4,-0.86,3.26,done
+S,2026-12-02,OMH,ongoing_supply,2026-12-03,3.68,other,2026-12-09,-56.45,-0.86,-55.59,done
+P,2026-12-02,VIVS,8k_reverse_split,2026-12-03,3.68,other,2026-12-09,-23.91,-0.86,-23.05,done
+P,2026-12-02,VWAV,8k_reverse_split,2026-12-03,3.68,other,2026-12-09,-47.05,-0.86,-46.19,done
 P,2026-12-03,CODX,registration_effective,2026-12-04,2.92,other,,,,,open
 P,2026-12-03,CPSS,registration_effective,2026-12-04,2.92,other,,,,,open
 P,2026-12-03,OPNW,8k_reverse_split,2026-12-04,2.92,other,,,,,open
@@ -26,3 +26,18 @@ P,2026-12-04,QNT,share_registration,2026-12-07,0.73,other,,,,,open
 P,2026-12-04,SXTP,8k_reverse_split,2026-12-07,0.73,other,,,,,open
 P,2026-12-04,VAI,registration_effective,2026-12-07,0.73,other,,,,,open
 P,2026-12-04,VIVK,8k_reverse_split,2026-12-07,0.73,other,,,,,open
+P,2026-12-07,ADGM,8k_reverse_split,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,AES,registration_effective,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,ARXS,share_registration,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,CERS,registration_effective,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,CHGA,share_registration,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,GP,registration_effective,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,MWH,share_registration,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,PPBT,registration_effective,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,RC,8k_reverse_split,2026-12-08,-0.79,other,,,,,open
+P,2026-12-07,RNA,registration_effective,2026-12-08,-0.79,other,,,,,open
+P,2026-12-08,ALXO,8k_reverse_split,2026-12-09,-1.83,fell,,,,,open
+P,2026-12-08,VEEA,8k_reverse_split,2026-12-09,-1.83,fell,,,,,open
+S,2026-12-08,ABTC,ongoing_supply,2026-12-09,-1.83,fell,,,,,open
+S,2026-12-08,CODX,ongoing_supply,2026-12-09,-1.83,fell,,,,,open
+S,2026-12-08,VIVK,ongoing_supply,2026-12-09,-1.83,fell,,,,,open
