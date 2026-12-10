@@ -298,3 +298,7 @@ date,a,b,type,detail,source
 2026-12-09,HAFN,TRMD,holder_13d,"Hafnia holds 20,356,061 TORM shares (19.81%) and distributes them to its holders; ex-date 18 Dec",https://www.sec.gov/Archives/edgar/data/1815779/000114036126047440/ef20087356_ex99-1.htm
 2026-12-09,fund:Stellex,TISI,holder_13d,Stellex 35.1% of Team Inc plus Tranche A warrants at $23.00,https://www.sec.gov/Archives/edgar/data/318833/000149315226036886/xslSCHEDULE_13D_X02/primary_doc.xml
 2026-12-09,UEC,UROY,holder_13d,Uranium Energy 7.7% of Uranium Royalty (13D); resale S-1 locked to about 23 Jan,https://www.sec.gov/Archives/edgar/data/2143673/000149315226045386/forms-1.htm
+2026-12-10,fund:Equinox,SAMG,holder_13d,"Equinox 11.7%; 13D/A No.3 (9 Dec) turns activist on governance, pay, board and costs",https://www.sec.gov/Archives/edgar/data/938552/000101359426001259/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-10,fund:Saba Capital,EVF,holder_13d,Saba 5.86% first 13D; Item 4 covers timing of a potential liquidation,https://www.sec.gov/Archives/edgar/data/1070732/000106299326006464/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-10,co:APMH Invest,NE,holder_13d,APMH Invest bought $35.9M to get back to 20.01% (governance rights),https://www.sec.gov/Archives/edgar/data/1895262/000095010326019041/primary_doc.xml
+2026-12-10,fund:Sandlot Partners,NUS,merger,Sandlot Partners and founders take-private at $5.30 cash,https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm

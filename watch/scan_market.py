@@ -258,7 +258,7 @@ def scan(day):
     more = defaultdict(dict)   # wider scan: section -> {accession number: [(cik, name, form, path, date filed), ...]}
     form4 = {}                 # accession number -> index path, for Form 4s listed under a relevant company
 
-    total, hits = 0, defaultdict(list)
+    total, hits, eightk = 0, defaultdict(list), set()
     for line in idx.splitlines():
         if not line[:1].strip() or line.startswith(("Form Type", "---", "Description", "Last Data",
                                                      "Comments", "Anonymous")):
@@ -273,6 +273,8 @@ def scan(day):
         # under the insider and the issuer, a 13D under the holder and the company): group the rows by accession number.
         exact = re.match(r"\S+(?: \S+)*", line).group(0)
         acc = path.rsplit("/", 1)[-1].replace(".txt", "")
+        if exact in ("8-K", "8-K/A"):
+            eightk.add(acc)
         if exact == "4" and cik in relevant:
             form4.setdefault(acc, path)
         elif exact in MORE_FORMS:
@@ -319,6 +321,21 @@ def scan(day):
             f"[filing index]({index_url(path)})")
 
     by_filing, by_6k = {}, {}
+    # Rule 2026-12-10: the full-text search behind the phrase sections can lag the filing index by hours. The 10 Dec
+    # morning scan of 9 Dec returned no "lock-up" or "reverse stock split" hits at all; a rescan that evening found 9 more
+    # 8-Ks (LABT, CJMB, OPTT, POLA, BLND, NTH, ARXS, AASP, CTOR). Every 8-K carries the signature sentence, so its hit
+    # count against the index's 8-K count says how much of the day the search had indexed when this ran.
+    fts_note = ""
+    try:
+        q = {"q": '"Pursuant to the requirements of the Securities Exchange Act of 1934"', "dateRange": "custom",
+             "category": "custom", "startdt": f"{day}", "enddt": f"{day}", "forms": "8-K"}
+        indexed = json.loads(fetch(f"https://efts.sec.gov/LATEST/search-index?{urllib.parse.urlencode(q)}"))["hits"]["total"]["value"]
+        if eightk and indexed < 0.85 * len(eightk):
+            fts_note = (f"- _**Full-text search incomplete:** it had indexed about {indexed} of the {len(eightk)} 8-Ks filed on {day} "
+                        f"when this ran, so the phrase sections below may be missing hits. Rerun `python watch/scan_market.py {day}` "
+                        f"later and triage the new lines (rule 2026-12-10)._")
+    except Exception as e:
+        fts_note = f"- _Full-text coverage check failed ({e}): the phrase sections may be incomplete; rerun later (rule 2026-12-10)._"
     for form_type, p in [("8-K", x) for x in PHRASES] + [("6-K", x) for x in PHRASES_6K]:
         store = by_filing if form_type == "8-K" else by_6k
         try:
@@ -385,8 +402,8 @@ def scan(day):
     for section in dict.fromkeys(FORMS.values()):
         if hits.get(section):
             lines += [f"## {section}", *hits[section], ""]
-    if phrase_hits:
-        lines += ["## 8-Ks with trigger phrases", *phrase_hits, ""]
+    if phrase_hits or fts_note:
+        lines += ["## 8-Ks with trigger phrases", *([fts_note] if fts_note else []), *phrase_hits, ""]
     if hits_6k:
         lines += ["## 6-Ks with trigger phrases (foreign companies: watch and avoid by default)", *hits_6k, ""]
     for heading, body in wider.items():
@@ -780,7 +797,7 @@ def insider_buys(form4, tickers, relevant, day):
         issuer = int(doc.findtext("issuer/issuerCik") or 0)
         if issuer not in relevant:
             continue   # the index row was a relevant company acting as the insider of some other issuer
-        shares = priced = value = 0.0
+        shares = priced = value = after = 0.0
         last = ""
         # A P row sold again the same day in the same form is an option exercise, not a buy
         # (BORR's chief operating officer, Form 4 of 16 Oct 2026: P and S of 300,000 shares on 14 Oct).
@@ -829,6 +846,7 @@ def insider_buys(form4, tickers, relevant, day):
                 priced += n
                 value += n * price
             last = max(last, (t.findtext("transactionDate/value") or "").strip()[:10])
+            after = num(t.findtext("postTransactionAmounts/sharesOwnedFollowingTransaction/value")) or after
         if not shares:
             continue
         # Sales on other days in the same form are netted too (MX, Form 4 of 10 Nov 2026: sold 378,252 on 6 Nov, bought
@@ -856,7 +874,10 @@ def insider_buys(form4, tickers, relevant, day):
         avg = value / priced if priced else None
         bad_price = bool(avg and avg > MAX_SANE_PRICE)
         # One joint purchase reported by two owners (SYNX, 6 Nov 2026: a CEO and his wife) is one buyer, not a cluster.
-        tx = (issuer, last, shares, round(avg or 0, 4))
+        # The holding after the buy is part of the key (rule 2026-12-10): two officers who each bought the same amount
+        # at the same average price are two buyers when they end up holding different amounts (DEI, 8 Dec 2026: CEO
+        # and President, 109,500 at $9.13 each, holdings after 3,059,140 and 983,090).
+        tx = (issuer, last, shares, round(avg or 0, 4), round(after))
         twin = seen_tx.get(tx)
         seen_tx.setdefault(tx, acc)
         # Plan buys (LEE, API, UXIN on 3 Dec 2026) are pre-arranged and mis-entered prices are not real values: neither makes a cluster.

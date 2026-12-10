@@ -177,3 +177,11 @@ read back from IBKR and equal to the register's 74 active rows.
   - **Added:**
     - CLBT (511811243, Cellebrite)
     - BRSP (496997968, BrightSpire Capital)
+
+## 2026-12-10 (the trader said yes in chat to the 9 Dec list)
+- **AVOID (114):** 405 -> 441. The list was read back and compared id by id: nothing lost, 36 added, each matched to its SEC company name. Added: QNTM (722493614, NASDAQ Class B shares), WETO, GCDTF (PINK), TGE, OCG, RITR, YMAT, BYAH, SXTC, FEBO, RMSG, CHGA, SLNH (common, not SLNHP), ELVG (PINK), GP, PPBT (NASDAQ ADR), MRKR, NXTT, QTEX, FOXX, MBOT, NXL, SPTY (PINK), CVM, CTOR, COOT, ELPW, SXTP, GLOO, VEEA, ITP (944338115, AMEX), UROY (905562385), CMCT (874768797), INDP, MNRO (271929), AGXI (540051069).
+- **STRAT activist (112):** +RWAY (522320753, common, not the notes); -MNTS (T026 cancelled 9 Dec). Now 10.
+- **STRAT merger arb (113):** +FCFS (533620436), for the Ramsdens (RFX) deal, T031. 14 -> 15.
+- **STRAT overhang (103):** +UROY (905562385), +TRMD (299078100, NASDAQ). 1 -> 3.
+- **Gov Filings (100):** +TISI (602423308, NYSE). 38 -> 39.
+- **Not done:** the blank-name entries already on AVOID (now 11) were outside this approval and were left as they are.
