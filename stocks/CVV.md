@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `below_cash` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md)); `insider_cluster` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $4.35 (2026-12-09, ledger)
-- **Since first found:** **+20.5%** (found 2026-11-05 via `8k_strategic_review` at $3.61). From the next open $3.72: +16.9% vs IWM +0.2% = **+16.8 pts** vs IWM; direction +1 → excess +16.8% (33 days)
+- **Latest price:** $4.69 (2026-12-10, ledger)
+- **Since first found:** **+29.9%** (found 2026-11-05 via `8k_strategic_review` at $3.61). From the next open $3.72: +26.1% vs IWM -2.9% = **+29.0 pts** vs IWM; direction +1 → excess +29.0% (34 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **CVV** 13D/A: director Africk now 22.0%. Not takeable ($145k a day). Tracked. ([triage](../watch/digests/2026-12-10-triage.md)) · Triage: **CVV**: Africk $404,035 (see the 13D/A). Not takeable. Tracked. ([triage](../watch/digests/2026-12-10-triage.md))
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/766792/000076679226000016/0000766792-26-000016-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/766792/000149315226056041/0001493152-26-056041-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **CVV**: the 20.7% holder and director Africk bought 108,573 at $4.25-4.49, plus the CFO (5,000) and acting CEO (1,000). ([triage](../watch/digests/2026-11-19-triage.md)) · Logged as `insider_cluster` (direction 0): 20.7% holder and director Africk bought 108,573 at $4.25-4.49, CFO 5,000 and acting CEO 1,000 (13-16 Nov); $27.6M company, $185k a day; tracked; source: daily research 19 Nov (research/daily/2026-11-19.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 19 Nov 2026 (- **CVV:** the 20.7% holder and two officers bought on 13-16 Nov (evidence: 2026-11-19-CVV.csv). A $27.6M…) ([note](../research/daily/2026-11-19.md))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/766792/000149315226053116/0001493152-26-053116-index.htm))
 - **[2026-11-17](../scans/2026-11-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/766792/000076679226000013/0000766792-26-000013-index.htm))
@@ -29,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for CVV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `8k_strategic_review` | +1 | -7.0% | -6.2% | $227k | $3.61 | $3.72 | $4.35 | +20.5% | +16.9% | +0.2% | +16.8% | 33 | live |
-| 2026-11-06 | `below_cash` | 0 | -10.6% | +10.0% | $228k | $3.97 | $4.00 | $4.35 | +9.6% | +8.8% | -1.8% |  | 30 | live |
-| 2026-11-19 | `insider_cluster` | 0 | +9.2% | -3.8% | $260k | $4.34 | $4.28 | $4.35 | +0.2% | +1.6% | +3.5% |  | 19 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | -7.0% | -6.2% | $227k | $3.61 | $3.72 | $4.69 | +29.9% | +26.1% | -2.9% | +29.0% | 34 | live |
+| 2026-11-06 | `below_cash` | 0 | -10.6% | +10.0% | $228k | $3.97 | $4.00 | $4.69 | +18.1% | +17.2% | -4.8% |  | 31 | live |
+| 2026-11-19 | `insider_cluster` | 0 | +9.2% | -3.8% | $260k | $4.34 | $4.28 | $4.69 | +8.1% | +9.6% | +0.3% |  | 20 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $2.85 (2026-12-09, ledger) · 1d +1.1%, 5d +0.3%, 20d -1.4% (market context, 2026-12-09)
-- **Since first found:** **-0.3%** (found 2026-11-04 via `activist_13d` at $2.86). From the next open $2.84: +0.3% vs IWM -4.0% = **+4.3 pts** vs IWM; direction +1 → excess +4.3% (34 days)
+- **Latest price:** $2.85 (2026-12-10, ledger) · 1d +0.0%, 5d +1.1%, 20d -0.7% (market context, 2026-12-10)
+- **Since first found:** **-0.3%** (found 2026-11-04 via `activist_13d` at $2.86). From the next open $2.84: +0.3% vs IWM -6.9% = **+7.3 pts** vs IWM; direction +1 → excess +7.3% (35 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 2 Mar 2027: VVR: Rule 14a-8 proposal deadline for the 2027 meeting (Saba 13D, T022)
   - Thu 6 May 2027: VVR: advance-notice window for nominations closes (T022 deadline)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **VVR:** Saba 6.28%, still buying at $2.80-2.86 (not UK-buyable). ([triage](../watch/digests/2026-11-26-triage.md)) · Filings: `SCHEDULE 13D/A` 25 Nov · Research: Research: Thu 26 Nov 2026 (- **Holders:** VISN (a fourth insider, about $1.25M in all; tracked), MX (CEO still buying; cash $86.9M vs an…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1059386/000106299326006294/0001062993-26-006294-index.htm))
 - **[2026-11-21](../scans/2026-11-21.md)**: Research: Research: Sat 21 Nov 2026 (- **Saba elsewhere in our graph:** TCPC, LEO, VVR. VVR is flat since our 5 Nov note ($2.85 to $2.81), so…) ([note](../research/daily/2026-11-21.md))
@@ -33,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for VVR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `activist_13d` | +1 | -1.1% | +1.4% | $2.8M | $2.86 | $2.84 | $2.85 | -0.3% | +0.3% | -4.0% | +4.3% | 34 | live |
-| 2026-11-05 | `activist_13d` | 0 | +1.1% | -0.3% | $2.8M | $2.85 | $2.86 | $2.85 | +0.0% | -0.3% | +0.2% |  | 33 | live |
-| 2026-11-06 | `activist_13d` | 0 | -1.0% | +1.8% | $3.0M | $2.90 | $2.89 | $2.85 | -1.7% | -1.4% | -1.8% |  | 30 | live |
+| 2026-11-04 | `activist_13d` | +1 | -1.1% | +1.4% | $2.8M | $2.86 | $2.84 | $2.85 | -0.3% | +0.3% | -6.9% | +7.3% | 35 | live |
+| 2026-11-05 | `activist_13d` | 0 | +1.1% | -0.3% | $2.8M | $2.85 | $2.86 | $2.85 | +0.0% | -0.3% | -2.9% |  | 34 | live |
+| 2026-11-06 | `activist_13d` | 0 | -1.0% | +1.8% | $3.0M | $2.90 | $2.89 | $2.85 | -1.7% | -1.4% | -4.8% |  | 31 | live |

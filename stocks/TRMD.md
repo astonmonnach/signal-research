@@ -6,12 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_selling` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `holder_distribution` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $37.57 (2026-12-09, ledger) · 1d +0.1%, 5d +5.8%, 20d +9.5% (market context, 2026-12-09)
-- **Since first found:** **+16.6%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +17.4% vs IWM +3.5% = **+13.9 pts** vs IWM; direction 0, tracked only (19 days)
+- **Latest price:** $37.77 (2026-12-10, ledger) · 1d +0.5%, 5d +7.6%, 20d +6.8% (market context, 2026-12-10)
+- **Since first found:** **+17.3%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +18.0% vs IWM +0.3% = **+17.7 pts** vs IWM; direction 0, tracked only (20 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +5.8% vs peer median +3.2%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** solo_move: TRMD +7.6% 5d vs peer median +3.1%; peers didn't move with it. Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Wed 9 Dec 2026: TRMD: decided 9 Dec - Hafnia hands all 20,356,061 TORM shares (about 19.8%) to its own holders (supply)
   - Fri 18 Dec 2026: TRMD: Hafnia ex-date on NYSE for the TORM share distribution (19.8% of TORM; record date 18 Dec)
   - Tue 5 Jan 2027: TRMD: about 20.4M TORM shares delivered to Hafnia holders (about 19.8%; who sells?)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -20,7 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-09](../scans/2026-12-09.md#new-setups)**: Logged as `holder_distribution` (direction 0): Hafnia hands all 20,356,061 TORM shares (19.81%) to its holders; NYSE ex-date 18 Dec, delivery about 5 Jan; tracked supply, no call (one-off); source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 9 Dec 2026 (- **TRMD (calendar item dated today):** Hafnia's board "has resolved to pay the Special Dividend by way of a…) ([note](../research/daily/2026-12-09.md))
+- **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: +35 older (Aug – Dec 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
+- **[2026-12-09](../scans/2026-12-09.md#new-setups)**: Logged as `holder_distribution` (direction 0): Hafnia hands all 20,356,061 TORM shares (19.81%) to its holders; NYSE ex-date 18 Dec, delivery about 5 Jan; tracked supply, no call (one-off); source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Calendar: TRMD: decided 9 Dec - Hafnia hands all 20,356,061 TORM shares (about 19.8%) to its own holders (supply) ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Wed 9 Dec 2026 (- **TRMD (calendar item dated today):** Hafnia's board "has resolved to pay the Special Dividend by way of a…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1655891/000091957426008320/0000919574-26-008320-index.htm))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1655891/000091957426008282/0000919574-26-008282-index.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: GPRO deadline (no filing yet). TRMD moved to 9 Dec (same entry, corrected). BMBL HSR (no filing). WORX and NIVF calls end at the close. ([triage](../watch/digests/2026-11-25-triage.md)) · Research: Research: Wed 25 Nov 2026 (- TRMD: Hafnia will now say by 9 Dec whether it hands its 20,356,061 TORM shares to its own holders (calendar…) ([note](../research/daily/2026-11-25.md))
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TRMD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `holder_selling` | 0 | -8.8% | -0.2% | $50.6M | $32.21 | $32.01 | $37.57 | +16.6% | +17.4% | +3.5% |  | 19 | live |
-| 2026-12-09 | `holder_distribution` | 0 | +6.1% | +0.1% | $29.6M | $37.57 |  | $37.57 |  |  |  |  |  | pending |
+| 2026-11-19 | `holder_selling` | 0 | -8.8% | -0.2% | $50.6M | $32.21 | $32.01 | $37.77 | +17.3% | +18.0% | +0.3% |  | 20 | live |
+| 2026-12-09 | `holder_distribution` | 0 | +6.1% | +0.1% | $29.6M | $37.57 | $37.80 | $37.77 | +0.5% | -0.1% | -2.1% |  | 0 | live |

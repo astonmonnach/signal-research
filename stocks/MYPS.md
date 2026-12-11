@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md)); `tender_issuer_buyback` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $5.36 (2026-12-09, ledger)
-- **Since first found:** **+38.5%** (found 2026-10-19 via `8k_reverse_split` at $3.87). From the next open $3.82: +40.3% vs IWM +0.3% = **+40.0 pts** vs IWM; direction -1 → excess -40.0% (50 days)
+- **Latest price:** $5.39 (2026-12-10, ledger)
+- **Since first found:** **+39.3%** (found 2026-10-19 via `8k_reverse_split` at $3.87). From the next open $3.82: +41.1% vs IWM -2.7% = **+43.8 pts** vs IWM; direction -1 → excess -43.8% (51 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 10 Dec 2026: MYPS: modified Dutch auction tender ($4.30-5.50, up to $15M) expires midnight New York; treated as a dividend for withholding
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Calendar: MYPS: modified Dutch auction tender ($4.30-5.50, up to $15M) expires midnight New York; treated as a dividend for withholding ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: : Dutch auction $4.30-5.50 to midnight New York 10 Dec, treated as a dividend: at the $5.50 top a UK holder nets $4.675 at the 15% treaty rate, 12.6%… ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `tender_issuer_buyback` (direction 0): Dutch auction $4.30-5.50 to 10 Dec; treated as a dividend, so a UK holder nets below the market price; tracked, no call; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **Deals:** GPRO's proxy now expects about $0.99 of cash, not $1.14, plus 0.1 share; meeting 4 Jan. MYPS's…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before +5.5%, found day -0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1823878/000182387826000077/0001823878-26-000077-index.htm))
 - **[2026-11-13](../scans/2026-11-13.md#triage-notes)**: Triage: **MYPS** (SC TO-I, read today): modified Dutch auction for up to $15M of Class A at $4.30-5.50 (27.1-34.6% of the class), expires midnight New York… ([triage](../watch/digests/2026-11-13-triage.md)) · Logged as `tender_issuer` (direction 0): Modified Dutch auction for up to $15M at $4.30-5.50 (27.1-34.6% of Class A), expires 10 Dec; treated as a dividend, so a UK holder nets at most $4.675 vs $4.99; tracked, no call; source: daily research 13 Nov (research/daily/2026-11-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 13 Nov 2026 (3. MYPS: a buyback tender a UK holder shouldn't use) ([note](../research/daily/2026-11-13.md))
@@ -32,8 +32,8 @@ Every [ledger](../ledger/LEDGER.md) row for MYPS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-19 | `8k_reverse_split` | -1 | -3.6% | -2.3% | $248k ⚠ | $3.87 | $3.82 | $5.36 | +38.5% | +40.3% | +0.3% | -40.0% | 50 | live |
-| 2026-11-12 | `tender_issuer_buyback` | +1 | -4.0% | +12.1% | $451k | $4.81 | $4.87 | $5.36 | +11.4% | +10.1% | -2.3% | +12.4% | 26 | live |
-| 2026-11-13 | `tender_issuer` | 0 | +2.8% | +2.5% | $458k | $4.93 | $5.09 | $5.36 | +8.7% | +5.3% | -1.3% |  | 23 | live |
-| 2026-12-04 | `tender_issuer_buyback` | +1 | +5.5% | -0.2% | $559k | $5.21 | $5.23 | $5.36 | +2.9% | +2.5% | -0.9% | +3.4% | 2 | live |
-| 2026-12-08 | `tender_issuer_buyback` | 0 | +4.9% | -1.5% | $585k | $5.27 | $5.28 | $5.36 | +1.7% | +1.5% | +0.7% |  | 0 | live |
+| 2026-10-19 | `8k_reverse_split` | -1 | -3.6% | -2.3% | $248k ⚠ | $3.87 | $3.82 | $5.39 | +39.3% | +41.1% | -2.7% | -43.8% | 51 | live |
+| 2026-11-12 | `tender_issuer_buyback` | +1 | -4.0% | +12.1% | $451k | $4.81 | $4.87 | $5.39 | +12.1% | +10.7% | -5.3% | +16.0% | 27 | live |
+| 2026-11-13 | `tender_issuer` | 0 | +2.8% | +2.5% | $458k | $4.93 | $5.09 | $5.39 | +9.3% | +5.9% | -4.3% |  | 24 | live |
+| 2026-12-04 | `tender_issuer_buyback` | +1 | +5.5% | -0.2% | $559k | $5.21 | $5.23 | $5.39 | +3.5% | +3.1% | -3.9% | +7.0% | 3 | live |
+| 2026-12-08 | `tender_issuer_buyback` | 0 | +4.9% | -1.5% | $585k | $5.27 | $5.28 | $5.39 | +2.3% | +2.1% | -2.4% |  | 1 | live |

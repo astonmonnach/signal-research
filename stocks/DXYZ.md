@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $24.43 (2026-12-09, ledger) · 1d -0.5%, 5d -5.2%, 20d -6.9% (market context, 2026-12-09)
-- **Since first found:** **+3.5%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: -0.5% vs IWM +2.4% = **-2.9 pts** vs IWM; direction +1 → excess -2.9% (16 days)
+- **Latest price:** $24.00 (2026-12-10, ledger) · 1d -1.8%, 5d -8.2%, 20d -7.6% (market context, 2026-12-10)
+- **Since first found:** **+1.7%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: -2.3% vs IWM -0.7% = **-1.6 pts** vs IWM; direction +1 → excess -1.6% (17 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 26 May 2027: DXYZ: 2027 director nomination window opens (WATCH T025, Saba 7.58%)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **DXYZ**: Saba fund buying ($3.51M). Not UK-buyable. T025. ([triage](../watch/digests/2026-12-08-triage.md)) · Triage: TCPC and DXYZ 13D/As: Saba to 9.62% and 11.85%; Item 4 unchanged on both. DXYZ is not UK-buyable. ([triage](../watch/digests/2026-12-08-triage.md)) · Filings: `4` 7 Dec, `4` 4 Dec, `SCHEDULE 13D/A` 4 Dec, `4` 3 Dec
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000513/0001510281-26-000513-index.htm))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000151028126000511/0001510281-26-000511-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1843974/000106299326006410/0001062993-26-006410-index.htm))
@@ -38,5 +39,5 @@ Every [ledger](../ledger/LEDGER.md) row for DXYZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.43 | +3.5% | -0.5% | +2.4% | -2.9% | 16 | live |
-| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.43 | +3.5% | -0.5% | +2.4% |  | 16 | live |
+| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.00 | +1.7% | -2.3% | -0.7% | -1.6% | 17 | live |
+| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.00 | +1.7% | -2.3% | -0.7% |  | 17 | live |

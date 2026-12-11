@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $14.78 (2026-12-09, ledger)
-- **Since first found:** **-18.0%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -16.8% vs IWM -3.7% = **-13.1 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $14.09 (2026-12-10, ledger)
+- **Since first found:** **-21.9%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -20.7% vs IWM -6.7% = **-14.0 pts** vs IWM; direction 0, tracked only (29 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039265/0001437749-26-039265-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039145/0001437749-26-039145-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000149315226054922/0001493152-26-054922-index.htm))
 - **[2026-11-10](../scans/2026-11-10.md#triage-notes)**: Triage: **ETD** 13D/A: Bergeron's slate won 3 seats (certified 6 Nov); stock fell to $20.34. Widely covered. Tracked, no call. ([triage](../watch/digests/2026-11-10-triage.md)) · Press: Ethan Allen Declares Quarterly Cash Dividend of $0.20 Per Share (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/10/3399112/31475/en/ethan-allen-declares-quarterly-cash-dividend-of-0-20-per-share.html)) · Logged as `activist_13d` (direction 0): Bergeron slate won 3 of 5 seats (certified 6 Nov); stock fell; widely covered; tracked, no call; source: daily research 10 Nov (research/daily/2026-11-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 10 Nov 2026 (- **ETD:** Bergeron's slate won 3 seats (certified 6 Nov), and the stock fell to $20.34. Widely covered, with…) ([note](../research/daily/2026-11-10.md))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for ETD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $14.78 | -18.0% | -16.8% | -3.7% |  | 28 | live |
+| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $14.09 | -21.9% | -20.7% | -6.7% |  | 29 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $1.19 (2026-12-09, market context) · 1d -0.0%, 5d -27.0%, 20d -52.4% (market context, 2026-12-09)
+- **Latest price:** $1.18 (2026-12-10, market context) · 1d -0.8%, 5d -23.4%, 20d -51.4% (market context, 2026-12-10)
 - **Since first found:** not in the ledger
-- **Peers / sympathy:** no flag (self 5d -27.0% vs peer median -16.4%). Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (self 5d -23.4% vs peer median -19.6%). Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

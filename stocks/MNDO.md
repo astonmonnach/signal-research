@@ -6,11 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $1.26 (2026-12-09, ledger)
-- **Since first found:** found 2026-12-09 via `8k_merger_agreement` at $1.26; the ledger enters it at the next session's open (pending)
+- **Latest price:** $1.25 (2026-12-10, ledger)
+- **Since first found:** **-0.8%** (found 2026-12-09 via `8k_merger_agreement` at $1.26). From the next open $1.25: +0.0% vs IWM -2.1% = **+2.1 pts** vs IWM; direction 0, tracked only (0 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 10 Dec 2026: MNDO: go-shop ends 23:59 New York (Enghouse $1.30 cash)
   - Tue 12 Jan 2027: MNDO: vote on the Enghouse $1.30 cash merger
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -18,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Calendar: MNDO: go-shop ends 23:59 New York (Enghouse $1.30 cash) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **MNDO**: Enghouse "US$1.30 per share in cash"; vote 12 Jan; go-shop ends 10 Dec; 4.0% gap; not takeable ($127k a day); Israeli withholding needs a… ([triage](../watch/digests/2026-12-09-triage.md)) · Logged as `8k_merger_agreement` (direction 0): Enghouse $1.30 cash, vote 12 Jan, 4.0% gap; not takeable ($127k a day); Israeli withholding paperwork; tracked; source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 9 Dec 2026 (- **MNDO:** Enghouse pays $1.30 cash; vote 12 Jan; 4.0% gap; not takeable.) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1119083/000117891326005583/exhibit_2.htm))
 - **[2026-11-11](../scans/2026-11-11.md#triage-notes)**: Triage: **MNDO**: Enghouse buys MIND CTI at $1.30 cash, go-shop to 10 Dec, close Q1 2027; $27k a day, not takeable. ([triage](../watch/digests/2026-11-11-triage.md)) · Research: Research: Wed 11 Nov 2026 (- **MNDO:** new all-cash merger at $1.30 (Enghouse; +44.8%; $27k a day, not takeable).) ([note](../research/daily/2026-11-11.md))
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for MNDO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_merger_agreement` | 0 | +0.8% | +0.8% | $145k ⚠ | $1.26 |  | $1.26 |  |  |  |  |  | pending |
+| 2026-12-09 | `8k_merger_agreement` | 0 | +0.8% | +0.8% | $145k ⚠ | $1.26 | $1.25 | $1.25 | -0.8% | +0.0% | -2.1% |  | 0 | live |

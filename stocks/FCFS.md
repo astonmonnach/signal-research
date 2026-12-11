@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $175.04 (2026-12-09, ledger) · 1d -0.8%, 5d -0.8%, 20d -4.6% (market context, 2026-12-09)
-- **Since first found:** **-0.8%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: -0.6% vs IWM +0.7% = **-1.3 pts** vs IWM; direction 0, tracked only (0 days)
-- **Peers / sympathy:** no flag (self 5d -0.8% vs peer median +1.1%). Peer groups: SIC 5900 (7) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Latest price:** $173.00 (2026-12-10, ledger) · 1d -1.2%, 5d -3.8%, 20d -6.0% (market context, 2026-12-10)
+- **Since first found:** **-1.9%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: -1.8% vs IWM -2.4% = **+0.6 pts** vs IWM; direction 0, tracked only (1 days)
+- **Peers / sympathy:** no flag (self 5d -3.8% vs peer median -3.2%). Peer groups: SIC 5900 (7) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `8-K` 8 Dec; +38 older (Apr – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **FCFS / Ramsdens (RFX)**: long-stop moved to 31 May 2027, completion now "Spring 2027", CMA Phase 1 deadline 22 Dec. See the note. ([triage](../watch/digests/2026-12-09-triage.md)) · Research: Research: Wed 9 Dec 2026 (- **Verdict:** **tracked merger arb, no call. Trigger T031:** the CMA's Phase 1 decision by 22 Dec, read from…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "tender offer" (tender offer) (5d before +2.3%, found day -1.6%) ([filing](https://www.sec.gov/Archives/edgar/data/840489/000084048926000108/fcfs12082026exhibit991.htm))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for FCFS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $175.04 | -0.8% | -0.6% | +0.7% |  | 0 | live |
+| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $173.00 | -1.9% | -1.8% | -2.4% |  | 1 | live |

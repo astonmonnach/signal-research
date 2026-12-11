@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $7.67 (2026-12-09, ledger)
-- **Since first found:** **+6.2%** (found 2026-11-18 via `activist_13d` at $7.22). From the next open $7.32: +4.8% vs IWM +0.5% = **+4.3 pts** vs IWM; direction +1 → excess +4.3% (20 days)
+- **Latest price:** $7.40 (2026-12-10, ledger)
+- **Since first found:** **+2.5%** (found 2026-11-18 via `activist_13d` at $7.22). From the next open $7.32: +1.1% vs IWM -2.6% = **+3.7 pts** vs IWM; direction +1 → excess +3.7% (21 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 10 Dec 2026: TRIP: rights plan record date (10% pill)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Calendar: TRIP: rights plan record date (10% pill) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **TRIP**: tracked. ([triage](../watch/digests/2026-12-01-triage.md)) · Logged as `activist_13d` (direction 0): Pale Fire 8.7%, 10% pill on 30 Nov; tracked; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **TRIP:** Pale Fire at 8.7% kept buying to 25 Nov; TRIP adopted a 10% pill on 30 Nov and named "evaluating…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives, tender offer" (strategic review / alternatives) (5d before +2.4%, found day +10.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1526520/000119312526482239/d765224dex991.htm))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1526520/000119380526001529/0001193805-26-001529-index.htm))
@@ -30,7 +30,7 @@ Every [ledger](../ledger/LEDGER.md) row for TRIP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `activist_13d` | +1 | -0.8% | +2.7% | $52.8M | $7.22 | $7.32 | $7.67 | +6.2% | +4.8% | +0.5% | +4.3% | 20 | live |
-| 2026-11-19 | `holder_13d` | 0 | -3.3% | -0.8% | $54.0M | $7.16 | $7.19 | $7.67 | +7.1% | +6.7% | +3.5% |  | 19 | live |
-| 2026-11-30 | `8k_strategic_review` | +1 | +2.4% | +10.1% | $55.9M | $8.07 | $8.03 | $7.67 | -5.0% | -4.5% | -0.6% | -3.8% | 8 | live |
-| 2026-12-01 | `activist_13d` | 0 | +15.1% | -1.0% | $56.1M | $7.99 | $8.04 | $7.67 | -4.0% | -4.6% | -1.1% |  | 7 | live |
+| 2026-11-18 | `activist_13d` | +1 | -0.8% | +2.7% | $52.8M | $7.22 | $7.32 | $7.40 | +2.5% | +1.1% | -2.6% | +3.7% | 21 | live |
+| 2026-11-19 | `holder_13d` | 0 | -3.3% | -0.8% | $54.0M | $7.16 | $7.19 | $7.40 | +3.4% | +2.9% | +0.3% |  | 20 | live |
+| 2026-11-30 | `8k_strategic_review` | +1 | +2.4% | +10.1% | $55.9M | $8.07 | $8.03 | $7.40 | -8.3% | -7.8% | -3.7% | -4.2% | 9 | live |
+| 2026-12-01 | `activist_13d` | 0 | +15.1% | -1.0% | $56.1M | $7.99 | $8.04 | $7.40 | -7.4% | -8.0% | -4.1% |  | 8 | live |

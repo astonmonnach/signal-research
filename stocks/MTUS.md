@@ -122,11 +122,11 @@ Log control: **IIIN at $29.56** (2 Oct) against MTUS at $19.89. IIIN on 5 Oct: $
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $16.99 (2026-12-09, ledger) · 1d +0.8%, 5d -0.9%, 20d -3.0% (market context, 2026-12-09)
-- **Since first found:** **-9.8%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -12.9% vs IWM -2.8% = **-10.1 pts** vs IWM; direction +1 → excess -10.1% (72 days)
+- **Latest price:** $16.12 (2026-12-10, ledger) · 1d -5.1%, 5d -6.7%, 20d -8.2% (market context, 2026-12-10)
+- **Since first found:** **-14.4%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -17.3% vs IWM -5.8% = **-11.5 pts** vs IWM; direction +1 → excess -11.6% (73 days)
   - 1 more ledger row: see Performance since found
 - **Position:** trade #1 (S1_CONTRACT_MCAP) closed 2026-11-05: LONG 3 @ $19.368 → $16.970, P&L after fees **$-10.28** (Sold intraday below the $17.00 line the morning after the Q4-guide sell-off (limit 16.90 day, filled 16.97 on IBKRATS))
-- **Peers / sympathy:** missed_peer_move: defence metals median +5.4% 5d vs MTUS -0.9%; peers moved, it didn't. Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (self 5d -6.7% vs peer median -5.8%). Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/MTUS.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -134,6 +134,7 @@ Log control: **IIIN at $29.56** (2 Oct) against MTUS at $19.89. IIIN on 5 Oct: $
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#press-releases)**: Press: Metallus to Purchase Group Annuity Contract for Retiree Pension Benefits (PR Newswire, published Wed 9 Dec) ([release](https://www.prnewswire.com/news-releases/metallus-to-purchase-group-annuity-contract-for-retiree-pension-benefits-302962383.html)) · Filings: `8-K` 9 Dec
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Posted on X, closed:** 10, with 7 right and 3 wrong (MTUS, NNBR, ZONE). The 8 closed DOWN calls: 7 right…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-17](../scans/2026-11-17.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 16 Nov
 - **[2026-11-16](../scans/2026-11-16.md)**: Calendar: Q3 13F deadline (who bought MTUS/VYLR/ELMT) ([calendar](../calendar/catalyst-dates.ics))
@@ -168,8 +169,8 @@ Every [ledger](../ledger/LEDGER.md) row for MTUS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-25 | `s1_dod_contract` | +1 | -2.3% | -0.5% | $6.5M | $18.84 | $19.50 | $16.99 | -9.8% | -12.9% | -2.8% | -10.1% | 72 | live |
-| 2026-10-05 | `longterm_research` | 0 | +5.6% | +5.8% | $6.7M | $21.04 | $21.13 | $16.99 | -19.2% | -19.6% | -4.2% |  | 64 | live |
+| 2026-09-25 | `s1_dod_contract` | +1 | -2.3% | -0.5% | $6.5M | $18.84 | $19.50 | $16.12 | -14.4% | -17.3% | -5.8% | -11.6% | 73 | live |
+| 2026-10-05 | `longterm_research` | 0 | +5.6% | +5.8% | $6.7M | $21.04 | $21.13 | $16.12 | -23.4% | -23.7% | -7.1% |  | 65 | live |
 
 **Trades** ([journal](../journal/trades.csv))
 
