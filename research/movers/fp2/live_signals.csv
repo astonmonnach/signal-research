@@ -100,10 +100,10 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-08,06:32,False,POAS,Phaos Technology Holdings (Cayman) Limited Class A Ordinary ,S1,2.11,50803441,9809795,5.18,530529,2026-10-12,0.066667,2.41,2.06,2026-12-09,-0.145228,-0.165228,filled
 2026-12-08,06:32,False,WFF,WF Holding Limited Ordinary Shares,S2,1.18,166746677,10497715,15.88,1207829,2026-10-30,0.04,0.19,0.125,2026-12-09,-0.342105,-0.362105,filled
 2026-12-08,06:32,False,WFF,WF Holding Limited Ordinary Shares,S1,1.18,166746677,10497715,15.88,1207829,2026-10-30,0.04,0.19,0.125,2026-12-09,-0.342105,-0.362105,filled
-2026-12-09,04:18,False,GNLX,Genelux Corporation Common Stock,S2,1.54,2213425,407205,5.44,526457,,,,,,,,open
-2026-12-09,04:18,False,IMUX,Immunic Inc. Common Stock,S2,1.08,29546106,1810280,16.32,2182749,,,,,,,,open
-2026-12-09,04:18,False,IVA,Inventiva S.A. American Depository Shares,S2,2.97,27041335,4136140,6.54,11093359,,,,,,,,open
-2026-12-09,04:18,False,STAK,STAK Inc. Class A Ordinary Shares,S2,1.425,37131233,5519490,6.73,5348381,,,,,,,,open
+2026-12-09,04:18,False,GNLX,Genelux Corporation Common Stock,S2,1.54,2213425,407205,5.44,526457,,,1.89,1.92,2026-12-10,0.015873,-0.004127,filled
+2026-12-09,04:18,False,IMUX,Immunic Inc. Common Stock,S2,1.08,29546106,1810280,16.32,2182749,,,0.97,0.962,2026-12-10,-0.008247,-0.028247,filled
+2026-12-09,04:18,False,IVA,Inventiva S.A. American Depository Shares,S2,2.97,27041335,4136140,6.54,11093359,,,0.516,0.441,2026-12-10,-0.145349,-0.165349,filled
+2026-12-09,04:18,False,STAK,STAK Inc. Class A Ordinary Shares,S2,1.425,37131233,5519490,6.73,5348381,,,1.17,1.17,2026-12-10,0.0,-0.02,filled
 2026-12-10,08:34,False,CODX,Co-Diagnostics Inc. Common Stock,S2,1.33,69926943,3780896,18.49,318657,2026-11-24,0.04,,,,,,open
 2026-12-10,08:34,False,CODX,Co-Diagnostics Inc. Common Stock,S1,1.33,69926943,3780896,18.49,318657,2026-11-24,0.04,,,,,,open
 2026-12-10,08:34,False,GDHG,Golden Heaven Group Holdings Ltd. Class A Ordinary Shares,S2,2.05,14886405,1069787,13.92,1681391,2026-11-30,0.0125,,,,,,open
