@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $1.15 (2026-12-09, ledger)
-- **Since first found:** **-60.2%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -59.2% vs IWM -0.3% = **-58.9 pts** vs IWM; direction -1 → excess +58.9% (56 days)
+- **Latest price:** $1.12 (2026-12-10, ledger)
+- **Since first found:** **-61.2%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -60.3% vs IWM -3.4% = **-56.9 pts** vs IWM; direction -1 → excess +56.9% (57 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **RUBI**, **ALZN**, **WFF**, **CTOR**, **TNON**, **CYAB**: not takeable (new rows or updates). ([triage](../watch/digests/2026-12-10-triage.md))
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/000121390026128065/0001213900-26-128065-index.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/000121390026120768/ea0311420-10q_tenon.htm))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -8.6%, found day +2.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/000121390026118946/ea031209601ex99-1.htm))
 - **[2026-10-26](../scans/2026-10-26.md)**: Research: Research: Mon 26 Oct 2026 (- **AVOIDs must use labels TF1 excludes:** GTBP, SWBI, AEHL and TNON were logged as supply_* labels outside…) ([note](../research/daily/2026-10-26.md))
@@ -31,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for TNON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.15 | -60.2% | -59.2% | -0.3% | +58.9% | 56 | live |
-| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.15 | -47.7% | -47.7% | -1.4% |  | 44 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.15 | -35.8% | -34.3% | -2.3% | +31.9% | 26 | live |
+| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.12 | -61.2% | -60.3% | -3.4% | +56.9% | 57 | live |
+| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.12 | -49.1% | -49.1% | -4.4% |  | 45 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.12 | -37.4% | -36.0% | -5.3% | +30.7% | 27 | live |

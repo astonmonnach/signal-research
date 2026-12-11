@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md))
-- **Latest price:** $83.03 (2026-12-09, ledger)
-- **Since first found:** **+8.1%** (found 2026-11-10 via `activist_13d` at $76.82). From the next open $77.06: +7.8% vs IWM -3.7% = **+11.5 pts** vs IWM; direction +1 → excess +11.5% (28 days)
+- **Latest price:** $81.63 (2026-12-10, ledger)
+- **Since first found:** **+6.3%** (found 2026-11-10 via `activist_13d` at $76.82). From the next open $77.06: +5.9% vs IWM -6.7% = **+12.6 pts** vs IWM; direction +1 → excess +12.6% (29 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 10 Dec 2026: LRN: annual meeting (Fivespan's Haggart on the slate; capital-allocation framework due)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Calendar: LRN: annual meeting (Fivespan's Haggart on the slate; capital-allocation framework due) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-11](../scans/2026-11-11.md#triage-notes)**: Triage: **LRN**: Fivespan 5.3%, first 13D, settled activist with a board seat; buys already on Form 4s and the wires. Tracked. ([triage](../watch/digests/2026-11-11-triage.md)) · Logged as `holder_buying` (direction 0): Fivespan (Haggart, board seat since 22 Oct) first 13D at 5.3% after buying 1,088,725 shares at $74-80 on 21 Oct-5 Nov; settled activist, buys already on Form 4s; tracked; source: daily research 11 Nov (research/daily/2026-11-11.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 11 Nov 2026 (- **LRN:** Fivespan's first 13D at 5.3% after buying $74-80. It is a settled activist with a board seat, and…) ([note](../research/daily/2026-11-11.md))
 - **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +0.0%, found day +1.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1157408/000121390026118179/0001213900-26-118179-index.htm))
 
@@ -27,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for LRN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `activist_13d` | +1 | +0.0% | +1.5% | $88.1M | $76.82 | $77.06 | $83.03 | +8.1% | +7.8% | -3.7% | +11.5% | 28 | live |
-| 2026-11-11 | `holder_buying` | 0 | +2.4% | +0.4% | $87.4M | $77.12 | $77.28 | $83.03 | +7.7% | +7.4% | -3.2% |  | 27 | live |
+| 2026-11-10 | `activist_13d` | +1 | +0.0% | +1.5% | $88.1M | $76.82 | $77.06 | $81.63 | +6.3% | +5.9% | -6.7% | +12.6% | 29 | live |
+| 2026-11-11 | `holder_buying` | 0 | +2.4% | +0.4% | $87.4M | $77.12 | $77.28 | $81.63 | +5.8% | +5.6% | -6.2% |  | 28 | live |

@@ -6,18 +6,19 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `event_incident` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $132.82 (2026-12-09, ledger)
-- **Since first found:** **-18.4%** (found 2026-11-13 via `event_incident` at $162.85). From the next open $159.02: -16.5% vs IWM -1.3% = **-15.2 pts** vs IWM; direction 0, tracked only (23 days)
+- **Latest price:** $125.57 (2026-12-10, ledger)
+- **Since first found:** **-22.9%** (found 2026-11-13 via `event_incident` at $162.85). From the next open $159.02: -21.0% vs IWM -4.3% = **-16.7 pts** vs IWM; direction 0, tracked only (24 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Wed 9 Dec 2026: NVDA: 10-Q due by the end of the late-filing extension (NT 10-Q 4 Dec: board investigation, material weaknesses; 5-day extension, arith)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **NVDA:** 10-Q filed 9 Dec; the material weaknesses "did not result in a misstatement". **NXTC** becomes…) ([note](../research/daily/2026-12-10.md))
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)) · Calendar: NVDA: 10-Q due by the end of the late-filing extension (NT 10-Q 4 Dec: board investigation, material weaknesses; 5-day extension, arith) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: NVDA NT 10-Q (4 Dec): board investigation of the CEO's ties to a former Megaspeed executive, material weaknesses, re-checking controlled shipments in… ([triage](../watch/digests/2026-12-08-triage.md)) · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md)**: Research: Research: Tue 24 Nov 2026 (- **NVDA:** the board "reinstated Jen-Hsun Huang as NVIDIA's President, Chief Executive Officer" on 22 Nov…) ([note](../research/daily/2026-11-24.md))
@@ -32,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for NVDA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `event_incident` | 0 | -8.5% | -2.0% | $38539.0M | $162.85 | $159.02 | $132.82 | -18.4% | -16.5% | -1.3% |  | 23 | live |
-| 2026-11-17 | `8k_lock_up` | 0 | -12.6% | -0.4% | $42375.8M | $155.46 | $159.19 | $132.82 | -14.6% | -16.6% | +1.6% |  | 21 | live |
+| 2026-11-13 | `event_incident` | 0 | -8.5% | -2.0% | $38539.0M | $162.85 | $159.02 | $125.57 | -22.9% | -21.0% | -4.3% |  | 24 | live |
+| 2026-11-17 | `8k_lock_up` | 0 | -12.6% | -0.4% | $42375.8M | $155.46 | $159.19 | $125.57 | -19.2% | -21.1% | -1.5% |  | 22 | live |

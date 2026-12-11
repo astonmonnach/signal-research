@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $116.04 (2026-12-09, ledger) · 1d +0.3%, 5d -0.3%, 20d -1.4% (market context, 2026-12-09)
-- **Since first found:** **-2.5%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -3.3% vs IWM -2.1% = **-1.2 pts** vs IWM; direction 0, tracked only (61 days)
+- **Latest price:** $115.49 (2026-12-10, ledger) · 1d -0.5%, 5d -0.4%, 20d -2.0% (market context, 2026-12-10)
+- **Since first found:** **-3.0%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -3.7% vs IWM -5.1% = **+1.3 pts** vs IWM; direction 0, tracked only (62 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.3% vs peer median -3.0%). Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** missed_peer_move: peer median -12.5% 5d vs SYNA -0.4%; peers moved, it didn't. Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `144` ×2 9 Dec
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **SYNA**: CEO sold 37,240 at $116.00 (no plan box; shares from 280G-accelerated restricted stock). Dismissed. ([triage](../watch/digests/2026-12-09-triage.md)) · Filings: `4` 8 Dec, `144` 8 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` 8 Dec, `144` 7 Dec, `4` ×3 4 Dec, `8-K` 4 Dec
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -0.5%, found day -0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/syna-20261130.htm))
@@ -45,9 +46,9 @@ Every [ledger](../ledger/LEDGER.md) row for SYNA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `merger_vote` | 0 | +17.8% | -0.3% | $117.3M | $119.08 | $119.95 | $116.04 | -2.5% | -3.3% | -2.1% |  | 61 | live |
-| 2026-10-10 | `merger_arb` | 0 | +12.2% | +0.6% | $126.7M | $119.82 | $119.82 | $116.04 | -3.1% | -3.1% | -2.2% |  | 58 | live |
-| 2026-10-19 | `merger_vote` | 0 | -2.2% | -0.1% | $149.6M | $117.05 | $117.20 | $116.04 | -0.9% | -1.0% | +0.3% |  | 50 | live |
-| 2026-11-05 | `8k_merger_agreement` | 0 | -0.9% | -0.9% | $135.0M | $116.40 | $116.70 | $116.04 | -0.3% | -0.6% | +0.2% |  | 33 | live |
-| 2026-11-17 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $131.0M | $117.36 | $117.54 | $116.04 | -1.1% | -1.3% | +1.6% |  | 21 | live |
-| 2026-12-04 | `8k_merger_agreement` | 0 | -0.5% | -0.6% | $184.6M | $115.25 | $115.26 | $116.04 | +0.7% | +0.7% | -0.9% |  | 2 | live |
+| 2026-10-08 | `merger_vote` | 0 | +17.8% | -0.3% | $117.3M | $119.08 | $119.95 | $115.49 | -3.0% | -3.7% | -5.1% |  | 62 | live |
+| 2026-10-10 | `merger_arb` | 0 | +12.2% | +0.6% | $126.7M | $119.82 | $119.82 | $115.49 | -3.6% | -3.6% | -5.2% |  | 59 | live |
+| 2026-10-19 | `merger_vote` | 0 | -2.2% | -0.1% | $149.6M | $117.05 | $117.20 | $115.49 | -1.3% | -1.5% | -2.7% |  | 51 | live |
+| 2026-11-05 | `8k_merger_agreement` | 0 | -0.9% | -0.9% | $135.0M | $116.40 | $116.70 | $115.49 | -0.8% | -1.0% | -2.9% |  | 34 | live |
+| 2026-11-17 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $131.0M | $117.36 | $117.54 | $115.49 | -1.6% | -1.7% | -1.5% |  | 22 | live |
+| 2026-12-04 | `8k_merger_agreement` | 0 | -0.5% | -0.6% | $184.6M | $115.25 | $115.26 | $115.49 | +0.2% | +0.2% | -3.9% |  | 3 | live |

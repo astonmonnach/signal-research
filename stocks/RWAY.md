@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.24 (2026-12-09, ledger) · 1d +0.5%, 5d -1.1%, 20d -5.9% (market context, 2026-12-09)
-- **Since first found:** **-3.7%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -3.7% vs IWM -2.6% = **-1.1 pts** vs IWM; direction 0, tracked only (36 days)
+- **Latest price:** $6.16 (2026-12-10, ledger) · 1d -1.3%, 5d -2.2%, 20d -7.9% (market context, 2026-12-10)
+- **Since first found:** **-4.9%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -4.9% vs IWM -5.6% = **+0.7 pts** vs IWM; direction 0, tracked only (37 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 7 Dec, `SCHEDULE 13D/A` 3 Dec; +20 older (May – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **RWAY** 13D (Frischer, first 13D at RWAY; full EDGAR history checked): over 5% "as a result of stock repurchases by the Issuer"; reserves "seeking… ([triage](../watch/digests/2026-12-09-triage.md)) · Logged as `13d_activist` (direction 0): Frischer's first 13D (over 5% via buybacks), reserves board representation and strategic transactions; 52% of NAV; TF1 fails; tracked; source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 9 Dec 2026 (- **RWAY:** Frischer's first 13D (over 5% through the company's buybacks), keeping open board seats and…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -1.3%, found day -0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000140225826000004/0001402258-26-000004-index.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000119312526487514/0001193125-26-487514-index.htm))
@@ -30,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for RWAY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.24 | -3.7% | -3.7% | -2.6% |  | 36 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.24 | +0.2% | +0.3% | +0.2% | +0.1% | 1 | live |
-| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 |  | $6.24 |  |  |  |  |  | pending |
+| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.16 | -4.9% | -4.9% | -5.6% |  | 37 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.16 | -1.1% | -1.0% | -2.9% | +1.9% | 2 | live |
+| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.16 | -1.3% | -1.3% | -2.1% |  | 0 | live |

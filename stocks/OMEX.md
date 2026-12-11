@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
 - **Latest price:** $12.70 (2026-12-09, ledger)
-- **Since first found:** **+1884.4%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +1903.2% vs IWM +0.2% = **+1902.9 pts** vs IWM; direction 0, tracked only (51 days)
+- **Since first found:** **** (found 2026-10-16 via `8k_merger_agreement`). From the next open $13.05: -2.7% vs IWM -2.4% = **-0.3 pts** vs IWM; direction 0, tracked only (0 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -18,13 +18,13 @@ _Deep dive pending._
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: OMEX: the 7 Dec ex-date was withdrawn ("Nasdaq is not setting an ex-dividend date"); trust record date 8 Dec; closing on or around 9 Dec, then AOMC. ([triage](../watch/digests/2026-12-08-triage.md)) · Calendar: OMEX: (moved) trust record date for the ORM liquidating trust units; Nasdaq set no ex-date (4 Dec 8-K/A); AOM merger closing on or around 9 Dec, then trades as AOMC ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
-- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +9.1%, found day +3.9%) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/d188735d8ka.htm))
+- **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/d188735d8ka.htm))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **OMEX**: AOM merger approved, closing about 9 Dec, trust ex-date 7 Dec. ([triage](../watch/digests/2026-12-03-triage.md)) · Press: Odyssey Marine Exploration Stockholders Approve Merger with American Ocean Minerals Corporation (Business Wire) ([release](http://www.businesswire.com/news/home/20261202248241/en/Odyssey-Marine-Exploration-Stockholders-Approve-Merger-with-American-Ocean-Minerals-Corporation/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Logged as `8k_merger_agreement` (direction 0): AOM merger approved, closing ~9 Dec; trust-unit ex-date 7 Dec; lock-ups end ~Feb-Mar 2027 (arith); tracked; source: daily research 3 Dec (research/daily/2026-12-03.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 3 Dec 2026 (- **OMEX:** holders approved the AOM merger (closing around 9 Dec; legacy holders keep 7.5%, arith).…) ([note](../research/daily/2026-12-03.md))
-- **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before +23.7%, found day +11.0%) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/d359104d8k.htm))
+- **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526485080/d359104d8k.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **OMEX:** existing holders will own 6.6% after the merger (supply). ([triage](../watch/digests/2026-11-25-triage.md))
-- **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before -13.5%, found day +14.4%) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526472931/d191731d8k.htm))
+- **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526472931/d191731d8k.htm))
 - **[2026-10-18](../scans/2026-10-18.md#triage-notes)**: Triage, dismissed: OMEX: not takeable ($0.64). ([triage](../watch/digests/2026-10-18-triage.md))
-- **[2026-10-16](../scans/2026-10-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before -2.4%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526423422/d188581d8k.htm)) · Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/798528/999999999526003251/9999999995-26-003251-index.htm))
+- **[2026-10-16](../scans/2026-10-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526423422/d188581d8k.htm)) · Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/798528/999999999526003251/9999999995-26-003251-index.htm))
 
 ## Performance since found
 
@@ -32,8 +32,8 @@ Every [ledger](../ledger/LEDGER.md) row for OMEX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $12.70 | +1884.4% | +1903.2% | +0.2% |  | 51 | live |
-| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $12.70 | +43.8% | +48.0% | +3.5% |  | 14 | live |
-| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $12.70 | +19.8% | +18.4% | -0.9% |  | 6 | live |
-| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $12.70 | +25.9% | +22.8% | -1.6% |  | 5 | live |
-| 2026-12-04 | `8k_merger_agreement` | 0 | +9.1% | +3.9% | $255k | $10.48 | $11.03 | $12.70 | +21.2% | +15.1% | -0.9% |  | 2 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 |  |  |  |  | $13.05 | $12.70 |  | -2.7% | -2.4% |  | 0 | live |
+| 2026-11-24 | `8k_merger_agreement` | 0 |  |  |  |  | $13.05 | $12.70 |  | -2.7% | -2.4% |  | 0 | live |
+| 2026-12-02 | `8k_merger_agreement` | 0 |  |  |  |  | $13.05 | $12.70 |  | -2.7% | -2.4% |  | 0 | live |
+| 2026-12-03 | `8k_merger_agreement` | 0 |  |  |  |  | $13.05 | $12.70 |  | -2.7% | -2.4% |  | 0 | live |
+| 2026-12-04 | `8k_merger_agreement` | 0 |  |  |  |  | $13.05 | $12.70 |  | -2.7% | -2.4% |  | 0 | live |

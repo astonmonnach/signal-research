@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_pipe` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $1.00 (2026-12-09, ledger)
-- **Since first found:** **-18.0%** (found 2026-10-27 via `share_registration` at $1.22). From the next open $1.23: -18.7% vs IWM -2.8% = **-15.9 pts** vs IWM; direction -1 → excess +15.9% (42 days)
+- **Latest price:** $0.940 (2026-12-10, ledger)
+- **Since first found:** **-22.9%** (found 2026-10-27 via `share_registration` at $1.22). From the next open $1.23: -23.6% vs IWM -5.8% = **-17.8 pts** vs IWM; direction -1 → excess +17.8% (43 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000093041326003637/0000930413-26-003637-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **BNGO**: $25M PIPE at $0.871 (about 212% of the shares, arith); resale registration due about 19 Jan. AVOID, register only. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `setup_supply_pipe` (direction 0): $25M PIPE at $0.871 with a resale registration due about 19 Jan; register only; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **New register rows:** VIVK (converting notes plus a 270M-share equity line; at the $1 line), BNGO ($25M…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: 8-K trigger phrase "at-the-market" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-20261201.htm)) · Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before +35.8%, found day -8.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000062/bngo-ex99_1.htm))
 - **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before +0.0%, found day +6.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000058/bngo-ex99_1.htm)) · Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000059/bngo-20260930.htm))
@@ -31,8 +32,8 @@ Every [ledger](../ledger/LEDGER.md) row for BNGO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `share_registration` | -1 | -4.9% | +5.2% | $345k | $1.22 | $1.23 | $1.00 | -18.0% | -18.7% | -2.8% | +15.9% | 42 | live |
-| 2026-11-06 | `registration_effective` | -1 | -8.3% | +4.5% | $233k | $1.15 | $1.14 | $1.00 | -13.0% | -12.3% | -1.8% | +10.5% | 30 | live |
-| 2026-11-10 | `8k_strategic_review` | +1 | +0.0% | +6.0% | $230k | $1.23 | $1.17 | $1.00 | -18.7% | -14.5% | -3.7% | -10.8% | 28 | live |
-| 2026-12-03 | `8k_strategic_review` | +1 | +35.8% | -8.2% | $395k | $1.01 | $1.02 | $1.00 | -1.0% | -2.0% | -1.6% | -0.3% | 5 | live |
-| 2026-12-08 | `setup_supply_pipe` | 0 | +14.8% | -1.0% | $386k | $1.00 | $1.02 | $1.00 | +0.0% | -2.0% | +0.7% |  | 0 | live |
+| 2026-10-27 | `share_registration` | -1 | -4.9% | +5.2% | $345k | $1.22 | $1.23 | $0.940 | -22.9% | -23.6% | -5.8% | +17.8% | 43 | live |
+| 2026-11-06 | `registration_effective` | -1 | -8.3% | +4.5% | $233k | $1.15 | $1.14 | $0.940 | -18.3% | -17.5% | -4.8% | +12.8% | 31 | live |
+| 2026-11-10 | `8k_strategic_review` | +1 | +0.0% | +6.0% | $230k | $1.23 | $1.17 | $0.940 | -23.6% | -19.7% | -6.7% | -13.0% | 29 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | +35.8% | -8.2% | $395k | $1.01 | $1.02 | $0.940 | -6.9% | -7.8% | -4.7% | -3.2% | 6 | live |
+| 2026-12-08 | `setup_supply_pipe` | 0 | +14.8% | -1.0% | $386k | $1.00 | $1.02 | $0.940 | -6.0% | -7.8% | -2.4% |  | 1 | live |

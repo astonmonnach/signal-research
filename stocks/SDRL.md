@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $43.91 (2026-12-09, ledger)
-- **Since first found:** **-6.5%** (found 2026-10-12 via `linked_peer` at $46.99). From the next open $48.51: -9.5% vs IWM -2.0% = **-7.5 pts** vs IWM; direction 0, tracked only (57 days)
+- **Latest price:** $42.72 (2026-12-10, ledger)
+- **Since first found:** **-9.1%** (found 2026-10-12 via `linked_peer` at $46.99). From the next open $48.51: -11.9% vs IWM -5.0% = **-7.0 pts** vs IWM; direction 0, tracked only (58 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **NE:** APMH Invest bought $35.9M to get back to 20.01% for governance rights. Already +6.4%. Tracked, no…) ([note](../research/daily/2026-12-10.md))
 - **[2026-10-19](../scans/2026-10-19.md)**: Research: Borr Founder Buying (It is handing back its own spike. From 2 to 9 October, when he bought 6.75M shares and was 16% to 20% of each…) ([note](../research/BORR-2026-10-19.html))
 - **[2026-10-12](../scans/2026-10-12.md#new-setups)**: Logged as `linked_peer` (direction 0): BORR peer (offshore driller): +3.3% from 7 Oct to 9 Oct close; Elliott sold 534,471 sh from 22 Sep to 8 Oct; source: daily research 12 Oct (research/daily/2026-10-12.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Mon 12 Oct 2026 (- Over the same two sessions (7 Oct close to 9 Oct close): +2.2%, +3.4%, +2.2%, +3.3%, the oil services fund…) ([note](../research/daily/2026-10-12.md)) · Triage, dismissed: **SDRL**, **INSW**: holders selling; noted, no action. ([triage](../watch/digests/2026-10-12-triage.md))
 - **[2026-10-08](../scans/2026-10-08.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1737706/000091957426006770/0000919574-26-006770-index.htm))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for SDRL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | +5.2% | +1.8% | $27.0M | $46.99 | $48.51 | $43.91 | -6.5% | -9.5% | -2.0% |  | 57 | live |
+| 2026-10-12 | `linked_peer` | 0 | +5.2% | +1.8% | $27.0M | $46.99 | $48.51 | $42.72 | -9.1% | -11.9% | -5.0% |  | 58 | live |

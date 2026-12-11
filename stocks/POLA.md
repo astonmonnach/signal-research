@@ -21,9 +21,9 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.354 (2026-12-09, ledger)
-- **Since first found:** **-71.9%** (found 2026-09-28 via `registration_effective` at $1.26). From the next open $1.28: -72.4% vs IWM -2.8% = **-69.6 pts** vs IWM; direction -1 → excess +69.6% (71 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $0.289 (2026-12-10, ledger)
+- **Since first found:** **-77.1%** (found 2026-09-28 via `registration_effective` at $1.26). From the next open $1.28: -77.5% vs IWM -5.8% = **-71.7 pts** vs IWM; direction -1 → excess +71.7% (72 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -32,6 +32,8 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **CJMB**, **POLA**: Nasdaq bid-price notices (register updates). **BLND**: NYSE price notice (register NEW, unchecked). ([triage](../watch/digests/2026-12-10-triage.md))
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +75.0%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1622345/000149315226055998/form8-k.htm))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **Register updates:** CRMT (Chapter 11 on 24 Nov, $2.5M for common holders), DGNX, DAIC, POLA, EONR, BURU, EDVA. ([triage](../watch/digests/2026-11-24-triage.md))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1622345/000149315226053820/form10-q.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1622345/000149315226052571/0001493152-26-052571-index.htm))
@@ -51,7 +53,8 @@ Every [ledger](../ledger/LEDGER.md) row for POLA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `registration_effective` | -1 | +4.8% | -3.8% | $137k ⚠ | $1.26 | $1.28 | $0.354 | -71.9% | -72.4% | -2.8% | +69.6% | 71 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -13.8% | +3.6% | $195k ⚠ | $1.16 | $1.17 | $0.354 | -69.5% | -69.8% | -3.4% |  | 65 | live |
-| 2026-10-16 | `8k_reverse_split` | -1 | -11.1% | -12.5% | $208k ⚠ | $0.840 | $0.910 | $0.354 | -57.9% | -61.1% | +0.2% | +61.4% | 51 | live |
-| 2026-10-21 | `activist_13d` | +1 | -35.5% | +15.5% | $882k | $0.820 | $0.800 | $0.354 | -56.9% | -55.8% | -0.9% | -55.0% | 48 | live |
+| 2026-09-28 | `registration_effective` | -1 | +4.8% | -3.8% | $137k ⚠ | $1.26 | $1.28 | $0.289 | -77.1% | -77.5% | -5.8% | +71.7% | 72 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -13.8% | +3.6% | $195k ⚠ | $1.16 | $1.17 | $0.289 | -75.1% | -75.3% | -6.3% |  | 66 | live |
+| 2026-10-16 | `8k_reverse_split` | -1 | -11.1% | -12.5% | $208k ⚠ | $0.840 | $0.910 | $0.289 | -65.7% | -68.3% | -2.8% | +65.5% | 52 | live |
+| 2026-10-21 | `activist_13d` | +1 | -35.5% | +15.5% | $882k | $0.820 | $0.800 | $0.289 | -64.8% | -63.9% | -3.9% | -60.0% | 49 | live |
+| 2026-12-09 | `8k_reverse_split` | -1 | +75.0% | +0.0% | $10.6M | $0.350 | $0.331 | $0.289 | -17.6% | -12.8% | -2.1% | +10.8% | 0 | live |

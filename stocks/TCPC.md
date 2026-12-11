@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md)); `holder_13d` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $3.99 (2026-12-09, ledger) · 1d -0.5%, 5d -2.9%, 20d -3.4% (market context, 2026-12-09)
-- **Since first found:** **-2.2%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -2.2% vs IWM +0.4% = **-2.6 pts** vs IWM; direction +1 → excess -2.6% (55 days)
+- **Latest price:** $3.92 (2026-12-10, ledger) · 1d -1.8%, 5d -4.6%, 20d -5.5% (market context, 2026-12-10)
+- **Since first found:** **-3.9%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -3.9% vs IWM -2.7% = **-1.2 pts** vs IWM; direction +1 → excess -1.2% (56 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-09)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 17 Dec 2026: TCPC: record date for the $0.17 dividend (UK holders withheld)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: TCPC and DXYZ 13D/As: Saba to 9.62% and 11.85%; Item 4 unchanged on both. DXYZ is not UK-buyable. ([triage](../watch/digests/2026-12-08-triage.md)) · Filings: `SCHEDULE 13D/A` 4 Dec
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1370755/000106299326006409/0001062993-26-006409-index.htm))
 - **[2026-11-21](../scans/2026-11-21.md)**: Research: Research: Sat 21 Nov 2026 (- **Saba elsewhere in our graph:** TCPC, LEO, VVR. VVR is flat since our 5 Nov note ($2.85 to $2.81), so…) ([note](../research/daily/2026-11-21.md))
@@ -36,8 +37,8 @@ Every [ledger](../ledger/LEDGER.md) row for TCPC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -0.3% | +2.5% | $2.9M | $4.08 | $4.08 | $3.99 | -2.2% | -2.2% | +0.4% | -2.6% | 55 | live |
-| 2026-10-15 | `activist_13d` | 0 | +3.6% | +3.4% | $2.9M | $4.22 | $4.23 | $3.99 | -5.5% | -5.7% | -1.1% |  | 54 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | +5.3% | -2.3% | $3.2M | $4.27 | $4.25 | $3.99 | -6.6% | -6.1% | +0.2% | -6.3% | 33 | live |
-| 2026-11-06 | `activist_13d` | 0 | +1.2% | +0.7% | $3.5M | $4.30 | $4.29 | $3.99 | -7.2% | -7.0% | -1.8% |  | 30 | live |
-| 2026-11-19 | `holder_13d` | 0 | -1.7% | -0.2% | $3.6M | $4.07 | $4.04 | $3.99 | -2.0% | -1.2% | +3.5% |  | 19 | live |
+| 2026-10-14 | `activist_13d` | +1 | -0.3% | +2.5% | $2.9M | $4.08 | $4.08 | $3.92 | -3.9% | -3.9% | -2.7% | -1.2% | 56 | live |
+| 2026-10-15 | `activist_13d` | 0 | +3.6% | +3.4% | $2.9M | $4.22 | $4.23 | $3.92 | -7.1% | -7.3% | -4.1% |  | 55 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | +5.3% | -2.3% | $3.2M | $4.27 | $4.25 | $3.92 | -8.2% | -7.8% | -2.9% | -4.9% | 34 | live |
+| 2026-11-06 | `activist_13d` | 0 | +1.2% | +0.7% | $3.5M | $4.30 | $4.29 | $3.92 | -8.8% | -8.6% | -4.8% |  | 31 | live |
+| 2026-11-19 | `holder_13d` | 0 | -1.7% | -0.2% | $3.6M | $4.07 | $4.04 | $3.92 | -3.7% | -3.0% | +0.3% |  | 20 | live |
