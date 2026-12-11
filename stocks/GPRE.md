@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $12.27 (2026-12-10, ledger) · 1d -0.9%, 5d +1.7%, 20d -9.7% (market context, 2026-12-10)
-- **Since first found:** **+10.4%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +9.7% vs IWM -3.7% = **+13.3 pts** vs IWM; direction +1 → excess +13.3% (9 days)
+- **Latest price:** $12.27 (2026-12-10, market context) · 1d -0.9%, 5d +1.7%, 20d -9.7% (market context, 2026-12-10)
+- **Since first found:** **+11.4%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +10.6% vs IWM -0.6% = **+11.3 pts** vs IWM; direction +1 → excess +11.3% (8 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** missed_peer_move: peer median -5.1% 5d vs GPRE +1.7%; peers moved, it didn't. Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for GPRE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | `8k_strategic_review` | +1 | -6.9% | +2.4% | $17.4M | $11.11 | $11.19 | $12.27 | +10.4% | +9.7% | -3.7% | +13.3% | 9 | live |
-| 2026-12-03 | `insider_cluster` | 0 | +9.6% | +2.5% | $17.9M | $12.06 | $12.17 | $12.27 | +1.7% | +0.8% | -4.7% |  | 6 | live |
+| 2026-11-30 | `8k_strategic_review` | +1 | -6.9% | +2.4% | $17.4M | $11.11 | $11.19 | $12.38 | +11.4% | +10.6% | -0.6% | +11.3% | 8 | live |
+| 2026-12-03 | `insider_cluster` | 0 | +9.6% | +2.5% | $17.9M | $12.06 | $12.17 | $12.38 | +2.6% | +1.7% | -1.6% |  | 5 | live |

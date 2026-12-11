@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
 - **Latest price:** $2.85 (2026-12-10, ledger) · 1d +0.0%, 5d +1.1%, 20d -0.7% (market context, 2026-12-10)
-- **Since first found:** **-0.3%** (found 2026-11-04 via `activist_13d` at $2.86). From the next open $2.84: +0.3% vs IWM -6.9% = **+7.3 pts** vs IWM; direction +1 → excess +7.3% (35 days)
+- **Since first found:** **-0.3%** (found 2026-11-04 via `activist_13d` at $2.86). From the next open $2.84: +0.3% vs IWM -4.0% = **+4.3 pts** vs IWM; direction +1 → excess +4.3% (35 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for VVR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `activist_13d` | +1 | -1.1% | +1.4% | $2.8M | $2.86 | $2.84 | $2.85 | -0.3% | +0.3% | -6.9% | +7.3% | 35 | live |
-| 2026-11-05 | `activist_13d` | 0 | +1.1% | -0.3% | $2.8M | $2.85 | $2.86 | $2.85 | +0.0% | -0.3% | -2.9% |  | 34 | live |
-| 2026-11-06 | `activist_13d` | 0 | -1.0% | +1.8% | $3.0M | $2.90 | $2.89 | $2.85 | -1.7% | -1.4% | -4.8% |  | 31 | live |
+| 2026-11-04 | `activist_13d` | +1 | -1.1% | +1.4% | $2.8M | $2.86 | $2.84 | $2.85 | -0.3% | +0.3% | -4.0% | +4.3% | 35 | live |
+| 2026-11-05 | `activist_13d` | 0 | +1.1% | -0.3% | $2.8M | $2.85 | $2.86 | $2.85 | +0.0% | -0.3% | +0.2% |  | 34 | live |
+| 2026-11-06 | `activist_13d` | 0 | -1.0% | +1.8% | $3.0M | $2.90 | $2.89 | $2.85 | -1.7% | -1.4% | -1.8% |  | 31 | live |

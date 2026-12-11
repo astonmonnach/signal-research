@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $3.21 (2026-12-10, ledger) · 1d -3.9%, 5d -3.9%, 20d -0.0% (market context, 2026-12-10)
-- **Since first found:** **-20.4%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -17.9% vs IWM -5.7% = **-12.2 pts** vs IWM; direction +1 → excess -12.2% (71 days)
+- **Latest price:** $3.21 (2026-12-10, market context) · 1d -3.9%, 5d -3.9%, 20d -0.0% (market context, 2026-12-10)
+- **Since first found:** **-17.1%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -14.6% vs IWM -2.8% = **-11.8 pts** vs IWM; direction +1 → excess -11.8% (70 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** solo_move: BRSP -3.9% 5d vs peer median -1.8%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for BRSP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.21 | -20.4% | -17.9% | -5.7% | -12.2% | 71 | live |
-| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.5% | $7.0M | $3.30 | $3.31 | $3.21 | -2.7% | -3.0% | -2.4% |  | 1 | live |
+| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.34 | -17.1% | -14.6% | -2.8% | -11.8% | 70 | live |
+| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.5% | $7.0M | $3.30 | $3.31 | $3.34 | +1.2% | +0.9% | +0.7% |  | 0 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $2.36 (2026-12-10, ledger)
-- **Since first found:** **-46.4%** (found 2026-10-23 via `activist_13d` at $4.40). From the next open $4.39: -46.2% vs IWM -4.4% = **-41.9 pts** vs IWM; direction +1 → excess -41.9% (45 days)
+- **Latest price:** $2.49 (2026-12-09, ledger)
+- **Since first found:** **-43.4%** (found 2026-10-23 via `activist_13d` at $4.40). From the next open $4.39: -43.3% vs IWM -1.4% = **-41.9 pts** vs IWM; direction +1 → excess -41.9% (44 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -34,7 +34,7 @@ Every [ledger](../ledger/LEDGER.md) row for ABEO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `activist_13d` | +1 | -3.9% | -1.6% | $5.7M | $4.40 | $4.39 | $2.36 | -46.4% | -46.2% | -4.4% | -41.9% | 45 | live |
-| 2026-10-26 | `activist_13d` | 0 | -0.7% | -2.0% | $5.5M | $4.31 | $4.33 | $2.36 | -45.2% | -45.5% | -5.0% |  | 44 | live |
-| 2026-11-09 | `8k_lock_up` | 0 | -4.1% | -39.1% | $6.0M | $2.54 | $2.64 | $2.36 | -7.1% | -10.6% | -5.6% |  | 30 | live |
-| 2026-11-30 | `registration_effective` | -1 | +6.5% | +8.0% | $7.1M | $2.82 | $2.79 | $2.36 | -16.3% | -15.4% | -3.7% | +11.7% | 9 | live |
+| 2026-10-23 | `activist_13d` | +1 | -3.9% | -1.6% | $5.7M | $4.40 | $4.39 | $2.49 | -43.4% | -43.3% | -1.4% | -41.9% | 44 | live |
+| 2026-10-26 | `activist_13d` | 0 | -0.7% | -2.0% | $5.5M | $4.31 | $4.33 | $2.49 | -42.2% | -42.5% | -2.0% |  | 43 | live |
+| 2026-11-09 | `8k_lock_up` | 0 | -4.1% | -39.1% | $6.0M | $2.54 | $2.64 | $2.49 | -2.0% | -5.7% | -2.6% |  | 29 | live |
+| 2026-11-30 | `registration_effective` | -1 | +6.5% | +8.0% | $7.1M | $2.82 | $2.79 | $2.49 | -11.7% | -10.8% | -0.6% | +10.1% | 8 | live |

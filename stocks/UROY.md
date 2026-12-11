@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_overhang` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $1.99 (2026-12-10, ledger) · 1d -10.4%, 5d -23.5%, 20d -33.2% (market context, 2026-12-10)
-- **Since first found:** **-10.4%** (found 2026-12-09 via `setup_supply_overhang` at $2.22). From the next open $2.16: -7.9% vs IWM -2.1% = **-5.8 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $1.99 (2026-12-10, market context) · 1d -10.4%, 5d -23.5%, 20d -33.2% (market context, 2026-12-10)
+- **Since first found:** found 2026-12-09 via `setup_supply_overhang` at $2.22; the ledger enters it at the next session's open (pending)
 - **Peers / sympathy:** no flag (self 5d -23.5% vs peer median -13.9%). Peer groups: SIC 1090 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sat 23 Jan 2027: UROY: 180-day lock-up on 226.7M resale shares ends (about; 60% of shares; T032)
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for UROY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `setup_supply_overhang` | 0 | -0.8% | -11.9% | $8.8M | $2.22 | $2.16 | $1.99 | -10.4% | -7.9% | -2.1% |  | 0 | live |
+| 2026-12-09 | `setup_supply_overhang` | 0 | -0.8% | -11.9% | $8.8M | $2.22 |  | $2.22 |  |  |  |  |  | pending |

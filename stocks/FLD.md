@@ -21,8 +21,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.237 (2026-12-10, ledger)
-- **Since first found:** **-56.2%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -55.8% vs IWM -5.7% = **-50.0 pts** vs IWM; direction -1 → excess +50.0% (71 days)
+- **Latest price:** $0.262 (2026-12-09, ledger)
+- **Since first found:** **-51.5%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -51.0% vs IWM -2.8% = **-48.3 pts** vs IWM; direction -1 → excess +48.3% (70 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -48,8 +48,8 @@ Every [ledger](../ledger/LEDGER.md) row for FLD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.237 | -56.2% | -55.8% | -5.7% | +50.0% | 71 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.237 | -56.3% | -55.4% | -6.3% |  | 66 | live |
-| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.237 | -53.6% | -53.9% | -5.0% | +48.9% | 44 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.237 | -46.2% | -41.0% | -6.7% | +34.3% | 29 | live |
-| 2026-12-08 | `8k_reverse_split` | -1 | -14.1% | -21.2% | $89k ⚠ | $0.260 | $0.251 | $0.237 | -9.0% | -5.7% | -2.4% | +3.4% | 1 | live |
+| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.262 | -51.5% | -51.0% | -2.8% | +48.3% | 70 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.262 | -51.6% | -50.6% | -3.4% |  | 65 | live |
+| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.262 | -48.6% | -48.9% | -2.0% | +46.9% | 43 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.262 | -40.5% | -34.7% | -3.7% | +30.9% | 28 | live |
+| 2026-12-08 | `8k_reverse_split` | -1 | -14.1% | -21.2% | $89k ⚠ | $0.260 | $0.251 | $0.262 | +0.8% | +4.4% | +0.7% | -3.7% | 0 | live |

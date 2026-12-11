@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $5.77 (2026-12-10, ledger)
-- **Since first found:** **-18.6%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -19.2% vs IWM -4.4% = **-14.8 pts** vs IWM; direction -1 → excess +14.8% (45 days)
+- **Latest price:** $5.59 (2026-12-09, ledger)
+- **Since first found:** **-21.2%** (found 2026-10-23 via `8k_reverse_split` at $7.09). From the next open $7.14: -21.7% vs IWM -1.4% = **-20.4 pts** vs IWM; direction -1 → excess +20.4% (44 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for PMI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $5.77 | -18.6% | -19.2% | -4.4% | +14.8% | 45 | live |
-| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $5.77 | -10.3% | -13.8% | -5.0% |  | 44 | live |
-| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $5.77 | -26.5% | -27.9% | -5.3% | +22.6% | 27 | live |
+| 2026-10-23 | `8k_reverse_split` | -1 | -26.3% | -3.8% | $6.3M | $7.09 | $7.14 | $5.59 | -21.2% | -21.7% | -1.4% | +20.4% | 44 | live |
+| 2026-10-26 | `setup_supply_resale` | 0 | -44.4% | -9.3% | $6.3M | $6.43 | $6.69 | $5.59 | -13.1% | -16.4% | -2.0% |  | 43 | live |
+| 2026-11-12 | `registration_effective` | -1 | +11.8% | -2.4% | $2.7M | $7.85 | $8.00 | $5.59 | -28.8% | -30.1% | -2.3% | +27.8% | 26 | live |
