@@ -103,8 +103,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-29 (watchlist thread (X 29 Sep)); `insider_cluster` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $26.34 (2026-12-10, ledger) · 1d -4.0%, 5d -14.1%, 20d -10.9% (market context, 2026-12-10)
-- **Since first found:** **-16.2%** (found 2026-09-29 via `idea_merger` at $33.92). From the next open $34.08: -16.6% vs IWM -5.7% = **-10.9 pts** vs IWM; direction 0, tracked only (71 days). Includes +$2.07 cash (special_dividend)
+- **Latest price:** $26.34 (2026-12-10, market context) · 1d -4.0%, 5d -14.1%, 20d -10.9% (market context, 2026-12-10)
+- **Since first found:** **-13.0%** (found 2026-09-29 via `idea_merger` at $33.92). From the next open $34.08: -13.4% vs IWM -2.8% = **-10.6 pts** vs IWM; direction 0, tracked only (70 days). Includes +$2.07 cash (special_dividend)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** solo_move: THRM -14.1% 5d vs peer median -6.0%; peers didn't move with it. Peer groups: auto parts (6), SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -139,8 +139,8 @@ Every [ledger](../ledger/LEDGER.md) row for THRM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `idea_merger` | 0 | -7.4% | +0.9% | $15.0M | $33.92 | $34.08 | $26.34 | -16.2% | -16.6% | -5.7% |  | 71 | live |
-| 2026-10-09 | `8k_merger_agreement` | 0 | -11.0% | -0.8% | $59.9M | $29.68 | $29.62 | $26.34 | -11.2% | -11.1% | -5.2% |  | 59 | live |
-| 2026-10-27 | `insider_cluster` | 0 | -0.1% | +11.3% | $87.5M | $31.82 | $31.96 | $26.34 | -17.2% | -17.6% | -5.8% |  | 43 | live |
+| 2026-09-29 | `idea_merger` | 0 | -7.4% | +0.9% | $15.0M | $33.92 | $34.08 | $27.45 | -13.0% | -13.4% | -2.8% |  | 70 | live |
+| 2026-10-09 | `8k_merger_agreement` | 0 | -11.0% | -0.8% | $59.9M | $29.68 | $29.62 | $27.45 | -7.5% | -7.3% | -2.2% |  | 58 | live |
+| 2026-10-27 | `insider_cluster` | 0 | -0.1% | +11.3% | $87.5M | $31.82 | $31.96 | $27.45 | -13.7% | -14.1% | -2.8% |  | 42 | live |
 
 _Corporate-action adjustment: +$2.07 cash (special_dividend)._

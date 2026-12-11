@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `supply_warrants` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `setup_supply_resale` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `setup_supply_eloc` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $7.14 (2026-12-10, ledger)
-- **Since first found:** **-58.2%** (found 2026-10-09 via `delisting` at $17.09). From the next open $16.68: -57.2% vs IWM -5.2% = **-52.0 pts** vs IWM; direction 0, tracked only (59 days)
+- **Latest price:** $6.92 (2026-12-09, ledger)
+- **Since first found:** **-59.5%** (found 2026-10-09 via `delisting` at $17.09). From the next open $16.68: -58.5% vs IWM -2.2% = **-56.3 pts** vs IWM; direction 0, tracked only (58 days)
   - 9 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -46,13 +46,13 @@ Every [ledger](../ledger/LEDGER.md) row for XRPN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `delisting` | 0 | +3.3% | -29.4% | $45.4M | $17.09 | $16.68 | $7.14 | -58.2% | -57.2% | -5.2% |  | 59 | live |
-| 2026-10-20 | `registration_effective` | -1 | -9.9% | -2.5% | $51.1M | $14.85 | $14.88 | $7.14 | -51.9% | -52.0% | -4.6% | +47.4% | 50 | live |
-| 2026-10-21 | `supply_warrants` | 0 | -9.9% | +6.1% | $51.7M | $15.75 | $15.28 | $7.14 | -54.7% | -53.3% | -3.9% |  | 49 | live |
-| 2026-10-23 | `share_registration` | -1 | -3.8% | -2.6% | $52.1M | $15.06 | $14.55 | $7.14 | -52.6% | -50.9% | -4.4% | +46.6% | 45 | live |
-| 2026-10-26 | `setup_supply_resale` | 0 | -2.5% | -0.4% | $52.2M | $15.00 | $14.99 | $7.14 | -52.4% | -52.4% | -5.0% |  | 44 | live |
-| 2026-10-30 | `share_registration` | -1 | -4.9% | -3.5% | $27.5M | $14.20 | $14.03 | $7.14 | -49.7% | -49.1% | -6.2% | +42.9% | 38 | live |
-| 2026-11-02 | `registration_effective` | -1 | -5.7% | -17.6% | $22.3M | $11.70 | $12.00 | $7.14 | -39.0% | -40.5% | -5.6% | +34.9% | 37 | live |
-| 2026-11-04 | `setup_supply_eloc` | 0 | -21.5% | -11.6% | $15.9M | $10.59 | $10.51 | $7.14 | -32.6% | -32.1% | -6.9% |  | 35 | live |
-| 2026-11-10 | `registration_effective` | -1 | -11.0% | -23.5% | $10.0M | $7.96 | $8.27 | $7.14 | -10.3% | -13.7% | -6.7% | +7.0% | 29 | live |
-| 2026-11-17 | `8k_tender_offer` | 0 | -28.4% | -2.7% | $5.9M | $7.25 | $7.35 | $7.14 | -1.5% | -2.9% | -1.5% |  | 22 | live |
+| 2026-10-09 | `delisting` | 0 | +3.3% | -29.4% | $45.4M | $17.09 | $16.68 | $6.92 | -59.5% | -58.5% | -2.2% |  | 58 | live |
+| 2026-10-20 | `registration_effective` | -1 | -9.9% | -2.5% | $51.1M | $14.85 | $14.88 | $6.92 | -53.4% | -53.5% | -1.6% | +51.9% | 49 | live |
+| 2026-10-21 | `supply_warrants` | 0 | -9.9% | +6.1% | $51.7M | $15.75 | $15.28 | $6.92 | -56.1% | -54.7% | -0.9% |  | 48 | live |
+| 2026-10-23 | `share_registration` | -1 | -3.8% | -2.6% | $52.1M | $15.06 | $14.55 | $6.92 | -54.0% | -52.4% | -1.4% | +51.1% | 44 | live |
+| 2026-10-26 | `setup_supply_resale` | 0 | -2.5% | -0.4% | $52.2M | $15.00 | $14.99 | $6.92 | -53.9% | -53.8% | -2.0% |  | 43 | live |
+| 2026-10-30 | `share_registration` | -1 | -4.9% | -3.5% | $27.5M | $14.20 | $14.03 | $6.92 | -51.3% | -50.7% | -3.3% | +47.4% | 37 | live |
+| 2026-11-02 | `registration_effective` | -1 | -5.7% | -17.6% | $22.3M | $11.70 | $12.00 | $6.92 | -40.9% | -42.3% | -2.6% | +39.7% | 36 | live |
+| 2026-11-04 | `setup_supply_eloc` | 0 | -21.5% | -11.6% | $15.9M | $10.59 | $10.51 | $6.92 | -34.7% | -34.2% | -4.0% |  | 34 | live |
+| 2026-11-10 | `registration_effective` | -1 | -11.0% | -23.5% | $10.0M | $7.96 | $8.27 | $6.92 | -13.1% | -16.3% | -3.7% | +12.6% | 28 | live |
+| 2026-11-17 | `8k_tender_offer` | 0 | -28.4% | -2.7% | $5.9M | $7.25 | $7.35 | $6.92 | -4.5% | -5.8% | +1.6% |  | 21 | live |

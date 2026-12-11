@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-11-01 (daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md))
-- **Latest price:** $39.39 (2026-12-10, ledger)
-- **Since first found:** **+3.6%** (found 2026-11-01 via `holder_buying` at $38.03). From the next open $38.89: +1.3% vs IWM -6.2% = **+7.5 pts** vs IWM; direction 0, tracked only (38 days)
+- **Latest price:** $41.19 (2026-12-09, ledger)
+- **Since first found:** **+8.3%** (found 2026-11-01 via `holder_buying` at $38.03). From the next open $38.89: +5.9% vs IWM -3.3% = **+9.2 pts** vs IWM; direction 0, tracked only (37 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -31,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for GOLD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `holder_buying` | 0 | -0.3% | -1.3% | $16.2M | $38.03 | $38.89 | $39.39 | +3.6% | +1.3% | -6.2% |  | 38 | live |
+| 2026-11-01 | `holder_buying` | 0 | -0.3% | -1.3% | $16.2M | $38.03 | $38.89 | $41.19 | +8.3% | +5.9% | -3.3% |  | 37 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $9.96 (2026-12-10, ledger) · 1d -2.0%, 5d -2.6%, 20d -9.6% (market context, 2026-12-10)
-- **Since first found:** **-4.5%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: -4.0% vs IWM -5.0% = **+0.9 pts** vs IWM; direction 0, tracked only (44 days)
+- **Latest price:** $9.96 (2026-12-10, market context) · 1d -2.0%, 5d -2.6%, 20d -9.6% (market context, 2026-12-10)
+- **Since first found:** **-2.6%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: -2.1% vs IWM -2.0% = **-0.1 pts** vs IWM; direction 0, tracked only (43 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** missed_peer_move: peer median -8.8% 5d vs SAMG -2.6%; peers moved, it didn't. Peer groups: SIC 6282 (8) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for SAMG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `holder_buying` | 0 | -4.7% | +3.1% | $908k | $10.43 | $10.38 | $9.96 | -4.5% | -4.0% | -5.0% |  | 44 | live |
-| 2026-12-10 | `13d_activist` | 0 | -3.1% | -2.0% | $476k | $9.96 |  | $9.96 |  |  |  |  |  | pending |
+| 2026-10-26 | `holder_buying` | 0 | -4.7% | +3.1% | $908k | $10.43 | $10.38 | $10.16 | -2.6% | -2.1% | -2.0% |  | 43 | live |
+| 2026-12-10 | `13d_activist` | 0 | -6.6% | +2.1% | $450k | $10.16 |  | $10.16 |  |  |  |  |  | pending |

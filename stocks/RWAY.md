@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.16 (2026-12-10, ledger) · 1d -1.3%, 5d -2.2%, 20d -7.9% (market context, 2026-12-10)
-- **Since first found:** **-4.9%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -4.9% vs IWM -5.6% = **+0.7 pts** vs IWM; direction 0, tracked only (37 days)
+- **Latest price:** $6.16 (2026-12-10, market context) · 1d -1.3%, 5d -2.2%, 20d -7.9% (market context, 2026-12-10)
+- **Since first found:** **-3.7%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -3.7% vs IWM -2.6% = **-1.1 pts** vs IWM; direction 0, tracked only (36 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for RWAY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.16 | -4.9% | -4.9% | -5.6% |  | 37 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.16 | -1.1% | -1.0% | -2.9% | +1.9% | 2 | live |
-| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.16 | -1.3% | -1.3% | -2.1% |  | 0 | live |
+| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.24 | -3.7% | -3.7% | -2.6% |  | 36 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.24 | +0.2% | +0.3% | +0.2% | +0.1% | 1 | live |
+| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 |  | $6.24 |  |  |  |  |  | pending |

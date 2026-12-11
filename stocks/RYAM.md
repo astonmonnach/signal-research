@@ -101,8 +101,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $4.92 (2026-12-10, ledger) · 1d -6.8%, 5d -5.4%, 20d -11.0% (market context, 2026-12-10)
-- **Since first found:** **-39.6%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -39.6% vs IWM -5.8% = **-33.9 pts** vs IWM; direction +1 → excess -33.9% (72 days)
+- **Latest price:** $4.92 (2026-12-10, market context) · 1d -6.8%, 5d -5.4%, 20d -11.0% (market context, 2026-12-10)
+- **Since first found:** **-35.2%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -35.2% vs IWM -2.8% = **-32.4 pts** vs IWM; direction +1 → excess -32.4% (71 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -133,7 +133,7 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $4.92 | -39.6% | -39.6% | -5.8% | -33.9% | 72 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $4.92 | -28.8% | -21.4% | -7.0% | -14.3% | 36 | live |
-| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $4.92 | -5.4% | -5.4% | -4.1% | -1.3% | 8 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.8% | -2.0% | $6.8M | $5.26 | $5.28 | $4.92 | -6.5% | -6.8% | -2.9% | -3.9% | 2 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.28 | -35.2% | -35.2% | -2.8% | -32.4% | 71 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.28 | -23.6% | -15.7% | -4.1% | -11.5% | 35 | live |
+| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $5.28 | +1.5% | +1.5% | -1.1% | +2.6% | 7 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.8% | -2.0% | $6.8M | $5.26 | $5.28 | $5.28 | +0.4% | +0.0% | +0.2% | -0.2% | 1 | live |
