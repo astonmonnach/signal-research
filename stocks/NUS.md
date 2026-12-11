@@ -9,7 +9,7 @@ _Deep dive pending._
 - **Latest price:** $5.22 (2026-12-10, ledger) · 1d +1.2%, 5d +32.5%, 20d +34.2% (market context, 2026-12-10)
 - **Since first found:** **+1.2%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.9% vs IWM -2.1% = **+4.0 pts** vs IWM; direction 0, tracked only (0 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NUS +32.5% 5d vs peer median +0.8%; peers didn't move with it. Peer groups: SIC 5122 (6) ([market context](../watch/context/latest.json), 2026-12-10)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
