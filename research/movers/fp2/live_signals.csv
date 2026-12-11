@@ -112,3 +112,5 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-10,08:34,False,MOBX,Mobix Labs Inc. Class A Common Stock,S1,1.745,144206878,7423167,19.43,323260,2026-11-17,0.142857,,,,,,open
 2026-12-10,08:34,False,NRO,Neuberger Real Estate Securities Income Fund Inc. Common Sto,S2,2.535,1908486,237630,8.03,352462,,,,,,,,open
 2026-12-10,08:34,False,WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,S2,1.795,20710546,4119965,5.03,8394042,,,,,,,,open
+2026-12-11,09:51,False,ACIU,AC Immune SA Common Stock,S2,1.9976,4760594,486975,9.78,553229,,,,,,,,open
+2026-12-11,09:51,False,CYPH,Cypherpunk Technologies Inc. Common Stock,S2,1.175,10186565,1239094,8.22,19686104,,,,,,,,open
