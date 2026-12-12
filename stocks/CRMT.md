@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `distress_avoid` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
 - **Latest price:** $0.330 (2026-12-10, ledger) · 1d -5.6%, 5d +36.9%, 20d  (market context, 2026-12-10)
-- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +101.0% vs IWM -4.0% = **+105.0 pts** vs IWM; direction +1 → excess +105.0% (9 days)
+- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +101.0% vs IWM -3.7% = **+104.6 pts** vs IWM; direction +1 → excess +104.6% (9 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** solo_move: CRMT +36.9% 5d vs peer median +2.0%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-10)
   - warning: only 8 daily bars (new listing?)
@@ -48,7 +48,7 @@ Every [ledger](../ledger/LEDGER.md) row for CRMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -4.0% | +105.0% | 9 | live |
-| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -4.0% |  | 9 | live |
-| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -4.0% | +105.0% | 9 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -4.0% | +105.0% | 9 | live |
+| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% | +104.6% | 9 | live |
+| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% |  | 9 | live |
+| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% | +104.6% | 9 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% | +104.6% | 9 | live |

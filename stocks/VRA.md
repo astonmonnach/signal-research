@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $5.85 (2026-12-11, ledger)
-- **Since first found:** **-4.4%** (found 2026-10-22 via `insider_buy` at $6.12). From the next open $6.10: -4.1% vs IWM -4.2% = **+0.1 pts** vs IWM; direction 0, tracked only (49 days)
+- **Latest price:** $6.11 (2026-12-10, ledger)
+- **Since first found:** **-0.2%** (found 2026-10-22 via `insider_buy` at $6.12). From the next open $6.10: +0.2% vs IWM -3.9% = **+4.1 pts** vs IWM; direction 0, tracked only (48 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for VRA ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 | `insider_buy` | 0 | +7.8% | +0.8% | $2.6M | $6.12 | $6.10 | $5.85 | -4.4% | -4.1% | -4.2% |  | 49 | live |
+| 2026-10-22 | `insider_buy` | 0 | +7.8% | +0.8% | $2.6M | $6.12 | $6.10 | $6.11 | -0.2% | +0.2% | -3.9% |  | 48 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `deal_dispute` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $5.31 (2026-12-11, ledger) · 1d +1.3%, 5d -9.7%, 20d -20.5% (market context, 2026-12-11)
-- **Since first found:** **-42.7%** (found 2026-10-13 via `8k_merger_agreement` at $9.27). From the next open $8.99: -40.9% vs IWM -3.7% = **-37.2 pts** vs IWM; direction 0, tracked only (58 days)
+- **Latest price:** $5.31 (2026-12-11, market context) · 1d +1.3%, 5d -9.7%, 20d -20.5% (market context, 2026-12-11)
+- **Since first found:** **-43.5%** (found 2026-10-13 via `8k_merger_agreement` at $9.27). From the next open $8.99: -41.7% vs IWM -3.4% = **-38.3 pts** vs IWM; direction 0, tracked only (57 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** solo_move: UUUU -9.7% 5d vs peer median -3.1%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for UUUU ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -10.7% | -4.0% | $86.3M | $9.27 | $8.99 | $5.31 | -42.7% | -40.9% | -3.7% |  | 58 | live |
-| 2026-10-14 | `deal_dispute` | 0 | -17.7% | -10.0% | $88.6M | $8.34 | $8.10 | $5.31 | -36.3% | -34.4% | -3.0% |  | 57 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -10.7% | -4.0% | $86.3M | $9.27 | $8.99 | $5.24 | -43.5% | -41.7% | -3.4% |  | 57 | live |
+| 2026-10-14 | `deal_dispute` | 0 | -17.7% | -10.0% | $88.6M | $8.34 | $8.10 | $5.24 | -37.2% | -35.3% | -2.7% |  | 56 | live |

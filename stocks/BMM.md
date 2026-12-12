@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `strategic_placement` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.48 (2026-12-11, ledger) · 1d +5.7%, 5d -7.3%, 20d -21.1% (market context, 2026-12-11)
-- **Since first found:** **-42.2%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -42.6% vs IWM -4.9% = **-37.7 pts** vs IWM; direction 0, tracked only (51 days)
+- **Latest price:** $2.48 (2026-12-11, market context) · 1d +5.7%, 5d -7.3%, 20d -21.1% (market context, 2026-12-11)
+- **Since first found:** **-45.4%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -45.7% vs IWM -4.6% = **-41.1 pts** vs IWM; direction 0, tracked only (50 days)
 - **Peers / sympathy:** no flag (self 5d -7.3% vs peer median -5.2%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -47,4 +47,4 @@ Every [ledger](../ledger/LEDGER.md) row for BMM ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.48 | -42.2% | -42.6% | -4.9% |  | 51 | live |
+| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.35 | -45.4% | -45.7% | -4.6% |  | 50 | live |

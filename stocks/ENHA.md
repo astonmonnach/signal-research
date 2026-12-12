@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.76 (2026-12-11, ledger)
-- **Since first found:** **-42.2%** (found 2026-10-19 via `8k_reverse_split` at $11.70). From the next open $11.60: -41.7% vs IWM -3.0% = **-38.7 pts** vs IWM; direction -1 → excess +38.7% (52 days)
+- **Latest price:** $6.66 (2026-12-10, ledger)
+- **Since first found:** **-43.1%** (found 2026-10-19 via `8k_reverse_split` at $11.70). From the next open $11.60: -42.6% vs IWM -2.7% = **-39.9 pts** vs IWM; direction -1 → excess +39.9% (51 days)
   - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,10 +34,10 @@ Every [ledger](../ledger/LEDGER.md) row for ENHA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-19 | `8k_reverse_split` | -1 | -2.4% | -4.1% | $1.1M | $11.70 | $11.60 | $6.76 | -42.2% | -41.7% | -3.0% | +38.7% | 52 | live |
-| 2026-11-03 | `8k_reverse_split` | -1 | -32.8% | -2.9% | $965k | $7.11 | $6.99 | $6.76 | -4.9% | -3.3% | -7.4% | -4.1% | 37 | live |
-| 2026-11-05 | `8k_reverse_split` | -1 | -38.7% | +14.9% | $1.1M | $8.17 | $8.14 | $6.76 | -17.3% | -16.9% | -3.2% | +13.7% | 35 | live |
-| 2026-11-06 | `setup_supply_resale` | 0 | -36.7% | +2.4% | $1.1M | $8.37 | $8.25 | $6.76 | -19.2% | -18.1% | -5.1% |  | 32 | live |
-| 2026-11-10 | `8k_lock_up` | 0 | +15.8% | -8.6% | $924k | $7.75 | $7.83 | $6.76 | -12.8% | -13.7% | -7.0% |  | 30 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | +13.2% | -10.6% | $848k | $7.20 | $7.92 | $6.76 | -6.1% | -14.7% | -5.6% | +9.0% | 28 | live |
-| 2026-12-01 | `8k_lock_up` | 0 | +11.2% | +2.4% | $680k | $6.92 | $6.84 | $6.76 | -2.3% | -1.2% | -4.4% |  | 9 | live |
+| 2026-10-19 | `8k_reverse_split` | -1 | -2.4% | -4.1% | $1.1M | $11.70 | $11.60 | $6.66 | -43.1% | -42.6% | -2.7% | +39.9% | 51 | live |
+| 2026-11-03 | `8k_reverse_split` | -1 | -32.8% | -2.9% | $965k | $7.11 | $6.99 | $6.66 | -6.3% | -4.7% | -7.0% | -2.3% | 36 | live |
+| 2026-11-05 | `8k_reverse_split` | -1 | -38.7% | +14.9% | $1.1M | $8.17 | $8.14 | $6.66 | -18.5% | -18.2% | -2.9% | +15.3% | 34 | live |
+| 2026-11-06 | `setup_supply_resale` | 0 | -36.7% | +2.4% | $1.1M | $8.37 | $8.25 | $6.66 | -20.4% | -19.3% | -4.8% |  | 31 | live |
+| 2026-11-10 | `8k_lock_up` | 0 | +15.8% | -8.6% | $924k | $7.75 | $7.83 | $6.66 | -14.1% | -14.9% | -6.7% |  | 29 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | +13.2% | -10.6% | $848k | $7.20 | $7.92 | $6.66 | -7.5% | -15.9% | -5.3% | +10.6% | 27 | live |
+| 2026-12-01 | `8k_lock_up` | 0 | +11.2% | +2.4% | $680k | $6.92 | $6.84 | $6.66 | -3.8% | -2.6% | -4.1% |  | 8 | live |

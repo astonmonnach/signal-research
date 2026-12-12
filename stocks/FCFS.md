@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
 - **Latest price:** $180.63 (2026-12-11, market context) · 1d +4.4%, 5d +0.4%, 20d -0.6% (market context, 2026-12-11)
-- **Since first found:** **-1.9%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: -1.8% vs IWM -2.7% = **+0.9 pts** vs IWM; direction 0, tracked only (1 days)
+- **Since first found:** **-1.9%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: -1.8% vs IWM -2.4% = **+0.6 pts** vs IWM; direction 0, tracked only (1 days)
 - **Peers / sympathy:** no flag (self 5d +0.4% vs peer median -2.8%). Peer groups: SIC 5900 (7) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for FCFS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $173.00 | -1.9% | -1.8% | -2.7% |  | 1 | live |
+| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $173.00 | -1.9% | -1.8% | -2.4% |  | 1 | live |
