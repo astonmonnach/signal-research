@@ -114,3 +114,6 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-10,08:34,False,WOOF,Petco Health and Wellness Company Inc. Class A Common Stock,S2,1.795,20710546,4119965,5.03,8394042,,,1.74,1.76,2026-12-11,0.011494,-0.008506,filled
 2026-12-11,09:51,False,ACIU,AC Immune SA Common Stock,S2,1.9976,4760594,486975,9.78,553229,,,,,,,,open
 2026-12-11,09:51,False,CYPH,Cypherpunk Technologies Inc. Common Stock,S2,1.175,10186565,1239094,8.22,19686104,,,,,,,,open
+2026-12-12,10:17,False,ACIU,AC Immune SA Common Stock,S2,1.9976,4760594,517455,9.2,588325,,,,,,,,open
+2026-12-12,10:17,False,CYPH,Cypherpunk Technologies Inc. Common Stock,S2,1.175,10186565,1326865,7.68,20663394,2026-12-11,0.1,,,,,,open
+2026-12-12,10:17,False,CYPH,Cypherpunk Technologies Inc. Common Stock,S1,1.175,10186565,1326865,7.68,20663394,2026-12-11,0.1,,,,,,open
