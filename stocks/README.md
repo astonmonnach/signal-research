@@ -82,7 +82,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [ELMT](ELMT.md) | Elmet Group Co. | $17.65 (11 Dec) | -10.1% since 25 Sep | -2.1 pts | [2026-12-10](../scans/2026-12-10.md) |
 | [ESRT](ESRT.md) | Empire State Realty Trust, Inc. | $5.23 (11 Dec) | +23.6% since 05 Oct | +29.1 pts | [2026-11-17](../scans/2026-11-17.md) |
 | [EVF](EVF.md) | Eaton Vance Senior Income Trust | $4.81 (11 Dec) | +0.2% since 09 Dec | +2.6 pts | [2026-12-10](../scans/2026-12-10.md) |
-| [FCFS](FCFS.md) | FirstCash Holdings, Inc. | $180.63 (11 Dec) | +2.4% since 08 Dec | +5.2 pts | [2026-12-10](../scans/2026-12-10.md) |
+| [FCFS](FCFS.md) | FirstCash Holdings, Inc. | $180.63 (11 Dec) | -1.9% since 08 Dec | +0.9 pts | [2026-12-10](../scans/2026-12-10.md) |
 | [FEAM](FEAM.md) | Weibel Paul Wesley III (Chief Executive Officer) bought 7,176 shares at $3.48 = $24,972 on 2026-10-08 | $2.23 (11 Dec) | -32.6% since 08 Oct | -26.2 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [FPI](FPI.md) | Farmland Partners Inc. | $10.15 (11 Dec) | +10.4% since 03 Dec | +10.7 pts | [2026-12-09](../scans/2026-12-09.md) |
 | [GPRE](GPRE.md) | Green Plains Inc. | $12.08 (11 Dec) | +8.7% since 30 Nov | +11.9 pts | [2026-12-08](../scans/2026-12-08.md) |
@@ -294,7 +294,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [SEVN](SEVN.md) | Jordan Matthew P. (director) bought 10,000 shares at $6.56 = $65,600 on 2026-10-30 | $6.96 (11 Dec) | +0.6% since 04 Nov | +7.1 pts | [2026-11-04](../scans/2026-11-04.md) |
 | [SGRY](SGRY.md) | Surgery Partners, Inc. | $25.76 (11 Dec) | +10.8% since 26 Oct | +16.3 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [SMR](SMR.md) | NUSCALE POWER Corp | $2.74 (11 Dec) | -55.5% since 15 Oct | -49.8 pts | [2026-11-11](../scans/2026-11-11.md) |
-| [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $0.820 (11 Dec) | live since 04 Oct | -8.7 pts | [2026-12-02](../scans/2026-12-02.md) |
+| [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $0.820 (11 Dec) | -92.3% since 04 Oct | -85.4 pts | [2026-12-02](../scans/2026-12-02.md) |
 | [SRZN](SRZN.md) | Surrozen, Inc./DE | $31.11 (11 Dec) | -3.7% since 16 Nov | +0.9 pts | [2026-11-27](../scans/2026-11-27.md) |
 | [SSTI](SSTI.md) | Soundthinking, Inc. | $8.24 (18 Nov) | +0.4% since 29 Sep | +6.4 pts | [2026-12-02](../scans/2026-12-02.md) |
 | [STC](STC.md) | EPPINGER FREDERICK H (director, Chief Executive Officer) bought 3,000 shares at $44.45 = $133,350 on 2026-10-26 | $45.67 (11 Dec) | +3.1% since 28 Oct | +8.6 pts | [2026-12-01](../scans/2026-12-01.md) |
