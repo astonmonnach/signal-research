@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `registration_effective` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.09 (2026-12-11, ledger)
-- **Since first found:** **-56.0%** (found 2026-10-19 via `registration_effective` at $4.75). From the next open $4.80: -56.5% vs IWM -3.0% = **-53.4 pts** vs IWM; direction -1 → excess +53.4% (52 days)
+- **Latest price:** $2.17 (2026-12-10, ledger)
+- **Since first found:** **-54.3%** (found 2026-10-19 via `registration_effective` at $4.75). From the next open $4.80: -54.8% vs IWM -2.7% = **-52.1 pts** vs IWM; direction -1 → excess +52.1% (51 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for NWCL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-19 | `registration_effective` | -1 | -21.3% | -19.2% | $2.1M | $4.75 | $4.80 | $2.09 | -56.0% | -56.5% | -3.0% | +53.4% | 52 | live |
-| 2026-10-20 | `registration_effective` | 0 | -35.5% | -9.9% | $2.0M | $4.28 | $4.50 | $2.09 | -51.2% | -53.6% | -4.9% |  | 51 | live |
+| 2026-10-19 | `registration_effective` | -1 | -21.3% | -19.2% | $2.1M | $4.75 | $4.80 | $2.17 | -54.3% | -54.8% | -2.7% | +52.1% | 51 | live |
+| 2026-10-20 | `registration_effective` | 0 | -35.5% | -9.9% | $2.0M | $4.28 | $4.50 | $2.17 | -49.3% | -51.8% | -4.6% |  | 50 | live |

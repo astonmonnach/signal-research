@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $1.77 (2026-12-11, ledger)
-- **Since first found:** **-4.8%** (found 2026-12-10 via `setup_supply_atm` at $1.86). From the next open $1.83: -3.3% vs IWM -0.2% = **-3.0 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $1.86 (2026-12-10, ledger)
+- **Since first found:** found 2026-12-10 via `setup_supply_atm` at $1.86; the ledger enters it at the next session's open (pending)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for VERU ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `setup_supply_atm` | 0 | -17.6% | +7.5% | $476k | $1.86 | $1.83 | $1.77 | -4.8% | -3.3% | -0.2% |  | 0 | live |
+| 2026-12-10 | `setup_supply_atm` | 0 | -17.6% | +7.5% | $476k | $1.86 |  | $1.86 |  |  |  |  |  | pending |

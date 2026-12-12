@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $3.44 (2026-12-11, ledger)
-- **Since first found:** **-13.5%** (found 2026-11-26 via `insider_cluster` at $3.97). From the next open $4.09: -15.9% vs IWM -3.1% = **-12.7 pts** vs IWM; direction 0, tracked only (14 days)
+- **Latest price:** $3.48 (2026-12-10, ledger)
+- **Since first found:** **-12.4%** (found 2026-11-26 via `insider_cluster` at $3.97). From the next open $4.09: -14.9% vs IWM -2.8% = **-12.1 pts** vs IWM; direction 0, tracked only (13 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -33,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for TMS ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `insider_cluster` | 0 | +11.5% | -7.0% | $545k | $3.97 | $4.09 | $3.44 | -13.5% | -15.9% | -3.1% |  | 14 | live |
+| 2026-11-26 | `insider_cluster` | 0 | +11.5% | -7.0% | $545k | $3.97 | $4.09 | $3.48 | -12.4% | -14.9% | -2.8% |  | 13 | live |

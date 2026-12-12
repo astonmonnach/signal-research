@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_peer` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $75.31 (2026-12-11, ledger)
-- **Since first found:** **+38.5%** (found 2026-10-06 via `deal_peer` at $54.39). From the next open $54.04: +39.4% vs IWM -5.4% = **+44.8 pts** vs IWM; direction 0, tracked only (65 days)
+- **Latest price:** $77.00 (2026-12-10, ledger)
+- **Since first found:** **+41.6%** (found 2026-10-06 via `deal_peer` at $54.39). From the next open $54.04: +42.5% vs IWM -5.1% = **+47.6 pts** vs IWM; direction 0, tracked only (64 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for PCOR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 | `deal_peer` | 0 | +10.4% | +0.4% | $143.7M | $54.39 | $54.04 | $75.31 | +38.5% | +39.4% | -5.4% |  | 65 | live |
+| 2026-10-06 | `deal_peer` | 0 | +10.4% | +0.4% | $143.7M | $54.39 | $54.04 | $77.00 | +41.6% | +42.5% | -5.1% |  | 64 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_selling` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `holder_distribution` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $35.50 (2026-12-11, ledger) · 1d -6.0%, 5d -1.1%, 20d -1.7% (market context, 2026-12-11)
-- **Since first found:** **+10.2%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +10.9% vs IWM -0.0% = **+10.9 pts** vs IWM; direction 0, tracked only (21 days)
+- **Latest price:** $35.50 (2026-12-11, market context) · 1d -6.0%, 5d -1.1%, 20d -1.7% (market context, 2026-12-11)
+- **Since first found:** **+17.3%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +18.0% vs IWM +0.3% = **+17.7 pts** vs IWM; direction 0, tracked only (20 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (self 5d -1.1% vs peer median -2.0%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TRMD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `holder_selling` | 0 | -8.8% | -0.2% | $50.6M | $32.21 | $32.01 | $35.50 | +10.2% | +10.9% | -0.0% |  | 21 | live |
-| 2026-12-09 | `holder_distribution` | 0 | +6.1% | +0.1% | $29.6M | $37.57 | $37.80 | $35.50 | -5.5% | -6.1% | -2.4% |  | 1 | live |
+| 2026-11-19 | `holder_selling` | 0 | -8.8% | -0.2% | $50.6M | $32.21 | $32.01 | $37.77 | +17.3% | +18.0% | +0.3% |  | 20 | live |
+| 2026-12-09 | `holder_distribution` | 0 | +6.1% | +0.1% | $29.6M | $37.57 | $37.80 | $37.77 | +0.5% | -0.1% | -2.1% |  | 0 | live |

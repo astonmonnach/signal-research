@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md))
-- **Latest price:** $3.76 (2026-12-11, ledger) · 1d +0.3%, 5d -9.6%, 20d -24.6% (market context, 2026-12-11)
-- **Since first found:** **-5.3%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: -5.5% vs IWM -4.9% = **-0.6 pts** vs IWM; direction 0, tracked only (51 days)
+- **Latest price:** $3.76 (2026-12-11, market context) · 1d +0.3%, 5d -9.6%, 20d -24.6% (market context, 2026-12-11)
+- **Since first found:** **-5.5%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: -5.8% vs IWM -4.6% = **-1.2 pts** vs IWM; direction 0, tracked only (50 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (self 5d -9.6% vs peer median -9.0%). Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -54,5 +54,5 @@ Every [ledger](../ledger/LEDGER.md) row for ACB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $3.76 | -5.3% | -5.5% | -4.9% |  | 51 | live |
-| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $3.76 | -28.2% | -27.7% | -7.2% |  | 36 | live |
+| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $3.75 | -5.5% | -5.8% | -4.6% |  | 50 | live |
+| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $3.75 | -28.4% | -27.9% | -6.9% |  | 35 | live |
