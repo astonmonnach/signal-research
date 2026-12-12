@@ -6,20 +6,20 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $1.18 (2026-12-10, ledger)
-- **Since first found:** **** (found 2026-12-09 via `8k_reverse_split`). From the next open $1.40: -15.7% vs IWM  = **** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $10.03 (2026-12-11, ledger)
+- **Since first found:** **-28.4%** (found 2026-12-09 via `8k_reverse_split` at $14.00). From the next open $14.00: -28.4% vs IWM -2.4% = **-26.0 pts** vs IWM; direction -1 → excess +25.9% (1 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Fri 11 Dec 2026: CYPH 1-for-10, JDZG 1-for-20 and HPAI 1-for-20 consolidations take effect (AVOID register)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-11](../scans/2026-12-11.md)**: Calendar: CYPH 1-for-10, JDZG 1-for-20 and HPAI 1-for-20 consolidations take effect (AVOID register) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **CYPH**: 1-for-10 from 11 Dec, with an ATM of up to $200M (19.4M shares sold in Q3). A Zcash treasury company. Register NEW, no call. ([triage](../watch/digests/2026-12-10-triage.md)) · Logged as `setup_supply_atm` (direction 0): Zcash treasury company: $200M ATM, 19.4M shares sold in Q3; 1-for-10 from 11 Dec; register only; source: daily research 10 Dec (research/daily/2026-12-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 10 Dec 2026 (- **CYPH**, **JDZG**, **HPAI** (11 Dec) and **RYET** to FMND (14 Dec): reverse splits, logged in…) ([note](../research/daily/2026-12-10.md))
-- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) ([filing](https://www.sec.gov/Archives/edgar/data/1509745/000110465926135755/tm2631523d1_8k.htm))
+- **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -23.2%, found day +0.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1509745/000110465926135755/tm2631523d1_8k.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1509745/000110465926127609/cyph-20260930x10q.htm))
 
 ## Performance since found
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for CYPH ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_reverse_split` | -1 |  |  |  |  | $1.40 | $1.18 |  | -15.7% |  |  | 0 | live |
-| 2026-12-10 | `setup_supply_atm` | 0 |  |  | $11.9M | $1.18 |  | $1.18 |  |  |  |  |  | pending |
+| 2026-12-09 | `8k_reverse_split` | -1 | -23.2% | +0.7% | $22.5M | $14.00 | $14.00 | $10.03 | -28.4% | -28.4% | -2.4% | +25.9% | 1 | live |
+| 2026-12-10 | `setup_supply_atm` | 0 | -20.9% | -15.7% | $21.3M | $11.80 | $11.48 | $10.03 | -15.0% | -12.6% | -0.2% |  | 0 | live |

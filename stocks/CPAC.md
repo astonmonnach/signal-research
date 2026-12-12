@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $7.91 (2026-12-10, market context) · 1d +0.9%, 5d -21.8%, 20d -38.6% (market context, 2026-12-10)
-- **Since first found:** **-38.1%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -38.0% vs IWM -0.9% = **-37.2 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $8.05 (2026-12-11, ledger) · 1d +1.8%, 5d -18.4%, 20d -37.7% (market context, 2026-12-11)
+- **Since first found:** **-36.4%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -36.4% vs IWM -4.2% = **-32.1 pts** vs IWM; direction 0, tracked only (50 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CPAC -21.8% 5d vs peer median -3.9%; peers didn't move with it. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-10)
+- **Peers / sympathy:** solo_move: CPAC -18.4% 5d vs peer median -2.7%; peers didn't move with it. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 14 Dec 2026: CPAC: company intends to file Form 25 to delist the ADSs from the NYSE (on or about 14 Dec)
   - Thu 24 Dec 2026: CPAC: expected last NYSE trading day for the ADSs (delisting effective on or about 28 Dec)
@@ -60,7 +60,7 @@ Every [ledger](../ledger/LEDGER.md) row for CPAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $7.84 | -38.1% | -38.0% | -0.9% |  | 48 | live |
-| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $7.84 | -38.6% | -38.6% | -0.9% |  | 47 | live |
-| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $7.84 | -38.2% | -38.3% | -4.1% |  | 35 | live |
-| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $7.84 | -38.2% | -37.9% | +3.2% |  | 15 | live |
+| 2026-10-21 | `tender_third_party` | 0 | +3.0% | +0.2% | $297k | $12.66 | $12.65 | $8.05 | -36.4% | -36.4% | -4.2% |  | 50 | live |
+| 2026-10-22 | `going_private` | 0 | +2.9% | +0.9% | $264k | $12.77 | $12.78 | $8.05 | -37.0% | -37.0% | -4.2% |  | 49 | live |
+| 2026-11-03 | `tender_third_party` | 0 | -0.5% | -0.2% | $439k | $12.69 | $12.70 | $8.05 | -36.6% | -36.6% | -7.4% |  | 37 | live |
+| 2026-11-23 | `tender_third_party` | 0 | +1.1% | -2.8% | $929k | $12.68 | $12.63 | $8.05 | -36.5% | -36.3% | -0.3% |  | 17 | live |

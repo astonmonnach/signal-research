@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $9.57 (2026-12-10, market context) · 1d +1.9%, 5d -0.2%, 20d -29.7% (market context, 2026-12-10)
-- **Since first found:** **-26.7%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -28.0% vs IWM +0.4% = **-28.4 pts** vs IWM; direction 0, tracked only (55 days)
+- **Latest price:** $12.44 (2026-12-11, ledger) · 1d +30.0%, 5d +31.4%, 20d -4.7% (market context, 2026-12-11)
+- **Since first found:** **-2.9%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -4.6% vs IWM -3.0% = **-1.6 pts** vs IWM; direction 0, tracked only (57 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.2% vs peer median -1.3%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-10)
+- **Peers / sympathy:** solo_move: PED +31.4% 5d vs peer median -6.4%; peers didn't move with it | missed_peer_move: peer median -6.4% 5d vs PED +31.4%; peers moved, it didn't. Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -45,6 +45,6 @@ Every [ledger](../ledger/LEDGER.md) row for PED ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $9.39 | -26.7% | -28.0% | +0.4% |  | 55 | live |
-| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $9.39 | -19.8% | -18.9% | -1.3% | +17.6% | 23 | live |
-| 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $9.39 | -0.9% | -1.2% | +1.6% |  | 21 | live |
+| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $12.44 | -2.9% | -4.6% | -3.0% |  | 57 | live |
+| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $12.44 | +6.2% | +7.4% | -4.7% | -12.1% | 25 | live |
+| 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $12.44 | +31.2% | +30.9% | -1.8% |  | 23 | live |

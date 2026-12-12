@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $1.88 (2026-12-09, ledger)
-- **Since first found:** **+35.2%** (found 2026-10-26 via `8k_spin_off` at $1.39). From the next open $1.40: +34.3% vs IWM -2.0% = **+36.3 pts** vs IWM; direction 0, tracked only (43 days)
+- **Latest price:** $1.73 (2026-12-11, ledger)
+- **Since first found:** **+24.5%** (found 2026-10-26 via `8k_spin_off` at $1.39). From the next open $1.40: +23.6% vs IWM -5.3% = **+28.9 pts** vs IWM; direction 0, tracked only (45 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -32,7 +32,7 @@ Every [ledger](../ledger/LEDGER.md) row for BHR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `8k_spin_off` | 0 | -1.4% | -1.4% | $1.1M | $1.39 | $1.40 | $1.88 | +35.2% | +34.3% | -2.0% |  | 43 | live |
-| 2026-11-05 | `8k_lock_up` | 0 | +21.1% | -4.3% | $1.1M | $1.54 | $1.55 | $1.88 | +22.1% | +21.3% | +0.2% |  | 33 | live |
-| 2026-11-10 | `8k_strategic_review` | +1 | +12.6% | +1.2% | $974k | $1.63 | $1.65 | $1.88 | +15.3% | +13.9% | -3.7% | +17.7% | 28 | live |
-| 2026-12-02 | `insider_cluster` | 0 | +21.1% | +12.2% | $979k | $1.93 | $1.91 | $1.88 | -2.6% | -1.6% | -0.9% |  | 6 | live |
+| 2026-10-26 | `8k_spin_off` | 0 | -1.4% | -1.4% | $1.1M | $1.39 | $1.40 | $1.73 | +24.5% | +23.6% | -5.3% |  | 45 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | +21.1% | -4.3% | $1.1M | $1.54 | $1.55 | $1.73 | +12.3% | +11.6% | -3.2% |  | 35 | live |
+| 2026-11-10 | `8k_strategic_review` | +1 | +12.6% | +1.2% | $974k | $1.63 | $1.65 | $1.73 | +6.1% | +4.8% | -7.0% | +11.8% | 30 | live |
+| 2026-12-02 | `insider_cluster` | 0 | +21.1% | +12.2% | $979k | $1.93 | $1.91 | $1.73 | -10.4% | -9.4% | -4.2% |  | 8 | live |
