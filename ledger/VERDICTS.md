@@ -6,7 +6,7 @@ Every dossier verdict, measured from the close on the day it was given against t
 |---|---|---|---|---|
 | OWN | 1 | -16.1 pts | -16.1 pts | 0/1 |
 | WATCH | 2 | +3.0 pts | +3.0 pts | 1/2 |
-| AVOID | 13 | -46.1 pts | -57.3 pts | 1/13 |
+| AVOID | 14 | -48.9 pts | -57.7 pts | 1/14 |
 
 | ticker | verdict | since | move | vs benchmark |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Every dossier verdict, measured from the close on the day it was given against t
 | VHUB | AVOID 5/10 | 2026-10-05 | -65.2% | -58.1 pts vs IWM |
 | CYAB | AVOID 5/10 | 2026-10-05 | -74.0% | -66.9 pts vs IWM |
 | POLA | AVOID 6/10 | 2026-10-05 | -78.2% | -71.1 pts vs IWM |
+| SNTI | AVOID 6/10 | 2026-10-05 | -92.8% | -85.7 pts vs IWM |
 | HCTI | AVOID 6/10 | 2026-10-05 | -97.8% | -90.7 pts vs IWM |
 | GWH | AVOID 6/10 | 2026-10-05 | -98.1% | -91.0 pts vs IWM |
 | MOD | dropped, no call 5/10 | 2026-11-05 | +176.8% | +180.6 pts vs SPY |
