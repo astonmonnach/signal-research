@@ -21,8 +21,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.350 (2026-12-09, ledger)
-- **Since first found:** **-72.2%** (found 2026-09-28 via `registration_effective` at $1.26). From the next open $1.28: -72.7% vs IWM -2.8% = **-69.9 pts** vs IWM; direction -1 → excess +69.9% (71 days)
+- **Latest price:** $0.251 (2026-12-11, ledger)
+- **Since first found:** **-80.1%** (found 2026-09-28 via `registration_effective` at $1.26). From the next open $1.28: -80.4% vs IWM -6.1% = **-74.3 pts** vs IWM; direction -1 → excess +74.4% (73 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -53,8 +53,8 @@ Every [ledger](../ledger/LEDGER.md) row for POLA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `registration_effective` | -1 | +4.8% | -3.8% | $137k ⚠ | $1.26 | $1.28 | $0.350 | -72.2% | -72.7% | -2.8% | +69.9% | 71 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -13.8% | +3.6% | $195k ⚠ | $1.16 | $1.17 | $0.350 | -69.8% | -70.1% | -3.4% |  | 65 | live |
-| 2026-10-16 | `8k_reverse_split` | -1 | -11.1% | -12.5% | $208k ⚠ | $0.840 | $0.910 | $0.350 | -58.3% | -61.5% | +0.2% | +61.8% | 51 | live |
-| 2026-10-21 | `activist_13d` | +1 | -35.5% | +15.5% | $882k | $0.820 | $0.800 | $0.350 | -57.3% | -56.2% | -0.9% | -55.4% | 48 | live |
-| 2026-12-09 | `8k_reverse_split` | -1 | +75.0% | +0.0% | $10.6M | $0.350 |  | $0.350 |  |  |  |  |  | pending |
+| 2026-09-28 | `registration_effective` | -1 | +4.8% | -3.8% | $137k ⚠ | $1.26 | $1.28 | $0.251 | -80.1% | -80.4% | -6.1% | +74.4% | 73 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -13.8% | +3.6% | $195k ⚠ | $1.16 | $1.17 | $0.251 | -78.4% | -78.6% | -6.6% |  | 67 | live |
+| 2026-10-16 | `8k_reverse_split` | -1 | -11.1% | -12.5% | $208k ⚠ | $0.840 | $0.910 | $0.251 | -70.2% | -72.5% | -3.1% | +69.3% | 53 | live |
+| 2026-10-21 | `activist_13d` | +1 | -35.5% | +15.5% | $882k | $0.820 | $0.800 | $0.251 | -69.4% | -68.7% | -4.2% | -64.5% | 50 | live |
+| 2026-12-09 | `8k_reverse_split` | -1 | +75.0% | +0.0% | $10.6M | $0.350 | $0.330 | $0.251 | -28.4% | -24.1% | -2.4% | +21.7% | 1 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md))
-- **Latest price:** $4.68 (2026-12-10, market context) · 1d -1.9%, 5d -9.8%, 20d -22.1% (market context, 2026-12-10)
-- **Since first found:** **+9.9%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: +4.8% vs IWM -1.1% = **+6.0 pts** vs IWM; direction +1 → excess +6.0% (54 days)
+- **Latest price:** $4.80 (2026-12-11, ledger) · 1d +2.6%, 5d -0.8%, 20d -16.8% (market context, 2026-12-11)
+- **Since first found:** **+10.6%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: +5.5% vs IWM -4.5% = **+9.9 pts** vs IWM; direction +1 → excess +9.9% (56 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: SRTA -9.8% 5d vs peer median -2.0%; peers didn't move with it. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-10)
+- **Peers / sympathy:** no flag (self 5d -0.8% vs peer median -0.8%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -36,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for SRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.77 | +9.9% | +4.8% | -1.1% | +6.0% | 54 | live |
-| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.77 | +5.1% | +4.6% | +0.2% |  | 51 | live |
+| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.80 | +10.6% | +5.5% | -4.5% | +9.9% | 56 | live |
+| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.80 | +5.7% | +5.3% | -3.1% |  | 53 | live |

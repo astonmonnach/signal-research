@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $1.67 (2026-12-09, ledger)
-- **Since first found:** **-64.7%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -64.8% vs IWM -2.2% = **-62.7 pts** vs IWM; direction -1 → excess +62.7% (58 days)
+- **Latest price:** $1.48 (2026-12-11, ledger)
+- **Since first found:** **-68.7%** (found 2026-10-09 via `8k_reverse_split` at $4.72). From the next open $4.75: -68.8% vs IWM -5.5% = **-63.4 pts** vs IWM; direction -1 → excess +63.4% (60 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -40,8 +40,8 @@ Every [ledger](../ledger/LEDGER.md) row for BIAF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.67 | -64.7% | -64.8% | -2.2% | +62.7% | 58 | live |
-| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.67 | -43.0% | -43.6% | -4.0% |  | 34 | live |
-| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.67 | +1.2% | +0.0% | +2.4% | +2.4% | 16 | live |
-| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $1.67 | +12.8% | +12.8% | -0.6% | -13.5% | 8 | live |
-| 2026-12-04 | `registration_effective` | -1 | +71.2% | -19.2% | $8.7M | $2.02 | $2.36 | $1.67 | -17.3% | -29.2% | -0.9% | +28.3% | 2 | live |
+| 2026-10-09 | `8k_reverse_split` | -1 | -8.2% | -16.2% | $27.9M | $4.72 | $4.75 | $1.48 | -68.7% | -68.8% | -5.5% | +63.4% | 60 | live |
+| 2026-11-04 | `setup_supply_atm` | 0 | +7.8% | -8.2% | $10.6M | $2.93 | $2.96 | $1.48 | -49.5% | -50.0% | -7.2% |  | 36 | live |
+| 2026-11-20 | `share_registration` | -1 | -20.9% | -10.8% | $226k | $1.65 | $1.67 | $1.48 | -10.3% | -11.4% | -1.1% | +10.3% | 18 | live |
+| 2026-11-30 | `registration_effective` | -1 | -21.1% | +1.4% | $140k ⚠ | $1.48 | $1.48 | $1.48 | +0.0% | +0.0% | -4.0% | -4.0% | 10 | live |
+| 2026-12-04 | `registration_effective` | -1 | +71.2% | -19.2% | $8.7M | $2.02 | $2.36 | $1.48 | -26.7% | -37.3% | -4.2% | +33.0% | 4 | live |

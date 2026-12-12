@@ -24,8 +24,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $3.63 (2026-12-09, ledger)
-- **Since first found:** **-52.7%** (found 2026-10-04 via `setup_supply_deficiency` at $7.68). From the next open $7.92: -54.2% vs IWM -3.4% = **-50.8 pts** vs IWM; direction 0, tracked only (65 days)
+- **Latest price:** $2.68 (2026-12-11, ledger)
+- **Since first found:** **-65.1%** (found 2026-10-04 via `setup_supply_deficiency` at $7.68). From the next open $7.92: -66.2% vs IWM -6.6% = **-59.5 pts** vs IWM; direction 0, tracked only (67 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -51,9 +51,9 @@ Every [ledger](../ledger/LEDGER.md) row for GOVX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -10.6% | -0.6% | $111k ⚠ | $7.68 | $7.92 | $3.63 | -52.7% | -54.2% | -3.4% |  | 65 | live |
-| 2026-10-27 | `8k_reverse_split` | -1 | -14.9% | +3.6% | $273k | $4.82 | $4.97 | $3.63 | -24.8% | -26.9% | -2.8% | +24.1% | 42 | live |
-| 2026-11-04 | `share_registration` | -1 | -18.4% | +2.4% | $62k ⚠ | $4.03 | $4.03 | $3.63 | -10.0% | -10.0% | -4.0% | +6.0% | 34 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -46.4% | -5.6% | $127k ⚠ | $2.04 | $2.20 | $3.63 | +77.9% | +65.0% | -2.3% | -67.3% | 26 | live |
-| 2026-11-30 | `8k_reverse_split` | -1 | +19.9% | +4.8% | $1.3M | $2.40 | $2.35 | $3.63 | +51.2% | +54.5% | -0.6% | -55.1% | 8 | live |
-| 2026-12-07 | `ipo_priced` | 0 | +262.9% | -51.1% | $10.8M | $4.06 | $4.01 | $3.63 | -10.6% | -9.5% | +0.2% |  | 1 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -10.6% | -0.6% | $111k ⚠ | $7.68 | $7.92 | $2.68 | -65.1% | -66.2% | -6.6% |  | 67 | live |
+| 2026-10-27 | `8k_reverse_split` | -1 | -14.9% | +3.6% | $273k | $4.82 | $4.97 | $2.68 | -44.4% | -46.0% | -6.1% | +40.0% | 44 | live |
+| 2026-11-04 | `share_registration` | -1 | -18.4% | +2.4% | $62k ⚠ | $4.03 | $4.03 | $2.68 | -33.5% | -33.5% | -7.2% | +26.3% | 36 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -46.4% | -5.6% | $127k ⚠ | $2.04 | $2.20 | $2.68 | +31.4% | +21.8% | -5.6% | -27.4% | 28 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +19.9% | +4.8% | $1.3M | $2.40 | $2.35 | $2.68 | +11.7% | +14.0% | -4.0% | -18.0% | 10 | live |
+| 2026-12-07 | `ipo_priced` | 0 | +262.9% | -51.1% | $10.8M | $4.06 | $4.01 | $2.68 | -34.0% | -33.2% | -3.2% |  | 3 | live |

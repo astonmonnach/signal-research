@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $1.78 (2026-12-09, ledger)
-- **Since first found:** **-55.3%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -50.0% vs IWM -0.9% = **-49.1 pts** vs IWM; direction -1 → excess +49.1% (6 days)
+- **Latest price:** $1.45 (2026-12-11, ledger)
+- **Since first found:** **-63.6%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -59.3% vs IWM -4.2% = **-55.1 pts** vs IWM; direction -1 → excess +55.1% (8 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for AKAN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $1.78 | -55.3% | -50.0% | -0.9% | +49.1% | 6 | live |
-| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $1.78 | -42.2% | -19.5% | -1.6% |  | 5 | live |
-| 2026-12-08 | `ipo_priced` | 0 | -54.1% | -3.3% | $80.8M | $2.05 | $1.93 | $1.78 | -13.2% | -7.8% | +0.7% |  | 0 | live |
+| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $1.45 | -63.6% | -59.3% | -4.2% | +55.1% | 8 | live |
+| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $1.45 | -52.9% | -34.4% | -5.0% |  | 7 | live |
+| 2026-12-08 | `ipo_priced` | 0 | -54.1% | -3.3% | $80.8M | $2.05 | $1.93 | $1.45 | -29.3% | -24.9% | -2.7% |  | 2 | live |

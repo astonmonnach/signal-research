@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $24.00 (2026-12-10, market context) · 1d -1.8%, 5d -8.2%, 20d -7.6% (market context, 2026-12-10)
-- **Since first found:** **+3.5%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: -0.5% vs IWM +2.4% = **-2.9 pts** vs IWM; direction +1 → excess -2.9% (16 days)
+- **Latest price:** $23.97 (2026-12-11, ledger) · 1d -0.1%, 5d -6.4%, 20d -5.3% (market context, 2026-12-11)
+- **Since first found:** **+1.6%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: -2.4% vs IWM -1.1% = **-1.3 pts** vs IWM; direction +1 → excess -1.4% (18 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-10)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-11)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 26 May 2027: DXYZ: 2027 director nomination window opens (WATCH T025, Saba 7.58%)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -39,5 +39,5 @@ Every [ledger](../ledger/LEDGER.md) row for DXYZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.43 | +3.5% | -0.5% | +2.4% | -2.9% | 16 | live |
-| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.43 | +3.5% | -0.5% | +2.4% |  | 16 | live |
+| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $23.97 | +1.6% | -2.4% | -1.1% | -1.4% | 18 | live |
+| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $23.97 | +1.6% | -2.4% | -1.1% |  | 18 | live |

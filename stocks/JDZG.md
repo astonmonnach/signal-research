@@ -6,17 +6,17 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $0.072 (2026-12-10, ledger)
-- **Since first found:** found 2026-12-10 via `setup_supply_deficiency` at $0.072; the ledger enters it at the next session's open (pending)
+- **Latest price:** $1.66 (2026-12-11, ledger)
+- **Since first found:** **+15.3%** (found 2026-12-10 via `setup_supply_deficiency` at $1.44). From the next open $1.57: +5.7% vs IWM -0.2% = **+6.0 pts** vs IWM; direction 0, tracked only (0 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Fri 11 Dec 2026: CYPH 1-for-10, JDZG 1-for-20 and HPAI 1-for-20 consolidations take effect (AVOID register)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-11](../scans/2026-12-11.md)**: Calendar: CYPH 1-for-10, JDZG 1-for-20 and HPAI 1-for-20 consolidations take effect (AVOID register) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **JDZG**: 1-for-20 from 11 Dec. On the 9 Dec close that is about $1.70 and $307k a day (arith), so takeable by the rule. ([triage](../watch/digests/2026-12-10-triage.md)) · Logged as `setup_supply_deficiency` (direction 0): 1-for-20 from 11 Dec makes it takeable by the rule (about $1.70, about $307k a day, arith) but Class B holds about 84% of the votes; register only; source: daily research 10 Dec (research/daily/2026-12-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 10 Dec 2026 (- **CYPH**, **JDZG**, **HPAI** (11 Dec) and **RYET** to FMND (14 Dec): reverse splits, logged in…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1976908/000110465926135965/tm2631592d1_ex99-1.htm))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **AVOID register:** 19 new rows (BTCY, DPLS, BGL, SWRD, RZAI, PWCM, DARE, UPXI, VESI, LBGJ, ATTT, TGHL…) ([note](../research/daily/2026-11-26.md))
@@ -34,4 +34,4 @@ Every [ledger](../ledger/LEDGER.md) row for JDZG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `setup_supply_deficiency` | 0 |  |  | $494k | $0.072 |  | $0.072 |  |  |  |  |  | pending |
+| 2026-12-10 | `setup_supply_deficiency` | 0 | +1.0% | -15.1% | $1.0M | $1.44 | $1.57 | $1.66 | +15.3% | +5.7% | -0.2% |  | 0 | live |
