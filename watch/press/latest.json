@@ -1,18 +1,26 @@
 [
  {
-  "published_utc": "2026-12-13T04:00:00Z",
-  "wire": "Business Wire",
-  "ticker": "ONC",
-  "title": "Les données de l'étude MANGROVE de phase 3 sur BRUKINSA de BeOne présentées à l'ASH montrent une survie sans progression sans précédent chez les patients atteints d'un lymphome à cellules du manteau non traité auparavant",
-  "link": "http://www.businesswire.com/news/home/20261212009825/fr/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
-  "matched_on": "keyword:Phase 3"
+  "published_utc": "2026-12-13T17:23:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "ARTV",
+  "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Artiva Biotherapeutics, Inc. (NASDAQ: ARTV)",
+  "link": "https://www.globenewswire.com/news-release/2026/12/13/3420376/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-artiva-biotherapeutics-inc-nasdaq-artv.html",
+  "matched_on": "watchlist"
  },
  {
-  "published_utc": "2026-12-13T04:00:00Z",
-  "wire": "Business Wire",
-  "ticker": "ONC",
-  "title": "Daten der BeOne-BRUKINSA-Phase-3-Studie „MANGROVE“ auf der ASH zeigen ein beispielloses progressionsfreies Überleben bei therapienaiven Patienten mit Mantelzell-Lymphom",
-  "link": "http://www.businesswire.com/news/home/20261212981198/de/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
-  "matched_on": "keyword:Phase 3"
+  "published_utc": "2026-12-13T13:00:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "ALLO",
+  "title": "Allogene Therapeutics Presents New Research Highlighting the Potential for Allogeneic CAR T to Reshape LBCL Treatment and Unlock a Multibillion-Dollar Market",
+  "link": "https://www.globenewswire.com/news-release/2026/12/13/3420357/0/en/allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market.html",
+  "matched_on": "manual_call"
+ },
+ {
+  "published_utc": "2026-12-10T10:30:00Z",
+  "wire": "PR Newswire",
+  "ticker": "UEC",
+  "title": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results",
+  "link": "https://www.prnewswire.com/news-releases/uranium-energy-corp-reports-first-quarter-fiscal-2027-results-302962662.html",
+  "matched_on": "manual_call"
  }
 ]
