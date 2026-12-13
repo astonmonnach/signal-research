@@ -361,9 +361,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:5a14ad14fe0c001500a146000f579c2d@signal-lab
 DTSTAMP:20261005T170000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:RYAM: company promised a clear path forward in Q4 2026
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:RYAM: company targets the end of its strategic review in Q1 2027 (was a Q4 2026 'clear path forward')
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1597672/000159767226000039/ryam-20260926.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:68a83ebd71e615b1bfd1c87cab3547fe@signal-lab
@@ -1328,10 +1329,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:0c933f15d1ecf5a52cf7c6339f1b67d5@signal-lab
 DTSTAMP:20261111T190000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:DDI: DoubleU Games' $16.25 per ADS tender expires 5pm New York (gap 3.5% on 10 Nov)
-DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1799567/000119312526455784/d469729dex99a1a.htm
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:DDI: DoubleU Games' $16.25 per ADS tender extended to 5pm New York (81.7% of ADSs tendered by 10 Dec\; minimum tender condition not yet met)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1799567/000119312526493841/d204367dex99a1h.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:74440a275192fec90c3e68f5ec9488b1@signal-lab
@@ -1858,8 +1859,8 @@ UID:13a1f890873f1665bcaf15666792efb1@signal-lab
 DTSTAMP:20261201T180000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:HUHU: EGM (AVOID register)
-DESCRIPTION:watch/market/2026-11-30.md
+SUMMARY:HUHU: EGM named in the 30 Nov 6-K (no notice on EDGAR\; the 4 Jan EGM notice is mailed about this date\; AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1945415/000121390026124692/ea0313868-6k_huhutech.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:750e74849ba08f343cc555c6adc37021@signal-lab
@@ -2235,7 +2236,7 @@ DTSTAMP:20261209T190000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:CNNE: annual meeting (Carronade 9.1% votes against two directors)
-DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1356093/
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1704720/000092189526003322/primary_doc.xml
 END:VEVENT
 BEGIN:VEVENT
 UID:08b94ee0121306b53764d48961afa2a7@signal-lab
@@ -2332,5 +2333,109 @@ DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:BV: 30-day lock-up after KKR's exit ends (about\; 54.2M preferred-conversion shares remain)
 DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1734713/000110465926135952/tm2631460d1_ex1-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:572e2160d08f939c5af6ede0278c1e81@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:MNDO: EGM on the Enghouse $1.30 cash merger (go-shop ended 10 Dec with no superior proposal filed)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1119083/000117891326005583/exhibit_1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:4a53d753b0fd3683c35d4b0386eda6ac@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:CPAC: last NYSE trading day for the ADSs (on or about\; Form 25 on or about 14 Dec\; delisting effective about 28 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1221029/000121390026126432/ea031445701ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ad1756d76cb4362a449df30a6352a6d5@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:DDC: EGM (Anson payoff was due 11 Dec\; no 6-K on whether it was paid)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1808110/000121390026124679/ea0313869-6k_ddcenter.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:fa0b5a203a1e948f4bd7e1cd97c7c659@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:ARTV: about $200M first cash dividend due to be declared by about this date (within 45 days of 11 Dec\, subject to board approval\; T018)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596dex991.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:8f613922d27c70376c0f129c3c47abf6@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:ARTV: outside date of the Pinnacle Medicines reverse merger (closing expected H1 2027\; T018)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596d8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:c01d1b66c1dfd4c010df9d0969aa5d3e@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:ORI: record date for the $1.50 special dividend\, paid 18 Jan (ex-date not stated\; 15% US withholding for UK holders)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/74260/000007426026000110/ori-20261210.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:6dbcdd4d4b61d2eb61f05bcd5491ec3b@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:FLEX: record date for the AXM spin-off (1 AXM per FLEX share\; when-issued AXMVV from about 28 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/866374/000086637426000048/flex-20261211.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:8f87d48a2e274b0318968efe78031057@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:FLEX: AXM spin-off distribution
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/866374/000086637426000048/flex-20261211.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:67e4891116a87d4b481d78b7e6244521@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:RXO: special meeting on the C.H. Robinson merger (record date 7 Dec\; mix worth $29.49 against $29.30 on 11 Dec\, arith)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/ny20083642x4_defm14a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:d3e4facbdfe636b478635e1159a7fa8c@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:XRN: Phase 1 ($1\,080\,750\,000) of the medical office sale to a TPG affiliate expected to close\; new dividend rate due (T036)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/xrn-20261211.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:7fbd2b511706e62656768694a3ecc56d@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:PROK: Jefferies ATM may restart\, 30 days after the 11 Dec prospectus (arith\; AVOID register)
+DESCRIPTION:watch/market/2026-12-11.md
+END:VEVENT
+BEGIN:VEVENT
+UID:5987a57aade36663aa990d1e74f74ffc@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:GRDX: annual meeting\; the share exchange then gives the Sellers about 55.3% and Sigma9 35.2% fully diluted (AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1604191/000110465926136417/tm2629878-5_prer14a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:dc056f3a9756316cc6eee9151148c725@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:PAVS: vote to raise authorised shares from 500M to 50B and issue shares for 51% of EvoNexus (AVOID register)
+DESCRIPTION:watch/market/2026-12-11.md
 END:VEVENT
 END:VCALENDAR

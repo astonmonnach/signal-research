@@ -185,3 +185,12 @@ read back from IBKR and equal to the register's 74 active rows.
 - **STRAT overhang (103):** +UROY (905562385), +TRMD (299078100, NASDAQ). 1 -> 3.
 - **Gov Filings (100):** +TISI (602423308, NYSE). 38 -> 39.
 - **Not done:** the blank-name entries already on AVOID (now 11) were outside this approval and were left as they are.
+
+## 2026-12-13 (the trader said yes in chat to the 10 Dec list)
+- **AVOID (114):** 441 -> 455. Read back id by id: the 441 kept, 14 added: ATEN (146405187), ASPN (154991941), RUBI (939696590), ALZN (782964359), VERU (805356094), TRON (640646542), GIBO (896295099, Class A), AUID (641331274), FFAI (904230892), ZCMD (930142189, Class A), CYPH (953728318), CHOW (937547354, AMEX), ELRY (951657492, common, not the warrants), CYAB (947360907).
+- **Gov Filings (100):** +DEI (41235770, NYSE), T033. 39 -> 40.
+- **STRAT activist (112):** +SAMG (130432566, Class A), T034; +EVF (6227275, NYSE), T035. 10 -> 12.
+- **STRAT merger arb (113):** +NUS (2585797, NYSE). 15 -> 16.
+
+## 2026-12-13 correction
+- JDZG is on AVOID (114) as conid 887665375, added 26 Nov; the list shows it with a blank name since the 11 Dec consolidation. The 10 Dec triage was right and the 13 Dec "not on AVOID" note was wrong. Twelve AVOID entries now have blank names (renames, splits, OTC moves), so a by-ticker comparison overstates what is missing.

@@ -302,3 +302,11 @@ date,a,b,type,detail,source
 2026-12-10,fund:Saba Capital,EVF,holder_13d,Saba 5.86% first 13D; Item 4 covers timing of a potential liquidation,https://www.sec.gov/Archives/edgar/data/1070732/000106299326006464/xslSCHEDULE_13D_X02/primary_doc.xml
 2026-12-10,co:APMH Invest,NE,holder_13d,APMH Invest bought $35.9M to get back to 20.01% (governance rights),https://www.sec.gov/Archives/edgar/data/1895262/000095010326019041/primary_doc.xml
 2026-12-10,fund:Sandlot Partners,NUS,merger,Sandlot Partners and founders take-private at $5.30 cash,https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm
+2026-12-13,ARTV,co:Pinnacle Medicines,merger,reverse merger: Artiva holders keep about 2.2% plus about $240M of cash dividends and a CVR,https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596d8k.htm
+2026-12-13,FSSL,FSCO,merger,"NAV-for-NAV fund merger, exchange ratio 2.54 from Sep NAVs",https://www.sec.gov/Archives/edgar/data/2065812/000110465926136262/
+2026-12-13,GRDX,fund:Sigma9 Capital,holder_13d,6.0% (13G 11 Dec); about 35.2% fully diluted after the share exchange,https://www.sec.gov/Archives/edgar/data/1604191/000110465926136652/xslSCHEDULE_13G_X02/primary_doc.xml
+2026-12-13,GRDX,co:1st American Nuclear (FANCO),counterparty,"GRDX paid $2,150,000 for a SAFE",https://www.sec.gov/Archives/edgar/data/1604191/000110465926133766/tm2631019d1_8k.htm
+2026-12-13,UTI,fund:Coliseum Capital,holder_13d,"Form 4: bought 1,547,546 shares for about $32.5M on 8-10 Dec; director by deputization; about 4.6%",https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/ownership.xml
+2026-12-13,XRN,co:TPG affiliate (medical office buyer),asset_deal,$1.2B sale of 179 medical office buildings; Phase 1 closing 29 Jan 2027,https://www.sec.gov/Archives/edgar/data/1533615/000162828026078520/xrn-20261211.htm
+2026-12-13,SUJA,fund:Paine Schwartz Partners,holder_13d,69.3%; may propose to buy the company; recommended a special committee,https://www.sec.gov/Archives/edgar/data/1934114/000114036126047761/xslSCHEDULE_13D_X02/primary_doc.xml
+2026-12-13,ARTV,fund:RA Capital Management,counterparty,leads the Pinnacle Medicines PIPE (at least $145M) while holding about 37.9% of ARTV,https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596dex991.htm

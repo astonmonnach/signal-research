@@ -257,6 +257,7 @@ def scan(day):
     relevant, unread = load_relevant(tickers)
     more = defaultdict(dict)   # wider scan: section -> {accession number: [(cik, name, form, path, date filed), ...]}
     form4 = {}                 # accession number -> index path, for Form 4s listed under a relevant company
+    form4a = {}                # the same for amended Form 4s (4/A), rule 2026-12-13
 
     total, hits, eightk = 0, defaultdict(list), set()
     for line in idx.splitlines():
@@ -277,6 +278,8 @@ def scan(day):
             eightk.add(acc)
         if exact == "4" and cik in relevant:
             form4.setdefault(acc, path)
+        elif exact == "4/A" and cik in relevant:
+            form4a.setdefault(acc, path)
         elif exact in MORE_FORMS:
             more[MORE_FORMS[exact]].setdefault(acc, []).append(
                 (cik, " ".join(parts[len(exact.split()):-3]), exact, path, parts[-2]))
@@ -378,7 +381,7 @@ def scan(day):
     for heading, build in [
             (CONTRACTS, lambda: contracts(day, tickers, relevant)),
             (DILUTION, lambda: dilution(day, more[DILUTION], tickers, relevant)),
-            (INSIDERS, lambda: insider_buys(form4, tickers, relevant, day)),
+            (INSIDERS, lambda: insider_buys(form4, tickers, relevant, day, form4a)),
             (ACTIVIST_UPDATES, lambda: holders(more[ACTIVIST_UPDATES], tickers, relevant)),
             (PASSIVE, lambda: holders(more[PASSIVE], tickers, relevant)),
             (LATE, lambda: late_filings(more[LATE], tickers, relevant)),
@@ -759,7 +762,9 @@ NOT_MARKET = re.compile(r"underwritten (?:public )?offering|registered direct|pr
                         # for with unpaid salary) were listed as buys
                         r"401\(k\)|deferred compensation plan|employee stock purchase plan|\bESPP\b|"
                         r"\"?at[- ]the[- ]market\"? offering|satisf(?:y|ying) obligations (?:pursuant to|under) (?:the )?awards?|"
-                        r"satisfaction of \$?[\d,.]+ (?:in )?(?:accrued|unpaid)|accrued but unpaid compensation", re.I)
+                        r"satisfaction of \$?[\d,.]+ (?:in )?(?:accrued|unpaid)|accrued but unpaid compensation|"
+                        # rule 2026-12-13: GAME's 11 Dec Form 4 ("acquired ... in a privately negotiated transaction") was listed as a buy
+                        r"privately negotiated", re.I)
 MAX_SANE_PRICE = 5000   # rule 2026-12-08, LOMA: a filer typed 319,031 ADS at $9.09 as "319.031" at "90900", read as a $31.4M buy
 
 
@@ -772,7 +777,7 @@ def not_open_market(title, notes):
     return bool(NOT_COMMON.search(title) or units or NOT_MARKET.search(notes))
 
 
-def insider_buys(form4, tickers, relevant, day):
+def insider_buys(form4, tickers, relevant, day, form4a=None):
     """Form 4s filed for relevant companies: open-market or private purchases (code P) of ordinary shares only.
     Grants, option exercises, tax withholding, gifts and sales are ignored. The Clusters line counts different insiders
     buying the same company within 30 days, from the buy lines of earlier reports in watch/market as well as today's
@@ -822,11 +827,24 @@ def insider_buys(form4, tickers, relevant, day):
                         if re.search(r"warrant", t.findtext("securityTitle/value") or "", re.I)
                         and (t.findtext("transactionAmounts/transactionAcquiredDisposedCode/value") or "").strip() == "A"}
         plan = yes(doc.findtext("aff10b5One")) or any("10b5-1" in v for v in foot.values())
+        # Rule 2026-12-13 (BORR, 11 Dec 2026): a cashless option exercise was entered as M 550,000 at $1.66, S 379,525 and
+        # P 550,000 at $1.66, and listed as a buy. A P row with the same day, size and price as an exercise (code M, in
+        # either table) in the same form is that exercise, not a market purchase.
+        # The exercise is often entered as several option tranches (BORR: 183,334 + 183,333 + 183,333), so they are summed.
+        exercised = defaultdict(float)
+        for t in doc.findall("derivativeTable/derivativeTransaction") or doc.findall("nonDerivativeTable/nonDerivativeTransaction"):
+            if (t.findtext("transactionCoding/transactionCode") or "").strip() == "M":
+                px = num(t.findtext("transactionAmounts/transactionPricePerShare/value")) or num(t.findtext("conversionOrExercisePrice/value"))
+                exercised[((t.findtext("transactionDate/value") or "").strip()[:10], round(px or 0, 4))] += \
+                    num(t.findtext("transactionAmounts/transactionShares/value")) or 0
         for t in doc.findall("nonDerivativeTable/nonDerivativeTransaction"):
             n = num(t.findtext("transactionAmounts/transactionShares/value"))
             if (t.findtext("transactionCoding/transactionCode") or "").strip() != "P" or not n:
                 continue
             tday = (t.findtext("transactionDate/value") or "").strip()[:10]
+            if n <= exercised.get((tday, round(num(t.findtext("transactionAmounts/transactionPricePerShare/value")) or 0, 4)), 0) + 0.5:
+                not_market += 1
+                continue
             if tday in warrant_days:
                 not_market += 1
                 continue
@@ -922,6 +940,25 @@ def insider_buys(form4, tickers, relevant, day):
                      f"by dividend reinvestment, or not in common stock (rule 2026-11-10)._")
     if net_sellers:
         lines.append(f"- _Not counted as buys: {net_sellers} Form 4{'' if net_sellers == 1 else 's'} that sold at least as many shares as they bought (rule 2026-11-11)._")
+    # Rule 2026-12-13 (OIG): a director's 4/A of 11 Dec cut his 9 Dec buy from 28,443 shares ($285,852 in the 10 Dec scan)
+    # to 10,000 ($100,500). Amended forms were never read. List every 4/A with a code-P row so the earlier line is re-read.
+    for acc, path in list((form4a or {}).items())[:60]:
+        try:
+            text = get("https://www.sec.gov/Archives/" + path).decode("utf-8", "ignore")
+            doc = ET.fromstring(re.search(r"<XML>\s*(.*?)\s*</XML>", text, re.S).group(1))
+        except Exception:
+            continue
+        issuer = int(doc.findtext("issuer/issuerCik") or 0)
+        rows = [t for t in doc.findall("nonDerivativeTable/nonDerivativeTransaction")
+                if (t.findtext("transactionCoding/transactionCode") or "").strip() == "P"]
+        if issuer not in relevant or not rows:
+            continue
+        n = sum(num(t.findtext("transactionAmounts/transactionShares/value")) or 0 for t in rows)
+        v = sum((num(t.findtext("transactionAmounts/transactionShares/value")) or 0) * (num(t.findtext("transactionAmounts/transactionPricePerShare/value")) or 0) for t in rows)
+        when = max((t.findtext("transactionDate/value") or "").strip()[:10] for t in rows)
+        lines.append(f"- _**{symbols([issuer], tickers)}** 4/A from {quote(doc.findtext('reportingOwner/reportingOwnerId/rptOwnerName') or '?', 60)}: "
+                     f"amends an earlier Form 4; its code-P rows now total {n:,.0f} shares = ${v:,.0f} (last {when}). Re-read the earlier "
+                     f"buy line against it (rule 2026-12-13)._ [4/A]({index_url(path)})")
     if len(form4) > FORM4_CAP:
         lines.append(f"- _Form 4 cap hit: opened {FORM4_CAP} of the {len(form4)} filed for relevant companies; the rest were not read._")
     if failed:

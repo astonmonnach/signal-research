@@ -11,6 +11,19 @@ previous 20 sessions >= $250k. S1 also needs a reverse split in the last 90 days
 import csv, json, os, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
 import numpy as np
+from zoneinfo import ZoneInfo
+
+NY = ZoneInfo("America/New_York")
+
+
+def session_late(run_utc):
+    """Rule 2026-12-13: the New York date the run belongs to, and whether it was late. The scheduled job ran hours late
+    on every signal day from 16 Oct to 12 Dec 2026, mostly after midnight UTC, and the old test (UTC hour > 20) flagged
+    none of the runs after midnight. A run is on time only during the New York session (09:30 to 16:00, Monday to
+    Friday) of the day it logs; any other run cannot place the market-on-close order the test assumes."""
+    ny = run_utc.astimezone(NY)
+    t = ny.hour * 60 + ny.minute
+    return ny.strftime("%Y-%m-%d"), not (ny.weekday() < 5 and 9 * 60 + 30 <= t < 16 * 60)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, "live_signals.csv")
@@ -55,8 +68,10 @@ def write_log(rows):
 
 
 def signal():
-    now = datetime.now(timezone.utc); today = now.strftime("%Y-%m-%d")
-    late = now.hour > 20 or (now.hour == 20 and now.minute > 0)      # after the 20:00 UTC close (EDT); see PREREG
+    now = datetime.now(timezone.utc)
+    today, late = session_late(now)      # the New York date and the session test (rule 2026-12-13)
+    if now.astimezone(NY).weekday() >= 5:
+        print(f"{today}: no US session (weekend); nothing logged"); return
     rows = read_log()
     if any(r["signal_date"] == today for r in rows):
         print("already ran today"); return

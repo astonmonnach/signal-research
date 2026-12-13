@@ -11,3 +11,12 @@ HPAI,2026-12-11,split,0.05,HPAI,6-K 9 Dec 2026 (ea0314827-6k_helport.htm): 1-for
 JDZG,2026-12-11,split,0.05,JDZG,"6-K 9 Dec 2026 (tm2631592d1_ex99-1.htm): 1-for-20 consolidation from the 11 Dec open, about 590,199 Class A shares after (AVOID register)"
 RYET,2026-12-14,split,0.033333,FMND,6-K 9 Dec 2026 (ex99-1.htm): 1-for-30 effective 5pm 11 Dec; trades as FMND from the 14 Dec open; new CUSIP G7710T204 (AVOID register)
 LABT,2026-12-07,split,0.057143,LABT,8-K 9 Dec 2026 (ea0314977-8k_lakewood.htm): 1-for-17.5 reverse split effective 9:01pm PT 6 Dec; split-adjusted trading from 7 Dec; new CUSIP 51255A300
+MYSZ,2026-12-11,split,0.377358,MYSZ,"8-K 10 Dec 2026 (form8-k.htm, 0001493152-26-056224): 1-for-2.65 reverse split effective 4:30pm 10 Dec; split-adjusted from the 11 Dec open; new CUSIP 62844N604"
+PCSA,2026-12-14,split,0.111111,PCSA,8-K 11 Dec 2026 (ef20087191_8k.htm): 1-for-9 reverse split effective 5pm 11 Dec; split-adjusted from the 14 Dec open; new CUSIP 74275C502 (AVOID register)
+BLNK,2026-12-11,split,0.033333,BLNK,"8-K 11 Dec 2026 (form8-k.htm, 0001493152-26-056447): 1-for-30 reverse split effective 12:01am 11 Dec; new CUSIP 09354A209"
+BFLR,2026-12-18,split,0.01,BFLR,"8-K 11 Dec 2026 (form8-k.htm, 0001493152-26-056467): 1-for-100 reverse split effective 12:01am 18 Dec"
+KAPA,2026-12-21,split,0.1,KAPA,"8-K 11 Dec 2026 (form8-k.htm, 0001493152-26-056466): 1-for-10 reverse split effective 12:01am 21 Dec"
+FULC,2026-12-15,split,0.033333,SLTE,"8-K 11 Dec 2026 (d196750dex991.htm): 1-for-30 reverse split effective 4:01pm 14 Dec; trades as SLTE from the 15 Dec open; special dividend $3.6082 (record 7 Dec, ex and pay dates not stated)"
+ORI,2027-01-04,special_dividend,1.5,CASH,"8-K 10 Dec 2026 (ori-20261210.htm): $1.50 special cash dividend, record 4 Jan 2027, paid 18 Jan 2027; ex-date not stated (T+1: record date, inference); 15% US withholding for UK holders"
+GMHS,2026-12-14,split,0.1,GMHS,6-K 10 Dec 2026: 1-for-10 consolidation effective 14 Dec (AVOID register; reader C)
+BGL,2026-12-15,split,0.05,BGL,6-K 11 Dec 2026: 1-for-20 consolidation effective 15 Dec (AVOID register; reader C)

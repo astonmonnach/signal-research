@@ -191,6 +191,13 @@ def prereg_problems(reads, counts, today):
     return out
 
 
+def fp2_count(rows, signal):
+    """Rule 2026-12-13: FP2 is judged on forward trades that were filled and whose signal run was on time (during the
+    New York session of the day it logged). Every run from 16 Oct to 12 Dec 2026 was late, and counting all logged
+    rows said the S2 read was due on 13 Dec with no valid trade in the log."""
+    return sum(x["signal"] == signal and x["status"] == "filled" and x["late"] == "False" for x in rows)
+
+
 DOMINO = ROOT / "research" / "domino"
 
 
@@ -260,7 +267,7 @@ def main():
     horizon = {c["id"]: c.get("horizon") for c in calls}
     counts = {"tf1": min(tf1_judged(csv.DictReader(open(ROOT / "ledger" / "ledger.csv", encoding="utf-8")))),
               "up1": sum(horizon.get(m["id"]) == "up1" and (m.get("status") or "").startswith("closed") for m in marks),
-              "fp2_S2": sum(x["signal"] == "S2" for x in fp2), "fp2_S1": sum(x["signal"] == "S1" for x in fp2),
+              "fp2_S2": fp2_count(fp2, "S2"), "fp2_S1": fp2_count(fp2, "S1"),
               "domino1": domino_count(list(csv.DictReader(open(DOMINO / "live_signals.csv", encoding="utf-8"))))}
     found += prereg_problems(reads, counts, dt.date.today())
     found += domino_stale((DOMINO / "scanned_to.txt").read_text(encoding="utf-8").strip(), dt.date.today())
