@@ -194,3 +194,9 @@ read back from IBKR and equal to the register's 74 active rows.
 
 ## 2026-12-13 correction
 - JDZG is on AVOID (114) as conid 887665375, added 26 Nov; the list shows it with a blank name since the 11 Dec consolidation. The 10 Dec triage was right and the 13 Dec "not on AVOID" note was wrong. Twelve AVOID entries now have blank names (renames, splits, OTC moves), so a by-ticker comparison overstates what is missing.
+
+## 2026-12-13 (the trader said yes in chat to the 13 Dec list: "make the IBKR changes")
+- **AVOID (114):** 455 -> 484. Read back id by id: the 455 kept, 29 added, each matched to its company name on its US listing: TPST (774815526), PBM (846773110), PLBY (470646846), YFOR (946037866), ALLR (727785549), VSA (885731811, VisionSys AI), ICCM (889294733), PAVS (896300522), MAIA (575894958), MNDR (896295092), PMVP (447372793), RANI (505405587), NCTY (656169170), MTVA (836365956), NORD (740514220, Nordicus Partners), REBN (678901863), FLUX (374555074, Flux Power), AMST (615910428), OXBR (150975079), TYGO (633093052), VS (779617987, Versus Systems, NASDAQ), CNET (732029795), MYSZ (953724809, the post-split contract, not MYSZ.OLD), OLOX (880582699), AVD (6604203, NYSE), TNYA (505405596), SES (542577742, SES AI, NYSE), MTTN (925721769, PINK), CIRC (711265189, NASDAQ).
+- **STRAT activist (112):** +UTI (27051830, NYSE), T037. 12 -> 13.
+- **STRAT merger arb (113):** +SUJA (880601785, NASDAQ Class A), T038. 16 -> 17.
+- **Not done:** CALLED (107) +GRDX waits on the trader's answer to "public call #25?" GRDX stays on AVOID (807383439) either way.
