@@ -27,3 +27,7 @@ Day one, 13 Oct 2026: nine of the ten were under $60M in market value, five had 
 - `deficiency_1y`: exchange listing-deficiency notices in the year up to the day: 8-K Item 3.01, and for 6-K filers a text search of every 6-K. A 3.01 that only records a SPAC listing transfer is not counted.
 - `options`: listed options on 16 Oct, from the Nasdaq option-chain page (Massive options reference where Nasdaq failed).
 - `same_theme`: other names in the day's 30 biggest common-stock gainers with the same story or niche, judged from releases and business descriptions. A shared broad sector alone is written as "none (sector only)".
+
+## Reads so far
+- `outcomes-2026-11-11.md`: first read at 20 sessions.
+- `outcomes-2026-12-13.md`: second read at 42 sessions, all measured from the next open (FP2's close-to-open leg left out). Next read at 60 sessions (about 8 Jan 2027).
