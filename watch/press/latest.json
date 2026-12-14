@@ -1,26 +1,42 @@
 [
  {
-  "published_utc": "2026-12-13T17:23:00Z",
+  "published_utc": "2026-12-14T03:15:00Z",
   "wire": "GlobeNewswire",
-  "ticker": "ARTV",
-  "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Artiva Biotherapeutics, Inc. (NASDAQ: ARTV)",
-  "link": "https://www.globenewswire.com/news-release/2026/12/13/3420376/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-artiva-biotherapeutics-inc-nasdaq-artv.html",
+  "ticker": "MOD",
+  "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Modexus Solutions, Inc. (NYSE: MOD)",
+  "link": "https://www.globenewswire.com/news-release/2026/12/14/3420402/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-modexus-solutions-inc-nyse-mod.html",
   "matched_on": "watchlist"
  },
  {
-  "published_utc": "2026-12-13T13:00:00Z",
+  "published_utc": "2026-12-14T02:00:00Z",
   "wire": "GlobeNewswire",
-  "ticker": "ALLO",
-  "title": "Allogene Therapeutics Presents New Research Highlighting the Potential for Allogeneic CAR T to Reshape LBCL Treatment and Unlock a Multibillion-Dollar Market",
-  "link": "https://www.globenewswire.com/news-release/2026/12/13/3420357/0/en/allogene-therapeutics-presents-new-research-highlighting-the-potential-for-allogeneic-car-t-to-reshape-lbcl-treatment-and-unlock-a-multibillion-dollar-market.html",
+  "ticker": "NUS",
+  "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Nu Skin Enterprises, Inc. (NYSE: NUS)",
+  "link": "https://www.globenewswire.com/news-release/2026/12/14/3420400/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-nu-skin-enterprises-inc-nyse-nus.html",
+  "matched_on": "watchlist"
+ },
+ {
+  "published_utc": "2026-12-14T00:30:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "FSSL",
+  "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of FS Specialty Lending Fund (NYSE: FSSL)",
+  "link": "https://www.globenewswire.com/news-release/2026/12/14/3420391/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-fs-specialty-lending-fund-nyse-fssl.html",
   "matched_on": "manual_call"
  },
  {
-  "published_utc": "2026-12-10T10:30:00Z",
-  "wire": "PR Newswire",
-  "ticker": "UEC",
-  "title": "Uranium Energy Corp Reports First Quarter Fiscal 2027 Results",
-  "link": "https://www.prnewswire.com/news-releases/uranium-energy-corp-reports-first-quarter-fiscal-2027-results-302962662.html",
-  "matched_on": "manual_call"
+  "published_utc": "2026-12-14T00:30:00Z",
+  "wire": "Business Wire",
+  "ticker": "XPRO;BKR",
+  "title": "Expro to Acquire Baker Hughes’ Subsea & Flexibles Businesses, Creating a New Global Leader in Integrated Offshore and Subsea Solutions",
+  "link": "http://www.businesswire.com/news/home/20261213101003/en/Expro-to-Acquire-Baker-Hughes%E2%80%99-Subsea-Flexibles-Businesses-Creating-a-New-Global-Leader-in-Integrated-Offshore-and-Subsea-Solutions/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+  "matched_on": "keyword:definitive agreement"
+ },
+ {
+  "published_utc": "2026-12-14T00:30:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "BKR;XPRO",
+  "title": "Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell Subsea & Surface Pressure Systems Business to Expro",
+  "link": "https://www.globenewswire.com/news-release/2026/12/14/3420393/0/en/baker-hughes-advances-portfolio-transformation-with-3-5-billion-agreement-to-sell-subsea-surface-pressure-systems-business-to-expro.html",
+  "matched_on": "keyword:definitive agreement"
  }
 ]
