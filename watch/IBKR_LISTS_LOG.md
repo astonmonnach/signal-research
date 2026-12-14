@@ -200,3 +200,7 @@ read back from IBKR and equal to the register's 74 active rows.
 - **STRAT activist (112):** +UTI (27051830, NYSE), T037. 12 -> 13.
 - **STRAT merger arb (113):** +SUJA (880601785, NASDAQ Class A), T038. 16 -> 17.
 - **Not done:** CALLED (107) +GRDX waits on the trader's answer to "public call #25?" GRDX stays on AVOID (807383439) either way.
+
+## 2026-12-14 (the trader said yes in chat: "yeah swap them")
+- **AVOID (114):** 484 -> 484, two ticker changes swapped in place and read back id by id: RYET.OLD (774860780) -> FMND (954216995, Formind Group, NASDAQ); NXTC.OLD (798492911) -> AVRX (954635697, Avere Therapeutics, NASDAQ). Nothing else changed.
+- **Seen, not changed:** PCSA, OPTT, GMHS, DGNX and ZCMD now show as .OLD after today's reverse splits; each needs its new contract (asked on 14 Dec).
