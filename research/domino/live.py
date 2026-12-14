@@ -7,6 +7,9 @@
 For the as-of day D it reads ONLY daily bars dated <= D, splits executed <= D and SEC facts filed <= D, finds the
 signals, appends them to live_signals.csv, and then (separately) fills in what happened after with any later bars.
 
+Outcomes are HIDDEN by default (rule 2026-12-14). `--show-outcomes` is the read: it is refused before 60 passing
+signals. `--blind` is still accepted and changes nothing. An unknown option stops the script before it does anything.
+
 Needs: research/runners/work/raw/YYYY-MM-DD.csv for the last ~45 trading days (pulled with the market-data connector
 and converted by research/runners/work/ingest.py), and split events in the runners ref files plus splits_recent.csv.
 """
@@ -197,8 +200,30 @@ def outcome(tk, signal_day):
     return out
 
 
+READ_AT = 60                                                                        # RULE_DOMINO1.md: no verdict before 60 signals
+VALUE_OPTS, FLAGS = {"--asof", "--from", "--to"}, {"--check", "--blind", "--show-outcomes"}
+
+
+def bad_args(a):
+    """Rule 2026-12-14: `--help` used to run the whole script and print the outcome columns."""
+    i = 0
+    while i < len(a):
+        if a[i] in VALUE_OPTS:
+            if i + 1 >= len(a) or a[i + 1].startswith("--"): return f"{a[i]} needs a date"
+            i += 2
+        elif a[i] in FLAGS: i += 1
+        else: return f"unknown option {a[i]}"
+    return ""
+
+
+def may_show(a, n_signals):
+    """Outcomes are printed only when asked for AND the pre-registered read is due."""
+    return "--show-outcomes" in a and n_signals >= READ_AT
+
+
 def main():
     a = sys.argv[1:]
+    if bad_args(a): sys.exit(f"{bad_args(a)}\n\n{__doc__}")
     def opt(k): return a[a.index(k) + 1] if k in a else None
     days = [d for d in ALL_DAYS if opt("--from") <= d <= (opt("--to") or ALL_DAYS[-1])] if opt("--from") else [opt("--asof") or ALL_DAYS[-1]]
     log = os.path.join(HERE, "live_check.csv" if "--check" in a else "live_signals.csv")   # --check: validation runs, kept out of the real log
@@ -235,8 +260,8 @@ def main():
         for c in res.columns: full[c] = res[c].values
         full.to_csv(log, index=False)
         sig = full[full.passes.astype(str) == "True"]
-        if "--blind" in a:                                                              # added 1 Dec: log signals, show no outcome before the read
-            print(f"\n===== signals logged: {len(sig)} (outcomes hidden) =====")
+        if not may_show(a, len(sig)):                                                   # hidden unless the read is due (rule 2026-12-14)
+            print(f"\n===== signals logged: {len(sig)} of {READ_AT} (outcomes hidden) =====")
             return done(a, days)
         print(f"\n===== signals logged: {len(sig)} (plus {len(full) - len(sig)} dropped at the scorecard) -> live_signals.csv =====")
         cols = [c for c in ["signal_day", "ticker", "leader", "entry_day", "entry", "days_so_far", "close_d1", "close_d5", "latest_close", "ctl_latest_close", "best_so_far", "worst_so_far"] if c in sig.columns]

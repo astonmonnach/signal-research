@@ -20,3 +20,12 @@ FULC,2026-12-15,split,0.033333,SLTE,"8-K 11 Dec 2026 (d196750dex991.htm): 1-for-
 ORI,2027-01-04,special_dividend,1.5,CASH,"8-K 10 Dec 2026 (ori-20261210.htm): $1.50 special cash dividend, record 4 Jan 2027, paid 18 Jan 2027; ex-date not stated (T+1: record date, inference); 15% US withholding for UK holders"
 GMHS,2026-12-14,split,0.1,GMHS,6-K 10 Dec 2026: 1-for-10 consolidation effective 14 Dec (AVOID register; reader C)
 BGL,2026-12-15,split,0.05,BGL,6-K 11 Dec 2026: 1-for-20 consolidation effective 15 Dec (AVOID register; reader C)
+OPTT,2026-12-14,split,0.151515,OPTT,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-6.6 effective 14 Dec
+ZCMD,2026-12-14,split,0.012048,ZCMD,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-83 effective 14 Dec
+DGNX,2026-12-14,split,0.1,DGNX,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-10 effective 14 Dec
+CETX,2026-12-11,split,0.166667,CETX,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-6 effective 11 Dec
+AIFC,2026-12-10,split,0.025,AIFC,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-40 effective 10 Dec
+PRZO,2026-12-09,split,0.05,PRZO,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-20 effective 9 Dec
+TGE,2026-12-09,split,0.066667,TGE,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-15 effective 9 Dec
+RC,2026-12-08,split,0.1,RC,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-10 effective 8 Dec
+APRE,2026-12-08,split,0.125,APRE,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-8 effective 8 Dec

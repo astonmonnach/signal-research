@@ -201,6 +201,22 @@ def fp2_count(rows, signal):
 DOMINO = ROOT / "research" / "domino"
 
 
+SPLITS_FROM = dt.date(2026, 12, 8)      # rule 2026-12-14; earlier splits were logged by hand when a price gap was flagged
+
+
+def split_problems(feed, logged, followed, since=SPLITS_FROM):
+    """Rule 2026-12-14 (OPTT): Yahoo can lag a reverse split, which reads as a jump (OPTT's 1-for-6.6 read as +330%).
+    Every split in research/domino/splits_recent.csv on a name in our ledgers, register or calls needs a split row in
+    ledger/corporate_actions.csv within 7 days of the feed's date (a ticker change can move it by a day or more)."""
+    have = [(r["ticker"], dt.date.fromisoformat(r["ex_date"])) for r in logged if r["kind"] == "split"]
+    out = []
+    for r in feed:
+        d = dt.date.fromisoformat(r["execution_date"])
+        if d >= since and r["ticker"] in followed and not any(t == r["ticker"] and abs((x - d).days) <= 7 for t, x in have):
+            out.append(f"{r['ticker']}: split {r['split_from']} to {r['split_to']} on {d} is missing from ledger/corporate_actions.csv (rule 2026-12-14)")
+    return out
+
+
 def domino_count(rows):
     """Signals that count towards DOMINO-1's 60. Stocks dropped at the scorecard are logged too, and don't count."""
     return sum(r["passes"] == "True" for r in rows)
@@ -271,6 +287,9 @@ def main():
               "domino1": domino_count(list(csv.DictReader(open(DOMINO / "live_signals.csv", encoding="utf-8"))))}
     found += prereg_problems(reads, counts, dt.date.today())
     found += domino_stale((DOMINO / "scanned_to.txt").read_text(encoding="utf-8").strip(), dt.date.today())
+    read = lambda *q: list(csv.DictReader(open(ROOT.joinpath(*q), encoding="utf-8")))
+    followed = {r["ticker"].upper() for q in ("avoid_register.csv", "ledger.csv", "manual_calls.csv") for r in read("ledger", q)} | {c["ticker"].upper() for c in calls}
+    found += split_problems(read("research", "domino", "splits_recent.csv"), read("ledger", "corporate_actions.csv"), followed)
     found += triage_coverage_problems(_dated_texts(ROOT / "watch" / "market"), _dated_texts(ROOT / "watch" / "digests", "-triage"))
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")
     sys.exit(1 if found else 0)

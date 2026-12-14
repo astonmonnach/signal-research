@@ -162,3 +162,15 @@ def test_big_insider_buy_needs_a_triage_line_within_a_week():
     assert ct.triage_coverage_problems(scans, {dt.date(2026, 12, 8): "FIVN: dismissed"}) == []
     assert len(ct.triage_coverage_problems(scans, {dt.date(2026, 12, 9): "FIVN: late"})) == 1   # outside the week
     assert ct.triage_coverage_problems({dt.date(2026, 11, 30): scan}, {}) == []                # before the rule
+
+
+def test_split_on_a_followed_name_must_be_logged():
+    """Rule 2026-12-14 (OPTT): the feed had the 1-for-6.6, corporate_actions.csv did not, and Yahoo had not adjusted."""
+    import datetime as dt
+    import check_triggers as ct
+    feed = [dict(execution_date="2026-12-14", ticker="OPTT", split_from="6.6", split_to="1.0"),
+            dict(execution_date="2026-12-14", ticker="NOBODY", split_from="10.0", split_to="1.0"),
+            dict(execution_date="2026-11-02", ticker="OPTT", split_from="10.0", split_to="1.0")]
+    assert len(ct.split_problems(feed, [], {"OPTT"})) == 1                                       # not the unfollowed or the old one
+    assert ct.split_problems(feed, [dict(ticker="OPTT", ex_date="2026-12-15", kind="split")], {"OPTT"}) == []
+    assert len(ct.split_problems(feed, [dict(ticker="OPTT", ex_date="2026-12-15", kind="spin_off")], {"OPTT"})) == 1
