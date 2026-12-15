@@ -2438,4 +2438,220 @@ DTEND;VALUE=DATE:20270116
 SUMMARY:PAVS: vote to raise authorised shares from 500M to 50B and issue shares for 51% of EvoNexus (AVOID register)
 DESCRIPTION:watch/market/2026-12-11.md
 END:VEVENT
+BEGIN:VEVENT
+UID:3464d43ff62326b0773e3c1f8af616ba@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:CALLS: public DOWN call #17 TE ends (20 trading days)
+DESCRIPTION:Marked from calls/marks.csv on the next run\; 14 Dec close 1.02 against the 1.30 entry (arith).
+END:VEVENT
+BEGIN:VEVENT
+UID:df5244c4fdf2c2aa941ee12247302f70@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:CALLS: public DOWN call #18 XGN ends (20 trading days)
+DESCRIPTION:Marked from calls/marks.csv on the next run.
+END:VEVENT
+BEGIN:VEVENT
+UID:d57e61fa7e26eaf51ab87645e2276fa0@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:MEDS: holder approval to issue past the 19.99% cap takes effect (about\; DOWN call #24)
+DESCRIPTION:DEF 14C filed 15 Dec: approval effective 20 calendar days after mailing (about 15 Dec)\, so about 4 Jan 2027. Covers the 1\,363\,672-share Axe Compute note at 1.00 (auto-converts on approval) and the May 2026 placement notes\, Series A preferred and warrants past the 19.99% cap. https://www.sec.gov/Archives/edgar/data/2030763/000149315226056723/formdef14c.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:f872a24ac387a777da42633f29414933@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:RFX: long-stop date of FirstCash's 675p Ramsdens takeover (T031)
+DESCRIPTION:Moved from 31 Dec on 8 Dec\; court hearing 14 Dec.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1b44b1937d7d60df247a0626ee26bb1@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:DJT: TAE merger expected to close (no later than)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1849635/000143774926039730/ex_1057909.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:39b594ca71c8db3923a9f6c593cbb206@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:HOWL: record date for the CVR pre-closing distribution (before the reverse split)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1785530/000119312526495909/d183689d8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:560e870f6a3d52e9ec3809bc71751476@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:SPWH: Bass Pro owner's $3.05 cash tender must start by about this date (10 business days after 14 Dec\, arith)
+DESCRIPTION:No HSR condition in Annex I\; $15.0M reverse fee if an antitrust restraint ends it. 14 Dec close $1.39 (unaffected). https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:987c429091b33a0633704bf11086583c@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:BCSF: record date for the $0.40 special dividend (paid 26 Jan)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1655050/000119312526495950/bcsf-ex99_1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:e59609bfcc91a22def75d0ca16470375@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:PERI: go-shop produced a rival non-binding cash bid (Excluded Party)\; Affle $11.70 vote at the AGM
+DESCRIPTION:6-K 14 Dec: https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:317b87504f82858eccea49b9c95b2833@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:TRMK/HWC: both special meetings on the all-stock merger (11am Central)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/36146/000114036126048033/ny20086943x1_defm14a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:1c6f396b38194531a81dfa46cb568d6c@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:CBNK/PEBO: special meetings on the merger (PEBO 10am\, CBNK 5pm Eastern)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1419536/000119312526495955/d157344ddefm14a.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:6d38b47944aff3081c603b3af5ba7524@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:BARK: Dutch tender ($9.50-10.50\, up to $5M) expires midnight New York
+DESCRIPTION:Odd lots first\; non-US holders expect 30% withholding. https://www.sec.gov/Archives/edgar/data/1819574/000114036126047914/ny20087596x1_exa1i.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:246628dae280066e689f42e4bfcc3a6a@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SPWH: outside date of the Bass Pro owner's $3.05 deal (11:59pm Eastern)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:1fac50bade67e8f75693212fbf4770b2@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:PRFX: AGM with S.H.N.'s proposals to remove the interim CEO and a director (proxy fight)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1801834/000107997326001615/ex_3.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:81cbc25151226f5d33235e268ce19589@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:BMM: C$30M bought-deal placement at $3.00 expected to close (supply)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1732379/000155485526002493/ex991_1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:3e056a9966aa1a61fc1335b6c57f2c8a@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:MEGL: 100-for-1 consolidation effective at the open (AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1881472/000149315226056578/ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:18e5698bccc99557b542aa29e9ad2a75@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:ALDFF: Nasdaq removal effective
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1354457/000135445726001191/aldfdelistreason.txt
+END:VEVENT
+BEGIN:VEVENT
+UID:2d7bb4c347dcd3d29917195cf8864bf3@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:RFL: deadline to tell the NYSE it will cure the under-$1 average (AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1713863/000121390026129319/ea0315361-8k_rafael.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:af47c4dcb90bca08842d9dcd422733a4@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:ENSC: reconvened annual meeting on the reverse split (adjourned for lack of votes\; AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1716947/000149315226056707/form8-k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:57bb40ad3e17f2572fdc5108688baebe@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:MGIH: EGM on moving to the BVI (AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1903995/000121390026129321/ea031523601ex99-1.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:de5ded263d8155868d60ca5077bb2555@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:TLWR: PIPE resale shelf due (about\; 30 days after the 8 Dec closing\, arith)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/2140859/000119312526496157/tlwr-20261208.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:f05dee13837be63ce94e207900a19397@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:USAR: company 60-day issuance lock-up ends (about\; after the $300M placement at $5.42)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:d24bc5f61d7242997536a52fa6ca99d6@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:WHF: Macquarie bridge facility matures (T003 expired 15 Dec)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1552198/000110465926135032/whf-20261201x8k.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:06e9cf90db9f2be7c6d5119cfb365230@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:NANO: lock-up on 61.4% of shares ends (earlier if $12 for 20 of 30 days\; AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/2101833/000110465926136981/tm2630216-5_424b3.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:2f566317dfca8882337bf33e18ea397f@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:NANO: HzO holders' lock-up ends (AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/2101833/000110465926136981/tm2630216-5_424b3.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e347b016f1d512ca9051686c69f0e2@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:NANO: reset PIPE warrant test (about\; up to 10M more warrants if VWAP is under the exercise price)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/2101833/000110465926136981/tm2630216-5_424b3.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:85a1cdd20525e9bc21024814af98944d@signal-lab
+DTSTAMP:20261209T190000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:GOAI: Nasdaq bid-price cure deadline (AVOID register)
+DESCRIPTION:https://www.sec.gov/Archives/edgar/data/1983736/000149315226056668/form8-k.htm
+END:VEVENT
 END:VCALENDAR

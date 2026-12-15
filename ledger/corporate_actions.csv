@@ -29,3 +29,6 @@ PRZO,2026-12-09,split,0.05,PRZO,market-data splits feed (Massive /stocks/v1/spli
 TGE,2026-12-09,split,0.066667,TGE,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-15 effective 9 Dec
 RC,2026-12-08,split,0.1,RC,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-10 effective 8 Dec
 APRE,2026-12-08,split,0.125,APRE,market-data splits feed (Massive /stocks/v1/splits) read 14 Dec 2026: 1-for-8 effective 8 Dec
+IVHI,2026-12-08,split,0.001,IVHI,market-data splits feed (Massive /stocks/v1/splits) read 15 Dec 2026: 1-for-1000 effective 8 Dec
+ACH,2026-12-15,split,0.033333,ACH,market-data splits feed (Massive /stocks/v1/splits) read 15 Dec 2026: 1-for-30 effective 15 Dec
+ACCH,2026-12-15,split,0.033333,ACCH,market-data splits feed (Massive /stocks/v1/splits) read 15 Dec 2026: 1-for-30 effective 15 Dec
