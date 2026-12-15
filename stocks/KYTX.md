@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $4.61 (2026-12-10, ledger)
-- **Since first found:** **-21.7%** (found 2026-10-28 via `linked_peer` at $5.89). From the next open $5.91: -22.0% vs IWM -6.5% = **-15.5 pts** vs IWM; direction 0, tracked only (42 days)
+- **Latest price:** $3.96 (2026-12-14, ledger)
+- **Since first found:** **-32.8%** (found 2026-10-28 via `linked_peer` at $5.89). From the next open $5.91: -33.0% vs IWM -7.6% = **-25.4 pts** vs IWM; direction 0, tracked only (46 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **Linked names:** ARTV -> RA Capital, holder and PIPE lead. ARTV -> Pinnacle Medicines (unlisted). ARTV ->…) ([note](../research/daily/2026-12-13.md))
 - **[2026-10-28](../scans/2026-10-28.md#new-setups)**: Logged as `linked_peer` (direction 0): ARTV named competitor (10-K) -- ARTV stopped AlloNK on 27 Oct; fludarabine read-across (inference); source: daily research 28 Oct (research/daily/2026-10-28.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 28 Oct 2026 (- **Reaction** (Yahoo closes): -30.7% on 27 Oct against XBI +2.9% and IWM +1.2%; volume about 12x the $2.98M…) ([note](../research/daily/2026-10-28.md))
 - **[2026-10-19](../scans/2026-10-19.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1994702/000149315226047551/0001493152-26-047551-index.htm))
 - **[2026-09-30](../scans/2026-09-30.md)**: Research: Discord stock calls, Oct–Nov 2025: graded against SPY (- The weekend calls (GME 10-25, BGIN and KYTX 10-26) enter at the 2025-10-27 open.) ([note](../research/discord-calls-graded-2026-09-30.md))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for KYTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -6.8% | +4.6% | $5.1M | $5.89 | $5.91 | $4.61 | -21.7% | -22.0% | -6.5% |  | 42 | live |
+| 2026-10-28 | `linked_peer` | 0 | -6.8% | +4.6% | $5.1M | $5.89 | $5.91 | $3.96 | -32.8% | -33.0% | -7.6% |  | 46 | live |

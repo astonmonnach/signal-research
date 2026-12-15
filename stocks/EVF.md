@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $4.81 (2026-12-11, ledger) · 1d +0.4%, 5d +1.1%, 20d -0.4% (market context, 2026-12-11)
-- **Since first found:** **+0.2%** (found 2026-12-09 via `activist_13d` at $4.80). From the next open $4.80: +0.2% vs IWM -2.1% = **+2.3 pts** vs IWM; direction +1 → excess +2.3% (1 days)
+- **Latest price:** $4.79 (2026-12-14, ledger) · 1d -0.4%, 5d +0.2%, 20d -0.8% (market context, 2026-12-14)
+- **Since first found:** **-0.2%** (found 2026-12-09 via `activist_13d` at $4.80). From the next open $4.80: -0.2% vs IWM -3.3% = **+3.1 pts** vs IWM; direction +1 → excess +3.1% (4 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `SCHEDULE 13D` ×2 9 Dec; +38 older (Aug – Oct 2026) first picked up
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **EVF** 13D (8 Dec, 20:07 ET): Saba's first, 5.86%, about $5.12M; Item 4 covers the "timing of any potential liquidation". ([triage](../watch/digests/2026-12-10-triage.md)) · Logged as `13d_activist` (direction 0): Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith); T035; source: daily research 10 Dec (research/daily/2026-12-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -1.0%, found day +0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1070732/000106299326006464/0001062993-26-006464-index.htm))
 
@@ -26,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for EVF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `activist_13d` | +1 | -1.0% | +0.6% | $530k | $4.80 | $4.80 | $4.81 | +0.2% | +0.2% | -2.1% | +2.3% | 1 | live |
-| 2026-12-10 | `13d_activist` | 0 | +0.0% | -0.2% | $541k | $4.79 | $4.77 | $4.81 | +0.4% | +0.8% |  |  | 0 | live |
+| 2026-12-09 | `activist_13d` | +1 | -1.0% | +0.6% | $530k | $4.80 | $4.80 | $4.79 | -0.2% | -0.2% | -3.3% | +3.1% | 4 | live |
+| 2026-12-10 | `13d_activist` | 0 | +0.0% | -0.2% | $541k | $4.79 | $4.77 | $4.79 | +0.0% | +0.4% | -1.1% |  | 3 | live |

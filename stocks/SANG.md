@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $4.68 (2026-12-10, ledger)
-- **Since first found:** **-1.9%** (found 2026-11-13 via `merger_arb` at $4.77). From the next open $4.75: -1.5% vs IWM -4.3% = **+2.9 pts** vs IWM; direction 0, tracked only (24 days)
+- **Latest price:** $4.94 (2026-12-14, ledger)
+- **Since first found:** **+3.6%** (found 2026-11-13 via `merger_arb` at $4.77). From the next open $4.75: +4.0% vs IWM -5.5% = **+9.5 pts** vs IWM; direction 0, tracked only (28 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan… (Business Wire, published Fri 11 Dec) ([release](http://www.businesswire.com/news/home/20261211622725/en/Sangoma-Technologies-Corporation-Obtains-Final-Court-Approval-and-All-Required-Regulatory-Approvals-for-Plan-of-Arrangement-with-BRC-Group-Holdings-Inc./?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-12-09](../scans/2026-12-09.md#press-releases)**: Press: Sangoma Technologies Corporation Obtains Shareholder Approval for Plan of Arrangement with BRC Group… (Business Wire, published Tue 8 Dec) ([release](http://www.businesswire.com/news/home/20261208179090/en/Sangoma-Technologies-Corporation-Obtains-Shareholder-Approval-for-Plan-of-Arrangement-with-BRC-Group-Holdings-Inc./?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Sangoma Technologies Corporation Files Management Information Circular Supplement (Business Wire, published Tue 1 Dec) ([release](http://www.businesswire.com/news/home/20261201838528/en/Sangoma-Technologies-Corporation-Files-Management-Information-Circular-Supplement/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-11-13](../scans/2026-11-13.md#triage-notes)**: Triage: **SANG**: BRC (B. Riley) arrangement, $4.925 cash plus 0.04767 RILY share, about $5.09 against $4.78 (6.5% gross, arith). ([triage](../watch/digests/2026-11-13-triage.md)) · Logged as `merger_arb` (direction 0): BRC (B. Riley) arrangement: $4.925 cash plus 0.04767 RILY share, about $5.09 vs $4.78 (6.5% gross, arith); vote 8 Dec, outside date 22 Jan 2027; lead, not read in full; source: daily research 13 Nov (research/daily/2026-11-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 13 Nov 2026 (- **SANG:** a 6.5% gross spread on B. Riley's cash-and-stock arrangement; vote 8 Dec. A lead, not read in…) ([note](../research/daily/2026-11-13.md))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for SANG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `merger_arb` | 0 | +6.7% | +0.0% | $256k | $4.77 | $4.75 | $4.68 | -1.9% | -1.5% | -4.3% |  | 24 | live |
+| 2026-11-13 | `merger_arb` | 0 | +6.7% | +0.0% | $256k | $4.77 | $4.75 | $4.94 | +3.6% | +4.0% | -5.5% |  | 28 | live |

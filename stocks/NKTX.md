@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $1.27 (2026-12-10, ledger)
-- **Since first found:** **-26.2%** (found 2026-10-28 via `linked_peer` at $1.72). From the next open $1.74: -27.0% vs IWM -6.5% = **-20.5 pts** vs IWM; direction 0, tracked only (42 days)
+- **Latest price:** $0.958 (2026-12-14, ledger)
+- **Since first found:** **-44.3%** (found 2026-10-28 via `linked_peer` at $1.72). From the next open $1.74: -44.9% vs IWM -7.6% = **-37.3 pts** vs IWM; direction 0, tracked only (46 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **Linked names:** ARTV -> RA Capital, holder and PIPE lead. ARTV -> Pinnacle Medicines (unlisted). ARTV ->…) ([note](../research/daily/2026-12-13.md))
 - **[2026-11-12](../scans/2026-11-12.md#triage-notes)**: Triage, dismissed: RXO 425 (podcast excerpt), VWAV non-binding LOI, ESLT contract (over $10B), NNDM AGM notice, LEU board seat, RLYB reverse split for a known merger… ([triage](../watch/digests/2026-11-12-triage.md))
 - **[2026-11-11](../scans/2026-11-11.md#press-releases)**: Press: Nkarta Presents Initial Safety Data for NKX019 in 40 Patients Across Five Autoimmune Diseases at ACR… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/11/3400583/0/en/nkarta-presents-initial-safety-data-for-nkx019-in-40-patients-across-five-autoimmune-diseases-at-acr-convergence-2026.html))
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Research: Tue 10 Nov 2026 (- **Linked names:** RA Capital (37.9%), GC Cell (12.3%, also the AlloNK licensor), Viking, Venrock, Leerink…) ([note](../research/daily/2026-11-10.md))
@@ -29,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for NKTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -2.3% | +1.2% | $2.0M | $1.72 | $1.74 | $1.27 | -26.2% | -27.0% | -6.5% |  | 42 | live |
+| 2026-10-28 | `linked_peer` | 0 | -2.3% | +1.2% | $2.0M | $1.72 | $1.74 | $0.958 | -44.3% | -44.9% | -7.6% |  | 46 | live |

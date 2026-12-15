@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $0.653 (2026-12-10, ledger)
-- **Since first found:** **-40.1%** (found 2026-11-06 via `activist_13d` at $1.09). From the next open $1.11: -41.2% vs IWM -4.8% = **-36.4 pts** vs IWM; direction +1 → excess -36.4% (31 days)
+- **Latest price:** $0.558 (2026-12-14, ledger)
+- **Since first found:** **-48.8%** (found 2026-11-06 via `activist_13d` at $1.09). From the next open $1.11: -49.7% vs IWM -6.0% = **-43.8 pts** vs IWM; direction +1 → excess -43.8% (35 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage, dismissed: AHNRF, SDA, VRAX, FBGL, PLTM, WQEY, LAES, SAIQ, HLP, VZLA, MATH, BAK, LSE, THH, AURE, HNNA, NWPX, MGNC, SSM, VMAR. ([triage](../watch/digests/2026-12-13-triage.md))
+- **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1071438/000129281426005512/bakcvm358oct26_6ka.htm))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1071438/000129281426005243/bakcvm358oct26_6k1.htm))
 - **[2026-11-10](../scans/2026-11-10.md#triage-notes)**: Triage: **BAK**: Slim family 6.5% of the Class A preferred, open-market buys 7 Oct to 5 Nov at $1.10-1.84 per ADS; the only 13D in Braskem's EDGAR history. ([triage](../watch/digests/2026-11-10-triage.md)) · Logged as `holder_buying` (direction 0): Slim family 13D (6.5% of Class A pref) bought 7 Oct-5 Nov at $1.10-1.84/ADS; debt restructuring may dilute; at the $1 line; tracked, no call; source: daily research 10 Nov (research/daily/2026-11-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 10 Nov 2026 (- **BAK (Braskem ADS):** the Slim family's first 13D, 6.5% of the Class A preferred, bought in the open…) ([note](../research/daily/2026-11-10.md))
 - **[2026-11-06](../scans/2026-11-06.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -8.6%, found day +2.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1071438/000092189526002956/0000921895-26-002956-index.htm))
@@ -27,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for BAK ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -8.6% | +2.8% | $4.5M | $1.09 | $1.11 | $0.653 | -40.1% | -41.2% | -4.8% | -36.4% | 31 | live |
-| 2026-11-10 | `holder_buying` | 0 | -4.3% | -0.9% | $4.2M | $1.11 | $1.08 | $0.653 | -41.2% | -39.5% | -6.7% |  | 29 | live |
+| 2026-11-06 | `activist_13d` | +1 | -8.6% | +2.8% | $4.5M | $1.09 | $1.11 | $0.558 | -48.8% | -49.7% | -6.0% | -43.8% | 35 | live |
+| 2026-11-10 | `holder_buying` | 0 | -4.3% | -0.9% | $4.2M | $1.11 | $1.08 | $0.558 | -49.7% | -48.3% | -7.8% |  | 33 | live |

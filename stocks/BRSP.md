@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $3.29 (2026-12-11, market context) · 1d +2.5%, 5d +0.6%, 20d +5.5% (market context, 2026-12-11)
-- **Since first found:** **-20.4%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -17.9% vs IWM -5.7% = **-12.2 pts** vs IWM; direction +1 → excess -12.2% (71 days)
+- **Latest price:** $3.19 (2026-12-14, ledger) · 1d -3.0%, 5d -0.9%, 20d -0.6% (market context, 2026-12-14)
+- **Since first found:** **-20.8%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -18.4% vs IWM -6.9% = **-11.5 pts** vs IWM; direction +1 → excess -11.5% (75 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.6% vs peer median -2.4%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (self 5d -0.9% vs peer median -2.0%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for BRSP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.21 | -20.4% | -17.9% | -5.7% | -12.2% | 71 | live |
-| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.5% | $7.0M | $3.30 | $3.31 | $3.21 | -2.7% | -3.0% | -2.4% |  | 1 | live |
+| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.19 | -20.8% | -18.4% | -6.9% | -11.5% | 75 | live |
+| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.5% | $7.0M | $3.30 | $3.31 | $3.19 | -3.3% | -3.6% | -3.5% |  | 5 | live |

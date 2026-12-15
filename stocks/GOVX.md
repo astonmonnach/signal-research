@@ -24,9 +24,9 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $3.02 (2026-12-10, ledger)
-- **Since first found:** **-60.7%** (found 2026-10-04 via `setup_supply_deficiency` at $7.68). From the next open $7.92: -61.9% vs IWM -6.3% = **-55.5 pts** vs IWM; direction 0, tracked only (66 days)
-  - 5 more ledger rows: see Performance since found
+- **Latest price:** $2.50 (2026-12-14, ledger)
+- **Since first found:** **-67.5%** (found 2026-10-04 via `setup_supply_deficiency` at $7.68). From the next open $7.92: -68.4% vs IWM -7.5% = **-61.0 pts** vs IWM; direction 0, tracked only (70 days)
+  - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 4 Mar 2027: GOVX: 90-day lock-up on the 4 Dec offering ends (about)
@@ -36,6 +36,8 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md)) · Research: Research: Sun 13 Dec 2026 (- GRDX -> GOVX: Bowery nominee Manpreet Uppal sits on both boards. GOVX is an AVOID name and its own deal…) ([note](../research/daily/2026-12-13.md))
+- **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "at-the-market" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govx8k121026.htm)) · Market scan: 8-K trigger phrase "reverse stock split, lock-up" (reverse split) (5d before -11.2%, found day -16.8%) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000118518526005942/govxex1-1.htm))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **GOVX**: priced one-off at $3.408 (318%); lock-up to about 4 Mar 2027. Register update. ([triage](../watch/digests/2026-12-09-triage.md)) · Research: Research: Wed 9 Dec 2026 (- **Calendar added:** RFX 14 and 22 Dec, TRMD 18 Dec and 5 Jan, UROY 23 and 31 Jan, TMS 11 Dec, MNDO 10 Dec…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: IPO / offering priced (`424B4`) (5d before +262.9%, found day -51.1%) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000118518526005817/0001185185-26-005817-index.htm))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +19.9%, found day +4.8%) ([filing](https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/govx8k112726.htm))
@@ -51,9 +53,10 @@ Every [ledger](../ledger/LEDGER.md) row for GOVX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -10.6% | -0.6% | $111k ⚠ | $7.68 | $7.92 | $3.02 | -60.7% | -61.9% | -6.3% |  | 66 | live |
-| 2026-10-27 | `8k_reverse_split` | -1 | -14.9% | +3.6% | $273k | $4.82 | $4.97 | $3.02 | -37.4% | -39.2% | -5.8% | +33.4% | 43 | live |
-| 2026-11-04 | `share_registration` | -1 | -18.4% | +2.4% | $62k ⚠ | $4.03 | $4.03 | $3.02 | -25.1% | -25.1% | -6.9% | +18.2% | 35 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -46.4% | -5.6% | $127k ⚠ | $2.04 | $2.20 | $3.02 | +48.0% | +37.3% | -5.3% | -42.6% | 27 | live |
-| 2026-11-30 | `8k_reverse_split` | -1 | +19.9% | +4.8% | $1.3M | $2.40 | $2.35 | $3.02 | +25.8% | +28.5% | -3.7% | -32.2% | 9 | live |
-| 2026-12-07 | `ipo_priced` | 0 | +262.9% | -51.1% | $10.8M | $4.06 | $4.01 | $3.02 | -25.6% | -24.7% | -2.9% |  | 2 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -10.6% | -0.6% | $111k ⚠ | $7.68 | $7.92 | $2.50 | -67.5% | -68.4% | -7.5% |  | 70 | live |
+| 2026-10-27 | `8k_reverse_split` | -1 | -14.9% | +3.6% | $273k | $4.82 | $4.97 | $2.50 | -48.2% | -49.7% | -6.9% | +42.8% | 47 | live |
+| 2026-11-04 | `share_registration` | -1 | -18.4% | +2.4% | $62k ⚠ | $4.03 | $4.03 | $2.50 | -38.0% | -38.0% | -8.1% | +29.9% | 39 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -46.4% | -5.6% | $127k ⚠ | $2.04 | $2.20 | $2.50 | +22.6% | +13.6% | -6.5% | -20.1% | 31 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +19.9% | +4.8% | $1.3M | $2.40 | $2.35 | $2.50 | +4.2% | +6.4% | -4.8% | -11.2% | 13 | live |
+| 2026-12-07 | `ipo_priced` | 0 | +262.9% | -51.1% | $10.8M | $4.06 | $4.01 | $2.50 | -38.4% | -37.7% | -4.1% |  | 6 | live |
+| 2026-12-10 | `8k_reverse_split` | -1 | -11.2% | -16.8% | $11.1M | $3.02 | $2.90 | $2.50 | -17.2% | -13.8% | -1.1% | +12.7% | 3 | live |

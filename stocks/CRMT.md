@@ -6,11 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `distress_avoid` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $0.330 (2026-12-10, ledger) · 1d -5.6%, 5d +36.9%, 20d  (market context, 2026-12-10)
-- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +101.0% vs IWM -3.7% = **+104.6 pts** vs IWM; direction +1 → excess +104.6% (9 days)
+- **Latest price:** $0.320 (2026-12-11, ledger) · 1d -3.0%, 5d +0.0%, 20d  (market context, 2026-12-11)
+- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +94.9% vs IWM -4.8% = **+99.7 pts** vs IWM; direction +1 → excess +99.7% (10 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CRMT +36.9% 5d vs peer median +2.0%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-10)
-  - warning: only 8 daily bars (new listing?)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-11)
+  - warning: only 9 daily bars (new listing?)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 21 Feb 2027: CRMT: sale deadline under the Chapter 11 plan ($2.5M for common holders; AVOID register)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -19,6 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md)) · Research: Daily gainers, second read at 42 sessions: what happened next (checked 13 Dec 2026) (- **409 clean rows.** 11 left out: no Yahoo bar on the day or before it (CRMT twice, KPTI, ADIL, MERC, TGHL…) ([note](../research/movers/outcomes-2026-12-13.md))
+- **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000162828026078555/0001628280-26-078555-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `8-K` 3 Dec
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/exh_991.htm))
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `8-K/A` 25 Nov
@@ -48,7 +50,7 @@ Every [ledger](../ledger/LEDGER.md) row for CRMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% | +104.6% | 9 | live |
-| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% |  | 9 | live |
-| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% | +104.6% | 9 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.330 |  | +101.0% | -3.7% | +104.6% | 9 | live |
+| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.8% | +99.7% | 10 | live |
+| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.8% |  | 10 | live |
+| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.8% | +99.7% | 10 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.8% | +99.7% | 10 | live |

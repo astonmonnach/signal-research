@@ -94,10 +94,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-30 (X post 30 Sep); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $253.00 (2026-12-11, market context) · 1d +0.0%, 5d +77.4%, 20d +138.4% (market context, 2026-12-11)
-- **Since first found:** **+41.4%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +41.1% vs IWM -4.8% = **+45.9 pts** vs IWM; direction 0, tracked only (70 days). Includes +0.44619 THRM (spin)
+- **Latest price:** $252.95 (2026-12-14, ledger) · 1d -0.0%, 5d +33.8%, 20d +86.5% (market context, 2026-12-14)
+- **Since first found:** **+41.6%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +41.2% vs IWM -5.9% = **+47.1 pts** vs IWM; direction 0, tracked only (74 days). Includes +0.44619 THRM (spin)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: MOD +77.4% 5d vs peer median -5.2%; peers didn't move with it | missed_peer_move: peer median -5.2% 5d vs MOD +77.4%; peers moved, it didn't. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** solo_move: MOD +33.8% 5d vs peer median -2.3%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -105,6 +105,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#press-releases)**: Press: $HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Modexus Solutions, Inc. (NYSE: MOD) (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420402/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-modexus-solutions-inc-nyse-mod.html))
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **MOD** 8-K 1.01: the Samsung terms (a $525M fee each way, End Date 8 Dec 2027). It closed at $251.00, a 6.5% gap (arith). Over $10B; tracked. ([triage](../watch/digests/2026-12-10-triage.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **MOD**: Samsung "$267.35 in cash", about $14.5B, mid-2027 close, $525M fees both ways. +32.6% and +8.2% already; over $10B. ([triage](../watch/digests/2026-12-09-triage.md)) · Market scan: 8-K trigger phrase "agreement and plan of merger, strategic alternatives, reverse stock split, tender offer" (8k merger agreement) (5d before +40.8%, found day +22.7%) ([filing](https://www.sec.gov/Archives/edgar/data/67347/000110465926135799/tm2631533d1_8k.htm)) · Filings: `DEFA14A` ×6 9 Dec, `8-K` 9 Dec · Research: Research: Wed 9 Dec 2026 (- **MOD:** Samsung pays "$267.35 in cash" (about $14.5B, mid-2027). Already +43% in two days; over $10B…) ([note](../research/daily/2026-12-09.md))
 - **[2026-11-19](../scans/2026-11-19.md#triage-notes)**: Triage: **MOD** (watchlist): investor day under the new name Modexus; FY29 revenue $5.7-7.7B and a $500M buyback; +6.3% on 18 Nov to $137.88. ([triage](../watch/digests/2026-11-19-triage.md)) · Press: Modexus Solutions Outlines Next Phase of Growth and Introduces New Long-Term Financial Targets at 2026… (PR Newswire, published Wed 18 Nov) ([release](https://www.prnewswire.com/news-releases/modexus-solutions-outlines-next-phase-of-growth-and-introduces-new-long-term-financial-targets-at-2026-investor-day-302943173.html)) · Filings: `8-K` 18 Nov, `4` 17 Nov
@@ -136,12 +137,12 @@ Every [ledger](../ledger/LEDGER.md) row for MOD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-30 | `idea_merger` | 0 | -6.2% | +1.9% | $249.7M | $187.20 | $187.65 | $253.00 | +41.4% | +41.1% | -4.8% |  | 70 | live |
-| 2026-10-05 | `longterm_research` | 0 | -10.0% | +2.6% | $251.6M | $182.91 | $188.00 | $253.00 | +38.3% | +34.6% | -7.1% |  | 65 | live |
-| 2026-10-07 | `8k_merger_agreement` | 0 | +3.4% | -0.2% | $257.5M | $189.44 | $185.66 | $253.00 | +33.5% | +36.3% | -4.4% |  | 63 | live |
-| 2026-11-03 | `8k_spin_off` | 0 | -5.3% | +1.7% | $227.1M | $125.45 | $115.50 | $253.00 | +101.7% | +119.0% | -7.0% |  | 36 | live |
-| 2026-11-16 | `8k_spin_off` | 0 | +40.4% | -3.8% | $317.2M | $130.55 | $133.12 | $253.00 | +93.8% | +90.0% | -2.9% |  | 23 | live |
-| 2026-11-18 | `8k_spin_off` | 0 | +25.9% | +6.3% | $337.0M | $137.88 | $139.94 | $253.00 | +83.5% | +80.8% | -2.6% |  | 21 | live |
-| 2026-12-09 | `8k_merger_agreement` | 0 | +40.8% | +22.7% | $823.2M | $251.00 | $251.34 | $253.00 | +0.8% | +0.7% | -2.1% |  | 0 | live |
+| 2026-09-30 | `idea_merger` | 0 | -6.2% | +1.9% | $249.7M | $187.20 | $187.65 | $252.95 | +41.6% | +41.2% | -5.9% |  | 74 | live |
+| 2026-10-05 | `longterm_research` | 0 | -10.0% | +2.6% | $251.6M | $182.91 | $188.00 | $252.95 | +38.3% | +34.5% | -8.3% |  | 69 | live |
+| 2026-10-07 | `8k_merger_agreement` | 0 | +3.4% | -0.2% | $257.5M | $189.44 | $185.66 | $252.95 | +33.5% | +36.2% | -5.6% |  | 67 | live |
+| 2026-11-03 | `8k_spin_off` | 0 | -5.3% | +1.7% | $227.1M | $125.45 | $115.50 | $252.95 | +101.6% | +119.0% | -8.2% |  | 40 | live |
+| 2026-11-16 | `8k_spin_off` | 0 | +40.4% | -3.8% | $317.2M | $130.55 | $133.12 | $252.95 | +93.8% | +90.0% | -4.1% |  | 27 | live |
+| 2026-11-18 | `8k_spin_off` | 0 | +25.9% | +6.3% | $337.0M | $137.88 | $139.94 | $252.95 | +83.5% | +80.8% | -3.8% |  | 25 | live |
+| 2026-12-09 | `8k_merger_agreement` | 0 | +40.8% | +22.7% | $823.2M | $251.00 | $251.34 | $252.95 | +0.8% | +0.6% | -3.3% |  | 4 | live |
 
 _Corporate-action adjustment: +0.44619 THRM (spin)._

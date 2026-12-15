@@ -6,17 +6,20 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $29.30 (2026-12-11, market context) · 1d +1.1%, 5d -0.8%, 20d +3.5% (market context, 2026-12-11)
-- **Since first found:** **+1.2%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +0.9% vs IWM -7.1% = **+8.0 pts** vs IWM; direction 0, tracked only (65 days)
-  - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.8% vs peer median -0.9%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-11)
-- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
+- **Latest price:** $29.25 (2026-12-14, ledger) · 1d -0.2%, 5d -1.0%, 20d +2.9% (market context, 2026-12-14)
+- **Since first found:** **+2.1%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +1.8% vs IWM -8.3% = **+10.1 pts** vs IWM; direction 0, tracked only (69 days)
+  - 3 more ledger rows: see Performance since found
+- **Peers / sympathy:** missed_peer_move: peer median -5.3% 5d vs RXO -1.0%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Tue 12 Jan 2027: RXO: special meeting on the C.H. Robinson merger (record date 7 Dec; mix worth $29.49 against $29.30 on 11 Dec, arith)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **RXO.** The DEFM14A sets the vote for 12 Jan. The standard mix is worth $29.49 against $29.30 (0.6%, arith). ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `DEFM14A` ×2 10 Dec
+- **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: merger vote (`DEFM14A`) (5d before +0.9%, found day -1.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#watchlist-filings)**: Filings: `425` 2 Dec
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: **RXO** (watchlist) 425: CHRW refiled under HSR ("to give the US government more time"), keeping H1 2027 timing. ([triage](../watch/digests/2026-11-21-triage.md)) · Filings: `425` 20 Nov
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **MG**, **LCII**, **RXO**: proxy supplement, CFO retention bonus, CFO social post. Nothing new. LCII votes 18 Nov. ([triage](../watch/digests/2026-11-17-triage.md)) · Filings: `425` 13 Nov
@@ -34,6 +37,7 @@ Every [ledger](../ledger/LEDGER.md) row for RXO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.99 | +1.2% | +0.9% | -7.1% |  | 65 | live |
-| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.99 | +1.2% | +0.9% | -7.1% | +8.0% | 65 | live |
-| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $28.99 | +1.6% | +2.3% | -5.1% |  | 64 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.25 | +2.1% | +1.8% | -8.3% |  | 69 | live |
+| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.25 | +2.1% | +1.8% | -8.3% | +10.1% | 69 | live |
+| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $29.25 | +2.5% | +3.2% | -6.2% |  | 68 | live |
+| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $29.25 | +0.9% | +0.5% | -1.1% |  | 3 | live |

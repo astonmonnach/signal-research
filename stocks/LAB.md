@@ -7,8 +7,8 @@ _Deep dive pending._
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
 - **Latest price:** $19.95 (2026-11-18, ledger)
-- **Since first found:** **-8.2%** (found 2026-11-16 via `8k_merger_agreement` at $21.73). From the next open $21.12: -5.5% vs IWM -2.9% = **-2.6 pts** vs IWM; direction 0, tracked only (1 days)
-  - 4 more ledger rows: see Performance since found
+- **Since first found:** **-8.2%** (found 2026-11-16 via `8k_merger_agreement` at $21.73). From the next open $21.12: -5.5% vs IWM -4.1% = **-1.4 pts** vs IWM; direction 0, tracked only (1 days)
+  - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **LAB** (10 Dec, $829,753): Casdin received merger shares and bought 35,000 in the market. TF1 fails. Note. ([triage](../watch/digests/2026-12-13-triage.md)) · Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md))
+- **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before -18.9%, found day +5.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm)) · Market scan: 8-K trigger phrase "auditor change (Item 4.01)" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008421/0000919574-26-008421-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008423/0000919574-26-008423-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **LAB/TRLN**: Casdin $1.60M before the 7 Dec CVR record date; a conflicted deal party. Conditional AVOID stands. ([triage](../watch/digests/2026-12-09-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **LAB**: the Treeline merger completed on 8 Dec; trades as **TRLN** from 9 Dec. The conditional AVOID is now live. ([triage](../watch/digests/2026-12-08-triage.md)) · Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -18.9%, found day +5.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526490415/d11490d8k.htm)) · Research: Research: Tue 8 Dec 2026 (**Headline:** A catch-up run covering the Thursday 3 Dec and Friday 4 Dec filings. There is no new public…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008383/0000919574-26-008383-index.htm)) · Calendar: LAB: CVR special dividend record date (paid 11 Dec if the Treeline merger closes; AVOID register) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: LAB: expected CVR record date (Treeline merger) ([calendar](../calendar/catalyst-dates.ics))
@@ -41,8 +43,9 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +11.2% | -12.2% | $531k | $21.73 | $21.12 | $19.95 | -8.2% | -5.5% | -2.9% |  | 1 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +11.2% | -12.2% | $531k | $21.73 | $21.12 | $19.95 | -8.2% | -5.5% | -4.1% |  | 1 | live |
 | 2026-11-19 | `8k_reverse_split` | -1 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
 | 2026-11-25 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
 | 2026-12-01 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
 | 2026-12-08 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |
+| 2026-12-10 | `8k_merger_agreement` | 0 | -18.9% | +5.7% | $637k | $19.95 |  | $19.95 |  |  |  |  |  | pending |

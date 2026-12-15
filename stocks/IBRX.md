@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $4.58 (2026-12-10, ledger)
-- **Since first found:** **-48.0%** (found 2026-10-28 via `linked_peer` at $8.81). From the next open $8.75: -47.7% vs IWM -6.5% = **-41.2 pts** vs IWM; direction 0, tracked only (42 days)
+- **Latest price:** $4.41 (2026-12-14, ledger)
+- **Since first found:** **-49.9%** (found 2026-10-28 via `linked_peer` at $8.81). From the next open $8.75: -49.6% vs IWM -7.6% = **-42.0 pts** vs IWM; direction 0, tracked only (46 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **Linked names:** ARTV -> RA Capital, holder and PIPE lead. ARTV -> Pinnacle Medicines (unlisted). ARTV ->…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1326110/000119312526485721/0001193125-26-485721-index.htm)) · Triage, dismissed: AXM (Flex spin-off, no dates), BTCS (tender for unlisted preferred), ARX (1.76% spread, vote decided), FJDI, LGHL, AVZO/RLYB, NG, ZSTK, NCEL, DSGR… ([triage](../watch/digests/2026-12-02-triage.md))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -6.6%, found day -0.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1326110/000119312526483057/d194503d8k.htm))
 - **[2026-11-30](../scans/2026-11-30.md#press-releases)**: Press: ImmunityBio Announces Submission of Supplemental BLA to FDA for ANKTIVA Plus BCG as First-Line Treatment for… (Business Wire) ([release](http://www.businesswire.com/news/home/20261130442985/en/ImmunityBio-Announces-Submission-of-Supplemental-BLA-to-FDA-for-ANKTIVA-Plus-BCG-as-First-Line-Treatment-for-BCG-Na%C3%AFve-Non-Muscle-Invasive-Bladder-Cancer/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
@@ -36,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for IBRX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -1.6% | +2.1% | $144.7M | $8.81 | $8.75 | $4.58 | -48.0% | -47.7% | -6.5% |  | 42 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | -6.6% | -0.4% | $91.1M | $5.60 | $5.57 | $4.58 | -18.2% | -17.9% | -4.1% |  | 8 | live |
+| 2026-10-28 | `linked_peer` | 0 | -1.6% | +2.1% | $144.7M | $8.81 | $8.75 | $4.41 | -49.9% | -49.6% | -7.6% |  | 46 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | -6.6% | -0.4% | $91.1M | $5.60 | $5.57 | $4.41 | -21.2% | -20.9% | -5.2% |  | 12 | live |

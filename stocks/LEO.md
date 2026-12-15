@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $5.66 (2026-12-11, ledger)
-- **Since first found:** **-4.4%** (found 2026-10-27 via `holder_buying` at $5.92). From the next open $5.92: -4.4% vs IWM -5.8% = **+1.4 pts** vs IWM; direction 0, tracked only (44 days)
+- **Latest price:** $5.66 (2026-12-14, ledger)
+- **Since first found:** **-4.4%** (found 2026-10-27 via `holder_buying` at $5.92). From the next open $5.92: -4.4% vs IWM -6.9% = **+2.5 pts** vs IWM; direction 0, tracked only (47 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,7 +16,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **LEO**: Saba, in a closed-end municipal fund, $372,371. Dismissed. ([triage](../watch/digests/2026-12-10-triage.md)) · Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **LEO** (Saba in a municipal fund), **API** and **LEE** (plan boxes ticked): dismissed. ([triage](../watch/digests/2026-12-13-triage.md))
+- **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000536/0001510281-26-000536-index.htm))
+- **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **LEO**: Saba, in a closed-end municipal fund, $372,371. Dismissed. ([triage](../watch/digests/2026-12-10-triage.md)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000529/0001510281-26-000529-index.htm)) · Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000525/0001510281-26-000525-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000522/0001510281-26-000522-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000476/0001510281-26-000476-index.htm))
@@ -41,4 +43,4 @@ Every [ledger](../ledger/LEDGER.md) row for LEO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `holder_buying` | 0 | +3.0% | +1.4% | $1.8M | $5.92 | $5.92 | $5.66 | -4.4% | -4.4% | -5.8% |  | 44 | live |
+| 2026-10-27 | `holder_buying` | 0 | +3.0% | +1.4% | $1.8M | $5.92 | $5.92 | $5.66 | -4.4% | -4.4% | -6.9% |  | 47 | live |

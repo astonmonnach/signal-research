@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_deep_dive` logged 2026-10-08 (daily research 8 Oct (research/daily/2026-10-08.md))
-- **Latest price:** $5.23 (2026-12-11, market context) · 1d +2.4%, 5d -0.2%, 20d +0.2% (market context, 2026-12-11)
-- **Since first found:** **+20.8%** (found 2026-10-05 via `activist_13d` at $4.23). From the next open $4.30: +18.8% vs IWM -7.1% = **+26.0 pts** vs IWM; direction +1 → excess +26.0% (65 days)
+- **Latest price:** $5.39 (2026-12-14, ledger) · 1d +3.1%, 5d +3.9%, 20d +1.7% (market context, 2026-12-14)
+- **Since first found:** **+27.4%** (found 2026-10-05 via `activist_13d` at $4.23). From the next open $4.30: +25.4% vs IWM -8.3% = **+33.6 pts** vs IWM; direction +1 → excess +33.6% (69 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.2% vs peer median -2.4%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (self 5d +3.9% vs peer median -2.0%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -35,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for ESRT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `activist_13d` | +1 | +1.5% | +1.4% | $22.0M | $4.23 | $4.30 | $5.11 | +20.8% | +18.8% | -7.1% | +26.0% | 65 | live |
-| 2026-10-08 | `activist_deep_dive` | 0 | +10.9% | +2.5% | $22.7M | $4.58 | $4.57 | $5.11 | +11.6% | +11.8% | -5.1% |  | 62 | live |
+| 2026-10-05 | `activist_13d` | +1 | +1.5% | +1.4% | $22.0M | $4.23 | $4.30 | $5.39 | +27.4% | +25.4% | -8.3% | +33.6% | 69 | live |
+| 2026-10-08 | `activist_deep_dive` | 0 | +10.9% | +2.5% | $22.7M | $4.58 | $4.57 | $5.39 | +17.7% | +17.9% | -6.2% |  | 66 | live |

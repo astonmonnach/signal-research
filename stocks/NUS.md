@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_merger_agreement` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $5.28 (2026-12-11, market context) · 1d +1.1%, 5d +37.9%, 20d +31.7% (market context, 2026-12-11)
-- **Since first found:** **+1.2%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.9% vs IWM -2.1% = **+4.0 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $5.19 (2026-12-14, ledger) · 1d -1.7%, 5d +40.3%, 20d +28.8% (market context, 2026-12-14)
+- **Since first found:** **+0.6%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.4% vs IWM -3.3% = **+4.6 pts** vs IWM; direction 0, tracked only (4 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NUS +37.9% 5d vs peer median -2.0%; peers didn't move with it. Peer groups: SIC 5122 (6) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NUS +40.3% 5d vs peer median -2.3%; peers didn't move with it. Peer groups: SIC 5122 (5) ([market context](../watch/context/latest.json), 2026-12-14)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#press-releases)**: Press: $HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Nu Skin Enterprises, Inc. (NYSE… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420400/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-nu-skin-enterprises-inc-nyse-nus.html))
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **NUS** DEFA14A, **PRTH** ($8.05 cash, 1.5% gap) and **BPAC** were dismissed. **DDI** and **MYPS** are under Calendar. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `DEFA14A` ×2 10 Dec, `4` ×2 10 Dec, `DEFA14A` ×20 9 Dec, `8-K` ×4 9 Dec; +48 older (May – Nov 2026) first picked up
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **NUS**: Sandlot Partners and the founders will take it private at "$5.30 per share in cash", which needs "holders of 66 2/3% of all of the… ([triage](../watch/digests/2026-12-10-triage.md)) · Press: Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises (Business Wire, published Wed 9 Dec) ([release](http://www.businesswire.com/news/home/20261209588949/en/Investment-Group-Led-by-Sandlot-Partners-and-Including-Nu-Skin-Founders-to-Acquire-Nu-Skin-Enterprises/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Logged as `8k_merger_agreement` (direction 0): Sandlot Partners and founders take-private at $5.30 cash; 2.7% gap at $5.16 (arith); two-thirds of all shares must approve; tracked; source: daily research 10 Dec (research/daily/2026-12-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 10 Dec 2026 (3. NUS: a take-private the market has already priced) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, strategic alternatives, reverse stock split, tender offer" (8k merger agreement) (5d before -11.3%, found day +42.9%) ([filing](https://www.sec.gov/Archives/edgar/data/1021561/000114036126047532/ef20087423_8k.htm))
 
@@ -27,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for NUS ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_merger_agreement` | 0 | -11.3% | +42.9% | $6.8M | $5.16 | $5.12 | $5.22 | +1.2% | +1.9% | -2.1% |  | 0 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | +32.0% | +1.2% | $7.5M | $5.22 |  | $5.22 |  |  |  |  |  | pending |
+| 2026-12-09 | `8k_merger_agreement` | 0 | -11.3% | +42.9% | $6.8M | $5.16 | $5.12 | $5.19 | +0.6% | +1.4% | -3.3% |  | 4 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | +32.0% | +1.2% | $7.5M | $5.22 | $5.20 | $5.19 | -0.6% | -0.2% | -1.1% |  | 3 | live |

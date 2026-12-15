@@ -101,19 +101,20 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $5.00 (2026-12-11, market context) · 1d +1.6%, 5d -6.9%, 20d -8.8% (market context, 2026-12-11)
-- **Since first found:** **-39.6%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -39.6% vs IWM -5.8% = **-33.9 pts** vs IWM; direction +1 → excess -33.9% (72 days)
+- **Latest price:** $4.78 (2026-12-14, ledger) · 1d -4.4%, 5d -9.1%, 20d -15.4% (market context, 2026-12-14)
+- **Since first found:** **-41.4%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -41.4% vs IWM -6.9% = **-34.5 pts** vs IWM; direction +1 → excess -34.5% (76 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 15 Dec 2026: RYAM: company promised a clear path forward in Q4 2026
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
+  - Wed 31 Mar 2027: RYAM: company targets the end of its strategic review in Q1 2027 (was a Q4 2026 'clear path forward')
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **RYAM:** strategic review now targets Q1 2027.) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 7 Dec
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -1.8%, found day -2.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1597672/000110465926135349/0001104659-26-135349-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **RYAM** (WATCH T001): review now "targeted to conclude in the first quarter of 2027"; board observers for Nantahala and Condire with a standstill. ([triage](../watch/digests/2026-12-02-triage.md)) · Filings: `8-K` 1 Dec · Research: Research: Wed 2 Dec 2026 (- **RYAM (WATCH T001):** the review is now "targeted to conclude in the first quarter of 2027", so the…) ([note](../research/daily/2026-12-02.md))
@@ -133,7 +134,7 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $4.92 | -39.6% | -39.6% | -5.8% | -33.9% | 72 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $4.92 | -28.8% | -21.4% | -7.0% | -14.3% | 36 | live |
-| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $4.92 | -5.4% | -5.4% | -4.1% | -1.3% | 8 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.8% | -2.0% | $6.8M | $5.26 | $5.28 | $4.92 | -6.5% | -6.8% | -2.9% | -3.9% | 2 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $4.78 | -41.4% | -41.4% | -6.9% | -34.5% | 76 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $4.78 | -30.8% | -23.6% | -8.2% | -15.5% | 40 | live |
+| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $4.78 | -8.1% | -8.1% | -5.2% | -2.8% | 12 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.8% | -2.0% | $6.8M | $5.26 | $5.28 | $4.78 | -9.1% | -9.5% | -4.1% | -5.4% | 6 | live |

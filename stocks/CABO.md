@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $1.47 (2026-12-10, ledger)
-- **Since first found:** **-73.1%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -72.5% vs IWM -6.2% = **-66.3 pts** vs IWM; direction 0, tracked only (38 days)
+- **Latest price:** $4.07 (2026-12-14, ledger)
+- **Since first found:** **-25.5%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -23.9% vs IWM -7.4% = **-16.6 pts** vs IWM; direction 0, tracked only (42 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: CoBank issues statement regarding ongoing litigation with Cable One (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/12/3420286/0/en/cobank-issues-statement-regarding-ongoing-litigation-with-cable-one.html))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **#10-13 ended, log-only (never posted on X):** IPW -26.4%, MVIS -33.3% and CABO -42.4%, right; GRRR +2.9%…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: No filings on IPW, CABO, XRPN, GCTS, TE or XGN. ([triage](../watch/digests/2026-11-25-triage.md))
@@ -32,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for CABO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `distress` | 0 | -5.2% | +2.6% | $8.5M | $5.46 | $5.35 | $1.47 | -73.1% | -72.5% | -6.2% |  | 38 | live |
+| 2026-11-01 | `distress` | 0 | -5.2% | +2.6% | $8.5M | $5.46 | $5.35 | $4.07 | -25.5% | -23.9% | -7.4% |  | 42 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.990 (2026-12-10, ledger)
-- **Since first found:** **-54.4%** (found 2026-10-28 via `linked_peer` at $2.17). From the next open $2.17: -54.4% vs IWM -6.5% = **-47.9 pts** vs IWM; direction 0, tracked only (42 days)
+- **Latest price:** $0.950 (2026-12-14, ledger)
+- **Since first found:** **-56.2%** (found 2026-10-28 via `linked_peer` at $2.17). From the next open $2.17: -56.2% vs IWM -7.6% = **-48.6 pts** vs IWM; direction 0, tracked only (46 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **Linked names:** ARTV -> RA Capital, holder and PIPE lead. ARTV -> Pinnacle Medicines (unlisted). ARTV ->…) ([note](../research/daily/2026-12-13.md))
 - **[2026-11-13](../scans/2026-11-13.md#triage-notes)**: Triage: **New AVOID register rows (17):** GCTS (public #16), SDOT, PROK, FATE, KLXE, NUAI, AIRO, XNDU, DGNX (takeable); BLNK, ICU, KITT, REKR, EYPT, LASE… ([triage](../watch/digests/2026-11-13-triage.md)) · Market scan: registration declared effective (`EFFECT`) (5d before -27.6%, found day -4.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1434316/999999999526003536/9999999995-26-003536-index.htm)) · Research: Research: Fri 13 Nov 2026 (- **AVOID register:** 19 new rows, 292 active. Only GCTS became public: SDOT and RETO are tiny, PROK sits a…) ([note](../research/daily/2026-11-13.md))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1434316/000119312526458736/0001193125-26-458736-index.htm))
 - **[2026-11-10](../scans/2026-11-10.md#press-releases)**: Press: Fate Therapeutics Presents New FT819 Data at ACR Convergence 2026 Highlighting Meaningful Clinical Responses… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/10/3399336/24675/en/fate-therapeutics-presents-new-ft819-data-at-acr-convergence-2026-highlighting-meaningful-clinical-responses-in-lupus-without-the-use-of-conditioning-chemotherapy.html))
@@ -30,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for FATE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | +0.5% | +4.8% | $2.6M | $2.17 | $2.17 | $0.990 | -54.4% | -54.4% | -6.5% |  | 42 | live |
-| 2026-11-13 | `registration_effective` | -1 | -27.6% | -4.5% | $2.9M | $1.28 | $1.27 | $0.990 | -22.7% | -22.1% | -4.3% | +17.7% | 24 | live |
+| 2026-10-28 | `linked_peer` | 0 | +0.5% | +4.8% | $2.6M | $2.17 | $2.17 | $0.950 | -56.2% | -56.2% | -7.6% |  | 46 | live |
+| 2026-11-13 | `registration_effective` | -1 | -27.6% | -4.5% | $2.9M | $1.28 | $1.27 | $0.950 | -25.8% | -25.2% | -5.5% | +19.7% | 28 | live |

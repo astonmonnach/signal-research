@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $334.70 (2026-12-11, market context) · 1d +0.3%, 5d +3.8%, 20d +6.3% (market context, 2026-12-11)
-- **Since first found:** **+7.2%** (found 2026-11-06 via `8k_spin_off` at $311.22). From the next open $312.01: +6.9% vs IWM -4.8% = **+11.7 pts** vs IWM; direction 0, tracked only (31 days)
-- **Peers / sympathy:** solo_move: MSGK +3.8% 5d vs peer median +0.3%; peers didn't move with it. Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Latest price:** $323.05 (2026-12-14, ledger) · 1d -3.5%, 5d -1.1%, 20d +2.7% (market context, 2026-12-14)
+- **Since first found:** **+3.8%** (found 2026-11-06 via `8k_spin_off` at $311.22). From the next open $312.01: +3.5% vs IWM -6.0% = **+9.5 pts** vs IWM; direction 0, tracked only (35 days)
+- **Peers / sympathy:** no flag (self 5d -1.1% vs peer median -4.5%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `4` ×18 10 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `8-K` 9 Dec
 - **[2026-12-08](../scans/2026-12-08.md)**: Calendar: MSGK: annual meeting (MSG Knickerbockers, formerly MSGS) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-10](../scans/2026-11-10.md#triage-notes)**: Triage: **MSGK** 8-K/10-Q (6 Nov): first results after the spin; buyback reauthorised ($184.6M left). T. ([triage](../watch/digests/2026-11-10-triage.md)) · Filings: `SCHEDULE 13G/A` ×2 6 Nov, `10-Q` 6 Nov, `8-K` 6 Nov; +32 older (May – Oct 2026) first picked up · Research: Every event, at its actual time (2026-10-26 MSGS +0.4 +1.1 -1.4 -1.1 +4.4 +2.6 +6.9 Rangers spin-off effective; MSGS becomes MSGK) ([note](../research/review/2026-11-10/EVENTS.md)) · Research: Research: Tue 10 Nov 2026 (- **Options record:** MSGK annual meeting (8 Dec): **smaller** (routine meeting, results already out). Three…) ([note](../research/daily/2026-11-10.md))
@@ -30,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for MSGK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `8k_spin_off` | 0 | +2.3% | -1.9% | $145.3M | $311.22 | $312.01 | $333.57 | +7.2% | +6.9% | -4.8% |  | 31 | live |
+| 2026-11-06 | `8k_spin_off` | 0 | +2.3% | -1.9% | $145.3M | $311.22 | $312.01 | $323.05 | +3.8% | +3.5% | -6.0% |  | 35 | live |

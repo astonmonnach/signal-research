@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `event_incident` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `insider_cluster` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $4.41 (2026-12-11, market context) · 1d -3.5%, 5d -4.3%, 20d +29.7% (market context, 2026-12-11)
-- **Since first found:** **-7.3%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -8.2% vs IWM -5.0% = **-3.2 pts** vs IWM; direction 0, tracked only (58 days)
+- **Latest price:** $4.27 (2026-12-14, ledger) · 1d -3.2%, 5d -7.2%, 20d +24.9% (market context, 2026-12-14)
+- **Since first found:** **-13.4%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -14.3% vs IWM -6.1% = **-8.1 pts** vs IWM; direction 0, tracked only (62 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -8.9% 5d vs BORR -4.3%; peers moved, it didn't. Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (self 5d -7.2% vs peer median -8.6%). Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **BORR** (11 Dec, $913,000): **a cashless option exercise** (M 550,000 at $1.66, S 379,525, P 550,000 at $1.66), not a buy. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **Rule 2026-12-13, insider rows (OIG, BORR, GAME):**) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **NE:** APMH Invest bought $35.9M to get back to 20.01% for governance rights. Already +6.4%. Tracked, no…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `4` 30 Nov · Research: Research: Tue 1 Dec 2026 (- **Insider buys (116 Form 4s, all read):** nothing to act on. WKHS, NMAD and VANI clusters fail our avoid…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1715497/000162828026076150/0001628280-26-076150-index.htm))
@@ -49,7 +50,7 @@ Every [ledger](../ledger/LEDGER.md) row for BORR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.57 | -7.3% | -8.2% | -5.0% |  | 58 | live |
-| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.57 | -4.8% | -8.6% | -3.4% | -5.2% | 57 | live |
-| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.57 | +15.4% | +15.4% | -5.0% |  | 44 | live |
-| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.57 | +15.4% | +16.3% | +0.3% |  | 15 | live |
+| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.27 | -13.4% | -14.3% | -6.1% |  | 62 | live |
+| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.27 | -11.0% | -14.6% | -4.5% | -10.1% | 61 | live |
+| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.27 | +7.8% | +7.8% | -6.1% |  | 48 | live |
+| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.27 | +7.8% | +8.7% | -0.9% |  | 19 | live |

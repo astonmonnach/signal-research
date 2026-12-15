@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $6.88 (2026-12-11, market context) · 1d -0.7%, 5d +5.2%, 20d -1.3% (market context, 2026-12-11)
-- **Since first found:** **-5.7%** (found 2026-10-12 via `insider_buy` at $7.35). From the next open $7.33: -5.5% vs IWM -5.0% = **-0.5 pts** vs IWM; direction 0, tracked only (58 days)
-- **Peers / sympathy:** missed_peer_move: peer median -5.4% 5d vs IMMR +5.2%; peers moved, it didn't. Peer groups: SIC 3577 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Latest price:** $7.09 (2026-12-14, ledger) · 1d +3.0%, 5d +9.1%, 20d +2.2% (market context, 2026-12-14)
+- **Since first found:** **-3.5%** (found 2026-10-12 via `insider_buy` at $7.35). From the next open $7.33: -3.3% vs IWM -6.1% = **+2.9 pts** vs IWM; direction 0, tracked only (62 days)
+- **Peers / sympathy:** no flag (self 5d +9.1% vs peer median -4.9%). Peer groups: SIC 3577 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage: **IMMR:** quarterly results, dividend raised to $0.10, buyback extended to Dec 2028 with $39.3M left. ([triage](../watch/digests/2026-12-14-triage.md)) · Filings: `10-Q` 14 Dec, `8-K` 14 Dec
 - **[2026-11-04](../scans/2026-11-04.md#watchlist-filings)**: Filings: `4` 2 Nov
 - **[2026-10-19](../scans/2026-10-19.md#watchlist-filings)**: Filings: +35 older (Mar – Oct 2026) first picked up
 - **[2026-10-12](../scans/2026-10-12.md#triage-notes)**: Triage: **IMMR** (market-wide, insider buys): chief executive Eric Singer bought 41,000 shares for $292,800 at $7.11 to $7.15 on 7 Oct. ([triage](../watch/digests/2026-10-12-triage.md)) · Logged as `insider_buy` (direction 0): CEO Singer bought 41,000 sh ($292,800) at $7.11-7.15 on 7 Oct; one insider, no cluster; tracked; source: daily research 12 Oct (research/daily/2026-10-12.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Mon 12 Oct 2026 (5. IMMR: the chief executive buys $292,800) ([note](../research/daily/2026-10-12.md))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for IMMR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_buy` | 0 | +0.5% | -1.1% | $3.1M | $7.35 | $7.33 | $6.93 | -5.7% | -5.5% | -5.0% |  | 58 | live |
+| 2026-10-12 | `insider_buy` | 0 | +0.5% | -1.1% | $3.1M | $7.35 | $7.33 | $7.09 | -3.5% | -3.3% | -6.1% |  | 62 | live |

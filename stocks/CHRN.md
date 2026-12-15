@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.41 (2026-12-10, ledger)
-- **Since first found:** **-42.3%** (found 2026-10-13 via `registration_effective` at $16.31). From the next open $16.00: -41.2% vs IWM -3.4% = **-37.8 pts** vs IWM; direction -1 → excess +37.8% (57 days)
+- **Latest price:** $8.75 (2026-12-14, ledger)
+- **Since first found:** **-46.4%** (found 2026-10-13 via `registration_effective` at $16.31). From the next open $16.00: -45.3% vs IWM -4.5% = **-40.8 pts** vs IWM; direction -1 → excess +40.8% (61 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md))
+- **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1549084/000149315226056439/0001493152-26-056439-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **CHRN**: resale S-3s for 61% of the shares; Applied Digital holds 95.7% of the votes. AVOID, register only. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `setup_supply_resale` (direction 0): Resales of 100.6M of 164.96M shares; Applied Digital holds 95.7% of votes; register only; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **New register rows:** VIVK (converting notes plus a 270M-share equity line; at the $1 line), BNGO ($25M…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1549084/000149315226055455/0001493152-26-055455-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm))
@@ -32,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for CHRN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -3.9% | -8.8% | $2.4M | $16.31 | $16.00 | $9.41 | -42.3% | -41.2% | -3.4% | +37.8% | 57 | live |
-| 2026-11-18 | `8k_reverse_split` | -1 | -9.7% | -1.7% | $2.2M | $9.57 | $9.62 | $9.41 | -1.7% | -2.2% | -2.6% | -0.4% | 21 | live |
-| 2026-12-08 | `setup_supply_resale` | 0 | +18.3% | -1.0% | $2.7M | $11.25 | $11.00 | $9.41 | -16.4% | -14.4% | -2.4% |  | 1 | live |
+| 2026-10-13 | `registration_effective` | -1 | -3.9% | -8.8% | $2.4M | $16.31 | $16.00 | $8.75 | -46.4% | -45.3% | -4.5% | +40.8% | 61 | live |
+| 2026-11-18 | `8k_reverse_split` | -1 | -9.7% | -1.7% | $2.2M | $9.57 | $9.62 | $8.75 | -8.6% | -9.0% | -3.8% | +5.3% | 25 | live |
+| 2026-12-08 | `setup_supply_resale` | 0 | +18.3% | -1.0% | $2.7M | $11.25 | $11.00 | $8.75 | -22.2% | -20.4% | -3.5% |  | 5 | live |

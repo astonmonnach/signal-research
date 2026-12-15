@@ -101,10 +101,10 @@ BlackRock has no current 13G (the last was Feb 2024).
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_spinoff` logged 2026-10-01 (first trading day); `linked_peer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $67.03 (2026-12-11, market context) · 1d -2.8%, 5d -5.7%, 20d -7.0% (market context, 2026-12-11)
-- **Since first found:** **+1.0%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: +0.3% vs IWM -6.5% = **+6.8 pts** vs IWM; direction 0, tracked only (69 days)
+- **Latest price:** $68.08 (2026-12-14, ledger) · 1d +1.6%, 5d -4.7%, 20d -6.2% (market context, 2026-12-14)
+- **Since first found:** **-0.3%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: -0.9% vs IWM -7.6% = **+6.7 pts** vs IWM; direction 0, tracked only (73 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -5.7% vs peer median -6.1%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (self 5d -4.7% vs peer median -3.0%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/VYLR.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -112,6 +112,8 @@ BlackRock has no current 13G (the last was Feb 2024).
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **VYLR** (11 Dec, $502,343): a director bought 7,242 at $69.37 (S&P 500 spin-off). TF1 fails (below the 50-day). Note. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec
+- **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2128626/000122520826009592/0001225208-26-009592-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` 3 Dec
 - **[2026-11-30](../scans/2026-11-30.md)**: Calendar: Re-check the 29 Sep catalyst scan (2 months) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-16](../scans/2026-11-16.md)**: Calendar: Q3 13F deadline (who bought MTUS/VYLR/ELMT) ([calendar](../calendar/catalyst-dates.ics))
@@ -140,8 +142,8 @@ Every [ledger](../ledger/LEDGER.md) row for VYLR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-01 | `idea_spinoff` | 0 |  |  | $1025.0M | $68.26 | $68.71 | $68.94 | +1.0% | +0.3% | -6.5% |  | 69 | live |
-| 2026-10-05 | `8k_spin_off` | 0 |  | +9.0% | $1063.4M | $73.33 | $71.91 | $68.94 | -6.0% | -4.1% | -7.1% |  | 65 | live |
-| 2026-10-07 | `8k_spin_off` | 0 |  | +0.1% | $871.1M | $72.99 | $73.86 | $68.94 | -5.5% | -6.7% | -4.4% |  | 63 | live |
-| 2026-11-12 | `8k_spin_off` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $68.94 | -4.3% | -4.6% | -5.3% |  | 27 | live |
-| 2026-11-12 | `linked_peer` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $68.94 | -4.3% | -4.6% | -5.3% |  | 27 | live |
+| 2026-10-01 | `idea_spinoff` | 0 |  |  | $1025.0M | $68.26 | $68.71 | $68.08 | -0.3% | -0.9% | -7.6% |  | 73 | live |
+| 2026-10-05 | `8k_spin_off` | 0 |  | +9.0% | $1063.4M | $73.33 | $71.91 | $68.08 | -7.2% | -5.3% | -8.3% |  | 69 | live |
+| 2026-10-07 | `8k_spin_off` | 0 |  | +0.1% | $871.1M | $72.99 | $73.86 | $68.08 | -6.7% | -7.8% | -5.6% |  | 67 | live |
+| 2026-11-12 | `8k_spin_off` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $68.08 | -5.5% | -5.8% | -6.5% |  | 31 | live |
+| 2026-11-12 | `linked_peer` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $68.08 | -5.5% | -5.8% | -6.5% |  | 31 | live |

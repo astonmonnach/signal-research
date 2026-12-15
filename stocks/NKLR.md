@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $1.20 (2026-12-11, market context) · 1d +1.7%, 5d -20.5%, 20d -47.4% (market context, 2026-12-11)
+- **Latest price:** $1.44 (2026-12-14, market context) · 1d +20.0%, 5d -9.4%, 20d -34.8% (market context, 2026-12-14)
 - **Since first found:** not in the ledger
-- **Peers / sympathy:** no flag (self 5d -20.5% vs peer median -11.5%). Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (self 5d -9.4% vs peer median -12.4%). Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **NKLR** (11 Dec, $740,583): the CEO and CTO through one company, so one buyer. TF1 fails. Dismissed. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec
+- **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2067627/000121390026129023/0001213900-26-129023-index.htm))
 - **[2026-11-23](../scans/2026-11-23.md#press-releases)**: Press: Terra Innovatum and ALSYMEX Sign Engineering Contract to Advance SOLO™ Medical Radioisotope Production… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/23/3408327/0/en/terra-innovatum-and-alsymex-sign-engineering-contract-to-advance-solo-medical-radioisotope-production-capabilities.html))
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `424B3` 20 Nov, `8-K` 20 Nov · Research: Research: Sat 21 Nov 2026 (- NKLR passes the tests too, but its resale shares are insiders' and dormant.) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-17](../scans/2026-11-17.md#press-releases)**: Press: Terra Innovatum Reports Third Quarter 2026 Financial Results and Continued Progress Toward First Solo™… (GlobeNewswire, published Mon 16 Nov) ([release](https://www.globenewswire.com/news-release/2026/11/16/3404211/0/en/terra-innovatum-reports-third-quarter-2026-financial-results-and-continued-progress-toward-first-solo-reactor-deployment.html)) · Filings: `10-Q` 16 Nov

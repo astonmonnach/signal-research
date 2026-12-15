@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $5.39 (2026-12-10, ledger)
-- **Since first found:** **+0.2%** (found 2026-12-02 via `insider_buy` at $5.38). From the next open $5.35: +0.8% vs IWM -3.9% = **+4.6 pts** vs IWM; direction 0, tracked only (7 days)
+- **Latest price:** $5.13 (2026-12-14, ledger)
+- **Since first found:** **-4.7%** (found 2026-12-02 via `insider_buy` at $5.38). From the next open $5.35: -4.1% vs IWM -5.0% = **+0.9 pts** vs IWM; direction 0, tracked only (11 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1726126/000110465926136313/0001104659-26-136313-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#new-setups)**: Logged as `insider_buy` (direction 0): CEO bought 3 days running ($179k); unused $15M ATM, late 10-Q; tracked; source: daily research 2 Dec (research/daily/2026-12-02.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 2 Dec 2026 (- **Insider buys:** BHR (three executives, $378k; fails TF1 on price; AGM and proxy fight 21 Dec), EPSN (CEO…) ([note](../research/daily/2026-12-02.md))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1726126/000110465926133488/0001104659-26-133488-index.htm))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1726126/000110465926125376/0001104659-26-125376-index.htm))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for EPSN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | `insider_buy` | 0 | +11.8% | +1.1% | $527k | $5.38 | $5.35 | $5.39 | +0.2% | +0.8% | -3.9% |  | 7 | live |
+| 2026-12-02 | `insider_buy` | 0 | +11.8% | +1.1% | $527k | $5.38 | $5.35 | $5.13 | -4.7% | -4.1% | -5.0% |  | 11 | live |

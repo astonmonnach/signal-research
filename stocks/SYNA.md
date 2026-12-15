@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $116.52 (2026-12-11, market context) · 1d +0.9%, 5d +1.1%, 20d -1.2% (market context, 2026-12-11)
-- **Since first found:** **-3.0%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -3.7% vs IWM -5.1% = **+1.3 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $116.00 (2026-12-14, ledger) · 1d -0.5%, 5d +0.6%, 20d -1.8% (market context, 2026-12-14)
+- **Since first found:** **-2.6%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -3.3% vs IWM -6.2% = **+2.9 pts** vs IWM; direction 0, tracked only (66 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.1% vs peer median -3.1%). Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Peers / sympathy:** no flag (self 5d +0.6% vs peer median -4.6%). Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `144` ×2 11 Dec, `4` ×4 10 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `144` ×2 9 Dec
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **SYNA**: CEO sold 37,240 at $116.00 (no plan box; shares from 280G-accelerated restricted stock). Dismissed. ([triage](../watch/digests/2026-12-09-triage.md)) · Filings: `4` 8 Dec, `144` 8 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` 8 Dec, `144` 7 Dec, `4` ×3 4 Dec, `8-K` 4 Dec
@@ -46,9 +47,9 @@ Every [ledger](../ledger/LEDGER.md) row for SYNA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `merger_vote` | 0 | +17.8% | -0.3% | $117.3M | $119.08 | $119.95 | $115.49 | -3.0% | -3.7% | -5.1% |  | 62 | live |
-| 2026-10-10 | `merger_arb` | 0 | +12.2% | +0.6% | $126.7M | $119.82 | $119.82 | $115.49 | -3.6% | -3.6% | -5.2% |  | 59 | live |
-| 2026-10-19 | `merger_vote` | 0 | -2.2% | -0.1% | $149.6M | $117.05 | $117.20 | $115.49 | -1.3% | -1.5% | -2.7% |  | 51 | live |
-| 2026-11-05 | `8k_merger_agreement` | 0 | -0.9% | -0.9% | $135.0M | $116.40 | $116.70 | $115.49 | -0.8% | -1.0% | -2.9% |  | 34 | live |
-| 2026-11-17 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $131.0M | $117.36 | $117.54 | $115.49 | -1.6% | -1.7% | -1.5% |  | 22 | live |
-| 2026-12-04 | `8k_merger_agreement` | 0 | -0.5% | -0.6% | $184.6M | $115.25 | $115.26 | $115.49 | +0.2% | +0.2% | -3.9% |  | 3 | live |
+| 2026-10-08 | `merger_vote` | 0 | +17.8% | -0.3% | $117.3M | $119.08 | $119.95 | $116.00 | -2.6% | -3.3% | -6.2% |  | 66 | live |
+| 2026-10-10 | `merger_arb` | 0 | +12.2% | +0.6% | $126.7M | $119.82 | $119.82 | $116.00 | -3.2% | -3.2% | -6.3% |  | 63 | live |
+| 2026-10-19 | `merger_vote` | 0 | -2.2% | -0.1% | $149.6M | $117.05 | $117.20 | $116.00 | -0.9% | -1.0% | -3.9% |  | 55 | live |
+| 2026-11-05 | `8k_merger_agreement` | 0 | -0.9% | -0.9% | $135.0M | $116.40 | $116.70 | $116.00 | -0.3% | -0.6% | -4.1% |  | 38 | live |
+| 2026-11-17 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $131.0M | $117.36 | $117.54 | $116.00 | -1.2% | -1.3% | -2.7% |  | 26 | live |
+| 2026-12-04 | `8k_merger_agreement` | 0 | -0.5% | -0.6% | $184.6M | $115.25 | $115.26 | $116.00 | +0.7% | +0.6% | -5.1% |  | 7 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $2.82 (2026-12-10, ledger)
-- **Since first found:** **-9.3%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: +2.5% vs IWM -7.0% = **+9.6 pts** vs IWM; direction -1 → excess -9.6% (36 days)
+- **Latest price:** $2.49 (2026-12-14, ledger)
+- **Since first found:** **-19.9%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: -9.4% vs IWM -8.2% = **-1.3 pts** vs IWM; direction -1 → excess +1.3% (40 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage: **RWT:** the exchange offer still expires at midnight New York on 15 Dec. Amendment No. 2 (11 Dec) only adds a presentation. ([triage](../watch/digests/2026-12-14-triage.md)) · Research: Research: Mon 14 Dec 2026 (- **RWT:** exchange offer expires at midnight New York on 15 Dec, terms unchanged.) ([note](../research/daily/2026-12-14.md))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: **Deals:** RSSS 3.5% (illiquid), MG 0.74%, AYTU, RPID, TRMK/HWC (needs a short), RWT exchange to 15 Dec, CSTA 9 Dec. All tracked or dismissed. ([triage](../watch/digests/2026-11-27-triage.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **RWT:** SC TO-I/A changes a definition only. ([triage](../watch/digests/2026-11-24-triage.md))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before -8.2%, found day +2.6%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926131080/0001104659-26-131080-index.htm))
@@ -32,7 +33,7 @@ Every [ledger](../ledger/LEDGER.md) row for RWT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.82 | -9.3% | +2.5% | -7.0% | -9.6% | 36 | live |
-| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.82 | +3.7% | +2.9% | -1.5% | +4.4% | 22 | live |
-| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.82 | +5.2% | +4.8% | +0.3% |  | 20 | live |
-| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.82 | +2.9% | +3.3% | +0.0% | +3.3% | 16 | live |
+| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.49 | -19.9% | -9.4% | -8.2% | +1.3% | 40 | live |
+| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.49 | -8.5% | -9.1% | -2.7% | -6.4% | 26 | live |
+| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.49 | -7.1% | -7.4% | -0.9% |  | 24 | live |
+| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.49 | -9.1% | -8.8% | -1.2% | -7.6% | 20 | live |

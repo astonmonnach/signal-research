@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $5.12 (2026-12-11, market context) · 1d -4.7%, 5d -2.3%, 20d -12.2% (market context, 2026-12-11)
-- **Since first found:** **+24.9%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +24.9% vs IWM -4.6% = **+29.5 pts** vs IWM; direction 0, tracked only (50 days)
-- **Peers / sympathy:** no flag (self 5d -2.3% vs peer median -3.3%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Latest price:** $5.08 (2026-12-14, ledger) · 1d -0.8%, 5d -6.1%, 20d -11.2% (market context, 2026-12-14)
+- **Since first found:** **+18.1%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +18.1% vs IWM -5.8% = **+23.9 pts** vs IWM; direction 0, tracked only (54 days)
+- **Peers / sympathy:** solo_move: DIBS -6.1% 5d vs peer median -1.9%; peers didn't move with it. Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `144` ×2 11 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` ×3 10 Dec
 - **[2026-11-17](../scans/2026-11-17.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 16 Nov
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Every event, at its actual time (DIBS (WATCH 20/10): peak +44.2% on 06 Nov (session 13), low -4.9% on 21 Oct, now +34.7%) ([note](../research/review/2026-11-10/EVENTS.md)) · Research: Two-month review, part 2: peaks and what happened at actual times (20/10 DIBS $4.30 +44.2% 6 Nov (13) -4.9% -4.9% 21 Oct +34.7% -6.6%) ([note](../research/review/2026-11-10/TIMES.md)) · Research: Two-month review: what we flagged, why, and what it did (5. **Nearly every big move came on a scheduled news day.** MOD, HMH, RYAM and MTUS lost most of their fall in…) ([note](../research/review/2026-11-10/REPORT.md))
@@ -32,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for DIBS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `holder_13d` | 0 | +15.8% | +1.2% | $501k | $4.30 | $4.30 | $5.37 | +24.9% | +24.9% | -4.6% |  | 50 | live |
+| 2026-10-20 | `holder_13d` | 0 | +15.8% | +1.2% | $501k | $4.30 | $4.30 | $5.08 | +18.1% | +18.1% | -5.8% |  | 54 | live |

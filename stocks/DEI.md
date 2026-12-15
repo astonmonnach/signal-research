@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $9.58 (2026-12-11, market context) · 1d -0.1%, 5d +7.5%, 20d -2.6% (market context, 2026-12-11)
-- **Since first found:** found 2026-12-10 via `insider_cluster` at $9.59; the ledger enters it at the next session's open (pending)
-- **Peers / sympathy:** solo_move: DEI +7.5% 5d vs peer median -2.4%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Latest price:** $9.74 (2026-12-14, ledger) · 1d +1.7%, 5d +7.6%, 20d -1.6% (market context, 2026-12-14)
+- **Since first found:** **+1.6%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: +2.0% vs IWM -1.1% = **+3.1 pts** vs IWM; direction 0, tracked only (3 days)
+- **Peers / sympathy:** solo_move: DEI +7.6% 5d vs peer median -2.0%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 8 Jan 2027: DEI: T033 deadline - close above the 50-day (about $9.76) re-runs TF1 for an UP call
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `4` ×4 9 Dec, `8-K` ×2 9 Dec; +64 older (Nov – Nov 2026) first picked up
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **DEI**: the CEO and the President each bought 109,500 shares at $9.13 on 8 Dec, on separate forms, with no plan. About $2.0M together (arith). ([triage](../watch/digests/2026-12-10-triage.md)) · Logged as `insider_cluster` (direction 0): CEO and President bought about $2.0M at $9.13 on 8 Dec, filed after the 9 Dec close; TF1 fails on the 50-day only; T033; source: daily research 10 Dec (research/daily/2026-12-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 10 Dec 2026 (1. DEI: two top officers buying $1M each, hidden by the scanner) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1364250/000137840526000007/0001378405-26-000007-index.htm))
 
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for DEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 |  | $9.59 |  |  |  |  |  | pending |
+| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $9.74 | +1.6% | +2.0% | -1.1% |  | 3 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md))
-- **Latest price:** $6.25 (2026-12-10, ledger)
-- **Since first found:** **-13.9%** (found 2026-11-04 via `insider_cluster` at $7.26). From the next open $7.32: -14.6% vs IWM -6.9% = **-7.7 pts** vs IWM; direction 0, tracked only (35 days)
+- **Latest price:** $6.73 (2026-12-14, ledger)
+- **Since first found:** **-7.3%** (found 2026-11-04 via `insider_cluster` at $7.26). From the next open $7.32: -8.1% vs IWM -8.1% = **-0.0 pts** vs IWM; direction 0, tracked only (39 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: TPG RE Finance Trust, Inc. Declares Cash Dividend on Common Stock (Business Wire, published Fri 11 Dec) ([release](http://www.businesswire.com/news/home/20261211488554/en/TPG-RE-Finance-Trust-Inc.-Declares-Cash-Dividend-on-Common-Stock/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1630472/000119312526473330/0001193125-26-473330-index.htm))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1630472/000119312526466221/0001193125-26-466221-index.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1630472/000119312526460639/0001193125-26-460639-index.htm))
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for TRTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `insider_cluster` | 0 | +8.1% | +6.6% | $11.5M | $7.26 | $7.32 | $6.25 | -13.9% | -14.6% | -6.9% |  | 35 | live |
+| 2026-11-04 | `insider_cluster` | 0 | +8.1% | +6.6% | $11.5M | $7.26 | $7.32 | $6.73 | -7.3% | -8.1% | -8.1% |  | 39 | live |

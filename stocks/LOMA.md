@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.31 (2026-12-11, market context) · 1d +0.3%, 5d -2.3%, 20d +7.4% (market context, 2026-12-11)
-- **Since first found:** **-1.8%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: -1.9% vs IWM -2.4% = **+0.5 pts** vs IWM; direction 0, tracked only (1 days)
-- **Peers / sympathy:** missed_peer_move: peer median -5.9% 5d vs LOMA -2.3%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-11)
+- **Latest price:** $9.41 (2026-12-14, ledger) · 1d +1.1%, 5d -1.4%, 20d +8.3% (market context, 2026-12-14)
+- **Since first found:** **-0.4%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: -0.5% vs IWM -3.5% = **+3.0 pts** vs IWM; direction 0, tracked only (5 days)
+- **Peers / sympathy:** missed_peer_move: peer median -5.6% 5d vs LOMA -1.4%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-14)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#watchlist-filings)**: Filings: `6-K` 14 Dec · Research: Research: Mon 14 Dec 2026 (- **LOMA:** the company bought 142,968 of its ADRs last week. T029 not fired.) ([note](../research/daily/2026-12-14.md))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `6-K` 9 Dec
 - **[2026-12-09](../scans/2026-12-09.md#watchlist-filings)**: Filings: `6-K` 7 Dec, `4` 4 Dec; +24 older (Mar – Nov 2026) first picked up
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **LOMA** (scanner said $31.4M): the filer typed the numbers with Argentine decimal points; the real buy is about $3.14M. ([triage](../watch/digests/2026-12-08-triage.md)) · Triage: LOMA, XRN, CLBT, BRSP, FPI: see research/daily/2026-12-08.md. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `insider_buy` (direction 0): Director Mindlin (right of first offer on the controller's stake) bought about $3.14M of ADS 3-4 Dec; company buying ADRs; TF1 pass; tracked T029; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (1. LOMA: the director who holds the right of first offer is buying) ([note](../research/daily/2026-12-08.md))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for LOMA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_buy` | 0 | +7.9% | -0.9% | $4.1M | $9.45 | $9.46 | $9.28 | -1.8% | -1.9% | -2.4% |  | 1 | live |
+| 2026-12-08 | `insider_buy` | 0 | +7.9% | -0.9% | $4.1M | $9.45 | $9.46 | $9.41 | -0.4% | -0.5% | -3.5% |  | 5 | live |
