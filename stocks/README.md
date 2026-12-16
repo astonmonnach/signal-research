@@ -318,7 +318,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [SGMT](SGMT.md) | Sagimet Biosciences Inc. | $10.53 (14 Dec) | +4.9% since 13 Dec | +5.6 pts | [2026-12-13](../scans/2026-12-13.md) |
 | [SGRY](SGRY.md) | Surgery Partners, Inc. | $25.66 (14 Dec) | +10.4% since 26 Oct | +16.7 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [SMR](SMR.md) | NUSCALE POWER Corp | $2.78 (14 Dec) | -54.8% since 15 Oct | -48.2 pts | [2026-11-11](../scans/2026-11-11.md) |
-| [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $0.919 (14 Dec) | -91.3% since 04 Oct | -83.6 pts | [2026-12-02](../scans/2026-12-02.md) |
+| [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $0.959 (15 Dec) | live since 04 Oct |  | [2026-12-02](../scans/2026-12-02.md) |
 | [SRZN](SRZN.md) | Surrozen, Inc./DE | $32.71 (14 Dec) | +1.2% since 16 Nov | +6.8 pts | [2026-11-27](../scans/2026-11-27.md) |
 | [SSTI](SSTI.md) | Soundthinking, Inc. | $8.24 (18 Nov) | +0.4% since 29 Sep | +7.2 pts | [2026-12-02](../scans/2026-12-02.md) |
 | [STC](STC.md) | EPPINGER FREDERICK H (director, Chief Executive Officer) bought 3,000 shares at $44.45 = $133,350 on 2026-10-26 | $45.57 (14 Dec) | +2.9% since 28 Oct | +9.2 pts | [2026-12-01](../scans/2026-12-01.md) |
