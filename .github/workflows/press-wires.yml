@@ -1,10 +1,11 @@
 name: press-wires
 
 # Company press releases from trusted wires (GlobeNewswire, PR Newswire, Business Wire,
-# company IR feeds). Feeds only keep their newest ~20 items, so this runs every 20 minutes.
+# company IR feeds). Feeds only keep their newest ~20 items. Hourly since 16 Dec 2026 (was every 20 minutes):
+# the repo is private, so Actions minutes count against the monthly allowance.
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "0 * * * *"
   workflow_dispatch: {}
 
 permissions:

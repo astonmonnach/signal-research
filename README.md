@@ -14,7 +14,7 @@ A research log for event-driven trades in US small caps. Collectors read SEC fil
 | **Long-term research** (6–36 months): nth-order plus balance-sheet, dilution and "already run" checks, tracked against SPY | [longterm/README.md](longterm/README.md), method: [longterm/METHOD.md](longterm/METHOD.md). Candidates: `longterm/candidates.csv` |
 | **Lessons**: every miss, the rule it created, and where the rule is enforced | [LESSONS.md](LESSONS.md) |
 | **Daily research**: the deep dive of the day, written at 06:30 UK and posted first in the morning briefing | `research/daily/YYYY-MM-DD.md` |
-| **Alerts**: new filings, press releases and DoD awards on every stock we follow, every 30 minutes, to Discord #alerts | [briefing/alerts.py](briefing/alerts.py), workflow `alerts` (seen list: `alerts/seen.json`) |
+| **Alerts**: new filings, press releases and DoD awards on every stock we follow, to Discord #alerts. **Stopped 16 Dec 2026**: it never had an #alerts webhook, so it posted nothing after 6 Oct | [briefing/alerts.py](briefing/alerts.py), workflow `alerts` (seen list: `alerts/seen.json`) |
 | **Funding pots**: how much of a capped fund (e.g. the $2bn stockpile) is already promised and ordered | `watch/pots/OFFICE.md` ([collectors/funding_pot.py](collectors/funding_pot.py); offices in `watch/pots.json`) |
 | **Strategy lists** (mirror the IBKR watchlists; one Discord channel each) | [watch/strategies.json](watch/strategies.json) |
 | **Live ALL** in Discord (one message edited every 5 minutes in US hours, on Google Apps Script) | [live/README.md](live/README.md) |
@@ -43,8 +43,8 @@ What each generated file holds:
 | **GitHub Actions `evening-recap`**, weekdays after the US close (slots 21:15 to 22:45 UTC; sends once per trading day) | `collectors/positions.py`, `collectors/caps.py`, `calls/build_calls.py --announce`, `reports/build_periodic.py --current` (Fridays), `briefing/recap.py` | `watch/positions.md`, `watch/caps.json`, `calls/`, `recaps/`, `reports/` |
 | **GitHub Actions `announce`**, on every push that changes `calls/CALLS.csv` or `longterm/candidates.csv` | `calls/build_calls.py --announce`, `longterm/build_longterm.py --post-weekly` (each call and candidate is posted to Discord once) | `calls/announced.json`, `longterm/` |
 | **GitHub Actions `discord-setup`**, by hand once | `briefing/discord_setup.py --intro`, then the same announcements | Discord only |
-| **GitHub Actions `press-wires`**, every 20 minutes | `collectors/press_wires.py` | `data/press/YYYY-MM-DD.csv`, `watch/press/` |
-| **GitHub Actions `crypto-trending`**, every 30 minutes | `collectors/crypto_trending.py` (C1); `collectors/c2_convergence.py` (C2, even hours) | `data/crypto/` |
+| **GitHub Actions `press-wires`**, hourly (every 20 minutes until 16 Dec 2026) | `collectors/press_wires.py` | `data/press/YYYY-MM-DD.csv`, `watch/press/` |
+| **GitHub Actions `crypto-trending`**, **stopped 16 Dec 2026** (C2 never signalled; C1's median token was -100% net by 6h) | `collectors/crypto_trending.py` (C1); `collectors/c2_convergence.py` (C2, even hours) | `data/crypto/` |
 | **By hand** | ideas, research, strategies, deep dives in `stocks/`, `calls/CALLS.csv`, `ledger/manual_calls.csv`, `journal/trades.csv`, the calendar | |
 
 The three report generators only read files the jobs above wrote (`reports/sources.py` holds the shared readers). The exception is `build_periodic.py`, which fetches Yahoo daily closes to measure moves over a period. They are idempotent: re-running with the same inputs changes nothing. **Don't edit generated files** (`scans/`, the AUTO part of `stocks/`, `reports/weekly|monthly|quarterly/`, `ledger/LEDGER.md`, `briefings/`): fix the input and re-run.
