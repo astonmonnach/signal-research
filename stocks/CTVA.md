@@ -89,10 +89,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_spinoff` logged 2026-09-29 (watchlist thread (X 29 Sep)); `longterm_research` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $7.77 (2026-12-14, ledger) · 1d +0.3%, 5d -3.0%, 20d -17.6% (market context, 2026-12-14)
+- **Latest price:** $7.65 (2026-12-15, market context) · 1d -1.5%, 5d -1.7%, 20d -15.4% (market context, 2026-12-15)
 - **Since first found:** **+549.2%** (found 2026-09-29 via `idea_spinoff` at $11.68). From the next open $11.69: +548.9% vs IWM -6.9% = **+555.8 pts** vs IWM; direction 0, tracked only (75 days). Includes +1.0 VYLR (spin)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CTVA -3.0% 5d vs crop inputs median -1.1%. Peer groups: crop inputs (5), seeds / ag (1), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -1.7% vs peer median -0.8%). Peer groups: crop inputs (5), seeds / ag (1), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

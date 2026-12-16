@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $29.25 (2026-12-14, ledger) · 1d -0.2%, 5d -1.0%, 20d +2.9% (market context, 2026-12-14)
+- **Latest price:** $28.83 (2026-12-15, market context) · 1d -1.4%, 5d -2.2%, 20d +1.7% (market context, 2026-12-15)
 - **Since first found:** **+2.1%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +1.8% vs IWM -8.3% = **+10.1 pts** vs IWM; direction 0, tracked only (69 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -5.3% 5d vs RXO -1.0%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: peer median -7.7% 5d vs RXO -2.2%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 12 Jan 2027: RXO: special meeting on the C.H. Robinson merger (record date 7 Dec; mix worth $29.49 against $29.30 on 11 Dec, arith)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

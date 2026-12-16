@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $11.78 (2026-12-14, ledger)
+- **Latest price:** $11.83 (2026-12-15, market context) · 1d +0.4%, 5d +9.5%, 20d -7.0% (market context, 2026-12-15)
 - **Since first found:** **-19.0%** (found 2026-10-15 via `linked_peer` at $14.54). From the next open $14.30: -17.6% vs IWM -5.3% = **-12.3 pts** vs IWM; direction 0, tracked only (59 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** solo_move: PL +9.5% 5d vs peer median -4.2%; peers didn't move with it. Peer groups: SIC 3663 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Brazilian Federal Police Renews & Expands Multi-Year Contract with Planet to Provide High-Frequency Satellite… (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214132452/en/Brazilian-Federal-Police-Renews-Expands-Multi-Year-Contract-with-Planet-to-Provide-High-Frequency-Satellite-Monitoring-Across-Brazil/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-11](../scans/2026-12-11.md#press-releases)**: Press: Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 (Business Wire, published Thu 10 Dec) ([release](http://www.businesswire.com/news/home/20261210881965/en/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Planet and Exolaunch Sign Multi-Launch Agreement (Business Wire) ([release](http://www.businesswire.com/news/home/20261202505158/en/Planet-and-Exolaunch-Sign-Multi-Launch-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-10](../scans/2026-11-10.md#press-releases)**: Press: Planet to Announce Fiscal Third Quarter 2027 Results on Thursday, December 10, 2026 (Business Wire) ([release](http://www.businesswire.com/news/home/20261110333526/en/Planet-to-Announce-Fiscal-Third-Quarter-2027-Results-on-Thursday-December-10-2026/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))

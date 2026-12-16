@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `takeover_proposal` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $4.55 (2026-12-14, ledger) · 1d -12.3%, 5d +0.7%, 20d -3.2% (market context, 2026-12-14)
+- **Latest price:** $4.76 (2026-12-15, market context) · 1d +4.6%, 5d +2.4%, 20d +2.6% (market context, 2026-12-15)
 - **Since first found:** **-5.6%** (found 2026-10-13 via `8k_strategic_review` at $4.82). From the next open $4.79: -5.0% vs IWM -4.5% = **-0.5 pts** vs IWM; direction +1 → excess -0.5% (61 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.7% vs peer median -2.8%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d +2.4% vs peer median -3.5%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

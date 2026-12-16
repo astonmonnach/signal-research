@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_contract_press` logged 2026-10-05 (press release (Business Wire)); `holder_13g_supply` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $1.94 (2026-12-14, ledger) · 1d +4.3%, 5d +18.3%, 20d +44.8% (market context, 2026-12-14)
+- **Latest price:** $2.11 (2026-12-15, market context) · 1d +8.8%, 5d +17.2%, 20d +40.7% (market context, 2026-12-15)
 - **Since first found:** **-33.0%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -35.5% vs IWM -8.3% = **-27.3 pts** vs IWM; direction +1 → excess -27.3% (69 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: PUSA +18.3% 5d vs peer median -8.2%; peers didn't move with it | missed_peer_move: peer median -8.2% 5d vs PUSA +18.3%; peers moved, it didn't. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: PUSA +17.2% 5d vs peer median -8.4%; peers didn't move with it | missed_peer_move: peer median -8.4% 5d vs PUSA +17.2%; peers moved, it didn't. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 30 Dec 2026: PUSA: second third of merger lock-up shares released (90 days after the 1 Oct close; date is our arithmetic)
   - Tue 30 Mar 2027: PUSA: last third of merger lock-up shares released (180 days after the 1 Oct close; date is our arithmetic)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Powerus (Nasdaq: PUSA) Joins Russell 3000® Index (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214944631/en/Powerus-Nasdaq-PUSA-Joins-Russell-3000%C2%AE-Index/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-10](../scans/2026-12-10.md#press-releases)**: Press: Powerus Approved to Post Products on Department of War’s C-UAS Marketplace, Streamlining Procurement for U.S.… (Business Wire, published Wed 9 Dec) ([release](http://www.businesswire.com/news/home/20261209080483/en/Powerus-Approved-to-Post-Products-on-Department-of-War%E2%80%99s-C-UAS-Marketplace-Streamlining-Procurement-for-U.S.-and-Allied-Government-Buyers/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-03](../scans/2026-12-03.md#watchlist-filings)**: Filings: `4` ×3 2 Dec
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2009312/000215725326000004/0002157253-26-000004-index.htm))

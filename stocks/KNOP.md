@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md)); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $9.19 (2026-12-14, ledger) · 1d -3.4%, 5d -8.3%, 20d +1.6% (market context, 2026-12-14)
+- **Latest price:** $9.34 (2026-12-15, market context) · 1d +1.6%, 5d -9.2%, 20d +8.6% (market context, 2026-12-15)
 - **Since first found:** **+25.6%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +3.8% vs IWM -1.9% = **+5.8 pts** vs IWM; direction 0, tracked only (21 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: KNOP -8.3% 5d vs peer median -3.2%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -9.2% vs peer median -7.0%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) 14:00 UK annual meeting IN LONDON, Level 30, 20 Fenchurch Street (who may attend not stated; re-check, the 2025 one failed quorum)
   - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) annual meeting, 2pm UK (WATCH T024)
@@ -22,6 +22,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: KNOT Offshore Partners LP Files Investor Presentation and Urges Unitholders to Vote FOR KNOP’s Highly… (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214683572/en/KNOT-Offshore-Partners-LP-Files-Investor-Presentation-and-Urges-Unitholders-to-Vote-FOR-KNOP%E2%80%99s-Highly-Qualified-and-Experienced-Director-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-12-14](../scans/2026-12-14.md#watchlist-filings)**: Filings: `6-K` 14 Dec · Research: Research: Mon 14 Dec 2026 (- **KNOP:** the company published its case against 683 Capital's two nominees. Vote 29 Dec. It notes the…) ([note](../research/daily/2026-12-14.md))
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` ×2 11 Dec, `6-K` ×2 10 Dec
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1564180/000108514626000968/0001085146-26-000968-index.htm))

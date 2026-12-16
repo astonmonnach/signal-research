@@ -10,7 +10,8 @@ _Deep dive pending._
 - **Since first found:** **-31.5%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: -31.5% vs IWM -4.1% = **-27.5 pts** vs IWM; direction 0, tracked only (27 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
+- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Wed 16 Dec 2026: CALLS: public DOWN call #17 TE ends (20 trading days)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline

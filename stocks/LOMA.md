@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.41 (2026-12-14, ledger) · 1d +1.1%, 5d -1.4%, 20d +8.3% (market context, 2026-12-14)
+- **Latest price:** $9.44 (2026-12-15, market context) · 1d +0.3%, 5d -0.1%, 20d +17.0% (market context, 2026-12-15)
 - **Since first found:** **-0.4%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: -0.5% vs IWM -3.5% = **+3.0 pts** vs IWM; direction 0, tracked only (5 days)
-- **Peers / sympathy:** missed_peer_move: peer median -5.6% 5d vs LOMA -1.4%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: peer median -7.2% 5d vs LOMA -0.1%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

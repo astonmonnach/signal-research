@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $1.06 (2026-12-14, ledger) · 1d +0.0%, 5d -15.2%, 20d -34.6% (market context, 2026-12-14)
+- **Latest price:** $1.04 (2026-12-15, market context) · 1d -1.9%, 5d -9.6%, 20d -29.7% (market context, 2026-12-15)
 - **Since first found:** **-39.8%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -39.8% vs IWM -5.1% = **-34.7 pts** vs IWM; direction 0, tracked only (52 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: TENX -15.2% 5d vs peer median -3.8%; peers didn't move with it. Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -9.6% vs peer median -5.0%). Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: TENX: lead-plaintiff deadline in the securities class action
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

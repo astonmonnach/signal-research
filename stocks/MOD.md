@@ -94,10 +94,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-30 (X post 30 Sep); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $252.95 (2026-12-14, ledger) · 1d -0.0%, 5d +33.8%, 20d +86.5% (market context, 2026-12-14)
+- **Latest price:** $253.20 (2026-12-15, market context) · 1d +0.1%, 5d +23.8%, 20d +94.0% (market context, 2026-12-15)
 - **Since first found:** **+41.6%** (found 2026-09-30 via `idea_merger` at $187.20). From the next open $187.65: +41.2% vs IWM -5.9% = **+47.1 pts** vs IWM; direction 0, tracked only (74 days). Includes +0.44619 THRM (spin)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: MOD +33.8% 5d vs peer median -2.3%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: MOD +23.8% 5d vs peer median -4.2%; peers didn't move with it. Peer groups: thermal / data-center cooling (5), SIC 3585 (4) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

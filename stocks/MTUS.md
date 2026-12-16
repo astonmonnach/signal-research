@@ -121,11 +121,11 @@ Log control: **IIIN at $29.56** (2 Oct) against MTUS at $19.89. IIIN on 5 Oct: $
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $15.82 (2026-12-14, ledger) · 1d -2.1%, 5d -6.3%, 20d -6.6% (market context, 2026-12-14)
+- **Latest price:** $15.55 (2026-12-15, market context) · 1d -1.7%, 5d -7.8%, 20d -5.9% (market context, 2026-12-15)
 - **Since first found:** **-16.0%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -18.9% vs IWM -6.9% = **-12.0 pts** vs IWM; direction +1 → excess -11.9% (77 days)
   - 1 more ledger row: see Performance since found
 - **Position:** trade #1 (S1_CONTRACT_MCAP) closed 2026-11-05: LONG @ $19.368 → $16.970 (Sold intraday below the $17.00 line the morning after the Q4-guide sell-off (limit 16.90 day, filled 16.97 on IBKRATS))
-- **Peers / sympathy:** no flag (self 5d -6.3% vs peer median -8.1%). Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: defence metals median +6.7% 5d vs MTUS -7.8%; peers moved, it didn't. Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/MTUS.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

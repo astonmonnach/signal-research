@@ -5,8 +5,8 @@ Every dossier verdict, measured from the close on the day it was given against t
 | verdict | n | average vs benchmark | median | beat benchmark |
 |---|---|---|---|---|
 | OWN | 1 | -16.9 pts | -16.9 pts | 0/1 |
-| WATCH | 2 | +0.9 pts | +0.9 pts | 1/2 |
-| AVOID | 13 | -45.7 pts | -52.4 pts | 1/13 |
+| WATCH | 1 | -23.2 pts | -23.2 pts | 0/1 |
+| AVOID | 14 | -48.4 pts | -54.8 pts | 1/14 |
 
 | ticker | verdict | since | move | vs benchmark |
 |---|---|---|---|---|
@@ -21,12 +21,13 @@ Every dossier verdict, measured from the close on the day it was given against t
 | GOVX | AVOID 6/10 | 2026-10-05 | -67.4% | -59.5 pts vs IWM |
 | CYAB | AVOID 5/10 | 2026-10-05 | -75.6% | -67.6 pts vs IWM |
 | POLA | AVOID 6/10 | 2026-10-05 | -80.9% | -72.9 pts vs IWM |
+| SNTI | AVOID 6/10 | 2026-10-05 | -91.9% | -84.0 pts vs IWM |
 | HCTI | AVOID 6/10 | 2026-10-05 | -97.6% | -89.7 pts vs IWM |
 | GWH | AVOID 6/10 | 2026-10-05 | -98.1% | -90.1 pts vs IWM |
 | MOD | dropped, no call 5/10 | 2026-11-05 | +176.8% | +181.6 pts vs SPY |
 | MTUS | OWN 7/10 | 2026-10-05 | -24.8% | -16.9 pts vs IWM |
 | VYLR | tracked, no call 2/10 | 2026-10-20 | -6.9% | +2.4 pts vs SPY |
+| WHF | tracked, no call 5/10 | 2026-12-16 | +0.0% | +0.0 pts vs IWM |
 | HMH | tracked, no call 2/10 | 2026-10-20 | -35.0% | -29.6 pts vs IWM |
 | CTVA | tracked, no call 4/10 | 2026-10-20 | -39.8% | -35.7 pts vs MDY |
-| WHF | WATCH 5/10 | 2026-10-05 | +17.1% | +25.0 pts vs IWM |
 | RYAM | WATCH 6/10 | 2026-10-05 | -31.1% | -23.2 pts vs IWM |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md))
-- **Latest price:** $33.08 (2026-12-14, ledger) · 1d +0.0%, 5d +0.7%, 20d +2.3% (market context, 2026-12-14)
+- **Latest price:** $32.91 (2026-12-15, market context) · 1d -0.5%, 5d +0.0%, 20d +0.4% (market context, 2026-12-15)
 - **Since first found:** **-0.2%** (found 2026-10-16 via `8k_merger_agreement` at $33.16). From the next open $32.89: +0.6% vs IWM -4.0% = **+4.6 pts** vs IWM; direction 0, tracked only (56 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.7% vs peer median -2.4%). Peer groups: SIC 3842 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d +0.0% vs peer median -2.8%). Peer groups: SIC 3842 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 29 Jul 2027: SMTI/MDXG: merger end date (extendable to 29 Jan 2028 for antitrust; FTC Second Request 15 Oct)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

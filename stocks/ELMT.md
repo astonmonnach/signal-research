@@ -104,10 +104,10 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `longterm_research` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $17.26 (2026-12-14, ledger) · 1d -2.2%, 5d -1.5%, 20d -13.0% (market context, 2026-12-14)
+- **Latest price:** $19.16 (2026-12-15, market context) · 1d +11.0%, 5d +8.5%, 20d +0.6% (market context, 2026-12-15)
 - **Since first found:** **-12.1%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: -10.2% vs IWM -6.9% = **-3.3 pts** vs IWM; direction +1 → excess -3.3% (77 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -1.5% vs peer median +4.0%). Peer groups: defence metals (4), SIC 3490 (7) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: ELMT +8.5% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: defence metals (4), SIC 3490 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -115,6 +115,7 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **ELMT (watchlist):** the Department of War funded the remaining $250M of preferred. About +10.5% mid-session. ([triage](../watch/digests/2026-12-15-triage.md)) · Filings: `8-K` 14 Dec
 - **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage: **ELMT:** an executive vice president sold 30,000 shares at $17.83 on 10 Dec and still holds 1,087,307. ([triage](../watch/digests/2026-12-14-triage.md)) · Filings: `4` 14 Dec
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `144` ×2 10 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` 10 Dec · Research: Research: Thu 10 Dec 2026 (- **ELMT:** director Knoll has now sold about 470,000 of the 500,000 shares on his 20 Nov Form 144 (arith).…) ([note](../research/daily/2026-12-10.md))

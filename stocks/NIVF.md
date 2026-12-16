@@ -6,10 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.054 (2026-12-14, ledger)
+- **Latest price:** $0.035 (2026-12-15, market context) · 1d -35.9%, 5d -90.1%, 20d -99.8% (market context, 2026-12-15)
 - **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -100.0% vs IWM -6.9% = **-93.1 pts** vs IWM; direction -1 → excess +93.1% (75 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NIVF -90.1% 5d vs peer median -2.9%; peers didn't move with it. Peer groups: SIC 8090 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+  - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: NewGen Global Limited Announces Closing of $1.5 Million Registered Direct Offering (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420888/0/en/newgen-global-limited-announces-closing-of-1-5-million-registered-direct-offering.html))
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026129124/0001213900-26-129124-index.htm)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026129192/ea031535601ex99-2.htm))
 - **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: NewGen Global Limited Announces $1.5 Million Registered Direct Offering (GlobeNewswire, published Fri 11 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/11/3419874/0/en/newgen-global-limited-announces-1-5-million-registered-direct-offering.html))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026127649/ea031480601ex3-1.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026126297/0001213900-26-126297-index.htm))

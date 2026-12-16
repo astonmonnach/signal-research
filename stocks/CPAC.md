@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $8.32 (2026-12-14, ledger) · 1d +3.4%, 5d -5.6%, 20d -35.5% (market context, 2026-12-14)
+- **Latest price:** $7.98 (2026-12-15, market context) · 1d -4.1%, 5d -4.2%, 20d -38.2% (market context, 2026-12-15)
 - **Since first found:** **-34.3%** (found 2026-10-21 via `tender_third_party` at $12.66). From the next open $12.65: -34.2% vs IWM -5.0% = **-29.2 pts** vs IWM; direction 0, tracked only (53 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -5.6% vs peer median -5.2%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -4.2% vs peer median -7.2%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 24 Dec 2026: CPAC: expected last NYSE trading day for the ADSs (delisting effective on or about 28 Dec)
   - Thu 24 Dec 2026: CPAC: last NYSE trading day for the ADSs (on or about; Form 25 on or about 14 Dec; delisting effective about 28 Dec)

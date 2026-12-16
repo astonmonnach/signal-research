@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer_buyback` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $9.82 (2026-12-14, ledger) · 1d +1.2%, 5d +4.7%, 20d -3.1% (market context, 2026-12-14)
+- **Latest price:** $9.63 (2026-12-15, market context) · 1d -1.9%, 5d -0.4%, 20d -4.5% (market context, 2026-12-15)
 - **Since first found:** **+6.3%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: -0.8% vs IWM -6.7% = **+5.9 pts** vs IWM; direction 0, tracked only (34 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 31 Jan 2027: CCAP: T023 deadline, check the buyback and Sun Life buying in the filings
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

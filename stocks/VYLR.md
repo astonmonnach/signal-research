@@ -101,10 +101,10 @@ BlackRock has no current 13G (the last was Feb 2024).
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_spinoff` logged 2026-10-01 (first trading day); `linked_peer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $68.08 (2026-12-14, ledger) · 1d +1.6%, 5d -4.7%, 20d -6.2% (market context, 2026-12-14)
+- **Latest price:** $67.64 (2026-12-15, market context) · 1d -0.7%, 5d -3.2%, 20d -5.8% (market context, 2026-12-15)
 - **Since first found:** **-0.3%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: -0.9% vs IWM -7.6% = **+6.7 pts** vs IWM; direction 0, tracked only (73 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -4.7% vs peer median -3.0%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -3.2% vs peer median -1.7%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/VYLR.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

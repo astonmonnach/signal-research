@@ -11,13 +11,14 @@ _Deep dive pending._
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 15 Dec 2026: XGN: JOIN 17:00 UK, investor webcast (inside DOWN call #18's window, which ends 18 Dec)
+  - Fri 18 Dec 2026: CALLS: public DOWN call #18 XGN ends (20 trading days)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md)**: Calendar: XGN: JOIN 17:00 UK, investor webcast (inside DOWN call #18's window, which ends 18 Dec) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and wrong so far:** XGN +28.7% ($4.80 against a $4.90 exit line), GCTS +24.5%, TE +3.2%, CV +5.1%.…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- **Wrong so far:** GCTS +19%, XGN +16% (13% from its exit line) and TE +2%. IWM is up 4% since those were…) ([note](../research/daily/2026-11-27.md))

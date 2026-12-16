@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $27.58 (2026-12-14, ledger) · 1d +0.2%, 5d +2.1%, 20d +20.4% (market context, 2026-12-14)
+- **Latest price:** $27.69 (2026-12-15, market context) · 1d +0.4%, 5d +6.5%, 20d +21.5% (market context, 2026-12-15)
 - **Since first found:** **+4.5%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +4.1% vs IWM -3.3% = **+7.3 pts** vs IWM; direction 0, tracked only (4 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -8.7% 5d vs TISI +2.1%; peers moved, it didn't. Peer groups: SIC 7600 (1) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: peer median -14.8% 5d vs TISI +6.5%; peers moved, it didn't. Peer groups: SIC 7600 (1) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **TISI (watchlist):** the CFO's fourth buy (3,578 at $26.75 on 11 Dec). Already tracked. ([triage](../watch/digests/2026-12-15-triage.md)) · Filings: `4` 15 Dec
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **TISI** (11 Dec, $275,312): the CFO bought again ("12/09/2026 P 9,438 A $ 25.95" plus 1,147 at $26.50). The cluster is about $1.37M (arith). ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `insider_cluster` (direction 0): CFO bought again on 9 Dec (9,438 at $25.95 plus 1,147 at $26.50); cluster about $1.37M (arith); TF1 passes; no ATM or going concern; tracked, no call (no dated trigger); an UP call is the trader's decision; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `4` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **TISI:** the CFO bought again on 9 Dec (9,438 shares at $25.95 plus 1,147 at $26.50). The cluster is now…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/318833/000214186626000010/0002141866-26-000010-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` 7 Dec; +34 older (Mar – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))

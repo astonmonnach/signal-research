@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $15.50 (2026-12-14, ledger) · 1d +0.9%, 5d -1.1%, 20d -1.5% (market context, 2026-12-14)
+- **Latest price:** $15.53 (2026-12-15, market context) · 1d +0.2%, 5d -1.0%, 20d -1.0% (market context, 2026-12-15)
 - **Since first found:** **-0.7%** (found 2026-10-28 via `8k_merger_agreement` at $15.61). From the next open $15.61: -0.7% vs IWM -7.6% = **+6.9 pts** vs IWM; direction 0, tracked only (46 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -1.1% vs peer median -1.2%). Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -1.0% vs peer median -3.3%). Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 30 Dec 2026: ULBI: (moved) EnerSys $16.00 cash tender now expires 5pm New York 30 Dec, extended 4 Dec for UK and US antitrust clearance; about 65.4% tendered
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

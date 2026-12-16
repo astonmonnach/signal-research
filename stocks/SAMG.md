@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $9.71 (2026-12-14, ledger) · 1d +2.8%, 5d -2.5%, 20d -13.5% (market context, 2026-12-14)
+- **Latest price:** $10.39 (2026-12-15, market context) · 1d +7.0%, 5d +4.4%, 20d -6.6% (market context, 2026-12-15)
 - **Since first found:** **-6.9%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: -6.5% vs IWM -6.1% = **-0.3 pts** vs IWM; direction 0, tracked only (48 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -6.7% 5d vs SAMG -2.5%; peers moved, it didn't. Peer groups: SIC 6282 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: peer median -8.8% 5d vs SAMG +4.4%; peers moved, it didn't. Peer groups: SIC 6282 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `4` 14 Dec
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1549966/000101359426001271/0001013594-26-001271-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` ×2 9 Dec, `4` ×2 8 Dec; +68 older (Oct – Nov 2026) first picked up
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **SAMG** 13D/A No.3 (17:46 ET, untraded): Equinox (11.7%) moves from "No Reporting Person has any present plan or proposal" to "intend to propose… ([triage](../watch/digests/2026-12-10-triage.md)) · Logged as `13d_activist` (direction 0): Equinox 11.7% 13D/A turns activist (governance, pay, board, expenses), filed after the 9 Dec close; TF1 fails; T034; source: daily research 10 Dec (research/daily/2026-12-10.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 10 Dec 2026 (2. SAMG: a quiet holder turns activist) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **SAMG**: Equinox $462,391, now 11.7% (arith). TF1 fails. Existing tracked row updated. ([triage](../watch/digests/2026-12-09-triage.md)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1549966/000101359426001259/0001013594-26-001259-index.htm))

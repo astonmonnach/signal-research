@@ -8,7 +8,7 @@ _Deep dive pending._
 - **Tracked because:** `tender_issuer` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md)); `tender_issuer_buyback` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
 - **Latest price:** $5.75 (2026-12-14, ledger)
 - **Since first found:** **+48.6%** (found 2026-10-19 via `8k_reverse_split` at $3.87). From the next open $3.82: +50.5% vs IWM -3.9% = **+54.4 pts** vs IWM; direction -1 → excess -54.4% (55 days)
-  - 5 more ledger rows: see Performance since found
+  - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before +14.6%, found day -3.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1823878/000182387826000085/0001823878-26-000085-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **NUS** DEFA14A, **PRTH** ($8.05 cash, 1.5% gap) and **BPAC** were dismissed. **DDI** and **MYPS** are under Calendar. ([triage](../watch/digests/2026-12-13-triage.md)) · Research: Research: Sun 13 Dec 2026 (- **MYPS:** tender done at $5.50.) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before +3.3%, found day +10.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1823878/000182387826000082/0001823878-26-000082-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md)**: Calendar: MYPS: modified Dutch auction tender ($4.30-5.50, up to $15M) expires midnight New York; treated as a dividend for withholding ([calendar](../calendar/catalyst-dates.ics))
@@ -40,3 +41,4 @@ Every [ledger](../ledger/LEDGER.md) row for MYPS ([rules](../ledger/RULES.md)): 
 | 2026-12-04 | `tender_issuer_buyback` | +1 | +5.5% | -0.2% | $559k | $5.21 | $5.23 | $5.75 | +10.4% | +9.9% | -5.1% | +15.0% | 7 | live |
 | 2026-12-08 | `tender_issuer_buyback` | 0 | +4.9% | -1.5% | $585k | $5.27 | $5.28 | $5.75 | +9.1% | +8.9% | -3.5% |  | 5 | live |
 | 2026-12-11 | `tender_issuer_buyback` | +1 | +3.3% | +10.8% | $499k | $5.97 | $5.93 | $5.75 | -3.7% | -3.0% | -1.6% | -1.5% | 0 | live |
+| 2026-12-14 | `tender_issuer_buyback` | +1 | +14.6% | -3.7% | $503k | $5.75 |  | $5.75 |  |  |  |  |  | pending |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $3.45 (2026-12-14, ledger)
+- **Latest price:** $3.21 (2026-12-15, market context) · 1d -7.0%, 5d +0.3%, 20d +13.0% (market context, 2026-12-15)
 - **Since first found:** **+2.7%** (found 2026-10-26 via `registration_effective` at $3.36). From the next open $3.41: +1.2% vs IWM -6.1% = **+7.3 pts** vs IWM; direction -1 → excess -7.3% (48 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** no flag (self 5d +0.3% vs peer median -3.5%). Peer groups: SIC 3540 (3) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: NN, Inc. Accelerates Strategic Transformation with Expanded Corporate Development and Growth Initiatives (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420600/0/en/nn-inc-accelerates-strategic-transformation-with-expanded-corporate-development-and-growth-initiatives.html))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Posted on X, closed:** 10, with 7 right and 3 wrong (MTUS, NNBR, ZONE). The 8 closed DOWN calls: 7 right…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-24](../scans/2026-11-24.md)**: Calendar: CALLS: review date of AVOID calls #6-7 (NNBR, NAUT) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-10-28](../scans/2026-10-28.md#press-releases)**: Press: NN, Inc. Reports Third Quarter 2026 Results (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/10/28/3390774/0/en/nn-inc-reports-third-quarter-2026-results.html)) · Research: Research: Wed 28 Oct 2026 (- **A caveat the trader should see:** both companies are tiny (market value about $2.7M and $1.4M, arith) and…) ([note](../research/daily/2026-10-28.md))

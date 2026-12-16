@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md)**: Research: Research: Tue 15 Dec 2026 (4. GCTS (call #16): closed, and the two records disagree) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md)**: Research: Research: Mon 14 Dec 2026 (**Headline:** A light day. Friday's filings were read in yesterday's run and today's are still coming in, so…) ([note](../research/daily/2026-12-14.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and wrong so far:** XGN +28.7% ($4.80 against a $4.90 exit line), GCTS +24.5%, TE +3.2%, CV +5.1%.…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- **Wrong so far:** GCTS +19%, XGN +16% (13% from its exit line) and TE +2%. IWM is up 4% since those were…) ([note](../research/daily/2026-11-27.md))

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_selling` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `holder_distribution` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $33.31 (2026-12-14, ledger) · 1d -6.2%, 5d -9.4%, 20d -9.2% (market context, 2026-12-14)
+- **Latest price:** $33.56 (2026-12-15, market context) · 1d +0.8%, 5d -10.6%, 20d -6.9% (market context, 2026-12-15)
 - **Since first found:** **+3.4%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +4.0% vs IWM -0.9% = **+5.0 pts** vs IWM; direction 0, tracked only (24 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -9.4% vs peer median -10.0%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -10.6% vs peer median -13.0%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 18 Dec 2026: TRMD: Hafnia ex-date on NYSE for the TORM share distribution (19.8% of TORM; record date 18 Dec)
   - Tue 5 Jan 2027: TRMD: about 20.4M TORM shares delivered to Hafnia holders (about 19.8%; who sells?)

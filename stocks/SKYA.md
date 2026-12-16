@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `issuer_tender_intent` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `tender_issuer` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md)); `tender_issuer` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md)); `tender_issuer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md)); `tender_issuer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $1.25 (2026-12-14, ledger) · 1d -8.8%, 5d -26.9%, 20d -46.1% (market context, 2026-12-14)
+- **Latest price:** $1.10 (2026-12-15, market context) · 1d -12.0%, 5d -46.9%, 20d -47.9% (market context, 2026-12-15)
 - **Since first found:** **-51.9%** (found 2026-10-12 via `issuer_tender_intent` at $2.60). From the next open $2.51: -50.2% vs IWM -6.1% = **-44.1 pts** vs IWM; direction 0, tracked only (62 days)
   - 16 more ledger rows: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SKYA -26.9% 5d vs peer median -4.4%; peers didn't move with it. Peer groups: SIC 6199 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SKYA -46.9% 5d vs peer median -8.2%; peers didn't move with it. Peer groups: SIC 6199 (8) ([market context](../watch/context/latest.json), 2026-12-15)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1451505/000172963826000010/0001729638-26-000010-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **NE:** APMH Invest bought $35.9M to get back to 20.01% for governance rights. Already +6.4%. Tracked, no…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **RIG**: director Mohn 1,000,000 at $4.89; over $10B after the Valaris deal. Dismissed. ([triage](../watch/digests/2026-12-09-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1451505/000172963826000007/0001729638-26-000007-index.htm))

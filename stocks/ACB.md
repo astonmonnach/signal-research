@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md)); `merger_arb` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.69 (2026-12-14, ledger) · 1d -1.9%, 5d -11.1%, 20d -25.3% (market context, 2026-12-14)
+- **Latest price:** $3.76 (2026-12-15, market context) · 1d +1.9%, 5d -6.2%, 20d -18.4% (market context, 2026-12-15)
 - **Since first found:** **-7.0%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: -7.3% vs IWM -5.8% = **-1.5 pts** vs IWM; direction 0, tracked only (54 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ACB -11.1% 5d vs peer median -3.3%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: ACB -6.2% 5d vs peer median -1.9%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 23 Dec 2026: ACB/OGI: shareholder meetings on the Organigram deal (proxy cut-offs 21 Dec; T021)
   - Wed 23 Dec 2026: ACB/OGI: target date for both shareholder meetings on the Organigram arrangement (T021)

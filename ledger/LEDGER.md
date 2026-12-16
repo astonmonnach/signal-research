@@ -1,6 +1,6 @@
-# Ledger: 2026-12-15
+# Ledger: 2026-12-16
 
-3101 logged items · 2971 live · 88 pending · 42 no price data
+3168 logged items · 2974 live · 149 pending · 45 no price data
 
 Entry = next session's open after the item was found. Control = IWM over the same window. Excess = direction × (return − IWM).
 
@@ -8,21 +8,21 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 
 **Takeable** = a long bet (we buy, we can't short), average daily $ volume of at least $250,000 ($150,000 for items found from 2026-10-20), and an entry price of $1 or more. Every result has **1% taken off for costs**. A result is **judged** only after 20 trading days. Before that it's an early read and proves nothing.
 
-- **Judged (held 20+ trading days):** n 213 · beat IWM 93/213 · median -3.6% · mean -4.8% · mean without the best 2 -6.4%
+- **Judged (held 20+ trading days):** n 213 · beat IWM 93/213 · median -3.6% · mean -4.9% · mean without the best 2 -6.5%
 - **Early read (under 20 trading days):** n 112 · beat IWM 41/112 · median -2.4% · mean -5.0% · mean without the best 2 -6.0%
 
 | category (takeable only) | judged | early read |
 |---|---|---|
-| 8k_strategic_review | n 115 · beat IWM 53/115 · median -1.5% · mean -5.6% · mean without the best 2 -6.3% | n 41 · beat IWM 12/41 · median -4.0% · mean -7.8% · mean without the best 2 -10.0% |
-| activist_13d | n 65 · beat IWM 32/65 · median -1.3% · mean +2.0% · mean without the best 2 -3.0% | n 56 · beat IWM 23/56 · median -0.8% · mean -2.9% · mean without the best 2 -4.4% |
+| 8k_strategic_review | n 115 · beat IWM 53/115 · median -1.5% · mean -5.7% · mean without the best 2 -6.4% | n 41 · beat IWM 12/41 · median -4.0% · mean -7.8% · mean without the best 2 -10.0% |
+| activist_13d | n 65 · beat IWM 32/65 · median -1.3% · mean +2.1% · mean without the best 2 -3.0% | n 56 · beat IWM 23/56 · median -1.1% · mean -2.9% · mean without the best 2 -4.4% |
 | idea_catalyst | n 2 · beat IWM 1/2 · median -5.2% · mean -5.2% | n 0 |
 | idea_contract_press | n 1 · beat IWM 0/1 · median -28.3% · mean -28.3% | n 0 |
 | s1_dod_contract | n 3 · beat IWM 0/3 · median -12.7% · mean -10.0% | n 1 · beat IWM 1/1 · median +44.9% · mean +44.9% |
-| tender_issuer_buyback | n 27 · beat IWM 7/27 · median -6.3% · mean -16.4% · mean without the best 2 -19.0% | n 14 · beat IWM 5/14 · median -5.1% · mean -9.0% · mean without the best 2 -12.2% |
+| tender_issuer_buyback | n 27 · beat IWM 7/27 · median -7.2% · mean -16.7% · mean without the best 2 -19.4% | n 14 · beat IWM 5/14 · median -5.1% · mean -9.2% · mean without the best 2 -12.5% |
 
 ### Paper only: not trades we could take
 
-- **Short bets (937):** fresh share supply, reverse splits and similar. 649/937 lagged IWM (median +15.4% in our favour).
+- **Short bets (936):** fresh share supply, reverse splits and similar. 649/936 lagged IWM (median +15.5% in our favour).
   We can't short, and borrowing these is usually impossible or very expensive, so they never count as wins. What they're good for is a **don't-buy list**: the stocks these signals flag mostly go down.
 - **Long bets we couldn't take (175):** too illiquid, under $1, or a false positive that reading the filing rules out.
 
@@ -31,22 +31,22 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | category | dir | n live | mean excess | median excess | hit rate (excess > 0) |
 |---|---|---|---|---|---|
 | 13d_activist | 0 (track) | 5 | raw -1.9% | raw -0.6% | n/a |
-| 8k_lock_up | 0 (track) | 136 | raw -10.2% | raw -7.3% | n/a |
-| 8k_merger_agreement | 0 (track) | 429 | raw -7.2% | raw -0.8% | n/a |
-| 8k_reverse_split | -1 | 482 | -0.7% | +16.2% | 342/482 |
-| 8k_special_dividend | 0 (track) | 64 | raw -13.2% | raw -9.3% | n/a |
-| 8k_spin_off | 0 (track) | 140 | raw -6.0% | raw -3.9% | n/a |
-| 8k_strategic_review | +1 | 226 | -6.6% | -4.9% | 90/226 |
-| 8k_tender_offer | 0 (track) | 174 | raw -5.3% | raw -1.1% | n/a |
-| activist_13d | +1 | 206 | -2.3% | -2.6% | 92/206 |
+| 8k_lock_up | 0 (track) | 136 | raw -10.3% | raw -7.3% | n/a |
+| 8k_merger_agreement | 0 (track) | 430 | raw -7.7% | raw -0.8% | n/a |
+| 8k_reverse_split | -1 | 481 | +0.1% | +16.3% | 343/481 |
+| 8k_special_dividend | 0 (track) | 64 | raw -13.4% | raw -9.7% | n/a |
+| 8k_spin_off | 0 (track) | 141 | raw -6.3% | raw -3.9% | n/a |
+| 8k_strategic_review | +1 | 226 | -6.7% | -4.5% | 90/226 |
+| 8k_tender_offer | 0 (track) | 176 | raw -5.3% | raw -0.8% | n/a |
+| activist_13d | +1 | 206 | -2.6% | -3.0% | 89/206 |
 | activist_deep_dive | 0 (track) | 1 | raw +17.9% | raw +17.9% | n/a |
 | below_cash | 0 (track) | 7 | raw +2.8% | raw +8.1% | n/a |
 | buyback | 0 (track) | 1 | raw -18.6% | raw -18.6% | n/a |
-| deal_acquirer | 0 (track) | 3 | raw -4.9% | raw -5.0% | n/a |
+| deal_acquirer | 0 (track) | 3 | raw -5.1% | raw -5.0% | n/a |
 | deal_dispute | 0 (track) | 3 | raw -26.6% | raw -24.3% | n/a |
 | deal_peer | 0 (track) | 8 | raw +1.9% | raw -1.4% | n/a |
 | deal_reaction | 0 (track) | 1 | raw -8.5% | raw -8.5% | n/a |
-| delisting | 0 (track) | 100 | raw -15.0% | raw -5.9% | n/a |
+| delisting | 0 (track) | 100 | raw -18.0% | raw -7.7% | n/a |
 | distress | 0 (track) | 2 | raw -29.2% | raw -29.2% | n/a |
 | distress_avoid | 0 (track) | 1 | raw +94.9% | raw +94.9% | n/a |
 | event_incident | 0 (track) | 2 | raw -7.2% | raw -7.2% | n/a |
@@ -56,7 +56,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | holder_13d_not_activism | 0 (track) | 3 | raw -25.3% | raw -25.0% | n/a |
 | holder_13g | 0 (track) | 1 | raw -7.2% | raw -7.2% | n/a |
 | holder_13g_supply | 0 (track) | 1 | raw -15.7% | raw -15.7% | n/a |
-| holder_buying | 0 (track) | 11 | raw -10.0% | raw -5.1% | n/a |
+| holder_buying | 0 (track) | 11 | raw -10.1% | raw -5.4% | n/a |
 | holder_distribution | 0 (track) | 1 | raw -11.9% | raw -11.9% | n/a |
 | holder_selling | 0 (track) | 2 | raw -9.3% | raw -9.3% | n/a |
 | idea_catalyst | +1 | 3 | +6.0% | +26.0% | 2/3 |
@@ -66,23 +66,23 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | idea_spinoff | 0 (track) | 2 | raw +274.0% | raw +274.0% | n/a |
 | insider_buy | 0 (track) | 14 | raw -8.0% | raw -4.4% | n/a |
 | insider_cluster | 0 (track) | 45 | raw -4.7% | raw -4.1% | n/a |
-| ipo_priced | 0 (track) | 48 | raw -12.0% | raw -2.2% | n/a |
+| ipo_priced | 0 (track) | 48 | raw -12.1% | raw -2.2% | n/a |
 | issuer_tender_intent | 0 (track) | 1 | raw -50.2% | raw -50.2% | n/a |
 | linked_peer | 0 (track) | 33 | raw -25.6% | raw -29.7% | n/a |
 | longterm_research | 0 (track) | 10 | raw -17.9% | raw -20.7% | n/a |
 | merger_arb | 0 (track) | 34 | raw -6.5% | raw -0.3% | n/a |
 | merger_cvr | 0 (track) | 3 | raw -0.7% | raw -1.3% | n/a |
 | merger_hostile | 0 (track) | 1 | raw -7.3% | raw -7.3% | n/a |
-| merger_vote | 0 (track) | 73 | raw -4.8% | raw -0.1% | n/a |
+| merger_vote | 0 (track) | 73 | raw -4.6% | raw +0.0% | n/a |
 | other | 0 (track) | 1 | raw -10.6% | raw -10.6% | n/a |
-| registration_effective | -1 | 355 | -9.4% | +14.8% | 242/355 |
+| registration_effective | -1 | 355 | -10.2% | +14.8% | 241/355 |
 | s1_dod_contract | +1 | 4 | +4.8% | -7.5% | 1/4 |
 | setup_supply_atm | 0 (track) | 23 | raw -19.3% | raw -19.8% | n/a |
 | setup_supply_convert | 0 (track) | 2 | raw -34.3% | raw -34.3% | n/a |
 | setup_supply_convertible_preferred | 0 (track) | 2 | raw -4.6% | raw -4.6% | n/a |
 | setup_supply_convertible_resale | 0 (track) | 2 | raw -44.7% | raw -44.7% | n/a |
 | setup_supply_deal_dilution | 0 (track) | 1 | raw -55.5% | raw -55.5% | n/a |
-| setup_supply_deficiency | 0 (track) | 12 | raw -55.3% | raw -61.9% | n/a |
+| setup_supply_deficiency | 0 (track) | 12 | raw -63.3% | raw -67.2% | n/a |
 | setup_supply_eloc | 0 (track) | 5 | raw -52.0% | raw -39.0% | n/a |
 | setup_supply_equity_line | 0 (track) | 1 | raw -46.7% | raw -46.7% | n/a |
 | setup_supply_overhang | 0 (track) | 2 | raw +7.9% | raw +7.9% | n/a |
@@ -90,7 +90,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | setup_supply_registered_direct | 0 (track) | 1 | raw +313.6% | raw +313.6% | n/a |
 | setup_supply_resale | 0 (track) | 12 | raw -23.2% | raw -20.0% | n/a |
 | setup_supply_warrants | 0 (track) | 1 | raw -26.2% | raw -26.2% | n/a |
-| share_registration | -1 | 99 | -26.8% | +14.7% | 64/99 |
+| share_registration | -1 | 99 | -26.5% | +14.7% | 64/99 |
 | spin_off | 0 (track) | 1 | raw +6.1% | raw +6.1% | n/a |
 | strategic_placement | 0 (track) | 2 | raw -17.3% | raw -17.3% | n/a |
 | strategic_review | 0 (track) | 1 | raw -4.3% | raw -4.3% | n/a |
@@ -100,24 +100,24 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | supply_warrants | 0 (track) | 1 | raw -53.9% | raw -53.9% | n/a |
 | takeover_proposal | 0 (track) | 2 | raw -0.6% | raw -0.6% | n/a |
 | tender_issuer | 0 (track) | 6 | raw -34.8% | raw -51.1% | n/a |
-| tender_issuer_buyback | +1 | 60 | -12.7% | -5.8% | 20/60 |
-| tender_third_party | 0 (track) | 40 | raw -4.8% | raw +0.0% | n/a |
+| tender_issuer_buyback | +1 | 60 | -12.8% | -6.3% | 20/60 |
+| tender_third_party | 0 (track) | 40 | raw -5.1% | raw +0.0% | n/a |
 | value_gap | 0 (track) | 1 | raw +11.2% | raw +11.2% | n/a |
 
 ## Tradeable only (avg daily volume ≥ $250,000; $150,000 from 2026-10-20), split by the move in the 5 days before found
 
 | category | dir | n | mean excess | right | crashed >20% by found: n · excess | spiked >50% by found: n · excess |
 |---|---|---|---|---|---|---|
-| 8k_reverse_split | -1 | 318 | -5.2% | 239/318 | 112 · -33.6% | 18 · +24.3% |
-| 8k_strategic_review | +1 | 183 | -7.9% | 75/183 | 25 · -33.4% | 6 · -12.6% |
-| activist_13d | +1 | 152 | +0.6% | 73/152 | 27 · -0.9% | 6 · +2.0% |
+| 8k_reverse_split | -1 | 318 | -5.1% | 239/318 | 113 · -32.7% | 17 · +24.9% |
+| 8k_strategic_review | +1 | 183 | -7.9% | 75/183 | 25 · -33.8% | 6 · -12.2% |
+| activist_13d | +1 | 152 | +0.6% | 72/152 | 27 · -0.9% | 6 · +2.0% |
 | idea_catalyst | +1 | 3 | +6.0% | 2/3 | 0 | 0 |
 | idea_contract_press | +1 | 1 | -27.3% | 0/1 | 1 · -27.3% | 0 |
 | idea_overhang | -1 | 1 | +28.6% | 1/1 | 0 | 0 |
-| registration_effective | -1 | 243 | +10.1% | 168/243 | 67 · +36.3% | 3 · +17.6% |
+| registration_effective | -1 | 242 | +9.8% | 167/242 | 67 · +36.3% | 3 · +17.6% |
 | s1_dod_contract | +1 | 4 | +4.8% | 1/4 | 0 | 0 |
 | share_registration | -1 | 63 | -52.7% | 40/63 | 22 · -65.4% | 2 · +7.0% |
-| tender_issuer_buyback | +1 | 50 | -13.1% | 16/50 | 6 · -23.6% | 2 · -57.7% |
+| tender_issuer_buyback | +1 | 50 | -13.4% | 16/50 | 6 · -23.6% | 2 · -57.7% |
 
 ## Every live item
 
@@ -128,16 +128,16 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-09-25 | MTUS | s1_dod_contract | +1 | -2.3% | -0.5% | $6.5M | 18.84 | 19.50 | 15.82 | -16.0% | -18.9% | -6.9% | -11.9% | 77 |
 | 2026-09-28 | ADRX | ipo_priced | +0 |  | +3.8% | $52.9M | 20.09 | 19.90 | 14.69 | -26.9% | -26.2% | -6.9% |  | 76 |
 | 2026-09-28 | AEE | 8k_tender_offer | +0 | -2.8% | +0.0% | $175.3M | 99.39 | 98.77 | 105.78 | +6.4% | +7.1% | -6.9% |  | 76 |
-| 2026-09-28 | BEAG | 8k_tender_offer | +0 | -1.3% | -0.2% | $8.1M | 10.69 | 10.69 | 10.76 | +0.7% | +0.7% | -6.9% |  | 76 |
+| 2026-09-28 | BEAG | 8k_tender_offer | +0 | -1.3% | -0.2% | $8.1M | 10.69 | 10.69 | 10.75 | +0.6% | +0.6% | -6.9% |  | 77 |
 | 2026-09-28 | BRX | 8k_tender_offer | +0 | +0.1% | -0.2% | $97.3M | 28.00 | 27.85 | 29.96 | +7.0% | +7.6% | -6.9% |  | 76 |
 | 2026-09-28 | CHDN | idea_catalyst | +1 | -2.6% | -5.1% | $92.0M | 75.72 | 76.00 | 90.75 | +19.9% | +19.4% | -6.9% | +26.3% | 76 |
 | 2026-09-28 | CHDN | 8k_strategic_review | +1 | -2.6% | -5.1% | $92.0M | 75.72 | 76.00 | 90.75 | +19.9% | +19.4% | -6.9% | +26.3% | 76 |
 | 2026-09-28 | CITR | share_registration | -1 | -17.2% | -12.0% | $218k ⚠ | 3.80 | 3.78 | 1.74 | -54.2% | -54.0% | -6.9% | +47.1% | 76 |
-| 2026-09-28 | CRTD | registration_effective | -1 | +18.5% | +7.1% | $7k ⚠ | 4.25 | 4.25 | 4.24 | -0.2% | -0.2% | -6.9% | -6.7% | 76 |
+| 2026-09-28 | CRTD | registration_effective | -1 | +18.5% | +7.1% | $7k ⚠ | 4.25 | 4.25 | 4.15 | -2.4% | -2.4% | -6.9% | -4.5% | 77 |
 | 2026-09-28 | ENRD | registration_effective | -1 | +5.3% | -6.5% | $932k | 3.87 | 3.84 | 0.29 | -92.5% | -92.5% | -6.9% | +85.5% | 76 |
 | 2026-09-28 | EP | registration_effective | -1 | -13.2% | -0.5% | $97k ⚠ | 2.10 | 2.08 | 2.91 | +38.6% | +39.9% | -6.9% | -46.8% | 76 |
 | 2026-09-28 | FFAI | 8k_reverse_split | -1 | -8.5% | -12.4% | $4.9M | 1.41 | 1.53 | 0.11 | -92.4% | -93.0% | -6.9% | +86.1% | 76 |
-| 2026-09-28 | FNWD | merger_vote | +0 | +1.6% | -1.8% | $565k | 42.45 | 42.46 | 36.42 | -14.2% | -14.2% | -6.9% |  | 76 |
+| 2026-09-28 | FNWD | merger_vote | +0 | +1.6% | -1.8% | $565k | 42.45 | 42.46 | 35.05 | -17.4% | -17.4% | -6.9% |  | 77 |
 | 2026-09-28 | GMTL | registration_effective | -1 | -3.9% | -9.2% | $1.9M | 9.16 | 9.27 | 3.42 | -62.7% | -63.1% | -6.9% | +56.2% | 76 |
 | 2026-09-28 | GOSS | 8k_reverse_split | -1 | +2.0% | +5.3% | $3.0M | 11.52 | 11.68 | 7.83 | -32.0% | -33.0% | -6.9% | +26.1% | 76 |
 | 2026-09-28 | GRNQ | 8k_reverse_split | -1 | +5.7% | -8.3% | $2.1M | 9.67 | 9.68 | 9.30 | -3.8% | -3.9% | -6.9% | -3.0% | 76 |
@@ -149,7 +149,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-09-28 | MGLD | 8k_reverse_split | -1 | +82.1% | +2.1% | $1.8M | 1.97 | 1.96 | 1.97 | +0.0% | +0.5% | -6.9% | -7.4% | 76 |
 | 2026-09-28 | MTNB | 8k_reverse_split | -1 | +0.0% | +5.4% | $146k ⚠ | 2.53 | 2.47 | 1.02 | -59.7% | -58.7% | -6.9% | +51.8% | 76 |
 | 2026-09-28 | NEOV | registration_effective | -1 | -35.8% | +4.1% | $7.1M | 2.28 | 2.29 | 1.69 | -25.9% | -26.2% | -6.9% | +19.3% | 76 |
-| 2026-09-28 | PAAC | 8k_reverse_split | -1 | -0.3% | +0.0% | $203k ⚠ | 10.07 | 10.06 | 10.11 | +0.4% | +0.5% | -6.9% | -7.4% | 76 |
+| 2026-09-28 | PAAC | 8k_reverse_split | -1 | -0.3% | +0.0% | $203k ⚠ | 10.07 | 10.06 | 10.12 | +0.5% | +0.6% | -6.9% | -7.5% | 77 |
 | 2026-09-28 | PDYN | delisting | +0 | -5.1% | -2.0% | $4.5M | 5.28 | 5.39 | 2.86 | -45.8% | -46.9% | -6.9% |  | 76 |
 | 2026-09-28 | POLA | registration_effective | -1 | +4.8% | -3.8% | $137k ⚠ | 1.26 | 1.28 | 0.22 | -82.5% | -82.8% | -6.9% | +75.9% | 76 |
 | 2026-09-28 | PSKY | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.26 | 9.77 |  | +5.6% | -5.0% |  | 0 |
@@ -178,7 +178,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-09-29 | CLYD | tender_issuer_buyback | +1 |  |  |  ⚠ |  | 7.30 | 5.72 |  | -21.6% | -1.9% | -19.7% | 21 |
 | 2026-09-29 | CNTY | 8k_strategic_review | +1 | -6.3% | +1.9% | $50k ⚠ | 1.07 | 1.07 | 0.53 | -50.5% | -50.5% | -6.9% | -43.6% | 75 |
 | 2026-09-29 | CPRT | tender_third_party | +0 | -5.8% | -0.3% | $311.3M | 27.14 | 27.23 | 32.72 | +20.6% | +20.2% | -6.9% |  | 75 |
-| 2026-09-29 | CRTD | 8k_reverse_split | -1 | +49.1% | +12.9% | $7k ⚠ | 4.80 | 4.65 | 4.24 | -11.6% | -8.8% | -6.9% | +1.9% | 75 |
+| 2026-09-29 | CRTD | 8k_reverse_split | -1 | +49.1% | +12.9% | $7k ⚠ | 4.80 | 4.65 | 4.15 | -13.5% | -10.8% | -6.9% | +3.9% | 76 |
 | 2026-09-29 | CTVA | idea_spinoff | +0 | -1.7% | +0.2% | $403.9M | 11.68 | 11.69 | 7.77 | +549.2% | +548.9% | -6.9% |  | 75 |
 | 2026-09-29 | DAIC | 8k_lock_up | +0 | -9.4% | -13.5% | $36.9M | 2.82 | 2.89 | 0.50 | -82.2% | -82.6% | -6.9% |  | 75 |
 | 2026-09-29 | DV | merger_vote | +0 |  |  |  ⚠ |  | 13.60 | 13.62 |  | +0.1% | -4.0% |  | 0 |
@@ -198,7 +198,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-09-29 | JELD | 8k_strategic_review | +1 | +3.5% | +12.4% | $3.3M | 1.99 | 1.99 | 0.71 | -64.5% | -64.5% | -6.9% | -57.6% | 75 |
 | 2026-09-29 | KRKR | registration_effective | -1 | -0.5% | -2.0% | $11k ⚠ | 3.00 | 3.21 | 2.57 | -14.3% | -19.9% | -6.9% | +13.0% | 75 |
 | 2026-09-29 | LABT | 8k_reverse_split | -1 | -43.9% | -13.9% | $3.5M | 17.37 | 17.02 | 3.22 | -81.5% | -81.1% | -6.9% | +74.2% | 75 |
-| 2026-09-29 | LBSR | 8k_reverse_split | -1 | -17.4% | -3.7% | $6k ⚠ | 0.02 | 0.02 | 0.02 | +31.1% | +11.1% | -6.9% | -18.0% | 75 |
+| 2026-09-29 | LBSR | 8k_reverse_split | -1 | -17.4% | -3.7% | $6k ⚠ | 0.02 | 0.02 | 0.02 | -4.4% | -19.0% | -6.9% | +12.1% | 76 |
 | 2026-09-29 | LIMN | 8k_reverse_split | -1 | +17.3% | -8.4% | $102k ⚠ | 3.91 | 3.81 | 5.03 | +28.5% | +31.9% | -6.9% | -38.8% | 75 |
 | 2026-09-29 | LWLG | 8k_strategic_review | +1 | -8.8% | +3.4% | $14.3M | 5.17 | 5.16 | 2.92 | -43.5% | -43.4% | -6.9% | -36.5% | 75 |
 | 2026-09-29 | MBAI | registration_effective | -1 | -35.3% | -6.7% | $171k ⚠ | 3.75 | 3.58 | 1.10 | -70.7% | -69.2% | -6.9% | +62.4% | 75 |
@@ -230,7 +230,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-02 | BNS | registration_effective | -1 | -1.7% | +0.6% | $172.9M | 91.19 | 91.10 | 77.83 | -14.7% | -14.6% | -7.5% | +7.1% | 70 |
 | 2026-10-02 | BRRK | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.88 | 9.89 |  | +0.1% | -5.5% |  | 28 |
 | 2026-10-02 | BSEM | share_registration | -1 | -20.9% | -11.1% | $780k | 2.73 | 2.74 | 0.58 | -78.8% | -78.9% | -7.5% | +71.4% | 70 |
-| 2026-10-02 | CNTM | 8k_lock_up | +0 | -3.1% | -8.8% | $23k ⚠ | 4.55 | 4.55 | 4.93 | +8.4% | +8.4% | -7.5% |  | 70 |
+| 2026-10-02 | CNTM | 8k_lock_up | +0 | -3.1% | -8.8% | $23k ⚠ | 4.55 | 4.55 | 4.99 | +9.7% | +9.7% | -7.5% |  | 71 |
 | 2026-10-02 | CYCU | 8k_reverse_split | -1 | -5.9% | +42.0% | $9.9M | 3.82 | 3.60 | 1.01 | -73.6% | -71.9% | -7.5% | +64.5% | 70 |
 | 2026-10-02 | DARE | 8k_reverse_split | -1 | +14.8% | -0.9% | $199k ⚠ | 0.84 | 0.83 | 0.36 | -56.8% | -56.3% | -7.5% | +48.8% | 70 |
 | 2026-10-02 | FDCT | registration_effective | -1 | -25.3% | -6.5% | $9k ⚠ | 2.01 | 2.01 | 5.00 | +148.8% | +148.8% | -7.5% | -156.2% | 70 |
@@ -241,24 +241,24 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-02 | HCTI | 8k_reverse_split | -1 | -3.8% | +3.3% | $3.7M | 14.50 | 12.00 | 0.29 | -98.0% | -97.6% | -7.5% | +90.1% | 70 |
 | 2026-10-02 | HCWB | share_registration | -1 | -15.1% | -0.6% | $1.9M | 1.68 | 1.64 | 0.99 | -41.1% | -39.6% | -7.5% | +32.2% | 70 |
 | 2026-10-02 | HZO | merger_vote | +0 |  |  |  ⚠ |  | 52.97 | 52.98 |  | +0.0% | -5.0% |  | 0 |
-| 2026-10-02 | INM | registration_effective | -1 |  |  |  ⚠ |  | 13.71 | 15.56 |  | +13.5% | -4.1% | -17.6% | 0 |
+| 2026-10-02 | INM | registration_effective | -1 | -3.6% | -1.5% | $89k ⚠ | 13.30 | 13.60 | 18.77 | +41.1% | +38.0% | -7.5% | -45.5% | 70 |
 | 2026-10-02 | JOB | 8k_reverse_split | -1 | -4.3% | -4.5% | $43k ⚠ | 6.30 | 6.30 | 5.43 | -13.8% | -13.8% | -7.5% | +6.3% | 70 |
 | 2026-10-02 | KAVL | delisting | +0 | +25.0% | +0.0% | $0k ⚠ | 0.03 | 0.04 | 0.02 | -26.7% | -45.0% | -7.5% |  | 70 |
 | 2026-10-02 | LGMK | activist_13d | +1 |  |  |  ⚠ |  | 1.20 | 1.30 |  | +8.3% | -3.9% | +12.2% | 0 |
-| 2026-10-02 | MAXNQ | delisting | +0 | +0.0% | +0.0% | $0k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | +0.0% | -7.5% |  | 67 |
+| 2026-10-02 | MAXNQ | delisting | +0 | +0.0% | +0.0% | $0k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | +0.0% | -7.5% |  | 70 |
 | 2026-10-02 | MKZR | 8k_strategic_review | +1 | +0.1% | -3.0% | $17k ⚠ | 1.34 | 1.40 | 0.61 | -54.4% | -56.2% | -7.5% | -48.8% | 70 |
 | 2026-10-02 | NEOV | registration_effective | -1 | +5.2% | +21.0% | $4.8M | 3.05 | 3.07 | 1.69 | -44.6% | -45.0% | -7.5% | +37.5% | 70 |
 | 2026-10-02 | NNE | 8k_tender_offer | +0 | -7.6% | -0.7% | $32.3M | 15.62 | 15.70 | 6.96 | -55.4% | -55.7% | -7.5% |  | 70 |
 | 2026-10-02 | OPNW | 8k_reverse_split | -1 | -52.6% | -2.5% | $10.3M | 54.00 | 51.90 | 3.24 | -94.0% | -93.8% | -7.5% | +86.3% | 70 |
 | 2026-10-02 | PLRZ | registration_effective | -1 | -1.8% | -6.9% | $515k | 9.61 | 9.48 | 9.98 | +3.9% | +5.3% | -7.5% | -12.8% | 70 |
-| 2026-10-02 | PORT | ipo_priced | +0 |  |  |  ⚠ |  | 9.76 | 9.84 |  | +0.8% | -5.5% |  | 28 |
+| 2026-10-02 | PORT | ipo_priced | +0 |  |  |  ⚠ |  | 9.76 | 9.85 |  | +1.0% | -5.5% |  | 29 |
 | 2026-10-02 | SBFM | share_registration | -1 | -14.0% | -3.1% | $135k ⚠ | 13.34 | 9.70 | 2.39 | -82.1% | -75.4% | -7.5% | +67.9% | 70 |
 | 2026-10-02 | SILO | 8k_lock_up | +0 | -14.3% | -2.8% | $185k ⚠ | 1.46 | 1.35 | 2.15 | +47.5% | +59.3% | -7.5% |  | 70 |
 | 2026-10-02 | SSTI | activist_13d | +1 | +54.3% | -1.3% | $2.7M | 8.33 | 8.33 | 8.24 | -1.1% | -1.1% | -7.5% | +6.4% | 44 |
 | 2026-10-02 | TPST | registration_effective | -1 | -5.2% | +0.6% | $8.4M | 0.81 | 0.80 | 0.25 | -69.4% | -69.0% | -7.5% | +61.5% | 70 |
 | 2026-10-02 | UTZ | merger_vote | +0 | +0.1% | +0.1% | $21.6M | 14.27 | 14.29 | 14.29 | +0.1% | +0.0% | -7.5% |  | 45 |
 | 2026-10-02 | VCTR | merger_vote | +0 | +5.3% | +1.3% | $83.6M | 113.23 | 114.42 | 112.46 | -0.7% | -1.7% | -7.5% |  | 70 |
-| 2026-10-02 | VDTA | share_registration | -1 | -6.8% | -0.3% | $177k ⚠ | 5.25 | 5.30 | 3.35 | -36.2% | -36.8% | -7.5% | +29.3% | 67 |
+| 2026-10-02 | VDTA | share_registration | -1 | -6.8% | -0.3% | $177k ⚠ | 5.25 | 5.30 | 3.49 | -33.5% | -34.1% | -7.5% | +26.7% | 70 |
 | 2026-10-02 | XELB | 8k_reverse_split | -1 | -10.3% | -7.3% | $16k ⚠ | 0.66 | 0.84 | 0.36 | -45.2% | -57.2% | -7.5% | +49.7% | 70 |
 | 2026-10-02 | ZDGE | activist_13d | +1 | -1.0% | +0.3% | $191k ⚠ | 3.00 | 3.04 | 2.24 | -25.3% | -26.3% | -7.5% | -18.9% | 70 |
 | 2026-10-04 | CYAB | setup_supply_deficiency | +0 | -12.5% | -4.8% | $2.5M | 6.00 | 6.00 | 1.54 | -74.3% | -74.3% | -7.5% |  | 70 |
@@ -269,7 +269,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-04 | GXAI | setup_supply_deficiency | +0 | -11.1% | -2.8% | $143k ⚠ | 0.52 | 0.49 | 0.33 | -36.2% | -33.0% | -7.5% |  | 70 |
 | 2026-10-04 | HCTI | setup_supply_deficiency | +0 | -3.8% | +3.3% | $3.7M | 14.50 | 12.00 | 0.29 | -98.0% | -97.6% | -7.5% |  | 70 |
 | 2026-10-04 | POLA | setup_supply_deficiency | +0 | -13.8% | +3.6% | $195k ⚠ | 1.16 | 1.17 | 0.22 | -81.0% | -81.2% | -7.5% |  | 70 |
-| 2026-10-04 | SNTI | setup_supply_deficiency | +0 |  |  |  ⚠ |  | 0.88 | 0.92 |  | +5.1% | -1.6% |  | 0 |
+| 2026-10-04 | SNTI | setup_supply_deficiency | +0 | -5.5% | -0.6% | $385k | 10.63 | 10.23 | 0.92 | -91.3% | -91.0% | -7.5% |  | 70 |
 | 2026-10-04 | VHUB | setup_supply_deficiency | +0 | -9.6% | +2.1% | $243k ⚠ | 0.48 | 0.44 | 0.15 | -68.8% | -65.9% | -7.5% |  | 70 |
 | 2026-10-05 | AAON | longterm_research | +0 | -6.5% | +1.3% | $95.0M | 84.35 | 85.34 | 82.27 | -2.5% | -3.6% | -8.3% |  | 69 |
 | 2026-10-05 | ADRX | activist_13d | +1 | -5.7% | +4.4% | $28.8M | 19.05 | 19.05 | 14.69 | -22.9% | -22.9% | -8.3% | -14.6% | 69 |
@@ -280,7 +280,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-05 | CHRW | 8k_merger_agreement | +0 | +7.2% | -10.8% | $271.5M | 140.61 | 140.83 | 143.02 | +1.7% | +1.6% | -8.3% |  | 69 |
 | 2026-10-05 | CLF | longterm_research | +0 | -7.1% | +7.8% | $180.9M | 12.20 | 12.88 | 10.14 | -16.9% | -21.3% | -8.3% |  | 69 |
 | 2026-10-05 | CTVA | 8k_spin_off | +0 | +1.2% | +3.9% | $528.3M | 12.39 | 13.08 | 7.77 | -37.3% | -40.6% | -8.3% |  | 69 |
-| 2026-10-05 | CYDY | registration_effective | -1 | -13.0% | +0.0% | $322k | 0.20 | 0.20 | 0.20 | +0.0% | +0.0% | -8.3% | -8.3% | 69 |
+| 2026-10-05 | CYDY | registration_effective | -1 | -13.0% | +0.0% | $322k | 0.20 | 0.20 | 0.20 | +1.5% | +1.5% | -8.3% | -9.8% | 70 |
 | 2026-10-05 | DCGO | 8k_merger_agreement | +0 | +7.2% | -1.4% | $241k ⚠ | 0.37 | 0.37 | 0.18 | -50.7% | -51.6% | -8.3% |  | 69 |
 | 2026-10-05 | DSGR | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 35.15 | 35.15 |  | +0.0% | -5.2% |  | 2 |
 | 2026-10-05 | DTCKF | delisting | +0 | +0.0% | +0.0% | $0k ⚠ | 0.28 | 0.25 | 0.12 | -58.1% | -53.4% | -8.3% |  | 69 |
@@ -289,7 +289,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-05 | ESRT | activist_13d | +1 | +1.5% | +1.4% | $22.0M | 4.23 | 4.30 | 5.39 | +27.4% | +25.4% | -8.3% | +33.6% | 69 |
 | 2026-10-05 | FLEX | 8k_spin_off | +0 | +1.7% | +0.1% | $349.9M | 116.76 | 118.01 | 71.54 | -38.7% | -39.4% | -8.3% |  | 69 |
 | 2026-10-05 | FRMM | 8k_strategic_review | +1 | -4.2% | -1.7% | $578k | 4.75 | 4.71 | 2.65 | -44.2% | -43.7% | -8.3% | -35.5% | 69 |
-| 2026-10-05 | HNOI | registration_effective | -1 | +34.5% | -6.4% | $4k ⚠ | 0.04 | 0.04 | 0.00 | -89.0% | -88.7% | -8.3% | +80.5% | 66 |
+| 2026-10-05 | HNOI | registration_effective | -1 | +34.5% | -6.4% | $4k ⚠ | 0.04 | 0.04 | 0.00 | -88.5% | -88.2% | -8.3% | +79.9% | 69 |
 | 2026-10-05 | HPP | 8k_tender_offer | +0 | -1.5% | -2.0% | $7.5M | 11.25 | 11.32 | 7.29 | -35.2% | -35.6% | -8.3% |  | 69 |
 | 2026-10-05 | JAGX | 8k_strategic_review | +1 | -52.5% | +29.2% | $72.1M | 118.25 | 164.00 | 6.50 | -94.5% | -96.0% | -8.3% | -87.8% | 69 |
 | 2026-10-05 | JSPR | 8k_merger_agreement | +0 | -7.2% | +5.0% | $212k ⚠ | 17.79 | 18.00 | 10.84 | -39.1% | -39.8% | -8.3% |  | 69 |
@@ -303,11 +303,11 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-05 | NG | merger_vote | +0 | -8.1% | +0.9% | $42.1M | 6.61 | 6.66 | 5.15 | -22.1% | -22.7% | -8.3% |  | 69 |
 | 2026-10-05 | NG | 8k_lock_up | +0 | -8.1% | +0.9% | $42.1M | 6.61 | 6.66 | 5.15 | -22.1% | -22.7% | -8.3% |  | 69 |
 | 2026-10-05 | NHP | delisting | +0 | +0.4% | -1.4% | $12.5M | 15.87 | 15.95 | 16.12 | +1.6% | +1.1% | -8.3% |  | 69 |
-| 2026-10-05 | NIMU | 8k_merger_agreement | +0 | +0.0% | +0.0% | $2k ⚠ | 11.50 | 11.50 | 8.26 | -28.2% | -28.2% | -8.3% |  | 66 |
+| 2026-10-05 | NIMU | 8k_merger_agreement | +0 | +0.0% | +0.0% | $2k ⚠ | 11.50 | 11.50 | 8.26 | -28.2% | -28.2% | -8.3% |  | 69 |
 | 2026-10-05 | PCMC | 8k_lock_up | +0 | +0.0% | +0.0% | $0k ⚠ | 0.25 | 0.25 | 0.22 | -12.0% | -12.0% | -8.3% |  | 69 |
 | 2026-10-05 | PCSA | 8k_merger_agreement | +0 | -12.5% | -7.5% | $51k ⚠ | 13.41 | 13.59 | 16.51 | +23.1% | +21.5% | -8.3% |  | 69 |
 | 2026-10-05 | PFSA | 8k_reverse_split | -1 | -22.5% | +3.6% | $14.8M | 14.00 | 13.76 | 1.77 | -87.4% | -87.1% | -8.3% | +78.9% | 69 |
-| 2026-10-05 | PORT | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.76 | 9.84 |  | +0.8% | -5.5% |  | 28 |
+| 2026-10-05 | PORT | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.76 | 9.85 |  | +1.0% | -5.5% |  | 29 |
 | 2026-10-05 | PPCB | share_registration | -1 | -19.5% | -1.5% | $180k ⚠ | 5.00 | 4.83 | 1.87 | -62.6% | -61.3% | -8.3% | +53.0% | 69 |
 | 2026-10-05 | PTC | 8k_merger_agreement | +0 | +4.3% | +33.5% | $507.7M | 192.26 | 193.00 | 196.45 | +2.2% | +1.8% | -8.3% |  | 69 |
 | 2026-10-05 | PUSA | idea_contract_press | +1 | -15.1% | -8.4% | $3.0M | 2.89 | 3.01 | 1.94 | -33.0% | -35.5% | -8.3% | -27.3% | 69 |
@@ -335,14 +335,14 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-06 | PCOR | deal_peer | +0 | +10.4% | +0.4% | $143.7M | 54.39 | 54.04 | 74.17 | +36.4% | +37.2% | -6.2% |  | 68 |
 | 2026-10-06 | PTC | merger_arb | +0 | +37.6% | +0.4% | $566.3M | 193.00 | 193.20 | 196.45 | +1.8% | +1.7% | -6.2% |  | 68 |
 | 2026-10-06 | RXO | merger_arb | +0 | +42.2% | -0.4% | $77.1M | 28.54 | 28.34 | 29.25 | +2.5% | +3.2% | -6.2% |  | 68 |
-| 2026-10-06 | SBGSY | deal_acquirer | +0 | -7.5% | -5.2% | $19.8M | 58.20 | 56.73 | 47.90 | -17.7% | -15.6% | -6.2% |  | 68 |
+| 2026-10-06 | SBGSY | deal_acquirer | +0 | -7.5% | -5.2% | $19.8M | 58.20 | 56.73 | 47.55 | -18.3% | -16.2% | -6.2% |  | 69 |
 | 2026-10-07 | ABAT | registration_effective | -1 | -1.8% | -2.8% | $8.9M | 2.09 | 2.08 | 0.79 | -62.4% | -62.3% | -5.6% | +56.7% | 67 |
-| 2026-10-07 | ADTX | delisting | +0 |  |  |  ⚠ |  | 0.00 | 0.00 |  | -50.0% | -7.5% |  | 42 |
+| 2026-10-07 | ADTX | delisting | +0 |  |  |  ⚠ |  | 0.00 | 0.00 |  | -50.0% | -7.5% |  | 45 |
 | 2026-10-07 | ATKR | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 94.95 | 94.96 |  | +0.0% | -5.3% |  | 0 |
 | 2026-10-07 | AVX | 8k_reverse_split | -1 | -12.8% | +3.8% | $2.4M | 6.14 | 6.02 | 2.88 | -53.1% | -52.2% | -5.6% | +46.6% | 67 |
 | 2026-10-07 | BEEM | 8k_reverse_split | -1 | -0.9% | -2.7% | $437k | 1.08 | 1.07 | 0.44 | -59.7% | -59.4% | -5.6% | +53.8% | 67 |
-| 2026-10-07 | BHLL | registration_effective | -1 | -11.7% | -4.8% | $182k ⚠ | 2.38 | 2.36 | 1.02 | -57.0% | -56.6% | -5.6% | +51.0% | 67 |
-| 2026-10-07 | BUKS | 8k_reverse_split | -1 | +12.0% | -1.6% | $449k | 4.40 | 4.40 | 4.49 | +2.0% | +2.0% | -5.6% | -7.6% | 67 |
+| 2026-10-07 | BHLL | registration_effective | -1 | -11.7% | -4.8% | $182k ⚠ | 2.38 | 2.36 | 1.03 | -56.7% | -56.4% | -5.6% | +50.8% | 68 |
+| 2026-10-07 | BUKS | 8k_reverse_split | -1 | +12.0% | -1.6% | $449k | 4.40 | 4.40 | 4.26 | -3.2% | -3.2% | -5.6% | -2.4% | 68 |
 | 2026-10-07 | CERO | 8k_lock_up | +0 | -18.2% | +11.1% | $4k ⚠ | 0.01 | 0.01 | 0.01 | -30.0% | -22.2% | -5.6% |  | 67 |
 | 2026-10-07 | CHAR | 8k_lock_up | +0 | +0.1% | +0.1% | $335k | 10.99 | 11.00 | 11.03 | +0.3% | +0.3% | -5.6% |  | 67 |
 | 2026-10-07 | CSR | merger_vote | +0 | +0.6% | -1.9% | $19.2M | 54.42 | 54.37 | 57.52 | +5.7% | +5.8% | -5.6% |  | 67 |
@@ -363,15 +363,15 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-07 | NXGL | 8k_reverse_split | -1 | -1.7% | +2.3% | $103k ⚠ | 3.54 | 3.00 | 2.85 | -19.5% | -5.0% | -5.6% | -0.6% | 67 |
 | 2026-10-07 | NXXT | 8k_reverse_split | -1 | -24.2% | -8.4% | $338k | 5.98 | 6.10 | 1.03 | -82.8% | -83.1% | -5.6% | +77.5% | 67 |
 | 2026-10-07 | OPNW | activist_13d | +1 | -23.8% | -2.3% | $10.4M | 60.60 | 60.10 | 3.24 | -94.7% | -94.6% | -5.6% | -89.0% | 67 |
-| 2026-10-07 | PAXG | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.90 | 9.89 |  | -0.1% | -5.1% |  | 52 |
-| 2026-10-07 | PORT | activist_13d | +1 |  |  |  ⚠ |  | 9.76 | 9.84 |  | +0.8% | -5.5% | +6.3% | 28 |
+| 2026-10-07 | PAXG | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.90 | 9.91 |  | +0.1% | -5.1% |  | 53 |
+| 2026-10-07 | PORT | activist_13d | +1 |  |  |  ⚠ |  | 9.76 | 9.85 |  | +1.0% | -5.5% | +6.5% | 29 |
 | 2026-10-07 | PSQL | registration_effective | -1 | +11.4% | +6.1% | $5.4M | 7.26 | 7.35 | 6.24 | -14.1% | -15.1% | -5.6% | +9.5% | 67 |
 | 2026-10-07 | SCNX | 8k_reverse_split | -1 | -43.7% | +9.8% | $1.7M | 4.13 | 4.26 | 1.78 | -56.9% | -58.2% | -5.6% | +52.6% | 67 |
 | 2026-10-07 | SGMOQ | delisting | +0 | +0.0% | +0.0% | $222k ⚠ | 0.14 | 0.14 | 0.10 | -28.6% | -28.6% | -5.6% |  | 67 |
 | 2026-10-07 | SRXH | 8k_lock_up | +0 | -7.5% | +0.7% | $1.2M | 1.49 | 1.50 | 0.63 | -57.7% | -58.0% | -5.6% |  | 67 |
 | 2026-10-07 | STKH | activist_13d | +1 | -55.2% | -6.9% | $818k | 3.05 | 2.95 | 1.44 | -52.7% | -51.2% | -5.6% | -45.6% | 67 |
 | 2026-10-07 | SYRE | 8k_reverse_split | -1 | -5.4% | +0.9% | $133.3M | 80.85 | 79.58 | 102.48 | +26.8% | +28.8% | -5.6% | -34.4% | 67 |
-| 2026-10-07 | TMGI | 8k_reverse_split | -1 | +100.0% | -50.0% | $3k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -75.0% | -5.6% | +69.4% | 64 |
+| 2026-10-07 | TMGI | 8k_reverse_split | -1 | +100.0% | -50.0% | $3k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -75.0% | -5.6% | +69.4% | 67 |
 | 2026-10-07 | VYLR | 8k_spin_off | +0 |  | +0.1% | $871.1M | 72.99 | 73.86 | 68.08 | -6.7% | -7.8% | -5.6% |  | 67 |
 | 2026-10-07 | WHK | registration_effective | -1 | +5.0% | +0.0% | $9.1M | 26.15 | 26.17 | 25.31 | -3.2% | -3.3% | -5.6% | -2.3% | 67 |
 | 2026-10-07 | WS | 8k_tender_offer | +0 | +7.2% | -6.9% | $14.4M | 35.56 | 34.65 | 32.30 | -9.2% | -6.8% | -5.6% |  | 67 |
@@ -384,12 +384,12 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-08 | BSFC | 8k_strategic_review | +1 | +0.0% | -80.6% | $0k ⚠ | 0.31 | 0.26 | 0.18 | -41.3% | -30.0% | -6.2% | -23.8% | 66 |
 | 2026-10-08 | CHMI | merger_vote | +0 | -0.8% | +0.8% | $581k | 2.61 | 2.60 | 2.18 | -16.5% | -16.1% | -6.2% |  | 66 |
 | 2026-10-08 | CPRT | tender_third_party | +0 | -2.4% | +3.2% | $309.2M | 27.48 | 27.41 | 32.72 | +19.1% | +19.4% | -6.2% |  | 66 |
-| 2026-10-08 | CREG | delisting | +0 | +52.0% | +63.4% | $1k ⚠ | 0.32 | 0.25 | 0.00 | -99.8% | -99.7% | -6.2% |  | 63 |
+| 2026-10-08 | CREG | delisting | +0 | +52.0% | +63.4% | $1k ⚠ | 0.32 | 0.25 | 0.00 | -99.8% | -99.7% | -6.2% |  | 66 |
 | 2026-10-08 | CRGY | 8k_merger_agreement | +0 | +4.5% | -3.4% | $91.6M | 13.01 | 12.92 | 9.07 | -30.3% | -29.8% | -6.2% |  | 66 |
 | 2026-10-08 | CRMT | 8k_strategic_review | +1 |  |  |  ⚠ |  | 0.16 | 0.32 |  | +94.9% | -4.8% | +99.7% | 10 |
 | 2026-10-08 | CSR | merger_arb | +0 | +0.0% | +0.9% | $18.4M | 54.91 | 55.52 | 57.52 | +4.8% | +3.6% | -6.2% |  | 66 |
 | 2026-10-08 | CYAB | share_registration | -1 | -9.5% | -10.5% | $2.6M | 5.10 | 5.10 | 1.54 | -69.8% | -69.8% | -6.2% | +63.6% | 66 |
-| 2026-10-08 | CYDY | registration_effective | -1 | -4.8% | +0.0% | $304k | 0.20 | 0.20 | 0.20 | +0.0% | +0.0% | -6.2% | -6.2% | 66 |
+| 2026-10-08 | CYDY | registration_effective | -1 | -4.8% | +0.0% | $304k | 0.20 | 0.20 | 0.20 | +1.5% | +1.5% | -6.2% | -7.7% | 67 |
 | 2026-10-08 | DAAQ | 8k_spin_off | +0 | -0.1% | +0.0% | $874k | 10.47 | 10.47 | 10.55 | +0.8% | +0.8% | -6.2% |  | 66 |
 | 2026-10-08 | DFLI | 8k_reverse_split | -1 | -19.0% | -28.9% | $270k | 3.92 | 3.88 | 1.54 | -60.7% | -60.3% | -6.2% | +54.1% | 66 |
 | 2026-10-08 | DSGR | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 35.15 | 35.15 |  | +0.0% | -5.2% |  | 2 |
@@ -398,26 +398,26 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-08 | ESE | activist_13d | +1 | -3.1% | -1.1% | $75.9M | 254.06 | 257.20 | 221.98 | -12.6% | -13.7% | -6.2% | -7.5% | 66 |
 | 2026-10-08 | ESRT | activist_deep_dive | +0 | +10.9% | +2.5% | $22.7M | 4.58 | 4.57 | 5.39 | +17.7% | +17.9% | -6.2% |  | 66 |
 | 2026-10-08 | FEAM | activist_13d | +1 | -7.7% | +6.4% | $3.4M | 3.31 | 3.26 | 2.49 | -24.8% | -23.6% | -6.2% | -17.4% | 66 |
-| 2026-10-08 | LEDR | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.90 | 9.93 |  | +0.3% | -4.1% |  | 38 |
+| 2026-10-08 | LEDR | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.90 | 9.93 |  | +0.3% | -4.1% |  | 39 |
 | 2026-10-08 | MDT | tender_issuer_buyback | +1 | -0.9% | +2.6% | $2224.0M | 87.75 | 88.49 | 93.36 | +6.4% | +5.5% | -6.2% | +11.7% | 66 |
 | 2026-10-08 | MYSZ | registration_effective | -1 | -10.9% | -8.2% | $3.9M | 3.58 | 3.82 | 1.84 | -48.6% | -51.8% | -6.2% | +45.6% | 66 |
 | 2026-10-08 | NDRA | activist_13d | +1 | +1.7% | -2.1% | $214k ⚠ | 5.93 | 5.81 | 3.98 | -32.9% | -31.5% | -6.2% | -25.3% | 66 |
-| 2026-10-08 | NFJ | tender_issuer_buyback | +1 | -4.0% | -0.6% | $4.9M | 14.36 | 14.40 | 12.74 | -11.3% | -11.5% | -6.2% | -5.3% | 66 |
+| 2026-10-08 | NFJ | tender_issuer_buyback | +1 | -4.0% | -0.6% | $4.9M | 14.36 | 14.40 | 12.51 | -12.9% | -13.1% | -6.2% | -6.9% | 67 |
 | 2026-10-08 | NG | 8k_lock_up | +0 | -2.2% | -1.3% | $40.2M | 6.28 | 6.40 | 5.15 | -18.0% | -19.5% | -6.2% |  | 66 |
 | 2026-10-08 | NXXT | 8k_reverse_split | -1 | -29.0% | +3.5% | $301k | 6.19 | 6.23 | 1.03 | -83.4% | -83.5% | -6.2% | +77.2% | 66 |
 | 2026-10-08 | PAYO | 8k_merger_agreement | +0 | +0.3% | +0.0% | $21.0M | 7.16 | 7.17 | 7.19 | +0.4% | +0.3% | -6.2% |  | 66 |
 | 2026-10-08 | PCRX | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 36.48 | 36.48 |  | +0.0% | -2.7% |  | 0 |
-| 2026-10-08 | PORT | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.76 | 9.84 |  | +0.8% | -5.5% |  | 28 |
+| 2026-10-08 | PORT | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.76 | 9.85 |  | +1.0% | -5.5% |  | 29 |
 | 2026-10-08 | PUSA | activist_13d | +1 | -34.7% | +0.6% | $3.5M | 2.55 | 2.58 | 1.94 | -23.9% | -24.8% | -6.2% | -18.6% | 66 |
 | 2026-10-08 | RNA | 8k_spin_off | +0 | -4.2% | +4.2% | $3.4M | 8.26 | 8.29 | 6.46 | -21.8% | -22.1% | -6.2% |  | 66 |
 | 2026-10-08 | SAIQ | activist_13d | +1 | -46.7% | +41.6% | $24.5M | 5.51 | 6.12 | 2.83 | -48.6% | -53.8% | -6.2% | -47.5% | 66 |
 | 2026-10-08 | SBFM | registration_effective | -1 | -9.4% | -38.6% | $9.0M | 8.60 | 8.02 | 2.39 | -72.2% | -70.2% | -6.2% | +64.0% | 66 |
-| 2026-10-08 | SELXF | delisting | +0 | +200.0% | +0.0% | $0k ⚠ | 0.00 | 0.00 | 0.00 | +0.0% | +0.0% | -6.2% |  | 63 |
-| 2026-10-08 | SNBH | 8k_reverse_split | -1 | -3.8% | +0.0% | $0k ⚠ | 0.34 | 0.34 | 0.32 | -5.0% | -5.0% | -6.2% | -1.2% | 63 |
+| 2026-10-08 | SELXF | delisting | +0 | +200.0% | +0.0% | $0k ⚠ | 0.00 | 0.00 | 0.00 | +0.0% | +0.0% | -6.2% |  | 66 |
+| 2026-10-08 | SNBH | 8k_reverse_split | -1 | -3.8% | +0.0% | $0k ⚠ | 0.34 | 0.34 | 0.32 | -5.0% | -5.0% | -6.2% | -1.2% | 66 |
 | 2026-10-08 | SYNA | merger_vote | +0 | +17.8% | -0.3% | $117.3M | 119.08 | 119.95 | 116.00 | -2.6% | -3.3% | -6.2% |  | 66 |
 | 2026-10-08 | TELA | 8k_reverse_split | -1 | -7.0% | -1.9% | $303k | 1.05 | 1.04 | 0.67 | -36.2% | -35.6% | -6.2% | +29.4% | 66 |
 | 2026-10-08 | TLRY | 8k_reverse_split | -1 | -0.8% | -3.5% | $16.1M | 3.59 | 3.60 | 1.87 | -47.9% | -48.1% | -6.2% | +41.8% | 66 |
-| 2026-10-08 | TLSS | 8k_reverse_split | -1 | -40.0% | -83.3% | $0k ⚠ | 0.05 | 0.06 | 0.25 | +400.0% | +316.7% | -6.2% | -322.9% | 63 |
+| 2026-10-08 | TLSS | 8k_reverse_split | -1 |  |  |  ⚠ |  | 0.27 | 0.26 |  | -0.4% | -1.6% | -1.2% | 0 |
 | 2026-10-08 | VEEE | 8k_merger_agreement | +0 | -14.7% | -2.0% | $26.9M | 10.14 | 9.91 | 5.76 | -43.2% | -41.9% | -6.2% |  | 66 |
 | 2026-10-08 | VTRS | 8k_merger_agreement | +0 | -1.3% | -0.3% | $164.7M | 17.44 | 17.36 | 19.61 | +12.4% | +13.0% | -6.2% |  | 66 |
 | 2026-10-08 | WKEY | activist_13d | +1 |  |  |  ⚠ |  | 5.88 | 6.09 |  | +3.6% | -4.5% | +8.1% | 0 |
@@ -433,12 +433,12 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-09 | DKI | registration_effective | -1 | -42.2% | -54.2% | $7.9M | 17.10 | 9.05 | 0.97 | -94.3% | -89.3% | -6.3% | +83.0% | 63 |
 | 2026-10-09 | DKI | ipo_priced | +0 | -42.2% | -54.2% | $7.9M | 17.10 | 9.05 | 0.97 | -94.3% | -89.3% | -6.3% |  | 63 |
 | 2026-10-09 | DPU | activist_13d | +1 | -4.6% | +1.4% | $55k ⚠ | 1.47 | 1.52 | 0.55 | -62.3% | -63.5% | -6.3% | -57.2% | 63 |
-| 2026-10-09 | FTRKF | delisting | +0 | -35.9% | +0.0% | $1k ⚠ | 0.64 | 0.64 | 0.15 | -77.3% | -77.3% | -6.3% |  | 60 |
+| 2026-10-09 | FTRKF | delisting | +0 | -35.9% | +0.0% | $1k ⚠ | 0.64 | 0.64 | 0.15 | -77.3% | -77.3% | -6.3% |  | 63 |
 | 2026-10-09 | GENK | registration_effective | -1 | -4.8% | +3.7% | $62k ⚠ | 1.66 | 1.77 | 0.52 | -68.8% | -70.7% | -6.3% | +64.4% | 63 |
 | 2026-10-09 | GIW | 8k_merger_agreement | +0 | -0.1% | +0.3% | $1.1M | 10.20 | 10.18 | 10.30 | +1.0% | +1.2% | -6.3% |  | 63 |
 | 2026-10-09 | GTBP | share_registration | -1 | -3.9% | +12.1% | $766k | 6.68 | 6.79 | 2.23 | -66.6% | -67.2% | -6.3% | +60.9% | 63 |
-| 2026-10-09 | GWLL | activist_13d | +1 | +0.0% | +0.0% | $0k ⚠ | 0.69 | 0.69 | 0.56 | -18.8% | -18.8% | -6.3% | -12.5% | 60 |
-| 2026-10-09 | HEPA | 8k_lock_up | +0 | +25.0% | -4.0% | $3k ⚠ | 0.12 | 0.12 | 0.09 | -20.8% | -22.1% | -6.3% |  | 63 |
+| 2026-10-09 | GWLL | activist_13d | +1 | +0.0% | +0.0% | $0k ⚠ | 0.69 | 0.69 | 0.56 | -18.8% | -18.8% | -6.3% | -12.5% | 63 |
+| 2026-10-09 | HEPA | 8k_lock_up | +0 | +25.0% | -4.0% | $3k ⚠ | 0.12 | 0.12 | 0.09 | -27.3% | -28.5% | -6.3% |  | 64 |
 | 2026-10-09 | IBO | 8k_reverse_split | -1 |  |  |  ⚠ |  | 5.18 | 6.17 |  | +19.0% | -4.1% | -23.1% | 0 |
 | 2026-10-09 | ISPC | 8k_reverse_split | -1 | -4.4% | +3.7% | $471k | 6.78 | 6.72 | 1.77 | -73.9% | -73.7% | -6.3% | +67.4% | 63 |
 | 2026-10-09 | JOB | 8k_reverse_split | -1 | +0.0% | -4.5% | $46k ⚠ | 6.30 | 6.30 | 5.43 | -13.8% | -13.8% | -6.3% | +7.5% | 63 |
@@ -465,7 +465,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-09 | TRXB | registration_effective | -1 |  |  | $17.6M | 14.00 | 14.19 | 19.95 | +42.5% | +40.6% | -6.3% | -46.9% | 63 |
 | 2026-10-09 | TRXB | ipo_priced | +0 |  |  | $17.6M | 14.00 | 14.19 | 19.95 | +42.5% | +40.6% | -6.3% |  | 63 |
 | 2026-10-09 | VATE | 8k_lock_up | +0 | -3.1% | +0.3% | $689k | 7.22 | 7.09 | 2.96 | -59.0% | -58.2% | -6.3% |  | 63 |
-| 2026-10-09 | VDTA | activist_13d | +1 | -31.6% | +5.6% | $202k ⚠ | 3.80 | 3.85 | 3.35 | -11.8% | -13.0% | -6.3% | -6.7% | 60 |
+| 2026-10-09 | VDTA | activist_13d | +1 | -31.6% | +5.6% | $202k ⚠ | 3.80 | 3.85 | 3.49 | -8.2% | -9.3% | -6.3% | -3.0% | 63 |
 | 2026-10-09 | VJET | 8k_reverse_split | -1 | -32.7% | +12.9% | $1.4M | 1.14 | 1.09 | 0.34 | -70.2% | -68.8% | -6.3% | +62.5% | 63 |
 | 2026-10-09 | VSTD | delisting | +0 | +0.0% | +0.0% | $0k ⚠ | 0.00 | 0.00 | 0.00 | -80.0% | -84.6% | -6.3% |  | 63 |
 | 2026-10-09 | WBUY | activist_13d | +1 | -12.1% | -5.5% | $2.3M | 0.69 | 0.78 | 0.63 | -8.7% | -19.2% | -6.3% | -12.9% | 63 |
@@ -490,7 +490,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-12 | UMAC | linked_peer | +0 | -6.9% | -5.7% | $58.5M | 19.64 | 19.31 | 10.15 | -48.3% | -47.4% | -6.1% |  | 62 |
 | 2026-10-12 | VAL | linked_peer | +0 |  |  |  ⚠ |  | 79.15 | 78.14 |  | -1.3% | -5.0% |  | 1 |
 | 2026-10-13 | ABCP | 8k_strategic_review | +1 | +9.3% | +0.0% | $1k ⚠ | 0.29 | 0.27 | 0.19 | -33.9% | -27.8% | -4.5% | -23.2% | 61 |
-| 2026-10-13 | ALBC | share_registration | -1 |  | +0.0% | $0k ⚠ | 0.45 | 0.45 | 0.10 | -78.3% | -78.3% | -4.5% | +73.8% | 58 |
+| 2026-10-13 | ALBC | share_registration | -1 |  | +0.0% | $0k ⚠ | 0.45 | 0.45 | 0.10 | -78.3% | -78.3% | -4.5% | +73.8% | 61 |
 | 2026-10-13 | ALUR | delisting | +0 | +4.1% | +1.4% | $2k ⚠ | 0.52 | 0.40 | 0.00 | -99.8% | -99.8% | -4.5% |  | 61 |
 | 2026-10-13 | ARXS | share_registration | -1 | -4.7% | +4.5% | $63.0M | 49.91 | 48.77 | 54.37 | +8.9% | +11.5% | -4.5% | -16.0% | 61 |
 | 2026-10-13 | ATII | 8k_reverse_split | -1 | +0.0% | +0.1% | $5.2M | 10.71 | 10.60 | 4.66 | -56.5% | -56.0% | -4.5% | +51.5% | 61 |
@@ -510,7 +510,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-13 | CLYD | tender_issuer_buyback | +1 |  |  |  ⚠ |  | 7.30 | 5.72 |  | -21.6% | -1.9% | -19.7% | 21 |
 | 2026-10-13 | COPL | 8k_lock_up | +0 | -0.1% | +0.0% | $185k ⚠ | 10.57 | 10.57 | 10.73 | +1.5% | +1.5% | -4.5% |  | 61 |
 | 2026-10-13 | CRCUF | activist_13d | +1 | -3.8% | -5.9% | $9k ⚠ | 0.48 | 0.49 | 0.40 | -16.7% | -18.4% | -4.5% | -13.8% | 61 |
-| 2026-10-13 | CVAT | 8k_tender_offer | +0 | +0.0% | -25.0% | $8k ⚠ | 0.03 | 0.03 | 0.04 | +33.3% | +33.3% | -4.5% |  | 61 |
+| 2026-10-13 | CVAT | 8k_tender_offer | +0 | +0.0% | -25.0% | $8k ⚠ | 0.03 | 0.03 | 0.04 | +17.0% | +17.0% | -4.5% |  | 62 |
 | 2026-10-13 | DAIC | 8k_reverse_split | -1 | -34.4% | -5.3% | $35.7M | 1.61 | 1.44 | 0.50 | -68.8% | -65.1% | -4.5% | +60.5% | 61 |
 | 2026-10-13 | EMAT | registration_effective | -1 | -28.5% | -3.1% | $5.1M | 1.42 | 1.47 | 0.69 | -51.7% | -53.2% | -4.5% | +48.6% | 61 |
 | 2026-10-13 | EQS | 8k_reverse_split | -1 | +11.4% | -4.5% | $10k ⚠ | 0.84 | 0.82 | 0.45 | -46.4% | -45.1% | -4.5% | +40.6% | 61 |
@@ -535,7 +535,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-13 | OPNW | 8k_merger_agreement | +0 | -32.9% | -16.1% | $10.5M | 33.40 | 32.60 | 3.24 | -90.3% | -90.0% | -4.5% |  | 61 |
 | 2026-10-13 | ORBS | 8k_reverse_split | -1 | -21.7% | -2.5% | $17.4M | 0.82 | 0.82 | 0.47 | -43.4% | -43.3% | -4.5% | +38.8% | 61 |
 | 2026-10-13 | PATK | 8k_merger_agreement | +0 | -3.6% | +0.2% | $40.4M | 64.34 | 63.10 | 81.43 | +26.6% | +29.1% | -4.5% |  | 61 |
-| 2026-10-13 | PAXG | activist_13d | +1 |  |  |  ⚠ |  | 9.90 | 9.89 |  | -0.1% | -5.1% | +5.0% | 52 |
+| 2026-10-13 | PAXG | activist_13d | +1 |  |  |  ⚠ |  | 9.90 | 9.91 |  | +0.1% | -5.1% | +5.2% | 53 |
 | 2026-10-13 | PUSA | activist_13d | +1 | -20.6% | -1.3% | $3.7M | 2.27 | 2.21 | 1.94 | -14.5% | -12.2% | -4.5% | -7.7% | 61 |
 | 2026-10-13 | QCOM | registration_effective | -1 | -3.5% | +1.4% | $2433.2M | 176.86 | 173.63 | 148.35 | -16.1% | -14.6% | -4.5% | +10.0% | 61 |
 | 2026-10-13 | QUMS | 8k_merger_agreement | +0 | +0.1% | +0.2% | $331k | 10.38 | 10.38 | 10.47 | +0.9% | +0.9% | -4.5% |  | 61 |
@@ -544,10 +544,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-13 | SEV | registration_effective | -1 | +1.3% | -3.4% | $554k | 1.54 | 1.53 | 1.50 | -2.9% | -2.0% | -4.5% | -2.6% | 61 |
 | 2026-10-13 | SKYA | 8k_tender_offer | +0 | +39.0% | +0.4% | $6.5M | 2.61 | 2.57 | 1.25 | -52.1% | -51.4% | -4.5% |  | 61 |
 | 2026-10-13 | SKYD | 8k_merger_agreement | +0 | -6.3% | +1.2% | $337.9M | 9.27 | 7.60 | 7.74 | -16.5% | +1.8% | -4.5% |  | 61 |
-| 2026-10-13 | SODI | 8k_strategic_review | +1 | +5.4% | -0.0% | $70k ⚠ | 33.97 | 34.75 | 33.00 | -2.9% | -5.0% | -4.5% | -0.5% | 61 |
+| 2026-10-13 | SODI | 8k_strategic_review | +1 | +5.4% | -0.0% | $70k ⚠ | 33.97 | 34.75 | 33.00 | -2.9% | -5.0% | -4.5% | -0.5% | 62 |
 | 2026-10-13 | SSRM | 8k_tender_offer | +0 | +4.5% | -6.6% | $84.2M | 33.10 | 32.00 | 24.06 | -27.3% | -24.8% | -4.5% |  | 61 |
 | 2026-10-13 | SVRE | registration_effective | -1 | -8.9% | -0.9% | $109k ⚠ | 1.12 | 1.12 | 0.65 | -41.8% | -41.8% | -4.5% | +37.2% | 61 |
-| 2026-10-13 | SYRA | registration_effective | -1 | +2.4% | +0.0% | $21k ⚠ | 0.85 | 0.80 | 0.53 | -37.6% | -33.8% | -4.5% | +29.2% | 61 |
+| 2026-10-13 | SYRA | registration_effective | -1 | +2.4% | +0.0% | $21k ⚠ | 0.85 | 0.80 | 0.55 | -35.3% | -31.2% | -4.5% | +26.7% | 62 |
 | 2026-10-13 | TARS | 8k_merger_agreement | +0 | -0.1% | -4.8% | $62.9M | 70.82 | 70.57 | 79.66 | +12.5% | +12.9% | -4.5% |  | 61 |
 | 2026-10-13 | TCBX | 8k_reverse_split | -1 | -2.8% | +0.2% | $4.4M | 41.78 | 40.97 | 33.03 | -20.9% | -19.4% | -4.5% | +14.8% | 61 |
 | 2026-10-13 | TCRT | 8k_merger_agreement | +0 | +31.2% | +188.6% | $42.4M | 3.03 | 3.68 | 2.30 | -24.1% | -37.5% | -4.5% |  | 61 |
@@ -561,7 +561,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-13 | WEAV | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 7.40 | 7.40 |  | +0.0% | -5.1% |  | 0 |
 | 2026-10-13 | WSHP | ipo_priced | +0 | -3.9% | -4.3% | $981k | 4.48 | 4.29 | 1.11 | -75.2% | -74.1% | -4.5% |  | 61 |
 | 2026-10-13 | XPOF | 8k_strategic_review | +1 | +3.7% | +0.2% | $4.0M | 4.82 | 4.79 | 4.55 | -5.6% | -5.0% | -4.5% | -0.5% | 61 |
-| 2026-10-13 | ZPTA | 8k_reverse_split | -1 | +16.3% | +1.8% | $80k ⚠ | 0.58 | 0.56 | 0.49 | -16.0% | -13.0% | -4.5% | +8.5% | 61 |
+| 2026-10-13 | ZPTA | 8k_reverse_split | -1 | +16.3% | +1.8% | $80k ⚠ | 0.58 | 0.56 | 0.48 | -17.2% | -14.3% | -4.5% | +9.7% | 62 |
 | 2026-10-14 | ACVA | tender_third_party | +0 |  |  |  ⚠ |  | 10.50 | 10.50 |  | +0.0% | -3.9% |  | 0 |
 | 2026-10-14 | AMPY | linked_peer | +0 | +2.9% | -5.9% | $2.1M | 4.34 | 4.34 | 3.25 | -25.1% | -25.1% | -3.9% |  | 60 |
 | 2026-10-14 | BOW | merger_vote | +0 |  |  |  ⚠ |  | 34.15 | 34.05 |  | -0.3% | -4.0% |  | 3 |
@@ -574,8 +574,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-14 | FFAI | 8k_reverse_split | -1 | -3.5% | -2.7% | $9.3M | 1.08 | 0.91 | 0.11 | -90.1% | -88.2% | -3.9% | +84.4% | 60 |
 | 2026-10-14 | FFR | 8k_reverse_split | -1 | +5.1% | -10.3% | $4.1M | 1.30 | 1.29 | 0.54 | -58.5% | -58.1% | -3.9% | +54.3% | 60 |
 | 2026-10-14 | FLEX | 8k_spin_off | +0 | -8.7% | -9.5% | $378.7M | 100.35 | 96.10 | 71.54 | -28.7% | -25.6% | -3.9% |  | 60 |
-| 2026-10-14 | FLSC | registration_effective | -1 |  |  | $12.5M | 10.29 | 10.23 | 10.15 | -1.4% | -0.8% | -3.9% | -3.1% | 60 |
-| 2026-10-14 | FLSC | ipo_priced | +0 |  |  | $12.5M | 10.29 | 10.23 | 10.15 | -1.4% | -0.8% | -3.9% |  | 60 |
+| 2026-10-14 | FLSC | registration_effective | -1 |  |  | $12.5M | 10.29 | 10.23 | 10.24 | -0.5% | +0.1% | -3.9% | -4.0% | 61 |
+| 2026-10-14 | FLSC | ipo_priced | +0 |  |  | $12.5M | 10.29 | 10.23 | 10.24 | -0.5% | +0.1% | -3.9% |  | 61 |
 | 2026-10-14 | FOXA | 8k_merger_agreement | +0 | +0.7% | -0.5% | $275.0M | 62.21 | 62.76 | 69.59 | +11.9% | +10.9% | -3.9% |  | 60 |
 | 2026-10-14 | FSP | activist_13d | +1 | +29.0% | -2.5% | $405k | 0.39 | 0.41 | 0.36 | -7.7% | -12.2% | -3.9% | -8.3% | 60 |
 | 2026-10-14 | FUSE | registration_effective | -1 | -12.9% | -7.4% | $1.8M | 0.36 | 0.38 | 0.15 | -58.7% | -60.8% | -3.9% | +56.9% | 60 |
@@ -597,9 +597,9 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-14 | PACH | 8k_reverse_split | -1 | +0.1% | +0.0% | $1.7M | 10.37 | 10.36 | 10.46 | +0.9% | +1.0% | -3.9% | -4.8% | 60 |
 | 2026-10-14 | PALX | 8k_lock_up | +0 | -17.1% | +2.2% | $22k ⚠ | 14.32 | 14.00 | 14.00 | -2.2% | +0.0% | -3.9% |  | 60 |
 | 2026-10-14 | PATK | linked_peer | +0 | -3.5% | -1.6% | $42.5M | 63.31 | 64.28 | 81.43 | +28.6% | +26.7% | -3.9% |  | 60 |
-| 2026-10-14 | PAXG | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.90 | 9.89 |  | -0.1% | -5.1% |  | 52 |
+| 2026-10-14 | PAXG | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.90 | 9.91 |  | +0.1% | -5.1% |  | 53 |
 | 2026-10-14 | PED | insider_buy | +0 | +0.1% | -3.3% | $417k | 12.81 | 13.04 | 11.98 | -6.5% | -8.1% | -3.9% |  | 60 |
-| 2026-10-14 | PRIF-PD | delisting | +0 | -0.7% | +1.0% | $48k ⚠ | 24.66 | 24.61 | 24.90 | +1.0% | +1.2% | -3.9% |  | 57 |
+| 2026-10-14 | PRIF-PD | delisting | +0 | -0.7% | +1.0% | $48k ⚠ | 24.66 | 24.61 | 25.72 | +4.3% | +4.5% | -3.9% |  | 61 |
 | 2026-10-14 | RIG | merger_vote | +0 | +4.6% | -1.2% | $211.8M | 5.58 | 5.61 | 4.29 | -23.1% | -23.5% | -3.9% |  | 60 |
 | 2026-10-14 | RTSN | activist_13d | +1 |  | +0.1% | $3.2M | 11.64 | 11.56 | 9.68 | -16.8% | -16.3% | -3.9% | -12.4% | 60 |
 | 2026-10-14 | SABR | 8k_tender_offer | +0 | -5.7% | -1.7% | $12.8M | 1.78 | 1.77 | 1.69 | -5.1% | -4.5% | -3.9% |  | 60 |
@@ -615,7 +615,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-14 | USGO | 8k_strategic_review | +1 | -7.6% | -6.8% | $702k | 5.66 | 5.64 | 3.34 | -41.0% | -40.8% | -3.9% | -36.9% | 60 |
 | 2026-10-14 | UUUU | deal_dispute | +0 | -17.7% | -10.0% | $88.6M | 8.34 | 8.10 | 5.46 | -34.5% | -32.6% | -3.9% |  | 60 |
 | 2026-10-14 | VAL | merger_vote | +0 |  |  |  ⚠ |  | 79.15 | 78.14 |  | -1.3% | -5.0% |  | 1 |
-| 2026-10-14 | VDTA | registration_effective | -1 | +0.2% | -7.7% | $157k ⚠ | 3.76 | 3.55 | 3.35 | -11.0% | -5.6% | -3.9% | +1.8% | 57 |
+| 2026-10-14 | VDTA | registration_effective | -1 | +0.2% | -7.7% | $157k ⚠ | 3.76 | 3.55 | 3.49 | -7.3% | -1.7% | -3.9% | -2.2% | 60 |
 | 2026-10-14 | VSTM | 8k_reverse_split | -1 | -3.9% | +3.5% | $32.8M | 7.71 | 8.04 | 7.90 | +2.5% | -1.7% | -3.9% | -2.1% | 60 |
 | 2026-10-14 | WGO | linked_peer | +0 | -7.1% | -0.3% | $17.5M | 23.09 | 23.49 | 25.65 | +11.1% | +9.2% | -3.9% |  | 60 |
 | 2026-10-14 | WINA | 8k_special_dividend | +0 | -4.6% | +5.5% | $28.9M | 297.97 | 309.87 | 233.85 | -21.5% | -24.5% | -3.9% |  | 60 |
@@ -626,7 +626,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-14 | YEXT | 8k_reverse_split | -1 | +6.7% | -0.4% | $5.7M | 6.97 | 7.00 | 7.15 | +2.6% | +2.1% | -3.9% | -6.0% | 60 |
 | 2026-10-14 | ZEO | registration_effective | -1 | -10.0% | -2.3% | $14.3M | 0.25 | 0.24 | 0.19 | -24.0% | -20.2% | -3.9% | +16.4% | 60 |
 | 2026-10-14 | ZTG | registration_effective | -1 | -28.4% | +12.3% | $6.9M | 0.63 | 0.58 | 0.27 | -57.0% | -53.5% | -3.9% | +49.6% | 60 |
-| 2026-10-15 | ADTX | 8k_lock_up | +0 |  |  |  ⚠ |  | 0.00 | 0.00 |  | -50.0% | -7.5% |  | 42 |
+| 2026-10-15 | ADTX | 8k_lock_up | +0 |  |  |  ⚠ |  | 0.00 | 0.00 |  | -50.0% | -7.5% |  | 45 |
 | 2026-10-15 | AMRO | registration_effective | -1 |  |  | $3.5M | 4.41 | 4.43 | 5.87 | +33.1% | +32.5% | -5.3% | -37.8% | 59 |
 | 2026-10-15 | AMRO | ipo_priced | +0 |  |  | $3.5M | 4.41 | 4.43 | 5.87 | +33.1% | +32.5% | -5.3% |  | 59 |
 | 2026-10-15 | ASTS | linked_peer | +0 | -30.5% | +5.5% | $913.4M | 44.46 | 43.22 | 23.43 | -47.3% | -45.8% | -5.3% |  | 59 |
@@ -642,7 +642,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-15 | ESQ | 8k_merger_agreement | +0 | +1.9% | +0.9% | $20.5M | 118.95 | 119.17 | 116.10 | -2.4% | -2.6% | -5.3% |  | 59 |
 | 2026-10-15 | FBIN | 8k_strategic_review | +1 | +0.8% | +2.9% | $83.5M | 39.96 | 40.34 | 46.61 | +16.6% | +15.5% | -5.3% | +20.8% | 59 |
 | 2026-10-15 | FFAI | 8k_reverse_split | -1 | -1.8% | -23.3% | $9.4M | 0.83 | 0.82 | 0.11 | -87.1% | -87.0% | -5.3% | +81.7% | 59 |
-| 2026-10-15 | FLSC | 8k_tender_offer | +0 |  | +1.9% | $6.7M | 10.49 | 10.59 | 10.15 | -3.2% | -4.2% | -5.3% |  | 59 |
+| 2026-10-15 | FLSC | 8k_tender_offer | +0 |  | +1.9% | $6.7M | 10.49 | 10.59 | 10.24 | -2.4% | -3.3% | -5.3% |  | 60 |
 | 2026-10-15 | FNGR | registration_effective | -1 | -10.3% | +1.6% | $8.9M | 0.19 | 0.18 | 0.00 | -97.8% | -97.8% | -5.3% | +92.5% | 59 |
 | 2026-10-15 | FOFO | registration_effective | -1 | +2.9% | +2.9% | $1.0M | 2.16 | 2.29 | 2.26 | +4.6% | -1.3% | -5.3% | -4.0% | 59 |
 | 2026-10-15 | GEMI | registration_effective | -1 | -13.8% | +0.3% | $14.9M | 3.88 | 3.80 | 1.11 | -71.4% | -70.8% | -5.3% | +65.5% | 59 |
@@ -673,7 +673,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-15 | RXRX | 8k_tender_offer | +0 | -12.4% | +11.2% | $135.5M | 4.16 | 4.11 | 2.77 | -33.4% | -32.6% | -5.3% |  | 59 |
 | 2026-10-15 | SKYA | 8k_tender_offer | +0 | +40.9% | +7.5% | $6.9M | 2.74 | 2.68 | 1.25 | -54.4% | -53.4% | -5.3% |  | 59 |
 | 2026-10-15 | SMR | linked_peer | +0 | -24.0% | +5.5% | $271.5M | 6.15 | 5.99 | 2.78 | -54.8% | -53.5% | -5.3% |  | 59 |
-| 2026-10-15 | SNTI | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.88 | 0.92 |  | +5.1% | -1.6% |  | 0 |
+| 2026-10-15 | SNTI | 8k_merger_agreement | +0 | -27.0% | +8.7% | $542k | 8.65 | 8.18 | 0.92 | -89.4% | -88.8% | -5.3% |  | 59 |
 | 2026-10-15 | SRTA | activist_13d | +1 | -8.5% | +1.4% | $4.1M | 4.34 | 4.55 | 4.53 | +4.4% | -0.4% | -5.3% | +4.9% | 59 |
 | 2026-10-15 | TCPC | activist_13d | +0 | +3.6% | +3.4% | $2.9M | 4.22 | 4.23 | 4.03 | -4.5% | -4.7% | -5.3% |  | 59 |
 | 2026-10-15 | TCRT | activist_13d | +1 | +146.4% | +5.3% | $50.1M | 2.18 | 2.81 | 2.30 | +5.5% | -18.1% | -5.3% | -12.8% | 59 |
@@ -688,7 +688,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-16 | ASST | 8k_lock_up | +0 | -9.1% | -6.1% | $248.4M | 24.09 | 24.75 | 8.34 | -65.4% | -66.3% | -4.0% |  | 56 |
 | 2026-10-16 | ATYR | 8k_reverse_split | -1 | -27.8% | -5.4% | $2.8M | 6.96 | 7.20 | 3.81 | -45.3% | -47.1% | -4.0% | +43.1% | 56 |
 | 2026-10-16 | BLNK | 8k_lock_up | +0 | -7.1% | -4.3% | $662k | 12.72 | 12.87 | 4.36 | -65.7% | -66.1% | -4.0% |  | 56 |
-| 2026-10-16 | BMEZ | tender_issuer_buyback | +1 | +1.3% | -1.1% | $2.4M | 16.29 | 16.32 | 16.60 | +1.9% | +1.7% | -4.0% | +5.7% | 56 |
+| 2026-10-16 | BMEZ | tender_issuer_buyback | +1 | +1.3% | -1.1% | $2.4M | 16.29 | 16.32 | 16.35 | +0.4% | +0.2% | -4.0% | +4.2% | 57 |
 | 2026-10-16 | CGC | 8k_reverse_split | -1 | -13.1% | -3.1% | $2.3M | 0.71 | 0.73 | 0.44 | -38.0% | -39.0% | -4.0% | +35.0% | 56 |
 | 2026-10-16 | CMTL | registration_effective | -1 | +22.9% | -4.1% | $423k | 1.39 | 1.34 | 0.91 | -34.5% | -32.1% | -4.0% | +28.1% | 56 |
 | 2026-10-16 | COCH | 8k_reverse_split | -1 | -2.0% | +3.6% | $43k ⚠ | 6.68 | 6.50 | 6.85 | +2.5% | +5.4% | -4.0% | -9.4% | 56 |
@@ -698,7 +698,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-16 | CTY | ipo_priced | +0 |  |  | $31.5M | 22.40 | 21.94 | 26.68 | +19.1% | +21.6% | -4.0% |  | 56 |
 | 2026-10-16 | DAIC | 8k_lock_up | +0 | -50.2% | -9.2% | $4.3M | 1.19 | 1.15 | 0.50 | -57.7% | -56.3% | -4.0% |  | 56 |
 | 2026-10-16 | DLX | 8k_merger_agreement | +0 | -0.7% | +1.3% | $10.6M | 23.18 | 23.05 | 21.12 | -8.9% | -8.4% | -4.0% |  | 56 |
-| 2026-10-16 | EFSI | merger_vote | +0 | -0.1% | +0.3% | $1.4M | 45.89 | 45.91 | 40.39 | -12.0% | -12.0% | -4.0% |  | 56 |
+| 2026-10-16 | EFSI | merger_vote | +0 | -0.1% | +0.3% | $1.4M | 45.89 | 45.91 | 39.75 | -13.4% | -13.4% | -4.0% |  | 57 |
 | 2026-10-16 | EHTH | 8k_reverse_split | -1 | -14.1% | -3.3% | $279k | 0.59 | 0.60 | 0.27 | -54.2% | -55.0% | -4.0% | +51.0% | 56 |
 | 2026-10-16 | ENSC | 8k_merger_agreement | +0 | +30.6% | -13.4% | $288k | 0.52 | 0.52 | 0.31 | -39.4% | -39.6% | -4.0% |  | 56 |
 | 2026-10-16 | ENVA | 8k_merger_agreement | +0 | -2.8% | +0.2% | $59.9M | 177.89 | 176.50 | 161.26 | -9.3% | -8.6% | -4.0% |  | 56 |
@@ -716,7 +716,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-16 | NNUP | share_registration | -1 | +3.6% | -2.9% | $1k ⚠ | 1.70 | 1.70 | 1.90 | +12.1% | +12.1% | -4.0% | -16.1% | 56 |
 | 2026-10-16 | NXL | registration_effective | -1 | -40.4% | -4.1% | $24.2M | 2.35 | 2.37 | 1.44 | -38.7% | -39.2% | -4.0% | +35.2% | 56 |
 | 2026-10-16 | OMEX | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 13.05 | 12.70 |  | -2.7% | -3.5% |  | 0 |
-| 2026-10-16 | PBAM | 8k_special_dividend | +0 | -1.5% | -2.2% | $9.2M | 82.30 | 83.18 | 76.91 | -6.5% | -7.5% | -4.0% |  | 56 |
+| 2026-10-16 | PBAM | 8k_special_dividend | +0 | -1.5% | -2.2% | $9.2M | 82.30 | 83.18 | 74.94 | -8.9% | -9.9% | -4.0% |  | 57 |
 | 2026-10-16 | PINE | registration_effective | -1 | +0.0% | +0.3% | $3.0M | 17.93 | 17.83 | 16.22 | -9.5% | -9.0% | -4.0% | +5.0% | 56 |
 | 2026-10-16 | PLUR | registration_effective | -1 | -6.0% | -1.1% | $14k ⚠ | 0.93 | 0.90 | 0.86 | -7.5% | -4.4% | -4.0% | +0.4% | 56 |
 | 2026-10-16 | POLA | 8k_reverse_split | -1 | -11.1% | -12.5% | $208k ⚠ | 0.84 | 0.91 | 0.22 | -73.8% | -75.8% | -4.0% | +71.8% | 56 |
@@ -736,7 +736,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-16 | VCTR | merger_vote | +0 | -2.2% | -0.6% | $66.8M | 108.60 | 109.03 | 112.46 | +3.5% | +3.1% | -4.0% |  | 56 |
 | 2026-10-16 | WHK | share_registration | -1 | -5.1% | +3.7% | $6.4M | 25.96 | 26.00 | 25.31 | -2.5% | -2.6% | -4.0% | -1.4% | 56 |
 | 2026-10-18 | ALEC | below_cash | +0 | -5.4% | -3.7% | $13.6M | 1.84 | 1.85 | 3.12 | +69.6% | +68.7% | -4.0% |  | 56 |
-| 2026-10-18 | BMEZ | tender_issuer_buyback | +0 | +1.3% | -1.1% | $2.4M | 16.29 | 16.32 | 16.60 | +1.9% | +1.7% | -4.0% |  | 56 |
+| 2026-10-18 | BMEZ | tender_issuer_buyback | +0 | +1.3% | -1.1% | $2.4M | 16.29 | 16.32 | 16.35 | +0.4% | +0.2% | -4.0% |  | 57 |
 | 2026-10-18 | BYRN | insider_buy | +0 | +1.1% | +1.3% | $2.9M | 4.84 | 5.04 | 2.48 | -48.8% | -50.8% | -4.0% |  | 56 |
 | 2026-10-18 | GPRO | merger_arb | +0 | -2.5% | -8.7% | $12.0M | 1.05 | 1.12 | 0.47 | -55.7% | -58.7% | -4.0% |  | 56 |
 | 2026-10-18 | MDXG | linked_peer | +0 | +1.3% | -5.3% | $5.2M | 4.43 | 4.44 | 2.92 | -34.1% | -34.2% | -4.0% |  | 56 |
@@ -752,8 +752,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-19 | BULL | registration_effective | -1 | -3.8% | -2.8% | $94.1M | 5.90 | 5.84 | 3.71 | -37.1% | -36.5% | -3.9% | +32.6% | 55 |
 | 2026-10-19 | CDNL | 8k_merger_agreement | +0 | -30.8% | +8.5% | $24.8M | 15.87 | 15.80 | 5.08 | -68.0% | -67.8% | -3.9% |  | 55 |
 | 2026-10-19 | CISS | registration_effective | -1 | -31.9% | +3.0% | $634k | 2.74 | 2.70 | 1.39 | -49.2% | -48.4% | -3.9% | +44.5% | 55 |
-| 2026-10-19 | CNTM | 8k_lock_up | +0 | +7.1% | +8.9% | $21k ⚠ | 4.90 | 4.93 | 4.93 | +0.7% | +0.1% | -3.9% |  | 55 |
-| 2026-10-19 | CURLF | 8k_tender_offer | +0 | -16.6% | -2.6% | $2.4M | 7.63 | 7.64 | 6.62 | -13.2% | -13.3% | -3.9% |  | 55 |
+| 2026-10-19 | CNTM | 8k_lock_up | +0 | +7.1% | +8.9% | $21k ⚠ | 4.90 | 4.93 | 4.99 | +1.8% | +1.2% | -3.9% |  | 56 |
+| 2026-10-19 | CURLF | 8k_tender_offer | +0 | -16.6% | -2.6% | $2.4M | 7.63 | 7.64 | 6.11 | -19.9% | -20.0% | -3.9% |  | 56 |
 | 2026-10-19 | CYAB | registration_effective | -1 | -26.3% | +7.1% | $1.2M | 4.50 | 4.50 | 1.54 | -65.8% | -65.8% | -3.9% | +61.9% | 55 |
 | 2026-10-19 | DCOY | registration_effective | -1 | -20.4% | +0.0% | $22.0M | 1.17 | 1.17 | 0.59 | -49.7% | -49.7% | -3.9% | +45.8% | 55 |
 | 2026-10-19 | ENHA | 8k_reverse_split | -1 | -2.4% | -4.1% | $1.1M | 11.70 | 11.60 | 6.63 | -43.3% | -42.8% | -3.9% | +38.9% | 55 |
@@ -765,12 +765,12 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-19 | LXP | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 61.17 | 61.18 |  | +0.0% | -7.5% |  | 0 |
 | 2026-10-19 | MOBX | 8k_merger_agreement | +0 | -15.6% | -2.0% | $10.0M | 5.22 | 5.17 | 1.27 | -75.7% | -75.5% | -3.9% |  | 55 |
 | 2026-10-19 | MYPS | 8k_reverse_split | -1 | -3.6% | -2.3% | $248k ⚠ | 3.87 | 3.82 | 5.75 | +48.6% | +50.5% | -3.9% | -54.4% | 55 |
-| 2026-10-19 | NIMU | 8k_merger_agreement | +0 | -18.8% | +0.0% | $1k ⚠ | 10.81 | 10.81 | 8.26 | -23.6% | -23.6% | -3.9% |  | 52 |
+| 2026-10-19 | NIMU | 8k_merger_agreement | +0 | -18.8% | +0.0% | $1k ⚠ | 10.81 | 10.81 | 8.26 | -23.6% | -23.6% | -3.9% |  | 55 |
 | 2026-10-19 | NWCL | registration_effective | -1 | -21.3% | -19.2% | $2.1M | 4.75 | 4.80 | 2.26 | -52.4% | -52.9% | -3.9% | +49.0% | 55 |
 | 2026-10-19 | OPNW | 8k_merger_agreement | +0 | -40.5% | -18.4% | $2.7M | 21.70 | 21.10 | 3.24 | -85.0% | -84.6% | -3.9% |  | 55 |
 | 2026-10-19 | PUMP | 8k_spin_off | +0 | -15.0% | +0.9% | $36.9M | 7.80 | 7.77 | 5.63 | -27.8% | -27.5% | -3.9% |  | 55 |
 | 2026-10-19 | QNME | registration_effective | -1 | -29.8% | +2.9% | $10.8M | 0.54 | 0.54 | 0.10 | -81.2% | -81.2% | -3.9% | +77.3% | 55 |
-| 2026-10-19 | QSEA | 8k_tender_offer | +0 | -0.5% | +0.6% | $167k ⚠ | 10.72 | 10.72 | 10.78 | +0.6% | +0.6% | -3.9% |  | 55 |
+| 2026-10-19 | QSEA | 8k_tender_offer | +0 | -0.5% | +0.6% | $167k ⚠ | 10.72 | 10.72 | 10.78 | +0.6% | +0.6% | -3.9% |  | 56 |
 | 2026-10-19 | RBB | 8k_special_dividend | +0 | +1.3% | -1.2% | $2.3M | 25.45 | 26.73 | 21.78 | -14.4% | -18.5% | -3.9% |  | 55 |
 | 2026-10-19 | REKR | 8k_reverse_split | -1 | -1.8% | -9.4% | $633k | 0.30 | 0.31 | 0.18 | -39.7% | -41.6% | -3.9% | +37.7% | 55 |
 | 2026-10-19 | RMCF | 8k_strategic_review | +1 | -12.5% | +2.2% | $100k ⚠ | 0.93 | 0.91 | 0.74 | -20.4% | -18.7% | -3.9% | -14.8% | 55 |
@@ -787,7 +787,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-19 | VVOS | 8k_reverse_split | -1 | -12.1% | +3.1% | $1.2M | 0.14 | 0.13 | 0.01 | -88.9% | -88.5% | -3.9% | +84.6% | 55 |
 | 2026-10-20 | ACB | merger_hostile | +0 | -9.0% | +0.3% | $4.8M | 3.97 | 3.98 | 3.69 | -7.0% | -7.3% | -5.8% |  | 54 |
 | 2026-10-20 | ACOG | insider_buy | +0 | -3.8% | +1.3% | $827k | 8.61 | 8.60 | 9.00 | +4.5% | +4.7% | -5.8% |  | 54 |
-| 2026-10-20 | ASPC | 8k_tender_offer | +0 |  |  |  ⚠ |  | 10.08 | 9.71 |  | -3.7% | -4.1% |  | 3 |
+| 2026-10-20 | ASPC | 8k_tender_offer | +0 |  |  |  ⚠ |  | 10.08 | 9.33 |  | -7.4% | -4.1% |  | 6 |
 | 2026-10-20 | BCAB | share_registration | -1 | +4.8% | +1.5% | $11k ⚠ | 1.33 | 1.34 | 1.38 | +3.8% | +3.0% | -5.8% | -8.7% | 54 |
 | 2026-10-20 | BMM | strategic_placement | +0 | -10.8% | +0.2% | $1.2M | 4.30 | 4.33 | 2.30 | -46.5% | -46.9% | -5.8% |  | 54 |
 | 2026-10-20 | BRUN | registration_effective | -1 | -25.5% | -3.5% | $39.7M | 8.47 | 8.85 | 2.76 | -67.4% | -68.8% | -5.8% | +63.1% | 54 |
@@ -812,24 +812,24 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-20 | MSBI | registration_effective | -1 | -1.7% | +2.4% | $5.4M | 32.56 | 32.64 | 26.01 | -20.1% | -20.3% | -5.8% | +14.6% | 54 |
 | 2026-10-20 | MWYN | 8k_reverse_split | -1 | +71.0% | +14.4% | $451k | 2.70 | 2.48 | 1.59 | -41.1% | -35.9% | -5.8% | +30.1% | 54 |
 | 2026-10-20 | MYGN | 8k_strategic_review | +1 | +0.2% | +31.6% | $13.4M | 5.54 | 5.60 | 5.31 | -4.2% | -5.2% | -5.8% | +0.6% | 54 |
-| 2026-10-20 | NGTF | 8k_reverse_split | -1 | -7.9% | -9.7% | $24k ⚠ | 3.25 | 3.50 | 3.83 | +17.8% | +9.4% | -5.8% | -15.1% | 54 |
-| 2026-10-20 | NUMD | 8k_reverse_split | -1 | -18.6% | +0.0% | $0k ⚠ | 0.01 | 0.01 | 0.01 | +1.1% | +1.1% | -5.8% | -6.9% | 51 |
+| 2026-10-20 | NGTF | 8k_reverse_split | -1 | -7.9% | -9.7% | $24k ⚠ | 3.25 | 3.50 | 3.55 | +9.2% | +1.4% | -5.8% | -7.2% | 55 |
+| 2026-10-20 | NUMD | 8k_reverse_split | -1 | -18.6% | +0.0% | $0k ⚠ | 0.01 | 0.01 | 0.01 | -0.7% | -0.7% | -5.8% | -5.1% | 54 |
 | 2026-10-20 | NWCL | registration_effective | +0 | -35.5% | -9.9% | $2.0M | 4.28 | 4.50 | 2.26 | -47.2% | -49.8% | -5.8% |  | 54 |
 | 2026-10-20 | PEBO | 8k_merger_agreement | +0 | +1.0% | +3.0% | $18.1M | 37.56 | 37.63 | 33.06 | -12.0% | -12.1% | -5.8% |  | 54 |
-| 2026-10-20 | PWDY | share_registration | -1 | +0.0% | -29.4% | $4k ⚠ | 0.00 | 0.00 | 0.00 | -33.3% | -33.3% | -5.8% | +27.6% | 51 |
+| 2026-10-20 | PWDY | share_registration | -1 | +0.0% | -29.4% | $4k ⚠ | 0.00 | 0.00 | 0.00 | -41.7% | -41.7% | -5.8% | +35.9% | 54 |
 | 2026-10-20 | RGR | tender_third_party | +0 | +4.5% | +6.2% | $22.4M | 48.74 | 49.00 | 52.81 | +8.3% | +7.8% | -5.8% |  | 54 |
 | 2026-10-20 | SHFS | 8k_reverse_split | -1 | -76.6% | -4.3% | $2.0M | 0.09 | 0.15 | 0.01 | -90.0% | -94.2% | -5.8% | +88.4% | 54 |
 | 2026-10-20 | SKYA | tender_issuer_buyback | +1 | +7.3% | +1.4% | $7.8M | 2.83 | 2.83 | 1.25 | -55.8% | -55.8% | -5.8% | -50.1% | 54 |
 | 2026-10-20 | SLGN | 8k_spin_off | +0 | +13.7% | -0.4% | $49.0M | 39.90 | 39.84 | 38.55 | -3.4% | -3.2% | -5.8% |  | 54 |
 | 2026-10-20 | SSTI | tender_third_party | +0 | -0.6% | +1.4% | $2.9M | 8.40 | 8.39 | 8.24 | -1.9% | -1.8% | -5.8% |  | 28 |
-| 2026-10-20 | XFLT | tender_issuer_buyback | +1 | -6.4% | -3.7% | $2.0M | 17.04 | 17.00 | 15.41 | -9.6% | -9.3% | -5.8% | -3.6% | 54 |
+| 2026-10-20 | XFLT | tender_issuer_buyback | +1 | -6.4% | -3.7% | $2.0M | 17.04 | 17.00 | 15.03 | -11.8% | -11.6% | -5.8% | -5.8% | 55 |
 | 2026-10-20 | XRPN | registration_effective | -1 | -9.9% | -2.5% | $51.1M | 14.85 | 14.88 | 7.05 | -52.5% | -52.6% | -5.8% | +46.9% | 54 |
 | 2026-10-20 | XTER | 8k_tender_offer | +0 | -0.1% | +0.0% | $763k | 9.78 | 9.78 | 9.84 | +0.6% | +0.6% | -5.8% |  | 54 |
 | 2026-10-20 | XWEL | 8k_reverse_split | -1 | -12.2% | -9.7% | $41k ⚠ | 0.65 | 0.68 | 0.55 | -15.4% | -19.1% | -5.8% | +13.4% | 54 |
 | 2026-10-20 | YOUL | registration_effective | -1 | -19.4% | +0.4% | $67k ⚠ | 0.28 | 0.26 | 0.18 | -35.2% | -29.2% | -5.8% | +23.5% | 54 |
-| 2026-10-21 | AERG | registration_effective | -1 | +0.6% | +8.4% | $106k ⚠ | 0.89 | 0.90 | 0.75 | -15.5% | -16.4% | -5.0% | +11.4% | 53 |
+| 2026-10-21 | AERG | registration_effective | -1 | +0.6% | +8.4% | $106k ⚠ | 0.89 | 0.90 | 0.76 | -15.1% | -16.0% | -5.0% | +10.9% | 54 |
 | 2026-10-21 | ATII | delisting | +0 | -33.1% | +36.8% | $4.2M | 9.81 | 11.55 | 4.66 | -52.5% | -59.6% | -5.0% |  | 53 |
-| 2026-10-21 | BGX | activist_13d | +1 | -1.2% | +1.1% | $1.0M | 10.49 | 10.42 | 11.26 | +7.3% | +8.1% | -5.0% | +13.1% | 53 |
+| 2026-10-21 | BGX | activist_13d | +1 | -1.2% | +1.1% | $1.0M | 10.49 | 10.42 | 11.26 | +7.3% | +8.1% | -5.0% | +13.1% | 54 |
 | 2026-10-21 | BRUN | supply_resale | +0 | -26.2% | -0.8% | $40.3M | 8.40 | 8.14 | 2.76 | -67.1% | -66.1% | -5.0% |  | 53 |
 | 2026-10-21 | CAPS | 8k_reverse_split | -1 | -26.1% | +3.4% | $1.0M | 2.75 | 2.70 | 0.76 | -72.4% | -71.8% | -5.0% | +66.8% | 53 |
 | 2026-10-21 | CCNE | 8k_special_dividend | +0 | +2.4% | -0.1% | $3.9M | 34.54 | 34.53 | 29.75 | -13.9% | -13.8% | -5.0% |  | 53 |
@@ -837,15 +837,15 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-21 | CLYD | tender_issuer_buyback | +1 |  |  |  ⚠ |  | 7.30 | 5.72 |  | -21.6% | -1.9% | -19.7% | 21 |
 | 2026-10-21 | COR | 8k_merger_agreement | +0 | +4.0% | -0.8% | $399.2M | 340.43 | 344.43 | 357.74 | +5.1% | +3.9% | -5.0% |  | 53 |
 | 2026-10-21 | CPAC | tender_third_party | +0 | +3.0% | +0.2% | $297k | 12.66 | 12.65 | 8.32 | -34.3% | -34.2% | -5.0% |  | 53 |
-| 2026-10-21 | CVAT | tender_third_party | +0 | +0.0% | +33.3% | $17k ⚠ | 0.04 | 0.04 | 0.04 | +0.0% | +0.0% | -5.0% |  | 53 |
+| 2026-10-21 | CVAT | tender_third_party | +0 | +0.0% | +33.3% | $17k ⚠ | 0.04 | 0.04 | 0.04 | -12.2% | -12.2% | -5.0% |  | 54 |
 | 2026-10-21 | DRK | registration_effective | -1 | -10.2% | +0.0% | $469k | 2.03 | 2.00 | 0.87 | -57.3% | -56.6% | -5.0% | +51.6% | 53 |
-| 2026-10-21 | DRMA | registration_effective | -1 | +1.2% | -8.0% | $8.0M | 0.80 | 0.78 | 0.10 | -87.9% | -87.6% | -5.0% | +82.5% | 53 |
+| 2026-10-21 | DRMA | registration_effective | -1 |  |  |  ⚠ |  | 0.14 | 0.10 |  | -29.2% | -1.6% | +27.7% | 0 |
 | 2026-10-21 | ESI | 8k_merger_agreement | +0 | -4.1% | +1.9% | $128.8M | 36.34 | 35.49 | 29.80 | -18.0% | -16.0% | -5.0% |  | 53 |
-| 2026-10-21 | FLSC | activist_13d | +1 |  | +0.2% | $2.8M | 10.30 | 10.35 | 10.15 | -1.5% | -1.9% | -5.0% | +3.1% | 53 |
+| 2026-10-21 | FLSC | activist_13d | +1 |  | +0.2% | $2.8M | 10.30 | 10.35 | 10.24 | -0.6% | -1.1% | -5.0% | +4.0% | 54 |
 | 2026-10-21 | GETY | 8k_merger_agreement | +0 | +5.3% | -5.0% | $448k | 0.02 | 0.02 | 0.00 | -94.7% | -94.1% | -5.0% |  | 53 |
 | 2026-10-21 | GNPX | 8k_strategic_review | +1 | -15.1% | -3.8% | $567k | 2.05 | 1.99 | 1.62 | -21.0% | -18.6% | -5.0% | -13.5% | 53 |
 | 2026-10-21 | GTBP | registration_effective | -1 | +12.5% | -26.0% | $302k | 5.41 | 5.37 | 2.23 | -58.8% | -58.5% | -5.0% | +53.4% | 53 |
-| 2026-10-21 | HLEO | share_registration | -1 | +7.1% | -4.4% | $47k ⚠ | 4.35 | 4.38 | 4.01 | -7.8% | -8.3% | -5.0% | +3.3% | 53 |
+| 2026-10-21 | HLEO | share_registration | -1 | +7.1% | -4.4% | $47k ⚠ | 4.35 | 4.38 | 3.73 | -14.2% | -14.7% | -5.0% | +9.7% | 54 |
 | 2026-10-21 | HMH | supply_effective | +0 | -7.1% | +1.8% | $3.4M | 17.94 | 17.98 | 11.46 | -36.1% | -36.3% | -5.0% |  | 53 |
 | 2026-10-21 | HMH | registration_effective | -1 | -7.1% | +1.8% | $3.4M | 17.94 | 17.98 | 11.46 | -36.1% | -36.3% | -5.0% | +31.2% | 53 |
 | 2026-10-21 | HTB | 8k_merger_agreement | +0 | +2.8% | +0.5% | $6.9M | 47.36 | 47.51 | 39.44 | -16.7% | -17.0% | -5.0% |  | 53 |
@@ -856,7 +856,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-21 | IOND | activist_13d | +1 | -13.2% | +1.7% | $30.6M | 66.72 | 66.89 | 53.25 | -20.2% | -20.4% | -5.0% | -15.3% | 53 |
 | 2026-10-21 | ITGR | 8k_merger_agreement | +0 | +0.1% | +0.0% | $112.9M | 126.70 | 126.77 | 126.97 | +0.2% | +0.2% | -5.0% |  | 25 |
 | 2026-10-21 | NANO | 8k_merger_agreement | +0 | -33.1% | +36.8% | $4.2M | 9.81 | 11.55 | 4.66 | -52.5% | -59.6% | -5.0% |  | 53 |
-| 2026-10-21 | NGTF | 8k_lock_up | +0 | -5.8% | -11.4% | $31k ⚠ | 2.88 | 2.74 | 3.83 | +32.9% | +39.7% | -5.0% |  | 53 |
+| 2026-10-21 | NGTF | 8k_lock_up | +0 | -5.8% | -11.4% | $31k ⚠ | 2.88 | 2.74 | 3.55 | +23.3% | +29.6% | -5.0% |  | 54 |
 | 2026-10-21 | OBAI | share_registration | -1 | -39.5% | +4.8% | $252k | 2.41 | 2.41 | 0.17 | -93.0% | -93.0% | -5.0% | +87.9% | 53 |
 | 2026-10-21 | OLOX | 8k_lock_up | +0 | -7.9% | +37.0% | $15.4M | 1.01 | 0.96 | 0.28 | -72.0% | -70.5% | -5.0% |  | 53 |
 | 2026-10-21 | POLA | activist_13d | +1 | -35.5% | +15.5% | $882k | 0.82 | 0.80 | 0.22 | -73.2% | -72.5% | -5.0% | -67.5% | 53 |
@@ -874,7 +874,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-21 | VBIO | registration_effective | -1 | -23.2% | -5.9% | $10.5M | 4.48 | 4.40 | 1.13 | -74.8% | -74.3% | -5.0% | +69.3% | 53 |
 | 2026-10-21 | WEST | 8k_reverse_split | -1 | +14.6% | -1.0% | $2.9M | 9.16 | 9.14 | 7.51 | -18.0% | -17.8% | -5.0% | +12.8% | 53 |
 | 2026-10-21 | WH | 8k_spin_off | +0 | +5.4% | +1.3% | $88.0M | 78.36 | 79.32 | 76.23 | -2.7% | -3.9% | -5.0% |  | 53 |
-| 2026-10-21 | XFLT | tender_issuer_buyback | +1 | -9.6% | -0.1% | $2.0M | 17.03 | 16.87 | 15.41 | -9.5% | -8.7% | -5.0% | -3.6% | 53 |
+| 2026-10-21 | XFLT | tender_issuer_buyback | +1 | -9.6% | -0.1% | $2.0M | 17.03 | 16.87 | 15.03 | -11.7% | -10.9% | -5.0% | -5.8% | 54 |
 | 2026-10-21 | XPOF | activist_13d | +0 | -8.9% | -2.3% | $4.1M | 4.29 | 4.29 | 4.55 | +6.1% | +6.1% | -5.0% |  | 53 |
 | 2026-10-21 | XRPN | supply_warrants | +0 | -9.9% | +6.1% | $51.7M | 15.75 | 15.28 | 7.05 | -55.2% | -53.9% | -5.0% |  | 53 |
 | 2026-10-21 | ZDGE | 8k_spin_off | +0 | -3.5% | +0.7% | $155k | 2.78 | 2.76 | 2.24 | -19.4% | -18.8% | -5.0% |  | 53 |
@@ -896,8 +896,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-22 | CPAC | going_private | +0 | +2.9% | +0.9% | $264k | 12.77 | 12.78 | 8.32 | -34.9% | -34.9% | -5.1% |  | 52 |
 | 2026-10-22 | DAIO | 8k_reverse_split | -1 | -5.8% | -3.9% | $84k ⚠ | 2.49 | 2.40 | 2.59 | +4.0% | +7.9% | -5.1% | -13.0% | 52 |
 | 2026-10-22 | DFH | 8k_merger_agreement | +0 | +21.6% | +12.2% | $15.7M | 10.12 | 9.95 | 7.80 | -22.9% | -21.6% | -5.1% |  | 52 |
-| 2026-10-22 | EIIA | tender_issuer_buyback | +1 | +0.3% | +0.3% | $145k ⚠ | 25.03 | 24.81 | 25.08 | +0.2% | +1.1% | -5.1% | +6.2% | 52 |
-| 2026-10-22 | FLSC | 8k_tender_offer | +0 | +0.1% | -0.3% | $2.4M | 10.27 | 10.30 | 10.15 | -1.2% | -1.5% | -5.1% |  | 52 |
+| 2026-10-22 | EIIA | tender_issuer_buyback | +1 | +0.3% | +0.3% | $145k ⚠ | 25.03 | 24.81 | 25.14 | +0.4% | +1.3% | -5.1% | +6.4% | 53 |
+| 2026-10-22 | FLSC | 8k_tender_offer | +0 | +0.1% | -0.3% | $2.4M | 10.27 | 10.30 | 10.24 | -0.3% | -0.6% | -5.1% |  | 53 |
 | 2026-10-22 | FMAO | 8k_special_dividend | +0 | +1.5% | +2.0% | $1.8M | 35.89 | 36.00 | 31.39 | -12.5% | -12.8% | -5.1% |  | 52 |
 | 2026-10-22 | GCTK | 8k_reverse_split | -1 | -28.0% | -6.3% | $531k | 1.20 | 1.18 | 0.13 | -89.2% | -89.0% | -5.1% | +83.9% | 52 |
 | 2026-10-22 | GTBP | setup_supply_resale | +0 | -12.9% | +2.0% | $311k | 5.52 | 5.58 | 2.23 | -59.6% | -60.0% | -5.1% |  | 52 |
@@ -910,14 +910,14 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-22 | LUCD | 8k_reverse_split | -1 | -38.7% | -1.5% | $2.1M | 0.33 | 0.43 | 0.34 | +3.7% | -21.7% | -5.1% | +16.6% | 52 |
 | 2026-10-22 | MAT | activist_13d | +1 | +1.8% | -0.1% | $154.2M | 16.94 | 16.72 | 14.24 | -15.9% | -14.8% | -5.1% | -9.8% | 52 |
 | 2026-10-22 | MKTX | 8k_merger_agreement | +0 | -0.1% | +0.2% | $132.1M | 164.66 | 164.61 | 165.89 | +0.8% | +0.8% | -5.1% |  | 52 |
-| 2026-10-22 | NGTF | 8k_reverse_split | -1 | -9.0% | +9.7% | $44k ⚠ | 3.16 | 3.15 | 3.83 | +21.1% | +21.5% | -5.1% | -26.6% | 52 |
+| 2026-10-22 | NGTF | 8k_reverse_split | -1 | -9.0% | +9.7% | $44k ⚠ | 3.16 | 3.15 | 3.55 | +12.3% | +12.7% | -5.1% | -17.8% | 53 |
 | 2026-10-22 | NRIM | 8k_merger_agreement | +0 | -1.9% | +2.3% | $3.2M | 24.20 | 23.96 | 20.66 | -14.6% | -13.8% | -5.1% |  | 52 |
 | 2026-10-22 | NTWO | 8k_merger_agreement | +0 | +0.1% | +0.1% | $3.7M | 10.84 | 10.82 | 10.93 | +0.8% | +1.0% | -5.1% |  | 52 |
 | 2026-10-22 | PARA | 8k_reverse_split | -1 | -5.9% | -7.8% | $260k | 470.00 | 471.00 | 1.98 | -99.6% | -99.6% | -5.1% | +94.5% | 52 |
 | 2026-10-22 | PCG | 8k_strategic_review | +1 | +0.0% | -1.3% | $446.0M | 12.98 | 12.93 | 14.43 | +11.2% | +11.6% | -5.1% | +16.7% | 52 |
-| 2026-10-22 | PHXE-P | share_registration | -1 | -1.4% | +0.6% | $240k | 25.39 | 25.50 | 26.20 | +3.2% | +2.8% | -5.1% | -7.8% | 52 |
-| 2026-10-22 | PRIF-PD | tender_issuer_buyback | +1 | +1.1% | +0.2% | $92k ⚠ | 25.00 | 25.00 | 24.90 | -0.4% | -0.4% | -5.1% | +4.7% | 49 |
-| 2026-10-22 | QIND | 8k_lock_up | +0 | -44.2% | -1.5% | $0k ⚠ | 0.00 | 0.00 | 0.00 | +21.2% | +8.1% | -5.1% |  | 49 |
+| 2026-10-22 | PHXE-P | share_registration | -1 | -1.4% | +0.6% | $240k | 25.39 | 25.50 | 26.36 | +3.8% | +3.4% | -5.1% | -8.5% | 53 |
+| 2026-10-22 | PRIF-PD | tender_issuer_buyback | +1 | +1.1% | +0.2% | $92k ⚠ | 25.00 | 25.00 | 25.72 | +2.9% | +2.9% | -5.1% | +7.9% | 53 |
+| 2026-10-22 | QIND | 8k_lock_up | +0 | -44.2% | -1.5% | $0k ⚠ | 0.00 | 0.00 | 0.00 | -1.5% | -12.2% | -5.1% |  | 52 |
 | 2026-10-22 | SABS | delisting | +0 | +13.3% | +7.8% | $2.3M | 3.04 | 2.98 | 3.10 | +2.0% | +4.0% | -5.1% |  | 52 |
 | 2026-10-22 | SWBI | setup_supply_overhang | +0 | +6.5% | -5.0% | $6.7M | 14.35 | 14.30 | 16.75 | +16.7% | +17.1% | -5.1% |  | 52 |
 | 2026-10-22 | TENX | holder_buying | +0 | +6.2% | +8.0% | $4.1M | 1.76 | 1.76 | 1.06 | -39.8% | -39.8% | -5.1% |  | 52 |
@@ -968,7 +968,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-26 | AASP | 8k_tender_offer | +0 |  |  |  ⚠ |  | 5.01 | 4.07 |  | -18.8% | -1.1% |  | 3 |
 | 2026-10-26 | ABEO | activist_13d | +0 | -0.7% | -2.0% | $5.5M | 4.31 | 4.33 | 2.62 | -39.2% | -39.5% | -6.1% |  | 48 |
 | 2026-10-26 | ADGM | 8k_reverse_split | -1 | +4.0% | -5.8% | $342k | 2.91 | 2.94 | 1.33 | -54.3% | -54.8% | -6.1% | +48.6% | 48 |
-| 2026-10-26 | ALDS | activist_13d | +1 | +38.6% | -67.2% | $1k ⚠ | 0.05 | 0.05 | 0.01 | -83.4% | -83.4% | -6.1% | -77.3% | 45 |
+| 2026-10-26 | ALDS | activist_13d | +1 | +38.6% | -67.2% | $1k ⚠ | 0.05 | 0.05 | 0.01 | -87.8% | -87.8% | -6.1% | -81.7% | 48 |
 | 2026-10-26 | AMAN | 8k_reverse_split | -1 | -0.7% | -0.2% | $231k | 10.20 | 10.19 | 10.08 | -1.2% | -1.1% | -6.1% | -5.0% | 48 |
 | 2026-10-26 | AQB | registration_effective | -1 | +0.0% | +3.6% | $66k ⚠ | 1.15 | 1.15 | 0.83 | -27.6% | -27.6% | -6.1% | +21.5% | 48 |
 | 2026-10-26 | AZUL | activist_13d | +1 | -8.2% | -32.6% | $1.1M | 4.05 | 4.25 | 4.09 | +1.0% | -3.8% | -6.1% | +2.4% | 48 |
@@ -986,7 +986,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-26 | FFR | 8k_reverse_split | -1 | -2.6% | -5.3% | $3.9M | 1.07 | 1.09 | 0.54 | -49.5% | -50.5% | -6.1% | +44.3% | 48 |
 | 2026-10-26 | FLD | 8k_reverse_split | -1 | +0.8% | -0.8% | $49k ⚠ | 0.51 | 0.51 | 0.22 | -56.3% | -56.5% | -6.1% | +50.4% | 48 |
 | 2026-10-26 | GRML | share_registration | -1 | -3.7% | +0.2% | $31.9M | 5.79 | 5.70 | 4.04 | -30.2% | -29.1% | -6.1% | +23.0% | 48 |
-| 2026-10-26 | HEPA | activist_13d | +1 | +34.6% | -6.4% | $3k ⚠ | 0.13 | 0.13 | 0.09 | -27.5% | -27.5% | -6.1% | -21.4% | 48 |
+| 2026-10-26 | HEPA | activist_13d | +1 | +34.6% | -6.4% | $3k ⚠ | 0.13 | 0.13 | 0.09 | -33.4% | -33.4% | -6.1% | -27.3% | 49 |
 | 2026-10-26 | MCFT | registration_effective | -1 | +0.3% | -0.9% | $3.1M | 19.52 | 19.80 | 20.21 | +3.5% | +2.1% | -6.1% | -8.2% | 48 |
 | 2026-10-26 | MEDS | 8k_tender_offer | +0 | -15.2% | -1.8% | $14.8M | 2.19 | 2.06 | 0.90 | -58.9% | -56.3% | -6.1% |  | 48 |
 | 2026-10-26 | NCT | setup_supply_registered_direct | +0 | -6.7% | +17.5% | $1.3M | 1.48 | 1.55 | 6.41 | +333.1% | +313.6% | -6.1% |  | 48 |
@@ -1009,9 +1009,9 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-26 | SHFS | 8k_reverse_split | -1 | -8.3% | -28.8% | $24.8M | 0.09 | 0.09 | 0.01 | -90.4% | -89.5% | -6.1% | +83.4% | 48 |
 | 2026-10-26 | SKYE | merger_vote | +0 | -0.6% | +1.9% | $45k ⚠ | 1.57 | 1.58 | 0.94 | -39.9% | -40.3% | -6.1% |  | 48 |
 | 2026-10-26 | SNES | activist_13d | +1 | +29.8% | +1.0% | $2.2M | 0.85 | 0.85 | 0.58 | -32.1% | -32.1% | -6.1% | -25.9% | 48 |
-| 2026-10-26 | SNTI | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.88 | 0.92 |  | +5.1% | -1.6% |  | 0 |
+| 2026-10-26 | SNTI | 8k_merger_agreement | +0 | -16.4% | -6.9% | $970k | 5.78 | 5.54 | 0.92 | -84.1% | -83.4% | -6.1% |  | 48 |
 | 2026-10-26 | SUPN | 8k_merger_agreement | +0 | +6.2% | +0.3% | $87.4M | 34.56 | 34.68 | 29.27 | -15.3% | -15.6% | -6.1% |  | 48 |
-| 2026-10-26 | TANAF | registration_effective | -1 | -53.4% | +18.5% | $1k ⚠ | 0.16 | 0.10 | 0.10 | -37.4% | -0.4% | -6.1% | -5.7% | 45 |
+| 2026-10-26 | TANAF | registration_effective | -1 | -53.4% | +18.5% | $1k ⚠ | 0.16 | 0.10 | 0.10 | -37.4% | -0.4% | -6.1% | -5.7% | 48 |
 | 2026-10-26 | TMCR | setup_supply_eloc | +0 | +3.9% | -0.9% | $335k | 2.10 | 2.10 | 1.28 | -39.0% | -39.0% | -6.1% |  | 48 |
 | 2026-10-26 | TRAW | share_registration | -1 | -8.1% | +0.0% | $84k ⚠ | 0.34 | 0.34 | 0.25 | -26.5% | -26.5% | -6.1% | +20.3% | 48 |
 | 2026-10-26 | TRAX | share_registration | -1 | +27.8% | -1.3% | $43.2M | 43.48 | 43.33 | 47.80 | +9.9% | +10.3% | -6.1% | -16.4% | 48 |
@@ -1040,10 +1040,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-27 | CSGP | 8k_merger_agreement | +0 | +5.9% | -5.0% | $169.7M | 32.01 | 30.00 | 31.14 | -2.7% | +3.8% | -6.9% |  | 47 |
 | 2026-10-27 | DSGR | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 35.15 | 35.15 |  | +0.0% | -5.2% |  | 2 |
 | 2026-10-27 | EDVA | share_registration | -1 | +17.0% | +4.4% | $145k ⚠ | 0.17 | 0.16 | 0.15 | -7.9% | -4.4% | -6.9% | -2.5% | 47 |
-| 2026-10-27 | ELVG | 8k_lock_up | +0 | +0.0% | +0.0% | $0k ⚠ | 6.30 | 6.30 | 6.30 | +0.0% | +0.0% | -6.9% |  | 44 |
+| 2026-10-27 | ELVG | 8k_lock_up | +0 | +0.0% | +0.0% | $0k ⚠ | 6.30 | 6.30 | 6.30 | +0.0% | +0.0% | -6.9% |  | 47 |
 | 2026-10-27 | ENS | 8k_merger_agreement | +0 | +0.2% | +2.8% | $94.1M | 174.17 | 176.84 | 129.66 | -25.6% | -26.7% | -6.9% |  | 47 |
 | 2026-10-27 | FSP | 8k_strategic_review | +1 | +21.1% | -6.5% | $453k | 0.43 | 0.40 | 0.36 | -16.3% | -10.0% | -6.9% | -3.1% | 47 |
-| 2026-10-27 | GBC | 8k_lock_up | +0 |  |  |  ⚠ |  | 60.00 | 35.00 |  | -41.7% | -7.6% |  | 46 |
+| 2026-10-27 | GBC | 8k_lock_up | +0 |  |  |  ⚠ |  | 60.00 | 33.33 |  | -44.5% | -7.6% |  | 47 |
 | 2026-10-27 | GLXY | 8k_lock_up | +0 | -0.3% | +9.6% | $128.6M | 17.18 | 17.62 | 8.92 | -48.1% | -49.4% | -6.9% |  | 47 |
 | 2026-10-27 | GOVX | 8k_reverse_split | -1 | -14.9% | +3.6% | $273k | 4.82 | 4.97 | 2.50 | -48.2% | -49.7% | -6.9% | +42.8% | 47 |
 | 2026-10-27 | HAFC | 8k_special_dividend | +0 | +3.8% | +0.7% | $6.2M | 32.41 | 32.99 | 27.68 | -14.6% | -16.1% | -6.9% |  | 47 |
@@ -1053,7 +1053,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-27 | IBO | merger_vote | +0 |  |  |  ⚠ |  | 5.18 | 6.17 |  | +19.0% | -4.1% |  | 0 |
 | 2026-10-27 | IMNN | share_registration | -1 | +24.2% | -28.5% | $122k ⚠ | 0.88 | 0.86 | 0.31 | -64.8% | -64.0% | -6.9% | +57.0% | 47 |
 | 2026-10-27 | IMSR | buyback | +0 | +3.2% | +11.9% | $5.5M | 3.29 | 2.95 | 2.40 | -27.1% | -18.6% | -6.9% |  | 47 |
-| 2026-10-27 | LEO | holder_buying | +0 | +3.0% | +1.4% | $1.8M | 5.92 | 5.92 | 5.66 | -4.4% | -4.4% | -6.9% |  | 47 |
+| 2026-10-27 | LEO | holder_buying | +0 | +3.0% | +1.4% | $1.8M | 5.92 | 5.92 | 5.60 | -5.4% | -5.4% | -6.9% |  | 48 |
 | 2026-10-27 | LNAI | registration_effective | -1 |  |  |  ⚠ |  | 0.23 | 0.16 |  | -28.0% | -7.6% | +20.4% | 0 |
 | 2026-10-27 | LSTR | 8k_strategic_review | +1 | -1.9% | +2.2% | $54.2M | 168.78 | 143.13 | 148.89 | -11.8% | +4.0% | -6.9% | +10.9% | 47 |
 | 2026-10-27 | MEDS | setup_supply_deal_dilution | +0 | -18.0% | -5.9% | $14.6M | 2.06 | 2.02 | 0.90 | -56.3% | -55.5% | -6.9% |  | 47 |
@@ -1068,11 +1068,11 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-27 | PULM | 8k_merger_agreement | +0 | +1.4% | +3.5% | $36k ⚠ | 1.49 | 1.47 | 1.26 | -15.4% | -14.3% | -6.9% |  | 47 |
 | 2026-10-27 | RNST | 8k_merger_agreement | +0 | +5.2% | -0.4% | $25.9M | 41.58 | 40.69 | 33.61 | -19.2% | -17.4% | -6.9% |  | 47 |
 | 2026-10-27 | SCKT | 8k_strategic_review | +1 | +2.1% | +6.1% | $11.5M | 0.52 | 0.34 | 0.08 | -84.6% | -76.5% | -6.9% | -69.5% | 47 |
-| 2026-10-27 | SCQC | registration_effective | -1 |  |  |  ⚠ |  | 9.85 | 9.90 |  | +0.5% | -6.7% | -7.2% | 34 |
-| 2026-10-27 | SCQC | ipo_priced | +0 |  |  |  ⚠ |  | 9.85 | 9.90 |  | +0.5% | -6.7% |  | 34 |
+| 2026-10-27 | SCQC | registration_effective | -1 |  |  |  ⚠ |  | 9.85 | 9.89 |  | +0.4% | -6.7% | -7.2% | 35 |
+| 2026-10-27 | SCQC | ipo_priced | +0 |  |  |  ⚠ |  | 9.85 | 9.89 |  | +0.4% | -6.7% |  | 35 |
 | 2026-10-27 | SGRY | merger_arb | +0 | +58.1% | +0.5% | $105.4M | 23.36 | 23.26 | 25.66 | +9.8% | +10.3% | -6.9% |  | 47 |
 | 2026-10-27 | SLDE | 8k_special_dividend | +0 | +7.2% | -2.4% | $33.1M | 28.39 | 28.46 | 25.09 | -11.6% | -11.8% | -6.9% |  | 47 |
-| 2026-10-27 | SNTI | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.88 | 0.92 |  | +5.1% | -1.6% |  | 0 |
+| 2026-10-27 | SNTI | 8k_merger_agreement | +0 | -22.9% | +6.9% | $1.8M | 6.17 | 5.97 | 0.92 | -85.1% | -84.6% | -6.9% |  | 47 |
 | 2026-10-27 | SPGI | 8k_strategic_review | +1 | +5.3% | -0.4% | $852.6M | 448.93 | 447.92 | 446.66 | -0.5% | -0.3% | -6.9% | +6.7% | 47 |
 | 2026-10-27 | ST | 8k_tender_offer | +0 | -0.4% | +4.0% | $54.7M | 42.32 | 41.14 | 36.01 | -14.9% | -12.5% | -6.9% |  | 47 |
 | 2026-10-27 | THFF | 8k_merger_agreement | +0 | +3.4% | +1.7% | $9.5M | 77.78 | 77.25 | 65.43 | -15.9% | -15.3% | -6.9% |  | 47 |
@@ -1103,10 +1103,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-28 | CHDN | 8k_strategic_review | +1 | -1.8% | +0.5% | $88.8M | 81.95 | 86.63 | 90.75 | +10.7% | +4.8% | -7.6% | +12.4% | 46 |
 | 2026-10-28 | CHRW | 8k_merger_agreement | +0 | +2.1% | -11.1% | $327.8M | 127.60 | 128.71 | 143.02 | +12.1% | +11.1% | -7.6% |  | 46 |
 | 2026-10-28 | CLRCF | 8k_merger_agreement | +0 | +0.0% | +0.0% | $0k ⚠ | 12.75 | 12.75 | 12.75 | +0.0% | +0.0% | -7.6% |  | 46 |
-| 2026-10-28 | CNTM | 8k_lock_up | +0 | +2.7% | -3.3% | $20k ⚠ | 4.48 | 4.31 | 4.93 | +10.1% | +14.5% | -7.6% |  | 46 |
+| 2026-10-28 | CNTM | 8k_lock_up | +0 | +2.7% | -3.3% | $20k ⚠ | 4.48 | 4.31 | 4.99 | +11.4% | +15.8% | -7.6% |  | 47 |
 | 2026-10-28 | CTEV | holder_buying | +0 | +1.2% | +1.5% | $5.2M | 23.00 | 23.36 | 20.72 | -9.9% | -11.3% | -7.6% |  | 46 |
 | 2026-10-28 | CTO | 8k_tender_offer | +0 | -4.0% | -2.2% | $6.8M | 19.03 | 19.01 | 19.26 | +1.2% | +1.3% | -7.6% |  | 46 |
-| 2026-10-28 | CURLF | 8k_strategic_review | +1 | +8.0% | -0.1% | $1.6M | 8.48 | 8.46 | 6.62 | -21.9% | -21.8% | -7.6% | -14.2% | 46 |
+| 2026-10-28 | CURLF | 8k_strategic_review | +1 | +8.0% | -0.1% | $1.6M | 8.48 | 8.46 | 6.11 | -27.9% | -27.8% | -7.6% | -20.2% | 47 |
 | 2026-10-28 | CYCU | 8k_merger_agreement | +0 | +6.0% | +8.7% | $10.2M | 2.49 | 2.56 | 1.01 | -59.4% | -60.5% | -7.6% |  | 46 |
 | 2026-10-28 | DAN | 8k_tender_offer | +0 | -6.8% | -6.3% | $41.6M | 25.48 | 25.55 | 18.70 | -26.6% | -26.8% | -7.6% |  | 46 |
 | 2026-10-28 | DSGR | merger_vote | +0 |  |  |  ⚠ |  | 35.15 | 35.15 |  | +0.0% | -5.2% |  | 2 |
@@ -1120,7 +1120,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-28 | FLEX | 8k_spin_off | +0 | -4.7% | +11.6% | $534.8M | 93.03 | 90.95 | 71.54 | -23.1% | -21.3% | -7.6% |  | 46 |
 | 2026-10-28 | FLYX | 8k_merger_agreement | +0 | +7.1% | +1.7% | $216k | 1.23 | 1.20 | 0.71 | -42.0% | -40.6% | -7.6% |  | 46 |
 | 2026-10-28 | FWRD | 8k_strategic_review | +1 | -1.1% | +15.9% | $5.7M | 17.54 | 17.65 | 21.38 | +21.9% | +21.1% | -7.6% | +28.7% | 46 |
-| 2026-10-28 | GBC | registration_effective | -1 |  |  |  ⚠ |  | 60.00 | 35.00 |  | -41.7% | -7.6% | +34.1% | 46 |
+| 2026-10-28 | GBC | registration_effective | -1 |  |  |  ⚠ |  | 60.00 | 33.33 |  | -44.5% | -7.6% | +36.8% | 47 |
 | 2026-10-28 | GCTK | 8k_merger_agreement | +0 | +31.3% | +19.9% | $6.3M | 2.05 | 2.00 | 0.13 | -93.7% | -93.5% | -7.6% |  | 46 |
 | 2026-10-28 | GEHC | 8k_spin_off | +0 | +1.3% | +6.6% | $260.7M | 75.82 | 76.20 | 76.54 | +0.9% | +0.5% | -7.6% |  | 46 |
 | 2026-10-28 | GNPX | 8k_strategic_review | +1 | -8.5% | +3.1% | $440k | 2.01 | 1.86 | 1.62 | -19.4% | -12.9% | -7.6% | -5.3% | 46 |
@@ -1135,13 +1135,13 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-28 | LCII | merger_arb | +0 | +9.0% | +8.6% | $48.1M | 97.59 | 97.50 | 99.47 | +1.9% | +2.0% | -7.6% |  | 46 |
 | 2026-10-28 | LCII | 8k_merger_agreement | +0 | +9.0% | +8.6% | $48.1M | 97.59 | 97.50 | 99.47 | +1.9% | +2.0% | -7.6% |  | 46 |
 | 2026-10-28 | LH | 8k_spin_off | +0 | +2.5% | +8.8% | $227.9M | 360.25 | 355.94 | 375.32 | +4.2% | +5.4% | -7.6% |  | 46 |
-| 2026-10-28 | LOTT | 8k_reverse_split | -1 | -19.6% | +60.3% | $0k ⚠ | 0.00 | 0.00 | 0.00 | -49.0% | -17.7% | -7.6% | +10.1% | 43 |
+| 2026-10-28 | LOTT | 8k_reverse_split | -1 | -19.6% | +60.3% | $0k ⚠ | 0.00 | 0.00 | 0.00 | -46.0% | -12.9% | -7.6% | +5.3% | 46 |
 | 2026-10-28 | LYCA | linked_peer | +0 |  | -4.1% | $29.6M | 25.05 | 25.25 | 45.80 | +82.8% | +81.4% | -7.6% |  | 46 |
 | 2026-10-28 | MFIC | merger_arb | +0 | +24.2% | -0.2% | $10.0M | 10.24 | 10.23 | 9.66 | -5.7% | -5.6% | -7.6% |  | 46 |
 | 2026-10-28 | MG | 8k_merger_agreement | +0 | -5.3% | +0.1% | $6.4M | 20.47 | 20.40 | 20.25 | -1.1% | -0.7% | -7.6% |  | 46 |
 | 2026-10-28 | MGN | registration_effective | -1 | +26.4% | +17.3% | $551k | 3.59 | 3.50 | 5.23 | +45.7% | +49.4% | -7.6% | -57.0% | 46 |
 | 2026-10-28 | MIST | 8k_reverse_split | -1 | -3.9% | +9.6% | $707k | 0.76 | 0.76 | 0.35 | -53.1% | -53.1% | -7.6% | +45.5% | 46 |
-| 2026-10-28 | NEWH | activist_13d | +1 | +18.9% | +2.0% | $65k ⚠ | 0.03 | 0.03 | 0.02 | -35.6% | -35.6% | -7.6% | -28.0% | 43 |
+| 2026-10-28 | NEWH | activist_13d | +1 | +18.9% | +2.0% | $65k ⚠ | 0.03 | 0.03 | 0.02 | -36.0% | -36.0% | -7.6% | -28.4% | 46 |
 | 2026-10-28 | NEWT | 8k_strategic_review | +1 | +2.9% | -0.5% | $2.6M | 11.46 | 11.20 | 9.41 | -17.9% | -16.0% | -7.6% | -8.4% | 46 |
 | 2026-10-28 | NIVF | setup_supply_eloc | +0 | -42.5% | +4.3% | $7.5M | 120.00 | 113.00 | 0.05 | -100.0% | -100.0% | -7.6% |  | 46 |
 | 2026-10-28 | NKTX | linked_peer | +0 | -2.3% | +1.2% | $2.0M | 1.72 | 1.74 | 0.96 | -44.3% | -44.9% | -7.6% |  | 46 |
@@ -1151,15 +1151,15 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-28 | OPCH | merger_vote | +0 | -0.2% | +0.0% | $227.1M | 31.29 | 31.86 | 31.53 | +0.8% | -1.0% | -7.6% |  | 46 |
 | 2026-10-28 | OSRH | 8k_reverse_split | -1 | -4.3% | -28.4% | $33k ⚠ | 0.14 | 0.14 | 0.14 | -2.8% | +0.0% | -7.6% | -7.6% | 46 |
 | 2026-10-28 | PBI | 8k_strategic_review | +1 | -0.5% | +0.9% | $27.1M | 17.44 | 17.50 | 14.27 | -18.2% | -18.5% | -7.6% | -10.8% | 46 |
-| 2026-10-28 | PGOL | 8k_reverse_split | -1 | -12.0% | +0.0% | $0k ⚠ | 0.04 | 0.04 | 0.04 | -20.4% | -20.4% | -7.6% | +12.8% | 43 |
+| 2026-10-28 | PGOL | 8k_reverse_split | -1 | -12.0% | +0.0% | $0k ⚠ | 0.04 | 0.04 | 0.04 | -20.4% | -20.4% | -7.6% | +12.8% | 46 |
 | 2026-10-28 | RNAZ | 8k_strategic_review | +1 | -0.6% | +4.2% | $60k ⚠ | 1.74 | 1.84 | 0.85 | -51.1% | -53.7% | -7.6% | -46.1% | 46 |
 | 2026-10-28 | SANA | linked_peer | +0 | +4.7% | +6.5% | $8.4M | 2.63 | 2.65 | 2.23 | -15.2% | -16.0% | -7.6% |  | 46 |
-| 2026-10-28 | SCQC | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.85 | 9.90 |  | +0.5% | -6.7% |  | 34 |
+| 2026-10-28 | SCQC | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.85 | 9.89 |  | +0.4% | -6.7% |  | 35 |
 | 2026-10-28 | SKYA | tender_issuer | +0 | +2.8% | +1.4% | $9.0M | 2.95 | 2.94 | 1.25 | -57.6% | -57.5% | -7.6% |  | 46 |
 | 2026-10-28 | SKYA | tender_issuer_buyback | +1 | +2.8% | +1.4% | $9.0M | 2.95 | 2.94 | 1.25 | -57.6% | -57.5% | -7.6% | -49.9% | 46 |
 | 2026-10-28 | SKYA | 8k_tender_offer | +0 | +2.8% | +1.4% | $9.0M | 2.95 | 2.94 | 1.25 | -57.6% | -57.5% | -7.6% |  | 46 |
 | 2026-10-28 | SMHI | 8k_strategic_review | +1 | +3.9% | +1.0% | $779k | 8.93 | 9.04 | 8.11 | -9.2% | -10.3% | -7.6% | -2.7% | 46 |
-| 2026-10-28 | SNUS-PH | 8k_merger_agreement | +0 | -1.0% | +0.1% | $285k | 20.76 | 20.61 | 25.00 | +20.4% | +21.3% | -7.6% |  | 43 |
+| 2026-10-28 | SNUS-PH | 8k_merger_agreement | +0 | -1.0% | +0.1% | $285k | 20.76 | 20.61 | 25.00 | +20.4% | +21.3% | -7.6% |  | 46 |
 | 2026-10-28 | STC | insider_cluster | +0 | -17.1% | +1.9% | $23.1M | 44.30 | 44.86 | 45.57 | +2.9% | +1.6% | -7.6% |  | 46 |
 | 2026-10-28 | SWBI | activist_13d | +1 | -6.1% | +0.1% | $7.0M | 13.89 | 14.02 | 16.75 | +20.6% | +19.5% | -7.6% | +27.1% | 46 |
 | 2026-10-28 | TONX | activist_13d | +0 | +15.8% | +1.8% | $608k | 3.35 | 3.30 | 1.87 | -44.3% | -43.5% | -7.6% |  | 46 |
@@ -1177,7 +1177,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-29 | AOS | 8k_strategic_review | +1 | +2.0% | +4.3% | $97.0M | 63.49 | 63.51 | 63.35 | -0.2% | -0.2% | -7.5% | +7.2% | 45 |
 | 2026-10-29 | ARXS | 8k_merger_agreement | +0 | +4.6% | +1.5% | $52.1M | 54.93 | 53.69 | 54.37 | -1.0% | +1.3% | -7.5% |  | 45 |
 | 2026-10-29 | BAX | 8k_tender_offer | +0 | +3.1% | -7.7% | $160.0M | 23.50 | 23.59 | 25.44 | +8.3% | +7.8% | -7.5% |  | 45 |
-| 2026-10-29 | BHAI | registration_effective | -1 |  |  |  ⚠ |  | 9.96 | 10.00 |  | +0.4% | -3.5% | -4.0% | 5 |
+| 2026-10-29 | BHAI | registration_effective | -1 |  |  |  ⚠ |  | 9.96 | 10.03 |  | +0.7% | -3.5% | -4.3% | 6 |
 | 2026-10-29 | BWA | 8k_spin_off | +0 | -2.6% | -4.7% | $170.9M | 53.30 | 52.42 | 47.45 | -11.0% | -9.5% | -7.5% |  | 45 |
 | 2026-10-29 | CART | 8k_merger_agreement | +0 | +16.1% | -2.2% | $388.7M | 57.11 | 57.11 | 56.44 | -1.2% | -1.2% | -7.5% |  | 45 |
 | 2026-10-29 | CDLR | tender_third_party | +0 | +3.9% | +3.5% | $2.0M | 26.69 | 25.91 | 5.30 | -80.1% | -79.5% | -7.5% |  | 45 |
@@ -1191,20 +1191,20 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-29 | FDXF | 8k_spin_off | +0 | +0.4% | +1.3% | $153.6M | 109.69 | 115.20 | 119.09 | +8.6% | +3.4% | -7.5% |  | 45 |
 | 2026-10-29 | FFAI | 8k_reverse_split | -1 | -25.9% | +1.9% | $4.6M | 0.49 | 0.49 | 0.11 | -78.2% | -78.2% | -7.5% | +70.7% | 45 |
 | 2026-10-29 | FMBH | 8k_merger_agreement | +0 | +2.6% | +1.2% | $7.7M | 51.13 | 51.63 | 43.33 | -15.3% | -16.1% | -7.5% |  | 45 |
-| 2026-10-29 | GBC | ipo_priced | +0 |  |  | $1.0M | 38.28 | 36.14 | 35.00 | -8.6% | -3.1% | -7.5% |  | 45 |
+| 2026-10-29 | GBC | ipo_priced | +0 |  |  | $1.0M | 38.28 | 36.14 | 33.33 | -12.9% | -7.8% | -7.5% |  | 46 |
 | 2026-10-29 | GTX | 8k_spin_off | +0 | -6.7% | +0.7% | $94.5M | 22.48 | 22.66 | 21.83 | -2.9% | -3.6% | -7.5% |  | 45 |
 | 2026-10-29 | HG | 8k_special_dividend | +0 | -5.0% | -0.7% | $13.6M | 34.43 | 35.33 | 35.23 | +2.3% | -0.3% | -7.5% |  | 45 |
 | 2026-10-29 | ITGR | 8k_merger_agreement | +0 | -0.1% | -0.0% | $110.7M | 126.52 | 126.55 | 126.97 | +0.4% | +0.3% | -7.5% |  | 17 |
 | 2026-10-29 | KBR | 8k_spin_off | +0 | +7.6% | -4.5% | $64.4M | 38.32 | 38.15 | 36.37 | -5.1% | -4.7% | -7.5% |  | 45 |
 | 2026-10-29 | LKQ | 8k_strategic_review | +1 | -19.6% | +5.3% | $107.4M | 18.10 | 18.18 | 18.74 | +3.5% | +3.1% | -7.5% | +10.6% | 45 |
-| 2026-10-29 | LUDG | activist_13d | +1 |  |  |  ⚠ |  | 0.00 | 0.00 |  | +0.0% | -5.1% | +5.1% | 4 |
+| 2026-10-29 | LUDG | activist_13d | +1 |  |  |  ⚠ |  | 0.00 | 0.00 |  | +0.0% | -5.1% | +5.1% | 7 |
 | 2026-10-29 | LVWR | 8k_strategic_review | +1 | -2.4% | -43.8% | $397k | 0.90 | 0.86 | 0.33 | -63.6% | -62.0% | -7.5% | -54.5% | 45 |
 | 2026-10-29 | META | 8k_spin_off | +0 | -12.2% | +2.0% | $15346.2M | 624.52 | 614.51 | 659.14 | +5.5% | +7.3% | -7.5% |  | 45 |
 | 2026-10-29 | MGN | ipo_priced | +0 | +71.0% | +11.4% | $548k | 4.00 | 4.07 | 5.23 | +30.8% | +28.5% | -7.5% |  | 45 |
 | 2026-10-29 | MKTX | 8k_merger_agreement | +0 | +0.3% | +0.1% | $126.8M | 164.92 | 165.00 | 165.89 | +0.6% | +0.5% | -7.5% |  | 45 |
 | 2026-10-29 | MNRO | 8k_strategic_review | +1 | +0.5% | -14.0% | $10.6M | 12.30 | 12.09 | 6.51 | -47.1% | -46.1% | -7.5% | -38.7% | 45 |
 | 2026-10-29 | MPT | 8k_spin_off | +0 | +4.6% | -11.3% | $44.2M | 2.44 | 2.39 | 1.78 | -27.1% | -25.5% | -7.5% |  | 45 |
-| 2026-10-29 | MRMD | 8k_reverse_split | -1 | -5.4% | +0.0% | $28k ⚠ | 0.05 | 0.05 | 0.04 | -24.5% | -21.6% | -7.5% | +14.1% | 45 |
+| 2026-10-29 | MRMD | 8k_reverse_split | -1 | -5.4% | +0.0% | $28k ⚠ | 0.05 | 0.05 | 0.04 | -26.4% | -23.5% | -7.5% | +16.1% | 46 |
 | 2026-10-29 | MSTR | 8k_spin_off | +0 | -5.4% | -2.4% | $2756.1M | 141.62 | 131.70 | 59.05 | -58.3% | -55.2% | -7.5% |  | 45 |
 | 2026-10-29 | NANO | activist_13d | +1 | -57.0% | -1.4% | $3.0M | 4.16 | 3.90 | 4.66 | +12.0% | +19.5% | -7.5% | +26.9% | 45 |
 | 2026-10-29 | NNOX | activist_13d | +1 | -16.6% | -4.7% | $406k | 0.31 | 0.30 | 0.22 | -26.8% | -24.6% | -7.5% | -17.1% | 45 |
@@ -1239,16 +1239,16 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-30 | BBTX | ipo_priced | +0 |  |  | $33.0M | 14.99 | 14.99 | 17.83 | +18.9% | +18.9% | -7.4% |  | 42 |
 | 2026-10-30 | BCAB | registration_effective | -1 | +70.7% | +0.0% | $10k ⚠ | 2.10 | 2.11 | 1.38 | -34.3% | -34.6% | -7.4% | +27.2% | 42 |
 | 2026-10-30 | BFRI | delisting | +0 | +19.3% | -6.3% | $202k | 0.87 | 0.87 | 0.49 | -43.8% | -43.8% | -7.4% |  | 42 |
-| 2026-10-30 | BHAI | ipo_priced | +0 |  |  |  ⚠ |  | 9.96 | 10.00 |  | +0.4% | -3.5% |  | 5 |
-| 2026-10-30 | BTAIQ | 8k_strategic_review | +1 | -23.5% | +0.0% | $7k ⚠ | 0.01 | 0.01 | 0.00 | -61.5% | -58.3% | -7.4% | -51.0% | 42 |
+| 2026-10-30 | BHAI | ipo_priced | +0 |  |  |  ⚠ |  | 9.96 | 10.03 |  | +0.7% | -3.5% |  | 6 |
+| 2026-10-30 | BTAIQ | 8k_strategic_review | +1 | -23.5% | +0.0% | $7k ⚠ | 0.01 | 0.01 | 0.00 | -69.2% | -66.7% | -7.4% | -59.3% | 43 |
 | 2026-10-30 | BTLN | registration_effective | -1 | +7.0% | -7.1% | $52k ⚠ | 3.13 | 3.14 | 2.95 | -5.8% | -6.0% | -7.4% | -1.3% | 42 |
 | 2026-10-30 | CAPS | share_registration | -1 | +5.8% | -18.7% | $143k ⚠ | 2.22 | 2.20 | 0.76 | -65.8% | -65.5% | -7.4% | +58.1% | 42 |
 | 2026-10-30 | CCXI | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 11.03 | 11.26 |  | +2.1% | -8.2% |  | 0 |
 | 2026-10-30 | CHD | 8k_strategic_review | +1 | -2.6% | +1.2% | $211.3M | 107.23 | 107.80 | 110.07 | +2.6% | +2.1% | -7.4% | +9.5% | 42 |
 | 2026-10-30 | CMMB | merger_vote | +0 | +0.9% | +6.4% | $46k ⚠ | 1.16 | 1.22 | 1.57 | +35.3% | +28.7% | -7.4% |  | 42 |
-| 2026-10-30 | CRTD | 8k_strategic_review | +1 | +30.3% | -2.5% | $7k ⚠ | 6.15 | 6.31 | 4.24 | -31.0% | -32.8% | -7.4% | -25.4% | 42 |
+| 2026-10-30 | CRTD | 8k_strategic_review | +1 | +30.3% | -2.5% | $7k ⚠ | 6.15 | 6.31 | 4.15 | -32.5% | -34.2% | -7.4% | -26.9% | 43 |
 | 2026-10-30 | DV | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 13.60 | 13.62 |  | +0.1% | -4.0% |  | 0 |
-| 2026-10-30 | EIC | delisting | +0 | +0.3% | -0.8% | $1.5M | 8.80 | 8.83 | 8.57 | -2.6% | -2.9% | -7.4% |  | 42 |
+| 2026-10-30 | EIC | delisting | +0 | +0.3% | -0.8% | $1.5M | 8.80 | 8.83 | 8.42 | -4.3% | -4.6% | -7.4% |  | 43 |
 | 2026-10-30 | GME | delisting | +0 | -5.5% | +1.0% | $254.3M | 24.23 | 24.26 | 20.17 | -16.8% | -16.9% | -7.4% |  | 42 |
 | 2026-10-30 | GYGY | 8k_reverse_split | -1 | +2.6% | +7.7% | $675k | 0.42 | 0.44 | 0.22 | -47.6% | -50.0% | -7.4% | +42.6% | 42 |
 | 2026-10-30 | INVE | tender_issuer_buyback | +1 | -1.8% | +1.1% | $2.8M | 2.71 | 2.72 | 2.16 | -20.3% | -20.6% | -7.4% | -13.2% | 42 |
@@ -1279,12 +1279,12 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-10-30 | TRAX | registration_effective | -1 | +4.8% | -0.3% | $43.0M | 45.08 | 46.05 | 47.80 | +6.0% | +3.8% | -7.4% | -11.2% | 42 |
 | 2026-10-30 | UTZ | 8k_merger_agreement | +0 | -0.1% | -0.1% | $28.5M | 14.27 | 14.27 | 14.29 | +0.1% | +0.1% | -7.4% |  | 17 |
 | 2026-10-30 | VANI | 8k_merger_agreement | +0 | +4.6% | -4.4% | $204k | 1.09 | 1.13 | 1.42 | +30.7% | +26.1% | -7.4% |  | 42 |
-| 2026-10-30 | VISM | 8k_reverse_split | -1 | -42.9% | +25.0% | $2k ⚠ | 0.00 | 0.00 | 0.00 | +90.0% | +58.3% | -7.4% | -65.7% | 39 |
+| 2026-10-30 | VISM | 8k_reverse_split | -1 | -42.9% | +25.0% | $2k ⚠ | 0.00 | 0.00 | 0.00 | +80.0% | +50.0% | -7.4% | -57.4% | 42 |
 | 2026-10-30 | VTRS | tender_third_party | +0 | +3.9% | -0.8% | $157.1M | 19.04 | 19.06 | 19.61 | +3.0% | +2.9% | -7.4% |  | 42 |
 | 2026-10-30 | XEL | 8k_strategic_review | +1 | +0.2% | +1.0% | $416.4M | 79.82 | 78.37 | 76.98 | -3.6% | -1.8% | -7.4% | +5.6% | 42 |
 | 2026-10-30 | XLAB | share_registration | -1 | -33.1% | -9.8% | $52.2M | 2.84 | 2.80 | 2.42 | -14.8% | -13.6% | -7.4% | +6.2% | 42 |
 | 2026-10-30 | XRPN | share_registration | -1 | -4.9% | -3.5% | $27.5M | 14.20 | 14.03 | 7.05 | -50.4% | -49.8% | -7.4% | +42.4% | 42 |
-| 2026-10-30 | ZDPY | 8k_special_dividend | +0 | -9.8% | +0.7% | $0k ⚠ | 0.43 | 0.40 | 0.10 | -77.3% | -75.8% | -7.4% |  | 42 |
+| 2026-10-30 | ZDPY | 8k_special_dividend | +0 | -9.8% | +0.7% | $0k ⚠ | 0.43 | 0.40 | 0.04 | -90.0% | -89.3% | -7.4% |  | 43 |
 | 2026-11-01 | BCTX | distress | +0 | -2.9% | -8.2% | $208k | 3.04 | 3.07 | 2.01 | -33.9% | -34.5% | -7.4% |  | 42 |
 | 2026-11-01 | CABO | distress | +0 | -5.2% | +2.6% | $8.5M | 5.46 | 5.35 | 4.07 | -25.5% | -23.9% | -7.4% |  | 42 |
 | 2026-11-01 | GOLD | holder_buying | +0 | -0.3% | -1.3% | $16.2M | 38.03 | 38.89 | 38.24 | +0.6% | -1.7% | -7.4% |  | 42 |
@@ -1299,7 +1299,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-02 | ACLS | 8k_merger_agreement | +0 | -6.1% | -4.9% | $36.1M | 95.15 | 98.28 | 98.26 | +3.3% | -0.0% | -6.8% |  | 41 |
 | 2026-11-02 | ARAI | 8k_reverse_split | -1 | -6.0% | -4.6% | $2.5M | 4.99 | 5.04 | 1.28 | -74.4% | -74.6% | -6.8% | +67.8% | 41 |
 | 2026-11-02 | AUR | delisting | +0 | -9.4% | -3.0% | $113.9M | 4.23 | 4.28 | 3.47 | -18.0% | -19.0% | -6.8% |  | 41 |
-| 2026-11-02 | BHAI | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.96 | 10.00 |  | +0.4% | -3.5% |  | 5 |
+| 2026-11-02 | BHAI | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.96 | 10.03 |  | +0.7% | -3.5% |  | 6 |
 | 2026-11-02 | BRCC | 8k_reverse_split | -1 | +11.5% | +0.6% | $1.4M | 12.67 | 9.75 | 6.92 | -45.4% | -29.0% | -6.8% | +22.3% | 41 |
 | 2026-11-02 | BSVN | 8k_merger_agreement | +0 | +0.1% | +0.0% | $2.5M | 58.64 | 58.68 | 51.53 | -12.1% | -12.2% | -6.8% |  | 41 |
 | 2026-11-02 | BVS | 8k_strategic_review | +1 | -10.9% | -1.3% | $5.9M | 13.15 | 11.02 | 10.09 | -23.3% | -8.4% | -6.8% | -1.7% | 41 |
@@ -1307,19 +1307,19 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-02 | CCXI | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 11.03 | 11.26 |  | +2.1% | -8.2% |  | 0 |
 | 2026-11-02 | CDLR | tender_third_party | +0 | +14.5% | -4.4% | $2.3M | 27.50 | 26.99 | 5.30 | -80.7% | -80.4% | -6.8% |  | 41 |
 | 2026-11-02 | CJMB | registration_effective | -1 | -26.7% | -16.6% | $5.5M | 0.35 | 0.36 | 0.23 | -34.2% | -36.4% | -6.8% | +29.6% | 41 |
-| 2026-11-02 | CNTM | 8k_lock_up | +0 | -8.7% | +0.0% | $16k ⚠ | 4.20 | 4.21 | 4.93 | +17.4% | +17.2% | -6.8% |  | 41 |
+| 2026-11-02 | CNTM | 8k_lock_up | +0 | -8.7% | +0.0% | $16k ⚠ | 4.20 | 4.21 | 4.99 | +18.8% | +18.6% | -6.8% |  | 42 |
 | 2026-11-02 | CSR | 8k_strategic_review | +1 | +2.6% | +1.2% | $12.6M | 59.17 | 59.90 | 57.52 | -2.8% | -4.0% | -6.8% | +2.8% | 41 |
 | 2026-11-02 | CSWC | 8k_special_dividend | +0 | +3.6% | +1.1% | $10.6M | 23.43 | 23.08 | 23.30 | -0.6% | +0.9% | -6.8% |  | 41 |
 | 2026-11-02 | DIN | activist_13d | +1 | +14.2% | +2.8% | $22.0M | 36.49 | 36.50 | 37.41 | +2.5% | +2.5% | -6.8% | +9.2% | 41 |
 | 2026-11-02 | DXLG | 8k_merger_agreement | +0 | -8.2% | +4.4% | $44k ⚠ | 0.47 | 0.45 | 0.39 | -17.0% | -13.3% | -6.8% |  | 41 |
 | 2026-11-02 | EVGO | 8k_tender_offer | +0 | +23.5% | +46.8% | $10.0M | 1.85 | 1.84 | 1.15 | -37.8% | -37.3% | -6.8% |  | 41 |
-| 2026-11-02 | FGII | 8k_merger_agreement | +0 | +0.1% | +0.5% | $1.7M | 10.09 | 10.09 | 10.14 | +0.5% | +0.5% | -6.8% |  | 41 |
+| 2026-11-02 | FGII | 8k_merger_agreement | +0 | +0.1% | +0.5% | $1.7M | 10.09 | 10.09 | 10.14 | +0.5% | +0.5% | -6.8% |  | 42 |
 | 2026-11-02 | HBT | 8k_merger_agreement | +0 | +0.8% | +2.7% | $4.8M | 37.51 | 37.56 | 32.11 | -14.4% | -14.5% | -6.8% |  | 41 |
 | 2026-11-02 | HODO | 8k_reverse_split | -1 | -38.5% | +0.0% | $3.7M | 0.04 | 0.01 | 0.00 | -90.0% | -73.3% | -6.8% | +66.6% | 41 |
 | 2026-11-02 | IBM | delisting | +0 | +1.7% | -2.1% | $1318.4M | 252.51 | 249.56 | 270.75 | +7.2% | +8.5% | -6.8% |  | 41 |
 | 2026-11-02 | INTZ | 8k_reverse_split | -1 | +0.0% | -3.4% | $33k ⚠ | 0.56 | 0.57 | 0.16 | -71.4% | -71.9% | -6.8% | +65.2% | 41 |
 | 2026-11-02 | INV | 8k_strategic_review | +1 |  |  |  ⚠ |  | 0.09 | 0.12 |  | +38.3% | -3.3% | +41.6% | 4 |
-| 2026-11-02 | ISBA | 8k_merger_agreement | +0 | +2.5% | +3.0% | $1.2M | 40.82 | 40.42 | 33.81 | -17.2% | -16.4% | -6.8% |  | 41 |
+| 2026-11-02 | ISBA | 8k_merger_agreement | +0 | +2.5% | +3.0% | $1.2M | 40.82 | 40.42 | 33.39 | -18.2% | -17.4% | -6.8% |  | 42 |
 | 2026-11-02 | ISPC | 8k_reverse_split | -1 | +1.1% | +0.7% | $225k | 4.99 | 4.94 | 1.77 | -64.5% | -64.2% | -6.8% | +57.4% | 41 |
 | 2026-11-02 | KEQU | 8k_lock_up | +0 | +2.0% | -0.1% | $150k ⚠ | 33.40 | 33.42 | 36.90 | +10.5% | +10.4% | -6.8% |  | 41 |
 | 2026-11-02 | KMB | 8k_merger_agreement | +0 | -2.0% | +0.3% | $535.5M | 108.25 | 108.03 | 104.47 | -3.5% | -3.3% | -6.8% |  | 41 |
@@ -1330,12 +1330,12 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-02 | MSGR | activist_13d | +1 | +15.0% | -0.4% | $35.1M | 217.53 | 213.85 | 276.66 | +27.2% | +29.4% | -6.8% | +36.1% | 41 |
 | 2026-11-02 | MXCT | activist_13d | +1 | +13.6% | -8.8% | $2.2M | 1.45 | 1.51 | 1.44 | -0.7% | -4.6% | -6.8% | +2.1% | 41 |
 | 2026-11-02 | NARA | activist_13d | +1 |  |  | $10.3M | 10.80 | 10.75 | 10.28 | -4.8% | -4.4% | -6.8% | +2.4% | 41 |
-| 2026-11-02 | NRUC | delisting | +0 | +0.7% | +0.3% | $365k | 20.21 | 20.28 | 19.14 | -5.3% | -5.6% | -6.8% |  | 41 |
+| 2026-11-02 | NRUC | delisting | +0 | +0.7% | +0.3% | $365k | 20.21 | 20.28 | 18.89 | -6.5% | -6.8% | -6.8% |  | 42 |
 | 2026-11-02 | NSAI | 8k_lock_up | +0 | +0.0% | +0.0% | $257k | 9.90 | 9.91 | 9.99 | +0.9% | +0.8% | -6.8% |  | 41 |
 | 2026-11-02 | ON | 8k_merger_agreement | +0 | -0.8% | -2.2% | $768.9M | 70.11 | 71.99 | 61.00 | -13.0% | -15.3% | -6.8% |  | 41 |
 | 2026-11-02 | OPY | 8k_special_dividend | +0 | -14.7% | -2.8% | $11.1M | 83.77 | 84.68 | 81.62 | -2.6% | -3.6% | -6.8% |  | 41 |
 | 2026-11-02 | PBK | registration_effective | -1 | -24.7% | +6.1% | $328k | 3.12 | 3.16 | 1.34 | -57.2% | -57.8% | -6.8% | +51.0% | 38 |
-| 2026-11-02 | PLNH | merger_vote | +0 | -24.2% | +12.5% | $27k ⚠ | 0.08 | 0.08 | 0.08 | +2.5% | +10.7% | -6.8% |  | 41 |
+| 2026-11-02 | PLNH | merger_vote | +0 |  |  |  ⚠ |  | 0.07 | 0.08 |  | +16.4% | -1.6% |  | 0 |
 | 2026-11-02 | PPLI | 8k_spin_off | +0 | -7.5% | +3.5% | $35.1M | 36.88 | 35.88 | 41.59 | +12.8% | +15.9% | -6.8% |  | 41 |
 | 2026-11-02 | RWAY | delisting | +0 | +0.9% | -0.6% | $1.7M | 6.48 | 6.48 | 6.22 | -4.0% | -4.0% | -6.8% |  | 41 |
 | 2026-11-02 | SAFX | 8k_reverse_split | -1 | -22.6% | +0.0% | $3.5M | 0.12 | 0.12 | 0.16 | +31.7% | +33.9% | -6.8% | -40.6% | 41 |
@@ -1345,9 +1345,9 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-02 | SPWR | share_registration | -1 | +1.8% | -1.3% | $501k | 0.23 | 0.23 | 5.64 | +2384.6% | +2331.0% | -6.8% | -2337.8% | 41 |
 | 2026-11-02 | SUPN | 8k_merger_agreement | +0 | +2.6% | +2.6% | $102.9M | 36.28 | 28.35 | 29.27 | -19.3% | +3.2% | -6.8% |  | 41 |
 | 2026-11-02 | TAOX | registration_effective | -1 | -14.5% | -11.1% | $506k | 2.52 | 2.62 | 1.43 | -43.1% | -45.4% | -6.8% | +38.7% | 41 |
-| 2026-11-02 | TYFG | 8k_merger_agreement | +0 | +1.9% | +0.8% | $256k | 83.15 | 83.15 | 78.00 | -6.2% | -6.2% | -6.8% |  | 41 |
+| 2026-11-02 | TYFG | 8k_merger_agreement | +0 | +1.9% | +0.8% | $256k | 83.15 | 83.15 | 76.77 | -7.7% | -7.7% | -6.8% |  | 42 |
 | 2026-11-02 | UDR | 8k_special_dividend | +0 | -0.9% | +1.1% | $159.5M | 35.91 | 35.47 | 37.09 | +3.3% | +4.6% | -6.8% |  | 41 |
-| 2026-11-02 | VDTA | activist_13d | +1 | -1.3% | -1.8% | $70k ⚠ | 3.40 | 3.52 | 3.35 | -1.5% | -4.8% | -6.8% | +2.0% | 38 |
+| 2026-11-02 | VDTA | activist_13d | +1 | -1.3% | -1.8% | $70k ⚠ | 3.40 | 3.52 | 3.49 | +2.6% | -0.8% | -6.8% | +6.0% | 41 |
 | 2026-11-02 | VECO | 8k_merger_agreement | +0 | -7.6% | -4.1% | $32.9M | 37.27 | 38.43 | 37.97 | +1.9% | -1.2% | -6.8% |  | 41 |
 | 2026-11-02 | VVX | 8k_strategic_review | +1 | +8.5% | +3.5% | $27.0M | 83.20 | 79.95 | 76.00 | -8.7% | -4.9% | -6.8% | +1.8% | 41 |
 | 2026-11-02 | XRPN | registration_effective | -1 | -5.7% | -17.6% | $22.3M | 11.70 | 12.00 | 7.05 | -39.7% | -41.2% | -6.8% | +34.5% | 41 |
@@ -1365,7 +1365,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-03 | ENHA | 8k_reverse_split | -1 | -32.8% | -2.9% | $965k | 7.11 | 6.99 | 6.63 | -6.8% | -5.2% | -8.2% | -3.0% | 40 |
 | 2026-11-03 | ETN | 8k_spin_off | +0 | -1.6% | +7.0% | $1062.7M | 391.70 | 376.00 | 317.45 | -19.0% | -15.6% | -8.2% |  | 40 |
 | 2026-11-03 | FISV | 8k_tender_offer | +0 | +7.4% | +12.5% | $317.5M | 58.40 | 60.05 | 48.45 | -17.0% | -19.3% | -8.2% |  | 40 |
-| 2026-11-03 | FNWD | 8k_merger_agreement | +0 | +2.0% | -1.7% | $516k | 43.65 | 43.30 | 36.42 | -16.6% | -15.9% | -8.2% |  | 40 |
+| 2026-11-03 | FNWD | 8k_merger_agreement | +0 | +2.0% | -1.7% | $516k | 43.65 | 43.30 | 35.05 | -19.7% | -19.1% | -8.2% |  | 41 |
 | 2026-11-03 | GIC | 8k_special_dividend | +0 | -1.4% | +0.2% | $6.0M | 44.13 | 48.49 | 44.38 | +0.6% | -8.5% | -8.2% |  | 40 |
 | 2026-11-03 | GPRO | registration_effective | -1 | -7.3% | +0.9% | $7.6M | 0.96 | 0.97 | 0.47 | -51.8% | -52.1% | -8.2% | +43.9% | 40 |
 | 2026-11-03 | GXO | 8k_spin_off | +0 | +5.7% | -0.2% | $54.3M | 52.03 | 52.95 | 55.40 | +6.5% | +4.6% | -8.2% |  | 40 |
@@ -1396,8 +1396,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-03 | RYAM | 8k_strategic_review | +1 | +2.9% | +3.6% | $8.0M | 6.91 | 6.26 | 4.78 | -30.8% | -23.6% | -8.2% | -15.5% | 40 |
 | 2026-11-03 | SAFE | 8k_merger_agreement | +0 | +3.6% | -2.8% | $8.8M | 11.23 | 11.12 | 8.67 | -22.8% | -22.0% | -8.2% |  | 40 |
 | 2026-11-03 | SAFT | 8k_merger_agreement | +0 | +0.2% | +0.0% | $11.3M | 104.25 | 104.32 | 103.94 | -0.3% | -0.4% | -8.2% |  | 40 |
-| 2026-11-03 | SCQC | activist_13d | +1 |  |  |  ⚠ |  | 9.85 | 9.90 |  | +0.5% | -6.7% | +7.2% | 34 |
-| 2026-11-03 | SCQC | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.85 | 9.90 |  | +0.5% | -6.7% |  | 34 |
+| 2026-11-03 | SCQC | activist_13d | +1 |  |  |  ⚠ |  | 9.85 | 9.89 |  | +0.4% | -6.7% | +7.2% | 35 |
+| 2026-11-03 | SCQC | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.85 | 9.89 |  | +0.4% | -6.7% |  | 35 |
 | 2026-11-03 | SUPN | 8k_special_dividend | +0 | +5.0% | -22.4% | $111.4M | 28.15 | 26.81 | 29.27 | +4.0% | +9.2% | -8.2% |  | 40 |
 | 2026-11-03 | TSLX | 8k_special_dividend | +0 | +7.3% | -1.5% | $9.1M | 17.90 | 17.68 | 16.58 | -7.4% | -6.2% | -8.2% |  | 40 |
 | 2026-11-03 | VRNS | 8k_merger_agreement | +0 | -0.8% | +0.4% | $247.5M | 48.96 | 48.85 | 49.70 | +1.5% | +1.7% | -8.2% |  | 40 |
@@ -1415,10 +1415,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-04 | ARAY | 8k_reverse_split | -1 | +7.7% | +7.1% | $330k | 6.00 | 4.80 | 3.73 | -37.8% | -22.3% | -8.1% | +14.2% | 39 |
 | 2026-11-04 | ARRY | 8k_merger_agreement | +0 | +36.9% | +14.9% | $43.3M | 5.33 | 5.34 | 3.83 | -28.1% | -28.2% | -8.1% |  | 39 |
 | 2026-11-04 | ASIX | 8k_spin_off | +0 | -0.3% | -0.4% | $3.9M | 15.52 | 15.70 | 12.79 | -17.6% | -18.5% | -8.1% |  | 39 |
-| 2026-11-04 | BDPT | 8k_spin_off | +0 | +21.4% | -5.9% | $14k ⚠ | 0.00 | 0.00 | 0.00 | -58.1% | -58.1% | -8.1% |  | 36 |
+| 2026-11-04 | BDPT | 8k_spin_off | +0 | +21.4% | -5.9% | $14k ⚠ | 0.00 | 0.00 | 0.00 | -56.2% | -56.2% | -8.1% |  | 39 |
 | 2026-11-04 | BGMS | 8k_reverse_split | -1 | -7.4% | +3.4% | $33k ⚠ | 0.90 | 0.87 | 0.70 | -22.2% | -19.5% | -8.1% | +11.5% | 39 |
 | 2026-11-04 | BGSF | 8k_strategic_review | +1 | +0.5% | -6.2% | $41k ⚠ | 3.93 | 3.89 | 3.14 | -20.1% | -19.3% | -8.1% | -11.2% | 39 |
-| 2026-11-04 | BHAI | activist_13d | +1 |  |  |  ⚠ |  | 9.96 | 10.00 |  | +0.4% | -3.5% | +4.0% | 5 |
+| 2026-11-04 | BHAI | activist_13d | +1 |  |  |  ⚠ |  | 9.96 | 10.03 |  | +0.7% | -3.5% | +4.3% | 6 |
 | 2026-11-04 | BIAF | setup_supply_atm | +0 | +7.8% | -8.2% | $10.6M | 2.93 | 2.96 | 1.53 | -47.8% | -48.3% | -8.1% |  | 39 |
 | 2026-11-04 | BJDX | 8k_reverse_split | -1 | -4.2% | +3.6% | $133k ⚠ | 2.29 | 2.25 | 1.60 | -30.1% | -28.9% | -8.1% | +20.8% | 39 |
 | 2026-11-04 | BWXT | 8k_tender_offer | +0 | -1.7% | -7.8% | $152.9M | 121.50 | 119.21 | 127.99 | +5.3% | +7.4% | -8.1% |  | 39 |
@@ -1467,7 +1467,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-04 | NC | 8k_strategic_review | +1 | -0.6% | -2.0% | $850k | 33.88 | 36.00 | 29.41 | -13.2% | -18.3% | -8.1% | -10.3% | 39 |
 | 2026-11-04 | NFG | 8k_spin_off | +0 | -3.6% | -2.7% | $88.3M | 76.54 | 74.75 | 68.87 | -10.0% | -7.9% | -8.1% |  | 39 |
 | 2026-11-04 | NGVT | 8k_strategic_review | +1 | -0.8% | +0.1% | $23.2M | 73.73 | 67.99 | 53.84 | -27.0% | -20.8% | -8.1% | -12.8% | 39 |
-| 2026-11-04 | NIMU | 8k_merger_agreement | +0 | -7.5% | +0.0% | $1k ⚠ | 10.00 | 10.00 | 8.26 | -17.4% | -17.4% | -8.1% |  | 36 |
+| 2026-11-04 | NIMU | 8k_merger_agreement | +0 | -7.5% | +0.0% | $1k ⚠ | 10.00 | 10.00 | 8.26 | -17.4% | -17.4% | -8.1% |  | 39 |
 | 2026-11-04 | NLOP | 8k_spin_off | +0 | -5.5% | +0.8% | $1.4M | 8.95 | 9.11 | 6.52 | -27.1% | -28.4% | -8.1% |  | 39 |
 | 2026-11-04 | ONT | 8k_strategic_review | +1 | +9.4% | +2.8% | $8.6M | 16.13 | 18.17 | 22.43 | +39.1% | +23.5% | -8.1% | +31.5% | 39 |
 | 2026-11-04 | OTF | 8k_special_dividend | +0 | +4.2% | +1.7% | $22.6M | 9.79 | 10.15 | 8.53 | -12.9% | -16.0% | -8.1% |  | 39 |
@@ -1481,7 +1481,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-04 | RLYB | 8k_merger_agreement | +0 | -0.4% | +0.3% | $461k | 15.90 | 15.71 | 6.31 | -60.3% | -59.8% | -8.1% |  | 39 |
 | 2026-11-04 | RYN | 8k_special_dividend | +0 | +2.1% | +2.8% | $68.5M | 20.17 | 20.60 | 19.50 | -3.3% | -5.3% | -8.1% |  | 39 |
 | 2026-11-04 | SBGI | 8k_strategic_review | +1 | +11.5% | +4.7% | $7.1M | 14.10 | 14.59 | 16.75 | +18.8% | +14.8% | -8.1% | +22.9% | 39 |
-| 2026-11-04 | SDCO | activist_13d | +1 | +2.9% | +0.0% | $1k ⚠ | 1.44 | 1.40 | 1.00 | -30.6% | -28.6% | -8.1% | -20.5% | 36 |
+| 2026-11-04 | SDCO | activist_13d | +1 | +2.9% | +0.0% | $1k ⚠ | 1.44 | 1.40 | 1.01 | -29.9% | -27.9% | -8.1% | -19.8% | 39 |
 | 2026-11-04 | SEVN | insider_cluster | +0 | +6.2% | +4.2% | $1.3M | 6.92 | 6.97 | 6.66 | -3.8% | -4.5% | -8.1% |  | 39 |
 | 2026-11-04 | SHLS | 8k_merger_agreement | +0 | +13.3% | +8.1% | $48.6M | 9.16 | 9.00 | 6.60 | -27.9% | -26.7% | -8.1% |  | 39 |
 | 2026-11-04 | SMA | 8k_merger_agreement | +0 | +3.8% | +4.1% | $23.7M | 38.14 | 38.96 | 38.43 | +0.8% | -1.4% | -8.1% |  | 39 |
@@ -1493,7 +1493,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-04 | TRTX | insider_cluster | +0 | +8.1% | +6.6% | $11.5M | 7.26 | 7.32 | 6.73 | -7.3% | -8.1% | -8.1% |  | 39 |
 | 2026-11-04 | VGNT | 8k_spin_off | +0 | -2.1% | +3.1% | $35.7M | 41.97 | 42.38 | 42.27 | +0.7% | -0.3% | -8.1% |  | 39 |
 | 2026-11-04 | VSAT | 8k_strategic_review | +1 | +7.0% | -11.2% | $168.8M | 66.79 | 65.01 | 62.54 | -6.4% | -3.8% | -8.1% | +4.2% | 39 |
-| 2026-11-04 | VVR | activist_13d | +1 | -1.1% | +1.4% | $2.8M | 2.86 | 2.84 | 2.81 | -1.8% | -1.1% | -8.1% | +7.0% | 39 |
+| 2026-11-04 | VVR | activist_13d | +1 | -1.1% | +1.4% | $2.8M | 2.86 | 2.84 | 2.79 | -2.5% | -1.8% | -8.1% | +6.3% | 40 |
 | 2026-11-04 | WAFD | merger_vote | +0 | +1.4% | +1.2% | $25.2M | 30.13 | 30.58 | 24.01 | -20.3% | -21.5% | -8.1% |  | 39 |
 | 2026-11-04 | WEC | 8k_strategic_review | +1 | +3.6% | +2.3% | $306.4M | 118.11 | 119.38 | 115.17 | -2.5% | -3.5% | -8.1% | +4.5% | 39 |
 | 2026-11-04 | XPON | registration_effective | -1 | +0.0% | -8.4% | $46k ⚠ | 3.39 | 3.35 | 2.46 | -27.4% | -26.6% | -8.1% | +18.5% | 39 |
@@ -1511,7 +1511,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-05 | AXON | 8k_tender_offer | +0 | +0.2% | -9.8% | $421.9M | 382.56 | 337.00 | 392.09 | +2.5% | +16.4% | -4.1% |  | 38 |
 | 2026-11-05 | BDX | 8k_spin_off | +0 | +7.2% | +2.1% | $365.9M | 213.55 | 209.29 | 208.38 | -2.4% | -0.4% | -4.1% |  | 38 |
 | 2026-11-05 | BGC | 8k_spin_off | +0 | -1.5% | -7.2% | $32.6M | 10.46 | 10.31 | 10.89 | +4.1% | +5.6% | -4.1% |  | 38 |
-| 2026-11-05 | BHAI | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.96 | 10.00 |  | +0.4% | -3.5% |  | 5 |
+| 2026-11-05 | BHAI | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.96 | 10.03 |  | +0.7% | -3.5% |  | 6 |
 | 2026-11-05 | BHR | 8k_lock_up | +0 | +21.1% | -4.3% | $1.1M | 1.54 | 1.55 | 1.60 | +3.9% | +3.2% | -4.1% |  | 38 |
 | 2026-11-05 | BNC | registration_effective | -1 | -11.2% | -8.8% | $5.1M | 4.57 | 4.79 | 2.28 | -50.1% | -52.4% | -4.1% | +48.3% | 38 |
 | 2026-11-05 | BRC | 8k_lock_up | +0 | +1.2% | -3.7% | $21.8M | 79.79 | 79.65 | 78.92 | -1.1% | -0.9% | -4.1% |  | 38 |
@@ -1524,7 +1524,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-05 | CMI | 8k_strategic_review | +1 | -11.2% | -4.9% | $704.4M | 448.58 | 451.22 | 423.73 | -5.5% | -6.1% | -4.1% | -2.0% | 38 |
 | 2026-11-05 | CRBU | 8k_strategic_review | +1 | -9.2% | -7.2% | $1.5M | 0.41 | 0.40 | 0.30 | -26.2% | -24.2% | -4.1% | -20.1% | 38 |
 | 2026-11-05 | CRTO | merger_vote | +0 | +8.2% | -1.7% | $5.2M | 15.38 | 15.11 | 25.52 | +65.9% | +68.9% | -4.1% |  | 38 |
-| 2026-11-05 | CURLF | 8k_tender_offer | +0 | +13.1% | -1.6% | $1.5M | 9.44 | 9.30 | 6.62 | -29.9% | -28.8% | -4.1% |  | 38 |
+| 2026-11-05 | CURLF | 8k_tender_offer | +0 | +13.1% | -1.6% | $1.5M | 9.44 | 9.30 | 6.11 | -35.3% | -34.3% | -4.1% |  | 39 |
 | 2026-11-05 | CVI | 8k_lock_up | +0 | -24.6% | -7.4% | $86.8M | 39.84 | 39.12 | 26.13 | -34.4% | -33.2% | -4.1% |  | 38 |
 | 2026-11-05 | CVV | 8k_strategic_review | +1 | -7.0% | -6.2% | $227k | 3.61 | 3.72 | 4.87 | +34.9% | +30.9% | -4.1% | +35.0% | 38 |
 | 2026-11-05 | DAN | merger_vote | +0 | -6.9% | -6.2% | $47.2M | 22.26 | 22.25 | 18.70 | -16.0% | -16.0% | -4.1% |  | 38 |
@@ -1548,15 +1548,15 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-05 | HPP | 8k_tender_offer | +0 | -4.2% | -17.0% | $9.4M | 8.76 | 8.71 | 7.29 | -16.8% | -16.3% | -4.1% |  | 38 |
 | 2026-11-05 | HSBC | tender_issuer_buyback | +1 | +3.5% | -1.5% | $182.1M | 88.06 | 86.40 | 77.51 | -12.0% | -10.3% | -4.1% | -6.2% | 38 |
 | 2026-11-05 | IEP | 8k_tender_offer | +0 | +0.6% | -3.9% | $9.7M | 5.13 | 5.16 | 3.08 | -40.0% | -40.3% | -4.1% |  | 38 |
-| 2026-11-05 | INJC | registration_effective | -1 |  |  | $76k ⚠ | 26.15 | 26.53 | 14.95 | -42.8% | -43.6% | -4.1% | +39.6% | 38 |
-| 2026-11-05 | INM | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 13.71 | 15.56 |  | +13.5% | -4.1% |  | 0 |
+| 2026-11-05 | INJC | registration_effective | -1 |  |  | $76k ⚠ | 26.15 | 26.53 | 15.21 | -41.9% | -42.7% | -4.1% | +38.6% | 39 |
+| 2026-11-05 | INM | 8k_merger_agreement | +0 | +9.4% | -24.5% | $128k ⚠ | 13.21 | 13.71 | 18.77 | +42.1% | +36.9% | -4.1% |  | 38 |
 | 2026-11-05 | INTZ | 8k_reverse_split | -1 | -26.2% | +29.2% | $108k ⚠ | 0.62 | 0.61 | 0.16 | -74.2% | -73.8% | -4.1% | +69.7% | 38 |
 | 2026-11-05 | IONQ | 8k_merger_agreement | +0 | -8.9% | -10.5% | $739.3M | 26.43 | 28.01 | 28.40 | +7.5% | +1.4% | -4.1% |  | 38 |
 | 2026-11-05 | IPW | registration_effective | -1 | -35.7% | -7.4% | $2.9M | 1.37 | 1.36 | 1.10 | -19.7% | -19.1% | -4.1% | +15.1% | 38 |
 | 2026-11-05 | ISPC | 8k_reverse_split | -1 | -3.5% | -4.2% | $250k | 4.85 | 4.91 | 1.77 | -63.5% | -64.0% | -4.1% | +59.9% | 38 |
 | 2026-11-05 | JAN | registration_effective | -1 | +9.9% | +2.3% | $84.2M | 30.75 | 30.71 | 35.13 | +14.2% | +14.4% | -4.1% | -18.5% | 38 |
 | 2026-11-05 | JAN | ipo_priced | +0 | +9.9% | +2.3% | $84.2M | 30.75 | 30.71 | 35.13 | +14.2% | +14.4% | -4.1% |  | 38 |
-| 2026-11-05 | KBDC | 8k_special_dividend | +0 | +1.4% | -2.0% | $5.1M | 12.74 | 12.86 | 12.18 | -4.4% | -5.3% | -4.1% |  | 38 |
+| 2026-11-05 | KBDC | 8k_special_dividend | +0 | +1.4% | -2.0% | $5.1M | 12.74 | 12.86 | 12.16 | -4.5% | -5.4% | -4.1% |  | 39 |
 | 2026-11-05 | LFCR | merger_arb | +0 | -1.1% | -0.6% | $3.0M | 6.40 | 6.38 | 6.45 | +0.8% | +1.1% | -4.1% |  | 38 |
 | 2026-11-05 | LFCR | 8k_merger_agreement | +0 | -1.1% | -0.6% | $3.0M | 6.40 | 6.38 | 6.45 | +0.8% | +1.1% | -4.1% |  | 38 |
 | 2026-11-05 | LNTH | 8k_merger_agreement | +0 | +1.0% | -0.4% | $109.4M | 100.70 | 100.73 | 102.00 | +1.3% | +1.3% | -4.1% |  | 38 |
@@ -1581,8 +1581,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-05 | PCSA | 8k_reverse_split | -1 | +4.6% | -4.9% | $317k | 16.56 | 17.46 | 16.51 | -0.3% | -5.4% | -4.1% | +1.4% | 38 |
 | 2026-11-05 | PLNT | 8k_strategic_review | +1 | +8.9% | +4.8% | $97.7M | 60.07 | 58.54 | 52.22 | -13.1% | -10.8% | -4.1% | -6.7% | 38 |
 | 2026-11-05 | PLTK | 8k_strategic_review | +1 | +3.9% | +9.0% | $2.8M | 2.31 | 2.26 | 2.00 | -13.4% | -11.5% | -4.1% | -7.4% | 38 |
-| 2026-11-05 | PMM | tender_issuer_buyback | +1 | +3.4% | +0.6% | $744k | 6.35 | 6.40 | 5.85 | -7.9% | -8.6% | -4.1% | -4.5% | 38 |
-| 2026-11-05 | PMO | tender_issuer_buyback | +1 | +2.0% | -0.1% | $1.0M | 10.03 | 10.09 | 9.57 | -4.6% | -5.2% | -4.1% | -1.1% | 38 |
+| 2026-11-05 | PMM | tender_issuer_buyback | +1 | +3.4% | +0.6% | $744k | 6.35 | 6.40 | 5.81 | -8.5% | -9.2% | -4.1% | -5.2% | 39 |
+| 2026-11-05 | PMO | tender_issuer_buyback | +1 | +2.0% | -0.1% | $1.0M | 10.03 | 10.09 | 9.52 | -5.1% | -5.7% | -4.1% | -1.6% | 39 |
 | 2026-11-05 | PODC | 8k_strategic_review | +1 | -12.2% | -17.7% | $763k | 1.77 | 1.77 | 1.47 | -17.2% | -17.2% | -4.1% | -13.2% | 38 |
 | 2026-11-05 | PRTH | 8k_merger_agreement | +0 | +0.9% | -0.6% | $3.8M | 7.87 | 7.87 | 7.93 | +0.8% | +0.8% | -4.1% |  | 38 |
 | 2026-11-05 | QNRX | registration_effective | -1 | -2.2% | -4.2% | $105k ⚠ | 3.85 | 3.79 | 4.18 | +8.6% | +10.3% | -4.1% | -14.4% | 38 |
@@ -1590,7 +1590,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-05 | RHLD | 8k_spin_off | +0 | +5.0% | -0.7% | $14.2M | 129.93 | 136.00 | 166.46 | +28.1% | +22.4% | -4.1% |  | 38 |
 | 2026-11-05 | SEG | 8k_spin_off | +0 | +3.3% | -8.7% | $1.5M | 21.48 | 21.25 | 19.16 | -10.8% | -9.8% | -4.1% |  | 38 |
 | 2026-11-05 | SGI | 8k_merger_agreement | +0 | +12.1% | -2.8% | $171.2M | 67.87 | 67.95 | 60.98 | -10.2% | -10.3% | -4.1% |  | 38 |
-| 2026-11-05 | SKFG | activist_13d | +1 | -29.0% | -0.8% | $32k ⚠ | 0.81 | 0.91 | 0.84 | +3.3% | -8.2% | -4.1% | -4.2% | 35 |
+| 2026-11-05 | SKFG | activist_13d | +1 | -29.0% | -0.8% | $32k ⚠ | 0.81 | 0.91 | 0.70 | -13.0% | -22.6% | -4.1% | -18.6% | 38 |
 | 2026-11-05 | SKIN | 8k_reverse_split | -1 | +5.3% | -6.3% | $498k | 10.35 | 11.52 | 12.74 | +23.1% | +10.6% | -4.1% | -14.7% | 38 |
 | 2026-11-05 | SND | 8k_special_dividend | +0 | -11.7% | -10.5% | $1.1M | 3.91 | 3.94 | 4.24 | +8.4% | +7.6% | -4.1% |  | 38 |
 | 2026-11-05 | SOLV | 8k_strategic_review | +1 | +9.2% | -2.4% | $103.0M | 87.18 | 86.45 | 85.27 | -2.2% | -1.4% | -4.1% | +2.7% | 38 |
@@ -1601,15 +1601,15 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-05 | TBBK | insider_cluster | +0 | -6.1% | +0.8% | $27.0M | 47.74 | 47.69 | 44.79 | -6.2% | -6.1% | -4.1% |  | 38 |
 | 2026-11-05 | TCPC | 8k_strategic_review | +1 | +5.3% | -2.3% | $3.2M | 4.27 | 4.25 | 4.03 | -5.6% | -5.2% | -4.1% | -1.1% | 38 |
 | 2026-11-05 | TENX | 8k_strategic_review | +1 | -3.7% | -9.9% | $3.5M | 1.63 | 1.64 | 1.06 | -35.0% | -35.4% | -4.1% | -31.3% | 38 |
-| 2026-11-05 | TLSS | 8k_reverse_split | -1 | -30.0% | +0.0% | $0k ⚠ | 0.14 | 0.18 | 0.25 | +78.6% | +38.9% | -4.1% | -43.0% | 35 |
-| 2026-11-05 | TMGI | 8k_tender_offer | +0 | +0.0% | +0.0% | $6k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -50.0% | -4.1% |  | 35 |
+| 2026-11-05 | TLSS | 8k_reverse_split | -1 |  |  |  ⚠ |  | 0.27 | 0.26 |  | -0.4% | -1.6% | -1.2% | 0 |
+| 2026-11-05 | TMGI | 8k_tender_offer | +0 | +0.0% | +0.0% | $6k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -50.0% | -4.1% |  | 38 |
 | 2026-11-05 | UP | 8k_lock_up | +0 | +0.0% | -6.8% | $254k | 2.86 | 2.94 | 0.90 | -68.4% | -69.3% | -4.1% |  | 38 |
 | 2026-11-05 | UPBD | insider_cluster | +0 | +42.8% | +3.1% | $26.1M | 24.88 | 24.50 | 30.27 | +21.7% | +23.6% | -4.1% |  | 38 |
 | 2026-11-05 | VIRT | 8k_reverse_split | -1 | -4.3% | +1.7% | $57.3M | 53.95 | 54.93 | 55.51 | +2.9% | +1.1% | -4.1% | -5.1% | 38 |
 | 2026-11-05 | VSAT | 8k_strategic_review | +1 | -14.7% | -11.1% | $174.5M | 59.38 | 61.29 | 62.54 | +5.3% | +2.0% | -4.1% | +6.1% | 38 |
 | 2026-11-05 | VST | 8k_merger_agreement | +0 | -15.7% | -6.2% | $990.3M | 112.89 | 119.57 | 127.60 | +13.0% | +6.7% | -4.1% |  | 38 |
 | 2026-11-05 | VTRS | 8k_strategic_review | +1 | +2.4% | -1.3% | $160.0M | 18.97 | 18.79 | 19.61 | +3.4% | +4.4% | -4.1% | +8.4% | 38 |
-| 2026-11-05 | VVR | activist_13d | +0 | +1.1% | -0.3% | $2.8M | 2.85 | 2.86 | 2.81 | -1.4% | -1.8% | -4.1% |  | 38 |
+| 2026-11-05 | VVR | activist_13d | +0 | +1.1% | -0.3% | $2.8M | 2.85 | 2.86 | 2.79 | -2.1% | -2.5% | -4.1% |  | 39 |
 | 2026-11-05 | VYX | 8k_spin_off | +0 | +18.5% | +4.6% | $25.2M | 9.86 | 9.69 | 8.73 | -11.5% | -9.9% | -4.1% |  | 38 |
 | 2026-11-05 | WHLR | 8k_reverse_split | -1 | -70.0% | -5.6% | $3.2M | 1.83 | 1.78 | 0.32 | -82.6% | -82.1% | -4.1% | +78.0% | 38 |
 | 2026-11-05 | WTRG | 8k_merger_agreement | +0 | +6.8% | +2.0% | $102.9M | 46.05 | 45.01 | 47.88 | +4.0% | +6.4% | -4.1% |  | 38 |
@@ -1676,12 +1676,12 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-06 | TGL | 8k_reverse_split | -1 |  |  |  ⚠ |  | 4.08 | 3.88 |  | -4.9% | -6.5% | -1.6% | 31 |
 | 2026-11-06 | TPST | 8k_reverse_split | -1 | -29.6% | +1.6% | $78k ⚠ | 0.38 | 0.39 | 0.25 | -34.9% | -36.4% | -6.0% | +30.5% | 35 |
 | 2026-11-06 | TTGT | 8k_merger_agreement | +0 | -11.8% | -23.0% | $1.3M | 2.64 | 2.63 | 1.63 | -38.3% | -38.0% | -6.0% |  | 35 |
-| 2026-11-06 | UBCP | 8k_special_dividend | +0 | -0.5% | -2.2% | $118k ⚠ | 14.20 | 14.52 | 13.78 | -3.0% | -5.1% | -6.0% |  | 35 |
+| 2026-11-06 | UBCP | 8k_special_dividend | +0 | -0.5% | -2.2% | $118k ⚠ | 14.20 | 14.52 | 14.32 | +0.8% | -1.4% | -6.0% |  | 36 |
 | 2026-11-06 | USBC | registration_effective | -1 | -18.2% | +2.8% | $68k ⚠ | 0.37 | 0.39 | 0.36 | -2.7% | -7.7% | -6.0% | +1.7% | 35 |
 | 2026-11-06 | VCTR | 8k_merger_agreement | +0 | -1.2% | +6.1% | $62.6M | 119.24 | 122.42 | 112.46 | -5.7% | -8.1% | -6.0% |  | 35 |
-| 2026-11-06 | VISM | activist_13d | +1 | +125.0% | +244.4% | $15k ⚠ | 0.00 | 0.00 | 0.00 | -69.3% | -67.2% | -6.0% | -61.3% | 32 |
+| 2026-11-06 | VISM | activist_13d | +1 | +125.0% | +244.4% | $15k ⚠ | 0.00 | 0.00 | 0.00 | -71.0% | -69.0% | -6.0% | -63.0% | 35 |
 | 2026-11-06 | VRNS | merger_vote | +0 | -0.2% | +0.1% | $281.4M | 48.80 | 48.87 | 49.70 | +1.8% | +1.7% | -6.0% |  | 35 |
-| 2026-11-06 | VVR | activist_13d | +0 | -1.0% | +1.8% | $3.0M | 2.90 | 2.89 | 2.81 | -3.1% | -2.8% | -6.0% |  | 35 |
+| 2026-11-06 | VVR | activist_13d | +0 | -1.0% | +1.8% | $3.0M | 2.90 | 2.89 | 2.79 | -3.8% | -3.5% | -6.0% |  | 36 |
 | 2026-11-06 | XHLD | 8k_reverse_split | -1 | -50.0% | +16.4% | $4.5M | 0.58 | 0.60 | 1.06 | +82.1% | +76.7% | -6.0% | -82.6% | 35 |
 | 2026-11-06 | XLAB | registration_effective | -1 | -47.9% | -8.5% | $52.4M | 1.50 | 1.51 | 2.42 | +61.3% | +60.3% | -6.0% | -66.2% | 35 |
 | 2026-11-06 | XYF | activist_13d | +1 | -3.9% | +22.3% | $337k | 5.75 | 5.77 | 5.13 | -10.8% | -11.1% | -6.0% | -5.1% | 35 |
@@ -1773,7 +1773,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-10 | COSM | 8k_reverse_split | -1 | -13.3% | -26.1% | $641k | 0.20 | 0.21 | 2.26 | +1041.4% | +981.3% | -7.8% | -989.1% | 33 |
 | 2026-11-10 | CRMD | 8k_strategic_review | +1 | +1.5% | -1.8% | $11.7M | 5.37 | 5.33 | 5.66 | +5.4% | +6.2% | -7.8% | +14.0% | 33 |
 | 2026-11-10 | CSR | 8k_merger_agreement | +0 | -2.8% | -0.6% | $12.0M | 57.17 | 56.52 | 57.52 | +0.6% | +1.8% | -7.8% |  | 33 |
-| 2026-11-10 | CURLF | 8k_tender_offer | +0 | -2.0% | -0.6% | $1.6M | 8.93 | 8.88 | 6.62 | -25.9% | -25.4% | -7.8% |  | 33 |
+| 2026-11-10 | CURLF | 8k_tender_offer | +0 | -2.0% | -0.6% | $1.6M | 8.93 | 8.88 | 6.11 | -31.6% | -31.2% | -7.8% |  | 34 |
 | 2026-11-10 | CYAB | 8k_reverse_split | -1 | -18.2% | -11.1% | $259k | 2.40 | 2.40 | 1.54 | -35.8% | -35.8% | -7.8% | +28.0% | 33 |
 | 2026-11-10 | DDI | tender_third_party | +0 | +16.5% | +0.0% | $3.4M | 15.70 | 15.69 | 16.17 | +3.0% | +3.1% | -7.8% |  | 33 |
 | 2026-11-10 | DRK | setup_supply_atm | +0 | -1.7% | -3.8% | $195k | 1.63 | 1.69 | 0.87 | -47.0% | -48.7% | -7.8% |  | 33 |
@@ -1797,17 +1797,17 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-10 | LCII | 8k_merger_agreement | +0 | -1.0% | -3.1% | $66.5M | 97.98 | 97.55 | 99.47 | +1.5% | +2.0% | -7.8% |  | 33 |
 | 2026-11-10 | LRN | activist_13d | +1 | +0.0% | +1.5% | $88.1M | 76.82 | 77.06 | 79.80 | +3.9% | +3.6% | -7.8% | +11.3% | 33 |
 | 2026-11-10 | LVO | 8k_special_dividend | +0 | -5.7% | +2.3% | $158k | 2.69 | 2.64 | 1.49 | -44.6% | -43.6% | -7.8% |  | 33 |
-| 2026-11-10 | MERCQ | 8k_strategic_review | +1 | +84.6% | +0.0% | $7.5M | 0.24 | 0.24 | 0.18 | -25.0% | -25.0% | -7.8% | -17.2% | 33 |
+| 2026-11-10 | MERCQ | 8k_strategic_review | +1 | +84.6% | +0.0% | $7.5M | 0.24 | 0.24 | 0.19 | -22.9% | -22.9% | -7.8% | -15.1% | 34 |
 | 2026-11-10 | MTRI | 8k_merger_agreement | +0 | -1.8% | -23.8% | $220k | 12.20 | 12.50 | 18.77 | +53.9% | +50.2% | -7.8% |  | 33 |
 | 2026-11-10 | MXCT | 8k_tender_offer | +0 | -10.3% | -13.1% | $2.7M | 1.13 | 1.12 | 1.44 | +27.4% | +28.6% | -7.8% |  | 33 |
 | 2026-11-10 | NHP | 8k_spin_off | +0 | +5.7% | -1.3% | $23.1M | 15.75 | 15.65 | 16.12 | +2.4% | +3.0% | -7.8% |  | 33 |
 | 2026-11-10 | NSTR | registration_effective | -1 | -16.0% | -12.4% | $469k | 2.76 | 2.84 | 1.20 | -56.5% | -57.8% | -7.8% | +50.0% | 33 |
 | 2026-11-10 | NXTC | 8k_strategic_review | +1 |  |  |  ⚠ |  | 7.00 | 21.06 |  | +200.9% | -1.1% | +202.0% | 0 |
-| 2026-11-10 | OVTZ | 8k_reverse_split | -1 | +50.0% | +0.0% | $0k ⚠ | 0.03 | 0.02 | 0.01 | -66.7% | -50.0% | -7.8% | +42.2% | 33 |
+| 2026-11-10 | OVTZ | 8k_reverse_split | -1 | +50.0% | +0.0% | $0k ⚠ | 0.03 | 0.02 | 0.01 | -53.3% | -30.0% | -7.8% | +22.2% | 34 |
 | 2026-11-10 | PMAX | activist_13d | +1 | +42.3% | +0.0% | $934k | 0.80 | 0.80 | 0.78 | -2.0% | -1.9% | -7.8% | +5.9% | 33 |
 | 2026-11-10 | REFI | 8k_merger_agreement | +0 | +0.0% | +4.5% | $1.4M | 9.26 | 9.26 | 8.85 | -4.4% | -4.4% | -7.8% |  | 33 |
 | 2026-11-10 | REZI | 8k_spin_off | +0 | +4.2% | -3.0% | $26.5M | 19.45 | 20.66 | 19.80 | +1.8% | -4.2% | -7.8% |  | 33 |
-| 2026-11-10 | SCNI | registration_effective | -1 | -2.5% | +4.9% | $188k | 1.94 | 1.99 | 1.40 | -27.8% | -29.7% | -7.8% | +21.9% | 7 |
+| 2026-11-10 | SCNI | registration_effective | -1 | -2.5% | +5.0% | $187k | 1.94 | 2.00 | 1.26 | -35.0% | -36.9% | -7.8% | +29.1% | 33 |
 | 2026-11-10 | SLXN | registration_effective | -1 | -16.2% | -12.1% | $188k | 2.62 | 2.80 | 1.50 | -42.7% | -46.4% | -7.8% | +38.6% | 33 |
 | 2026-11-10 | SND | 8k_special_dividend | +0 | -14.5% | +3.0% | $1.2M | 4.07 | 4.25 | 4.24 | +4.2% | -0.2% | -7.8% |  | 33 |
 | 2026-11-10 | SPWR | registration_effective | -1 | +7.0% | -3.7% | $734k | 0.23 | 0.23 | 5.64 | +2310.3% | +2300.0% | -7.8% | -2307.8% | 33 |
@@ -1828,7 +1828,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-11 | MX | insider_buy | +0 | +0.4% | +17.0% | $2.3M | 2.96 | 2.78 | 2.11 | -28.7% | -24.1% | -7.3% |  | 32 |
 | 2026-11-11 | TACT | activist_13d | +0 | -8.9% | +2.7% | $133k ⚠ | 4.93 | 4.83 | 4.50 | -8.7% | -6.8% | -7.3% |  | 32 |
 | 2026-11-12 | AASP | 8k_lock_up | +0 |  |  |  ⚠ |  | 5.01 | 4.07 |  | -18.8% | -1.1% |  | 3 |
-| 2026-11-12 | AAWH | 8k_reverse_split | -1 | -7.3% | -4.4% | $41k ⚠ | 0.35 | 0.35 | 0.27 | -22.3% | -22.3% | -6.5% | +15.8% | 31 |
+| 2026-11-12 | AAWH | 8k_reverse_split | -1 | -7.3% | -4.4% | $41k ⚠ | 0.35 | 0.35 | 0.27 | -22.8% | -22.8% | -6.5% | +16.3% | 32 |
 | 2026-11-12 | ADIG | 8k_spin_off | +0 | +3.5% | -49.8% | $10.6M | 9.82 | 9.70 | 8.84 | -10.0% | -8.9% | -6.5% |  | 31 |
 | 2026-11-12 | AGLT | activist_13d | +1 | -18.9% | -17.0% | $47.2M | 7.58 | 7.54 | 10.77 | +42.1% | +42.8% | -6.5% | +49.3% | 31 |
 | 2026-11-12 | AIRI | 8k_merger_agreement | +0 | +7.4% | -5.8% | $140k ⚠ | 2.60 | 2.61 | 2.54 | -2.3% | -2.7% | -6.5% |  | 31 |
@@ -1848,7 +1848,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-12 | CDLR | activist_13d | +1 | -74.5% | +5.3% | $2.8M | 6.93 | 6.70 | 5.30 | -23.5% | -20.8% | -6.5% | -14.4% | 31 |
 | 2026-11-12 | CDNL | 8k_merger_agreement | +0 | +0.4% | -62.4% | $20.6M | 5.64 | 5.77 | 5.08 | -9.9% | -12.0% | -6.5% |  | 31 |
 | 2026-11-12 | CLVT | 8k_tender_offer | +0 | +9.4% | -0.9% | $8.8M | 2.30 | 2.32 | 1.98 | -13.9% | -14.7% | -6.5% |  | 31 |
-| 2026-11-12 | CSTAF | merger_vote | +0 | +0.0% | +0.0% | $0k ⚠ | 13.05 | 13.05 | 13.05 | +0.0% | +0.0% | -6.5% |  | 28 |
+| 2026-11-12 | CSTAF | merger_vote | +0 | +0.0% | +0.0% | $0k ⚠ | 13.05 | 13.05 | 13.05 | +0.0% | +0.0% | -6.5% |  | 31 |
 | 2026-11-12 | CTSO | 8k_strategic_review | +1 | +17.1% | +0.6% | $356k | 5.37 | 5.79 | 3.35 | -37.6% | -42.1% | -6.5% | -35.7% | 31 |
 | 2026-11-12 | CTVA | longterm_research | +0 | -1.0% | -24.3% | $256.3M | 9.19 | 9.11 | 7.77 | -15.4% | -14.7% | -6.5% |  | 31 |
 | 2026-11-12 | CTVA | 8k_spin_off | +0 | -1.0% | -24.3% | $256.3M | 9.19 | 9.11 | 7.77 | -15.4% | -14.7% | -6.5% |  | 31 |
@@ -1858,7 +1858,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-12 | ENHA | 8k_reverse_split | -1 | +13.2% | -10.6% | $848k | 7.20 | 7.92 | 6.63 | -7.9% | -16.3% | -6.5% | +9.8% | 31 |
 | 2026-11-12 | EPD | 8k_tender_offer | +0 | +1.2% | +0.6% | $146.4M | 37.40 | 37.97 | 36.20 | -3.2% | -4.7% | -6.5% |  | 31 |
 | 2026-11-12 | FA | 8k_tender_offer | +0 | -4.1% | -0.9% | $48.4M | 21.36 | 21.40 | 20.31 | -4.9% | -5.1% | -6.5% |  | 31 |
-| 2026-11-12 | FDGX | 8k_tender_offer | +0 | +0.2% | +0.0% | $905k | 10.30 | 10.30 | 10.35 | +0.5% | +0.5% | -6.5% |  | 31 |
+| 2026-11-12 | FDGX | 8k_tender_offer | +0 | +0.2% | +0.0% | $905k | 10.30 | 10.30 | 10.36 | +0.6% | +0.6% | -6.5% |  | 32 |
 | 2026-11-12 | FLNT | 8k_strategic_review | +1 | +2.1% | -4.0% | $300k | 3.32 | 3.50 | 3.16 | -4.8% | -9.7% | -6.5% | -3.2% | 31 |
 | 2026-11-12 | FWDI | linked_peer | +0 | -16.6% | -5.2% | $9.0M | 5.08 | 5.10 | 2.56 | -49.6% | -49.8% | -6.5% |  | 31 |
 | 2026-11-12 | GOVX | 8k_reverse_split | -1 | -46.4% | -5.6% | $127k ⚠ | 2.04 | 2.20 | 2.50 | +22.6% | +13.6% | -6.5% | -20.1% | 31 |
@@ -1896,11 +1896,11 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-12 | LVLU | 8k_strategic_review | +1 | +5.6% | -0.3% | $123k ⚠ | 11.38 | 10.01 | 3.55 | -68.8% | -64.5% | -6.5% | -58.1% | 31 |
 | 2026-11-12 | LVO | 8k_special_dividend | +0 | +6.9% | +4.7% | $166k | 2.91 | 2.92 | 1.49 | -48.8% | -49.0% | -6.5% |  | 31 |
 | 2026-11-12 | META | 8k_lock_up | +0 | -0.2% | -0.8% | $15337.9M | 623.61 | 627.21 | 659.14 | +5.7% | +5.1% | -6.5% |  | 31 |
-| 2026-11-12 | MFDB | registration_effective | -1 | +0.0% | -1.3% | $1k ⚠ | 5.50 | 5.53 | 4.81 | -12.6% | -13.1% | -6.5% | +6.6% | 28 |
+| 2026-11-12 | MFDB | registration_effective | -1 | +0.0% | -1.3% | $1k ⚠ | 5.50 | 5.53 | 4.81 | -12.6% | -13.1% | -6.5% | +6.6% | 31 |
 | 2026-11-12 | MOBX | registration_effective | -1 | -5.6% | +3.5% | $517k | 4.17 | 4.24 | 1.27 | -69.6% | -70.1% | -6.5% | +63.6% | 31 |
 | 2026-11-12 | MSAI | 8k_reverse_split | -1 | +7.9% | -1.0% | $42k ⚠ | 3.39 | 3.20 | 4.07 | +20.2% | +27.2% | -6.5% | -33.6% | 31 |
 | 2026-11-12 | MTRI | activist_13d | +1 | -10.8% | +17.6% | $397k | 18.35 | 19.02 | 18.77 | +2.3% | -1.3% | -6.5% | +5.2% | 31 |
-| 2026-11-12 | MTWO | 8k_tender_offer | +0 | -29.3% | +0.0% | $13k ⚠ | 0.01 | 0.01 | 0.01 | +5.7% | +5.7% | -6.5% |  | 28 |
+| 2026-11-12 | MTWO | 8k_tender_offer | +0 | -29.3% | +0.0% | $13k ⚠ | 0.01 | 0.01 | 0.02 | +25.0% | +25.0% | -6.5% |  | 31 |
 | 2026-11-12 | MYPS | tender_issuer_buyback | +1 | -4.0% | +12.1% | $451k | 4.81 | 4.87 | 5.75 | +19.5% | +18.1% | -6.5% | +24.5% | 31 |
 | 2026-11-12 | NSTR | registration_effective | -1 | -18.6% | -7.5% | $429k | 2.60 | 2.72 | 1.20 | -53.9% | -55.9% | -6.5% | +49.4% | 31 |
 | 2026-11-12 | NXGL | 8k_strategic_review | +1 | +5.7% | -10.6% | $180k | 3.79 | 3.90 | 2.85 | -24.8% | -26.9% | -6.5% | -20.5% | 31 |
@@ -1934,7 +1934,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-12 | SSTI | 8k_tender_offer | +0 | -1.2% | +0.2% | $1.0M | 8.25 | 8.23 | 8.24 | -0.1% | +0.1% | -6.5% |  | 5 |
 | 2026-11-12 | STIM | 8k_lock_up | +0 | -40.1% | -11.7% | $4.1M | 1.43 | 1.21 | 1.43 | +0.0% | +18.2% | -6.5% |  | 31 |
 | 2026-11-12 | TACT | 8k_strategic_review | +1 | -6.5% | -1.0% | $126k ⚠ | 4.88 | 4.75 | 4.50 | -7.8% | -5.3% | -6.5% | +1.2% | 31 |
-| 2026-11-12 | TCGLF | delisting | +0 | -13.5% | +0.0% | $6k ⚠ | 30.00 | 30.00 | 30.50 | +1.7% | +1.7% | -6.5% |  | 31 |
+| 2026-11-12 | TCGLF | delisting | +0 | -13.5% | +0.0% | $6k ⚠ | 30.00 | 30.00 | 30.27 | +0.9% | +0.9% | -6.5% |  | 32 |
 | 2026-11-12 | TNON | 8k_reverse_split | -1 | -8.6% | +2.6% | $272k | 1.79 | 1.75 | 1.03 | -42.5% | -41.1% | -6.5% | +34.7% | 31 |
 | 2026-11-12 | TOPP | 8k_reverse_split | -1 | -6.1% | +0.0% | $89k ⚠ | 0.54 | 0.54 | 0.69 | +28.0% | +28.0% | -6.5% | -34.4% | 31 |
 | 2026-11-12 | TOVX | 8k_strategic_review | +1 | -15.8% | +0.0% | $944k | 4.80 | 4.80 | 1.82 | -62.1% | -62.1% | -6.5% | -55.6% | 31 |
@@ -1964,7 +1964,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-13 | BOW | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 34.15 | 34.05 |  | -0.3% | -4.0% |  | 3 |
 | 2026-11-13 | BRN | merger_vote | +0 | +1.2% | +1.2% | $24k ⚠ | 0.87 | 0.85 | 0.75 | -13.8% | -11.8% | -5.5% |  | 28 |
 | 2026-11-13 | BWXT | 8k_tender_offer | +0 | +7.9% | -0.8% | $159.5M | 122.97 | 120.04 | 127.99 | +4.1% | +6.6% | -5.5% |  | 28 |
-| 2026-11-13 | CMCAF | merger_vote | +0 | +18.2% | +0.0% | $32k ⚠ | 13.00 | 13.00 | 12.05 | -7.3% | -7.3% | -5.5% |  | 28 |
+| 2026-11-13 | CMCAF | merger_vote | +0 | +18.2% | +0.0% | $32k ⚠ | 13.00 | 13.00 | 13.00 | +0.0% | +0.0% | -5.5% |  | 29 |
 | 2026-11-13 | CNO | 8k_tender_offer | +0 | +1.8% | +0.1% | $48.1M | 57.47 | 57.76 | 50.13 | -12.8% | -13.2% | -5.5% |  | 28 |
 | 2026-11-13 | COUR | activist_13d | +1 | -5.1% | -1.4% | $36.0M | 3.51 | 3.50 | 3.70 | +5.4% | +5.7% | -5.5% | +11.2% | 28 |
 | 2026-11-13 | CTRE | 8k_tender_offer | +0 | +2.6% | -0.2% | $123.4M | 38.07 | 38.42 | 39.41 | +3.5% | +2.6% | -5.5% |  | 28 |
@@ -2010,7 +2010,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-13 | RAIN | 8k_merger_agreement | +0 | -12.1% | +58.2% | $4.7M | 0.75 | 0.76 | 0.52 | -30.0% | -31.4% | -5.5% |  | 28 |
 | 2026-11-13 | RVPH | 8k_reverse_split | -1 | +14.3% | -9.1% | $13k ⚠ | 0.35 | 0.35 | 0.28 | -20.2% | -18.6% | -5.5% | +13.1% | 28 |
 | 2026-11-13 | SANG | merger_arb | +0 | +6.7% | +0.0% | $256k | 4.77 | 4.75 | 4.94 | +3.6% | +4.0% | -5.5% |  | 28 |
-| 2026-11-13 | SDCO | 8k_lock_up | +0 | -70.0% | +122.2% | $1k ⚠ | 1.00 | 1.00 | 1.00 | +0.0% | +0.0% | -5.5% |  | 25 |
+| 2026-11-13 | SDCO | 8k_lock_up | +0 | -70.0% | +122.2% | $1k ⚠ | 1.00 | 1.00 | 1.01 | +1.0% | +1.0% | -5.5% |  | 28 |
 | 2026-11-13 | SGLY | 8k_reverse_split | -1 | +50.0% | +7.9% | $1.2M | 6.80 | 6.10 | 2.51 | -63.1% | -58.9% | -5.5% | +53.4% | 28 |
 | 2026-11-13 | SGRP | 8k_strategic_review | +1 | +8.3% | -32.3% | $11k ⚠ | 0.44 | 0.50 | 0.35 | -20.4% | -30.0% | -5.5% | -24.5% | 28 |
 | 2026-11-13 | SHFS | share_registration | -1 | -14.8% | +30.4% | $33.4M | 0.03 | 0.02 | 0.01 | -70.0% | -62.5% | -5.5% | +57.0% | 28 |
@@ -2067,7 +2067,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-16 | DTST | 8k_tender_offer | +0 | +8.0% | -8.1% | $890k | 2.61 | 2.56 | 2.04 | -21.8% | -20.3% | -4.1% |  | 27 |
 | 2026-11-16 | DXLG | merger_vote | +0 | -4.7% | -2.4% | $25k ⚠ | 0.40 | 0.40 | 0.39 | -2.5% | -2.5% | -4.1% |  | 27 |
 | 2026-11-16 | ELOX | 8k_reverse_split | -1 | +5.7% | -3.0% | $301k | 12.75 | 12.98 | 13.80 | +8.2% | +6.3% | -4.1% | -10.4% | 27 |
-| 2026-11-16 | EUBG | 8k_reverse_split | -1 | -15.6% | -3.5% | $1k ⚠ | 0.22 | 0.22 | 0.26 | +18.6% | +18.6% | -4.1% | -22.7% | 24 |
+| 2026-11-16 | EUBG | 8k_reverse_split | -1 | -15.6% | -3.5% | $1k ⚠ | 0.22 | 0.22 | 0.27 | +21.1% | +21.1% | -4.1% | -25.2% | 27 |
 | 2026-11-16 | EVAX | registration_effective | -1 | -8.7% | +1.1% | $390k | 2.77 | 2.84 | 2.16 | -21.8% | -23.8% | -4.1% | +19.7% | 27 |
 | 2026-11-16 | FCHL | registration_effective | -1 | +15.5% | -11.7% | $46k ⚠ | 131.40 | 127.40 | 0.60 | -99.5% | -99.5% | -4.1% | +95.4% | 27 |
 | 2026-11-16 | FFAI | 8k_reverse_split | -1 | -37.4% | +9.0% | $728k | 0.21 | 0.19 | 0.11 | -48.1% | -45.1% | -4.1% | +41.0% | 27 |
@@ -2093,14 +2093,14 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-16 | OBAI | 8k_lock_up | +0 | -1.8% | -3.6% | $244k | 1.59 | 1.65 | 0.17 | -89.3% | -89.7% | -4.1% |  | 27 |
 | 2026-11-16 | OPTT | ipo_priced | +0 | -25.6% | -3.1% | $1.0M | 2.05 | 2.19 | 0.39 | -81.0% | -82.2% | -4.1% |  | 27 |
 | 2026-11-16 | PUSA | 8k_merger_agreement | +0 | -12.4% | +11.9% | $1.3M | 1.50 | 1.52 | 1.94 | +29.3% | +27.6% | -4.1% |  | 27 |
-| 2026-11-16 | RPID | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
-| 2026-11-16 | RPID | 8k_tender_offer | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
+| 2026-11-16 | RPID | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
+| 2026-11-16 | RPID | 8k_tender_offer | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
 | 2026-11-16 | RZLT | 8k_lock_up | +0 | -5.8% | -2.1% | $6.2M | 3.58 | 3.60 | 4.11 | +14.8% | +14.2% | -4.1% |  | 27 |
 | 2026-11-16 | SEI | 8k_merger_agreement | +0 | +10.5% | -4.5% | $185.0M | 60.96 | 61.87 | 59.85 | -1.8% | -3.3% | -4.1% |  | 27 |
 | 2026-11-16 | SGRY | 8k_merger_agreement | +0 | +16.2% | -0.6% | $180.1M | 26.79 | 26.68 | 25.66 | -4.2% | -3.8% | -4.1% |  | 27 |
 | 2026-11-16 | SKYA | tender_issuer_buyback | +1 | -21.4% | -9.1% | $3.4M | 2.11 | 2.07 | 1.25 | -40.8% | -39.6% | -4.1% | -35.5% | 27 |
 | 2026-11-16 | SLQT | 8k_reverse_split | -1 | -7.9% | -14.0% | $753k | 7.60 | 8.07 | 6.52 | -14.2% | -19.2% | -4.1% | +15.1% | 27 |
-| 2026-11-16 | SNUS-PH | 8k_tender_offer | +0 | +23.3% | +0.0% | $1.7M | 25.21 | 25.21 | 25.00 | -0.8% | -0.8% | -4.1% |  | 24 |
+| 2026-11-16 | SNUS-PH | 8k_tender_offer | +0 | +23.3% | +0.0% | $1.7M | 25.21 | 25.21 | 25.00 | -0.8% | -0.8% | -4.1% |  | 27 |
 | 2026-11-16 | SPWR | 8k_reverse_split | -1 | -41.8% | -23.1% | $858k | 0.12 | 0.12 | 5.64 | +4485.4% | +4412.0% | -4.1% | -4416.1% | 27 |
 | 2026-11-16 | SRZN | 8k_lock_up | +0 | +2.0% | +2.2% | $7.9M | 32.32 | 31.86 | 32.71 | +1.2% | +2.7% | -4.1% |  | 27 |
 | 2026-11-16 | SSM | 8k_lock_up | +0 | -5.5% | -5.9% | $82k ⚠ | 0.79 | 0.79 | 0.66 | -16.8% | -16.7% | -4.1% |  | 27 |
@@ -2113,10 +2113,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-16 | USDE | 8k_lock_up | +0 | -17.6% | -24.0% | $8.7M | 4.03 | 4.59 | 4.43 | +9.9% | -3.5% | -4.1% |  | 27 |
 | 2026-11-16 | VBIO | 8k_reverse_split | -1 | +3.7% | +0.0% | $824k | 2.12 | 2.25 | 1.13 | -46.6% | -49.7% | -4.1% | +45.6% | 27 |
 | 2026-11-16 | VIR | 8k_tender_offer | +0 | -18.4% | -3.8% | $32.6M | 9.58 | 9.58 | 9.84 | +2.7% | +2.7% | -4.1% |  | 27 |
-| 2026-11-16 | VREOF | 8k_lock_up | +0 | -6.2% | +2.7% | $292k | 6.29 | 6.31 | 5.55 | -11.8% | -12.0% | -4.1% |  | 27 |
+| 2026-11-16 | VREOF | 8k_lock_up | +0 | -6.2% | +2.7% | $292k | 6.29 | 6.31 | 6.23 | -0.9% | -1.3% | -4.1% |  | 28 |
 | 2026-11-16 | VRNS | merger_vote | +0 | +0.3% | +0.3% | $198.9M | 49.09 | 49.03 | 49.70 | +1.2% | +1.4% | -4.1% |  | 27 |
 | 2026-11-16 | VVVV | ipo_priced | +0 |  | -3.0% | $36.6M | 16.00 | 15.75 | 17.30 | +8.1% | +9.8% | -4.1% |  | 27 |
-| 2026-11-16 | WENN | 8k_reverse_split | -1 | +0.1% | +0.0% | $3.7M | 10.48 | 10.49 | 10.53 | +0.5% | +0.4% | -4.1% | -4.5% | 27 |
+| 2026-11-16 | WENN | 8k_reverse_split | -1 | +0.1% | +0.0% | $3.7M | 10.48 | 10.49 | 10.55 | +0.7% | +0.6% | -4.1% | -4.7% | 28 |
 | 2026-11-16 | WWB | ipo_priced | +0 |  | +5.4% | $21.8M | 30.04 | 29.67 | 26.74 | -11.0% | -9.9% | -4.1% |  | 27 |
 | 2026-11-16 | XRX | registration_effective | -1 | -14.8% | +0.0% | $14.1M | 0.92 | 0.92 | 0.62 | -32.6% | -32.6% | -4.1% | +28.5% | 27 |
 | 2026-11-16 | XTNT | 8k_strategic_review | +1 | -6.9% | -22.2% | $56k ⚠ | 0.21 | 0.21 | 0.20 | -4.8% | -4.8% | -4.1% | -0.7% | 27 |
@@ -2130,7 +2130,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-17 | ATO | 8k_tender_offer | +0 | +1.6% | -2.4% | $184.1M | 171.91 | 170.60 | 165.84 | -3.5% | -2.8% | -2.7% |  | 26 |
 | 2026-11-17 | AXTA | 8k_special_dividend | +0 | -3.8% | -0.6% | $58.4M | 35.90 | 35.54 | 37.58 | +4.7% | +5.7% | -2.7% |  | 26 |
 | 2026-11-17 | BOSC | registration_effective | -1 | +2.5% | +2.7% | $186k | 4.26 | 4.30 | 3.79 | -11.0% | -11.9% | -2.7% | +9.2% | 26 |
-| 2026-11-17 | CNTM | 8k_strategic_review | +1 | +1.7% | +4.7% | $13k ⚠ | 4.58 | 4.66 | 4.93 | +7.7% | +5.9% | -2.7% | +8.6% | 26 |
+| 2026-11-17 | CNTM | 8k_strategic_review | +1 | +1.7% | +4.7% | $13k ⚠ | 4.58 | 4.66 | 4.99 | +8.9% | +7.1% | -2.7% | +9.8% | 27 |
 | 2026-11-17 | CTVA | insider_cluster | +0 | -25.4% | -2.4% | $256.2M | 8.82 | 8.68 | 7.77 | -11.9% | -10.5% | -2.7% |  | 26 |
 | 2026-11-17 | DTI | insider_cluster | +0 | +3.2% | -5.5% | $329k | 1.54 | 1.55 | 1.59 | +3.2% | +2.6% | -2.7% |  | 26 |
 | 2026-11-17 | EVMN | 8k_reverse_split | -1 | -7.2% | -1.1% | $6.7M | 7.02 | 6.89 | 7.90 | +12.5% | +14.7% | -2.7% | -17.4% | 26 |
@@ -2144,7 +2144,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-17 | GRDX | 8k_reverse_split | -1 | -38.3% | +0.0% | $696k | 3.30 | 3.07 | 3.31 | +0.3% | +7.8% | -2.7% | -10.5% | 26 |
 | 2026-11-17 | HBT | 8k_merger_agreement | +0 | -1.6% | -1.7% | $4.5M | 36.25 | 36.22 | 32.11 | -11.4% | -11.3% | -2.7% |  | 26 |
 | 2026-11-17 | HUM | 8k_tender_offer | +0 | +9.0% | -3.9% | $670.5M | 443.34 | 441.44 | 408.82 | -7.8% | -7.4% | -2.7% |  | 26 |
-| 2026-11-17 | IDXG | 8k_reverse_split | -1 | -11.4% | -3.2% | $7k ⚠ | 6.00 | 5.40 | 4.25 | -29.2% | -21.3% | -2.7% | +18.6% | 26 |
+| 2026-11-17 | IDXG | 8k_reverse_split | -1 | -11.4% | -3.2% | $7k ⚠ | 6.00 | 5.40 | 4.25 | -29.2% | -21.3% | -2.7% | +18.6% | 27 |
 | 2026-11-17 | INLF | registration_effective | -1 | +29.1% | -7.7% | $26.6M | 5.76 | 7.58 | 1.69 | -70.7% | -77.7% | -2.7% | +75.0% | 26 |
 | 2026-11-17 | IRIX | 8k_strategic_review | +1 | -2.8% | +1.4% | $24k ⚠ | 0.70 | 0.50 | 0.42 | -40.0% | -16.0% | -2.7% | -13.3% | 26 |
 | 2026-11-17 | KIM | registration_effective | -1 | -0.2% | -0.5% | $178.4M | 25.60 | 25.50 | 24.86 | -2.9% | -2.5% | -2.7% | -0.2% | 26 |
@@ -2159,9 +2159,9 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-17 | PCRX | delisting | +0 |  |  |  ⚠ |  | 36.48 | 36.48 |  | +0.0% | -2.7% |  | 0 |
 | 2026-11-17 | PCRX | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 36.48 | 36.48 |  | +0.0% | -2.7% |  | 0 |
 | 2026-11-17 | PED | insider_cluster | +0 | -25.8% | -11.9% | $229k | 9.48 | 9.50 | 11.98 | +26.4% | +26.1% | -2.7% |  | 26 |
-| 2026-11-17 | PLNH | 8k_merger_agreement | +0 | -1.2% | +1.3% | $34k ⚠ | 0.08 | 0.09 | 0.08 | +2.5% | -3.5% | -2.7% |  | 26 |
+| 2026-11-17 | PLNH | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.07 | 0.08 |  | +16.4% | -1.6% |  | 0 |
 | 2026-11-17 | PMNT | activist_13d | +1 | -17.8% | +6.8% | $4k ⚠ | 0.08 | 0.09 | 0.09 | +13.9% | -4.3% | -2.7% | -1.6% | 26 |
-| 2026-11-17 | PRIF-PD | tender_issuer_buyback | +1 | +0.6% | -0.1% | $42k ⚠ | 25.00 | 25.05 | 24.90 | -0.4% | -0.6% | -2.7% | +2.1% | 23 |
+| 2026-11-17 | PRIF-PD | tender_issuer_buyback | +1 | +0.6% | -0.1% | $42k ⚠ | 25.00 | 25.05 | 25.72 | +2.9% | +2.7% | -2.7% | +5.4% | 27 |
 | 2026-11-17 | PTC | merger_arb | +0 | +0.3% | -0.4% | $342.4M | 195.64 | 195.75 | 196.45 | +0.4% | +0.4% | -2.7% |  | 26 |
 | 2026-11-17 | PTIX | 8k_lock_up | +0 | -17.1% | +1.8% | $1k ⚠ | 0.46 | 0.45 | 0.20 | -56.3% | -55.6% | -2.7% |  | 26 |
 | 2026-11-17 | PULM | 8k_merger_agreement | +0 | -1.8% | +3.0% | $54k ⚠ | 1.37 | 1.32 | 1.26 | -8.0% | -4.5% | -2.7% |  | 26 |
@@ -2179,17 +2179,17 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-17 | UWMC | 8k_reverse_split | -1 | -19.6% | -2.5% | $18.2M | 1.16 | 1.15 | 1.09 | -6.0% | -5.2% | -2.7% | +2.5% | 26 |
 | 2026-11-17 | VCTR | 8k_merger_agreement | +0 | -5.4% | -1.8% | $75.5M | 117.88 | 118.12 | 112.46 | -4.6% | -4.8% | -2.7% |  | 26 |
 | 2026-11-17 | VFC | 8k_spin_off | +0 | -3.5% | +0.9% | $199.7M | 20.34 | 20.25 | 17.70 | -13.0% | -12.6% | -2.7% |  | 26 |
-| 2026-11-17 | VREOF | 8k_merger_agreement | +0 | -7.2% | -5.4% | $282k | 5.95 | 5.94 | 5.55 | -6.8% | -6.6% | -2.7% |  | 26 |
+| 2026-11-17 | VREOF | 8k_merger_agreement | +0 | -7.2% | -5.4% | $282k | 5.95 | 5.94 | 6.23 | +4.7% | +4.9% | -2.7% |  | 27 |
 | 2026-11-17 | VTRS | tender_third_party | +0 | +1.2% | -1.4% | $188.3M | 20.45 | 20.42 | 19.61 | -4.1% | -4.0% | -2.7% |  | 26 |
 | 2026-11-17 | VTRS | 8k_merger_agreement | +0 | +1.2% | -1.4% | $188.3M | 20.45 | 20.42 | 19.61 | -4.1% | -4.0% | -2.7% |  | 26 |
 | 2026-11-17 | VVOS | 8k_reverse_split | -1 | -14.6% | -2.4% | $134k ⚠ | 0.08 | 0.08 | 0.01 | -81.2% | -81.5% | -2.7% | +78.8% | 26 |
 | 2026-11-17 | XPON | share_registration | -1 | -12.8% | -6.7% | $46k ⚠ | 2.10 | 2.10 | 2.46 | +17.1% | +17.1% | -2.7% | -19.8% | 26 |
 | 2026-11-17 | XPON | 8k_reverse_split | -1 | -12.8% | -6.7% | $46k ⚠ | 2.10 | 2.10 | 2.46 | +17.1% | +17.1% | -2.7% | -19.8% | 26 |
 | 2026-11-17 | XRPN | 8k_tender_offer | +0 | -28.4% | -2.7% | $5.9M | 7.25 | 7.35 | 7.05 | -2.8% | -4.1% | -2.7% |  | 26 |
-| 2026-11-18 | ACCH | delisting | +0 | -86.7% | +0.0% | $912k | 0.02 | 0.02 | 0.08 | +300.0% | +300.0% | -3.8% |  | 25 |
-| 2026-11-18 | ADAC | 8k_tender_offer | +0 | +0.1% | +0.3% | $1.4M | 10.13 | 10.15 | 10.19 | +0.6% | +0.4% | -3.8% |  | 25 |
+| 2026-11-18 | ACCH | delisting | +0 |  | -3.5% | $386k | 0.02 | 0.02 | 0.03 | +50.3% | +55.1% | -3.8% |  | 4 |
+| 2026-11-18 | ADAC | 8k_tender_offer | +0 | +0.1% | +0.3% | $1.4M | 10.13 | 10.15 | 10.20 | +0.7% | +0.5% | -3.8% |  | 26 |
 | 2026-11-18 | AEI | 8k_reverse_split | -1 | -8.0% | +7.5% | $317k | 2.42 | 2.31 | 2.30 | -5.2% | -0.2% | -3.8% | -3.5% | 25 |
-| 2026-11-18 | AERA | 8k_reverse_split | -1 | -46.1% | +10.0% | $2k ⚠ | 0.01 | 0.01 | 0.01 | -9.1% | +6.8% | -3.8% | -10.5% | 22 |
+| 2026-11-18 | AERA | 8k_reverse_split | -1 | -46.1% | +10.0% | $2k ⚠ | 0.01 | 0.01 | 0.01 | -7.1% | +9.1% | -3.8% | -12.9% | 25 |
 | 2026-11-18 | AES | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 15.03 | 15.04 |  | +0.0% | -5.8% |  | 0 |
 | 2026-11-18 | AXON | 8k_tender_offer | +0 | -1.3% | +0.7% | $561.4M | 300.69 | 306.93 | 392.09 | +30.4% | +27.8% | -3.8% |  | 25 |
 | 2026-11-18 | BGDE | registration_effective | -1 | -20.3% | -1.6% | $291k | 2.51 | 2.43 | 1.81 | -27.9% | -25.5% | -3.8% | +21.8% | 25 |
@@ -2198,7 +2198,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-18 | CYAB | 8k_reverse_split | -1 | +25.0% | -20.0% | $6.4M | 2.40 | 2.10 | 1.54 | -35.8% | -26.7% | -3.8% | +22.9% | 25 |
 | 2026-11-18 | ED | 8k_tender_offer | +0 | -0.0% | +0.0% | $337.8M | 119.27 | 118.12 | 115.79 | -2.9% | -2.0% | -3.8% |  | 25 |
 | 2026-11-18 | EVFM | 8k_reverse_split | -1 | +5.0% | -89.4% | $1k ⚠ | 1.00 | 1.00 | 1.53 | +53.0% | +53.0% | -3.8% | -56.8% | 5 |
-| 2026-11-18 | FMCB | activist_13d | +1 | -0.5% | +0.0% | $153k | 1450.00 | 1441.00 | 1440.00 | -0.7% | -0.1% | -3.8% | +3.7% | 25 |
+| 2026-11-18 | FMCB | activist_13d | +1 | -0.5% | +0.0% | $153k | 1450.00 | 1441.00 | 1440.01 | -0.7% | -0.1% | -3.8% | +3.7% | 26 |
 | 2026-11-18 | FSTR | registration_effective | -1 | -3.1% | +0.5% | $1.7M | 40.94 | 41.44 | 37.44 | -8.6% | -9.7% | -3.8% | +5.9% | 25 |
 | 2026-11-18 | GAME | 8k_reverse_split | -1 | -29.2% | -2.3% | $232k | 1.68 | 1.77 | 1.56 | -7.1% | -11.9% | -3.8% | +8.1% | 25 |
 | 2026-11-18 | GIII | 8k_lock_up | +0 | -4.0% | +3.9% | $12.3M | 32.12 | 31.84 | 27.34 | -14.9% | -14.1% | -3.8% |  | 25 |
@@ -2209,7 +2209,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-18 | JRVR | 8k_strategic_review | +1 | -6.1% | +1.3% | $1.4M | 3.06 | 3.06 | 2.73 | -10.8% | -10.8% | -3.8% | -7.0% | 25 |
 | 2026-11-18 | KCHV | 8k_tender_offer | +0 | +0.0% | -0.4% | $702k | 10.50 | 10.56 | 10.59 | +0.9% | +0.3% | -3.8% |  | 25 |
 | 2026-11-18 | KFY | 8k_strategic_review | +1 | -1.3% | -0.4% | $31.3M | 74.73 | 73.77 | 67.92 | -9.1% | -7.9% | -3.8% | -4.2% | 25 |
-| 2026-11-18 | LBSR | 8k_spin_off | +0 | +21.3% | -25.7% | $18k ⚠ | 0.01 | 0.01 | 0.02 | +118.2% | +100.0% | -3.8% |  | 25 |
+| 2026-11-18 | LBSR | 8k_spin_off | +0 | +21.3% | -25.7% | $18k ⚠ | 0.01 | 0.01 | 0.02 | +59.1% | +45.8% | -3.8% |  | 26 |
 | 2026-11-18 | LCII | 8k_merger_agreement | +0 | -1.2% | +2.6% | $65.8M | 99.39 | 98.82 | 99.47 | +0.1% | +0.7% | -3.8% |  | 25 |
 | 2026-11-18 | LUCY | 8k_reverse_split | -1 | -10.2% | -5.3% | $134k ⚠ | 0.73 | 0.72 | 0.57 | -22.2% | -21.0% | -3.8% | +17.2% | 25 |
 | 2026-11-18 | LVWR | delisting | +0 | -22.2% | +0.3% | $427k | 0.37 | 0.38 | 0.33 | -11.3% | -14.1% | -3.8% |  | 25 |
@@ -2231,7 +2231,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-18 | SBFM | share_registration | -1 | -10.9% | -5.1% | $348k | 2.41 | 2.40 | 2.39 | -0.8% | -0.4% | -3.8% | -3.3% | 25 |
 | 2026-11-18 | SGRY | 8k_merger_agreement | +0 | +0.4% | +0.4% | $182.0M | 26.96 | 26.97 | 25.66 | -4.8% | -4.9% | -3.8% |  | 25 |
 | 2026-11-18 | SKYA | tender_issuer_buyback | +1 | -26.7% | +90.3% | $5.8M | 4.13 | 3.98 | 1.25 | -69.7% | -68.6% | -3.8% | -64.8% | 25 |
-| 2026-11-18 | SNTI | 8k_reverse_split | -1 |  |  |  ⚠ |  | 0.88 | 0.92 |  | +5.1% | -1.6% | -6.6% | 0 |
+| 2026-11-18 | SNTI | 8k_reverse_split | -1 | -31.2% | -10.3% | $1.6M | 2.87 | 2.85 | 0.92 | -68.0% | -67.8% | -3.8% | +64.0% | 25 |
 | 2026-11-18 | SVCC | 8k_lock_up | +0 | -5.5% | -0.1% | $1.6M | 10.56 | 10.51 | 10.64 | +0.8% | +1.2% | -3.8% |  | 25 |
 | 2026-11-18 | TACO | 8k_reverse_split | -1 | +0.1% | -0.0% | $3.2M | 10.52 | 10.52 | 10.56 | +0.3% | +0.3% | -3.8% | -4.1% | 25 |
 | 2026-11-18 | TPL | delisting | +0 | +4.8% | -0.7% | $136.7M | 285.90 | 288.92 | 264.02 | -7.7% | -8.6% | -3.8% |  | 25 |
@@ -2249,7 +2249,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-19 | BAX | 8k_tender_offer | +0 | -0.7% | -2.9% | $177.4M | 25.39 | 25.45 | 25.44 | +0.2% | -0.0% | -0.9% |  | 24 |
 | 2026-11-19 | BKD | activist_13d | +1 | -6.8% | +1.2% | $87.3M | 8.69 | 8.72 | 10.17 | +17.0% | +16.6% | -0.9% | +17.5% | 24 |
 | 2026-11-19 | BLNE | 8k_merger_agreement | +0 | -32.4% | -12.1% | $232k | 0.37 | 0.37 | 0.25 | -33.8% | -32.9% | -0.9% |  | 24 |
-| 2026-11-19 | BMEZ | tender_issuer_buyback | +1 | -6.2% | -3.0% | $3.2M | 15.92 | 16.16 | 16.60 | +4.3% | +2.7% | -0.9% | +3.6% | 24 |
+| 2026-11-19 | BMEZ | tender_issuer_buyback | +1 | -6.2% | -3.0% | $3.2M | 15.92 | 16.16 | 16.35 | +2.7% | +1.2% | -0.9% | +2.1% | 25 |
 | 2026-11-19 | BOXL | registration_effective | -1 | +3.5% | -55.9% | $60k ⚠ | 0.84 | 0.84 | 0.14 | -83.1% | -83.1% | -0.9% | +82.2% | 24 |
 | 2026-11-19 | CNXU | share_registration | -1 | +4.4% | -11.9% | $664k | 2.08 | 2.09 | 1.54 | -26.0% | -26.3% | -0.9% | +25.4% | 24 |
 | 2026-11-19 | CODX | 8k_reverse_split | -1 | -28.8% | -16.7% | $1.7M | 4.12 | 3.50 | 0.85 | -79.4% | -75.7% | -0.9% | +74.8% | 24 |
@@ -2257,10 +2257,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-19 | CTSO | 8k_strategic_review | +1 | +4.2% | -7.8% | $126k ⚠ | 5.13 | 5.14 | 3.35 | -34.7% | -34.8% | -0.9% | -33.9% | 24 |
 | 2026-11-19 | CVV | insider_cluster | +0 | +9.2% | -3.8% | $260k | 4.34 | 4.28 | 4.87 | +12.2% | +13.8% | -0.9% |  | 24 |
 | 2026-11-19 | DAIO | share_registration | -1 | +4.8% | +1.5% | $76k ⚠ | 2.64 | 2.66 | 2.59 | -1.9% | -2.6% | -0.9% | +1.7% | 24 |
-| 2026-11-19 | EFSI | 8k_merger_agreement | +0 | -2.2% | -1.3% | $1.9M | 44.40 | 44.26 | 40.39 | -9.0% | -8.7% | -0.9% |  | 24 |
+| 2026-11-19 | EFSI | 8k_merger_agreement | +0 | -2.2% | -1.3% | $1.9M | 44.40 | 44.26 | 39.75 | -10.5% | -10.2% | -0.9% |  | 25 |
 | 2026-11-19 | ELOG | ipo_priced | +0 | +11.6% | +46.5% | $302k | 1.45 | 1.50 | 2.67 | +84.1% | +78.0% | -0.9% |  | 24 |
 | 2026-11-19 | FEIM | s1_dod_contract | +1 | -9.5% | -2.3% | $12.2M | 60.32 | 57.76 | 83.77 | +38.9% | +45.0% | -0.9% | +45.9% | 24 |
-| 2026-11-19 | FGII | 8k_merger_agreement | +0 | -0.2% | +0.2% | $2.0M | 10.10 | 10.10 | 10.14 | +0.4% | +0.4% | -0.9% |  | 24 |
+| 2026-11-19 | FGII | 8k_merger_agreement | +0 | -0.2% | +0.2% | $2.0M | 10.10 | 10.10 | 10.14 | +0.4% | +0.4% | -0.9% |  | 25 |
 | 2026-11-19 | FWRD | 8k_spin_off | +0 | +0.8% | -0.7% | $8.3M | 17.25 | 17.53 | 21.38 | +23.9% | +22.0% | -0.9% |  | 24 |
 | 2026-11-19 | GUNN | registration_effective | -1 | -27.4% | -4.7% | $1.5M | 5.62 | 5.60 | 6.41 | +14.1% | +14.5% | -0.9% | -15.4% | 24 |
 | 2026-11-19 | GYGY | 8k_reverse_split | -1 | +0.0% | -8.8% | $872k | 0.31 | 0.30 | 0.22 | -29.0% | -26.7% | -0.9% | +25.8% | 24 |
@@ -2276,7 +2276,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-19 | MDLN | ipo_priced | +0 | -7.1% | -3.4% | $458.6M | 37.84 | 37.65 | 40.62 | +7.3% | +7.9% | -0.9% |  | 24 |
 | 2026-11-19 | NACB | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 60.00 | 20.10 |  | -66.5% | -3.5% |  | 5 |
 | 2026-11-19 | NHTC | 8k_reverse_split | -1 | -17.5% | +0.0% | $57k ⚠ | 0.66 | 0.69 | 0.46 | -30.3% | -33.3% | -0.9% | +32.4% | 24 |
-| 2026-11-19 | ONAR | 8k_reverse_split | -1 | -13.7% | +27.3% | $8k ⚠ | 0.01 | 0.01 | 0.00 | -29.5% | -26.9% | -0.9% | +25.9% | 21 |
+| 2026-11-19 | ONAR | 8k_reverse_split | -1 | -13.7% | +27.3% | $8k ⚠ | 0.01 | 0.01 | 0.00 | -29.5% | -26.9% | -0.9% | +25.9% | 24 |
 | 2026-11-19 | ONFO | 8k_reverse_split | -1 | +52.7% | -5.8% | $8.6M | 0.50 | 0.42 | 0.41 | -19.4% | -3.3% | -0.9% | +2.4% | 24 |
 | 2026-11-19 | OPEN | delisting | +0 | -7.0% | +15.0% | $61.5M | 1.46 | 1.47 | 0.92 | -36.9% | -37.1% | -0.9% |  | 24 |
 | 2026-11-19 | PASG | 8k_merger_agreement | +0 | +3.4% | -12.7% | $56k ⚠ | 21.66 | 21.90 | 21.93 | +1.2% | +0.1% | -0.9% |  | 4 |
@@ -2303,7 +2303,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-20 | BILL | 8k_merger_agreement | +0 | +18.7% | -4.1% | $212.2M | 61.44 | 61.60 | 61.66 | +0.4% | +0.1% | -1.9% |  | 21 |
 | 2026-11-20 | BKHA | delisting | +0 | +20.6% | -71.5% | $1.3M | 1.85 | 2.00 | 0.67 | -63.8% | -66.5% | -1.9% |  | 21 |
 | 2026-11-20 | BKR | 8k_merger_agreement | +0 | -4.5% | -4.0% | $546.1M | 44.81 | 46.78 | 44.62 | -0.4% | -4.6% | -1.9% |  | 21 |
-| 2026-11-20 | BMEZ | tender_issuer_buyback | +1 | -7.9% | -0.7% | $3.3M | 15.81 | 16.00 | 16.60 | +5.0% | +3.8% | -1.9% | +5.7% | 21 |
+| 2026-11-20 | BMEZ | tender_issuer_buyback | +1 | -7.9% | -0.7% | $3.3M | 15.81 | 16.00 | 16.35 | +3.4% | +2.2% | -1.9% | +4.1% | 22 |
 | 2026-11-20 | BRZE | merger_vote | +0 | -0.8% | +0.1% | $261.3M | 46.28 | 46.45 | 46.66 | +0.8% | +0.5% | -1.9% |  | 21 |
 | 2026-11-20 | BSX | 8k_merger_agreement | +0 | -2.7% | -2.3% | $883.4M | 41.98 | 42.17 | 45.16 | +7.6% | +7.1% | -1.9% |  | 21 |
 | 2026-11-20 | CCC | merger_vote | +0 | +0.0% | -0.4% | $159.3M | 7.66 | 7.68 | 7.71 | +0.7% | +0.4% | -1.9% |  | 21 |
@@ -2311,7 +2311,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-20 | CMPX | 8k_reverse_split | -1 | -17.2% | +1.3% | $1.5M | 0.69 | 0.69 | 0.74 | +7.3% | +7.0% | -1.9% | -8.9% | 21 |
 | 2026-11-20 | CNTY | 8k_reverse_split | -1 | -63.3% | -9.1% | $83k ⚠ | 0.20 | 0.23 | 0.53 | +165.0% | +130.4% | -1.9% | -132.4% | 21 |
 | 2026-11-20 | CODX | 8k_reverse_split | -1 | -38.9% | -21.2% | $1.7M | 3.25 | 3.35 | 0.85 | -73.9% | -74.7% | -1.9% | +72.7% | 21 |
-| 2026-11-20 | CSBA | activist_13d | +1 | -0.7% | +0.0% | $28k ⚠ | 14.10 | 14.15 | 14.00 | -0.7% | -1.1% | -1.9% | +0.9% | 21 |
+| 2026-11-20 | CSBA | activist_13d | +1 | -0.7% | +0.0% | $28k ⚠ | 14.10 | 14.15 | 13.76 | -2.4% | -2.8% | -1.9% | -0.8% | 22 |
 | 2026-11-20 | CWD | 8k_reverse_split | -1 | -11.1% | -8.4% | $45k ⚠ | 0.34 | 0.35 | 0.26 | -23.1% | -26.8% | -1.9% | +24.8% | 21 |
 | 2026-11-20 | DXYZ | activist_13d | +1 | -2.0% | -4.8% | $37.0M | 23.60 | 24.56 | 24.17 | +2.4% | -1.6% | -1.9% | +0.3% | 21 |
 | 2026-11-20 | EQ | registration_effective | -1 | -15.2% | -5.4% | $448k | 1.06 | 1.10 | 1.14 | +7.5% | +3.6% | -1.9% | -5.6% | 21 |
@@ -2342,20 +2342,20 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-20 | SPRC | registration_effective | -1 | -15.5% | -34.7% | $4.1M | 0.98 | 0.87 | 0.53 | -46.0% | -39.2% | -1.9% | +37.3% | 21 |
 | 2026-11-20 | SQFT | 8k_reverse_split | -1 | -28.4% | +5.9% | $11k ⚠ | 0.64 | 0.60 | 0.47 | -27.4% | -22.1% | -1.9% | +20.2% | 21 |
 | 2026-11-20 | SRXH | activist_13d | +1 | +9.5% | -22.3% | $469k | 0.80 | 0.85 | 0.63 | -21.2% | -25.9% | -1.9% | -24.0% | 21 |
-| 2026-11-20 | STK | 8k_special_dividend | +0 | -8.2% | -7.7% | $3.0M | 42.66 | 47.06 | 47.75 | +11.9% | +1.5% | -1.9% |  | 21 |
+| 2026-11-20 | STK | 8k_special_dividend | +0 | -8.2% | -7.7% | $3.0M | 42.66 | 47.06 | 46.47 | +8.9% | -1.2% | -1.9% |  | 22 |
 | 2026-11-20 | SUNE | 8k_strategic_review | +1 | -2.6% | -10.0% | $139k ⚠ | 1.71 | 1.83 | 0.98 | -42.7% | -46.5% | -1.9% | -44.5% | 21 |
 | 2026-11-20 | SVRN | activist_13d | +1 | -12.0% | -19.8% | $1.2M | 10.75 | 12.51 | 12.00 | +11.6% | -4.1% | -1.9% | -2.1% | 21 |
 | 2026-11-20 | SXTP | 8k_reverse_split | -1 | -3.7% | -6.4% | $753k | 3.28 | 3.29 | 2.76 | -15.8% | -16.1% | -1.9% | +14.2% | 21 |
 | 2026-11-20 | TDAC | 8k_merger_agreement | +0 | +0.2% | +0.2% | $691k | 10.92 | 10.93 | 10.95 | +0.3% | +0.2% | -1.9% |  | 21 |
-| 2026-11-20 | TMGI | 8k_reverse_split | -1 | +0.0% | +0.0% | $3k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -50.0% | -1.9% | +48.1% | 18 |
+| 2026-11-20 | TMGI | 8k_reverse_split | -1 | +0.0% | +0.0% | $3k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -50.0% | -1.9% | +48.1% | 21 |
 | 2026-11-20 | TOVX | 8k_strategic_review | +1 | -18.8% | -7.7% | $949k | 3.60 | 3.00 | 1.82 | -49.4% | -39.3% | -1.9% | -37.4% | 21 |
 | 2026-11-20 | TRNR | 8k_spin_off | +0 | -43.0% | -11.0% | $63k ⚠ | 0.64 | 0.63 | 0.15 | -76.5% | -76.4% | -1.9% |  | 21 |
 | 2026-11-20 | TRUG | share_registration | -1 | -50.7% | +2.2% | $713k | 1.40 | 1.32 | 0.54 | -61.9% | -59.5% | -1.9% | +57.5% | 21 |
 | 2026-11-20 | VAI | 8k_reverse_split | -1 | +18.2% | -5.1% | $273k | 2.49 | 2.56 | 2.99 | +20.1% | +16.8% | -1.9% | -18.7% | 21 |
-| 2026-11-20 | VRSA | activist_13d | +1 | -13.8% | -1.2% | $2.9M | 20.43 | 20.60 | 18.74 | -8.3% | -9.0% | -1.9% | -7.1% | 21 |
+| 2026-11-20 | VRSA | activist_13d | +1 | -13.8% | -1.2% | $2.9M | 20.43 | 20.60 | 18.95 | -7.2% | -8.0% | -1.9% | -6.1% | 22 |
 | 2026-11-20 | VWAV | 8k_reverse_split | -1 | +19.1% | -72.5% | $4.0M | 36.40 | 28.60 | 1.34 | -96.3% | -95.3% | -1.9% | +93.4% | 21 |
 | 2026-11-20 | YSWY | registration_effective | -1 | -20.9% | +4.2% | $12.5M | 20.11 | 20.09 | 21.50 | +6.9% | +7.0% | -1.9% | -8.9% | 21 |
-| 2026-11-20 | ZTR | activist_13d | +1 | -2.6% | -0.5% | $650k | 6.24 | 6.30 | 6.20 | -0.6% | -1.6% | -1.9% | +0.3% | 21 |
+| 2026-11-20 | ZTR | activist_13d | +1 | -2.6% | -0.5% | $650k | 6.24 | 6.30 | 6.19 | -0.8% | -1.8% | -1.9% | +0.2% | 22 |
 | 2026-11-21 | DXYZ | holder_13d | +0 | -2.0% | -4.8% | $37.0M | 23.60 | 24.56 | 24.17 | +2.4% | -1.6% | -1.9% |  | 21 |
 | 2026-11-21 | KNOP | holder_13d | +0 | -13.4% | -8.4% | $1.3M | 7.32 | 8.85 | 9.19 | +25.6% | +3.8% | -1.9% |  | 21 |
 | 2026-11-21 | SEI | insider_cluster | +0 | -4.8% | -11.0% | $178.2M | 54.67 | 62.18 | 59.85 | +9.5% | -3.8% | -1.9% |  | 21 |
@@ -2365,7 +2365,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-23 | ATLC | registration_effective | -1 | -7.7% | +3.1% | $11.0M | 79.38 | 78.69 | 72.44 | -8.7% | -7.9% | -1.2% | +6.8% | 20 |
 | 2026-11-23 | AUUD | 8k_reverse_split | -1 | -51.9% | +1.8% | $2.4M | 2.48 | 2.37 | 1.27 | -48.8% | -46.4% | -1.2% | +45.2% | 20 |
 | 2026-11-23 | BIP | activist_13d | +1 | +8.4% | +5.7% | $91.0M | 45.24 | 44.95 | 46.99 | +3.9% | +4.5% | -1.2% | +5.7% | 20 |
-| 2026-11-23 | BIPH | delisting | +0 | -1.8% | +2.9% | $406k | 14.72 | 14.76 | 14.18 | -3.7% | -3.9% | -1.2% |  | 20 |
+| 2026-11-23 | BIPH | delisting | +0 | -1.8% | +2.9% | $406k | 14.72 | 14.76 | 14.02 | -4.7% | -5.0% | -1.2% |  | 21 |
 | 2026-11-23 | CLYD | 8k_merger_agreement | +0 |  |  | $242k | 7.21 | 6.87 | 5.72 | -20.7% | -16.7% | -1.2% |  | 20 |
 | 2026-11-23 | CNXU | 8k_lock_up | +0 | -28.9% | +3.9% | $704k | 1.61 | 1.66 | 1.54 | -4.3% | -7.2% | -1.2% |  | 20 |
 | 2026-11-23 | CPAC | tender_third_party | +0 | +1.1% | -2.8% | $929k | 12.68 | 12.63 | 8.32 | -34.4% | -34.1% | -1.2% |  | 20 |
@@ -2420,14 +2420,14 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-24 | BIVI | share_registration | -1 | -16.7% | +3.2% | $1.5M | 0.93 | 0.93 | 0.78 | -16.1% | -16.2% | -0.9% | +15.4% | 19 |
 | 2026-11-24 | BORR | insider_cluster | +0 | +19.4% | +3.9% | $37.0M | 3.96 | 3.93 | 4.27 | +7.8% | +8.7% | -0.9% |  | 19 |
 | 2026-11-24 | CLYD | activist_13d | +1 |  | -30.9% | $228k | 4.98 | 4.98 | 5.72 | +14.9% | +14.9% | -0.9% | +15.7% | 19 |
-| 2026-11-24 | CMCAF | 8k_merger_agreement | +0 | +0.0% | +0.0% | $57k ⚠ | 13.00 | 13.00 | 12.05 | -7.3% | -7.3% | -0.9% |  | 19 |
+| 2026-11-24 | CMCAF | 8k_merger_agreement | +0 | +0.0% | +0.0% | $57k ⚠ | 13.00 | 13.00 | 13.00 | +0.0% | +0.0% | -0.9% |  | 20 |
 | 2026-11-24 | CRIS | registration_effective | -1 | -9.1% | -15.0% | $12.7M | 4.08 | 4.08 | 2.88 | -29.4% | -29.4% | -0.9% | +28.5% | 19 |
 | 2026-11-24 | CRMT | 8k_strategic_review | +1 |  |  |  ⚠ |  | 0.16 | 0.32 |  | +94.9% | -4.8% | +99.7% | 10 |
 | 2026-11-24 | DCGO | 8k_strategic_review | +1 | +52.6% | -9.7% | $1.5M | 0.26 | 0.26 | 0.18 | -31.3% | -30.5% | -0.9% | -29.6% | 19 |
-| 2026-11-24 | DHF | activist_13d | +1 | -0.9% | +0.9% | $1.4M | 2.20 | 2.20 | 2.20 | +0.0% | +0.0% | -0.9% | +0.9% | 19 |
+| 2026-11-24 | DHF | activist_13d | +1 | -0.9% | +0.9% | $1.4M | 2.20 | 2.20 | 2.20 | +0.0% | +0.0% | -0.9% | +0.9% | 20 |
 | 2026-11-24 | DLTR | 8k_strategic_review | +1 | +0.3% | +11.2% | $357.5M | 154.65 | 155.20 | 145.93 | -5.6% | -6.0% | -0.9% | -5.1% | 19 |
 | 2026-11-24 | DMAC | 8k_lock_up | +0 | +5.9% | +3.4% | $2.5M | 9.12 | 8.93 | 8.68 | -4.8% | -2.8% | -0.9% |  | 19 |
-| 2026-11-24 | EFR | activist_13d | +1 | +0.5% | +1.0% | $1.1M | 10.26 | 10.22 | 10.24 | -0.2% | +0.2% | -0.9% | +1.1% | 19 |
+| 2026-11-24 | EFR | activist_13d | +1 | +0.5% | +1.0% | $1.1M | 10.26 | 10.22 | 10.12 | -1.4% | -1.0% | -0.9% | -0.1% | 20 |
 | 2026-11-24 | ELMT | share_registration | -1 | -4.2% | -6.3% | $10.0M | 17.09 | 16.25 | 17.26 | +1.0% | +6.2% | -0.9% | -7.1% | 19 |
 | 2026-11-24 | FIEE | 8k_reverse_split | -1 | +1.4% | -6.7% | $9k ⚠ | 2.65 | 2.56 | 2.70 | +1.9% | +5.5% | -0.9% | -6.3% | 19 |
 | 2026-11-24 | FUSE | 8k_reverse_split | -1 | -12.5% | -8.8% | $22k ⚠ | 0.25 | 0.25 | 0.15 | -40.4% | -40.4% | -0.9% | +39.5% | 19 |
@@ -2438,7 +2438,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-24 | ISPC | 8k_reverse_split | -1 | -18.3% | -2.2% | $218k | 2.90 | 2.91 | 1.77 | -39.0% | -39.2% | -0.9% | +38.3% | 19 |
 | 2026-11-24 | JBS | 8k_tender_offer | +0 | -4.2% | +4.4% | $110.2M | 12.29 | 12.41 | 13.01 | +5.9% | +4.8% | -0.9% |  | 19 |
 | 2026-11-24 | KBR | 8k_spin_off | +0 | -7.7% | +2.4% | $74.3M | 33.41 | 33.11 | 36.37 | +8.9% | +9.8% | -0.9% |  | 19 |
-| 2026-11-24 | KLNG | share_registration | -1 | -9.0% | -5.2% | $75k ⚠ | 2.20 | 2.33 | 2.14 | -2.7% | -8.2% | -0.9% | +7.3% | 19 |
+| 2026-11-24 | KLNG | share_registration | -1 | -9.0% | -5.2% | $75k ⚠ | 2.20 | 2.33 | 2.03 | -7.7% | -12.9% | -0.9% | +12.0% | 20 |
 | 2026-11-24 | KYMR | 8k_tender_offer | +0 | +19.5% | +15.7% | $238.4M | 173.92 | 173.27 | 153.09 | -12.0% | -11.7% | -0.9% |  | 19 |
 | 2026-11-24 | LSTA | registration_effective | -1 | -22.9% | +3.1% | $179k | 13.00 | 13.30 | 14.30 | +10.0% | +7.5% | -0.9% | -8.4% | 19 |
 | 2026-11-24 | MG | 8k_strategic_review | +1 | +0.3% | +0.1% | $8.0M | 20.26 | 20.28 | 20.25 | -0.1% | -0.1% | -0.9% | +0.7% | 19 |
@@ -2448,13 +2448,13 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-24 | OPTT | 8k_strategic_review | +1 | -3.2% | -20.0% | $1.0M | 1.59 | 1.59 | 0.39 | -75.5% | -75.5% | -0.9% | -74.6% | 19 |
 | 2026-11-24 | PAG | merger_vote | +0 | +0.4% | -0.0% | $77.2M | 212.85 | 213.12 | 212.95 | +0.1% | -0.1% | -0.9% |  | 19 |
 | 2026-11-24 | PSQH | delisting | +0 | -13.6% | +7.8% | $194k | 0.55 | 0.55 | 0.52 | -5.5% | -5.5% | -0.9% |  | 19 |
-| 2026-11-24 | RPID | tender_third_party | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
+| 2026-11-24 | RPID | tender_third_party | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
 | 2026-11-24 | RSSS | 8k_reverse_split | -1 | +65.6% | +0.3% | $1.9M | 3.14 | 3.14 | 3.15 | +0.3% | +0.3% | -0.9% | -1.2% | 19 |
 | 2026-11-24 | RTB | registration_effective | -1 | -15.8% | -6.2% | $172k | 3.49 | 3.39 | 2.88 | -17.5% | -15.0% | -0.9% | +14.2% | 19 |
 | 2026-11-24 | SDEV | registration_effective | -1 | -22.5% | -5.5% | $2.7M | 0.52 | 0.52 | 0.58 | +11.5% | +11.5% | -0.9% | -12.4% | 19 |
 | 2026-11-24 | SGLY | 8k_reverse_split | -1 | -32.7% | -5.4% | $1.2M | 3.50 | 3.50 | 2.51 | -28.3% | -28.3% | -0.9% | +27.4% | 19 |
 | 2026-11-24 | SHOE | 8k_strategic_review | +1 | +3.0% | -18.4% | $12.9M | 11.58 | 11.66 | 10.50 | -9.3% | -9.9% | -0.9% | -9.1% | 19 |
-| 2026-11-24 | SNUS-PH | 8k_tender_offer | +0 | +0.1% | +0.0% | $1.8M | 25.24 | 25.25 | 25.00 | -0.9% | -1.0% | -0.9% |  | 16 |
+| 2026-11-24 | SNUS-PH | 8k_tender_offer | +0 | +0.1% | +0.0% | $1.8M | 25.24 | 25.25 | 25.00 | -0.9% | -1.0% | -0.9% |  | 19 |
 | 2026-11-24 | SOBR | 8k_reverse_split | -1 | -6.1% | -22.6% | $1k ⚠ | 0.02 | 0.02 | 0.03 | +25.0% | +25.0% | -0.9% | -25.9% | 19 |
 | 2026-11-24 | SWX | 8k_strategic_review | +1 | -3.4% | +1.2% | $65.2M | 89.95 | 89.69 | 82.10 | -8.7% | -8.5% | -0.9% | -7.6% | 19 |
 | 2026-11-24 | TEX | 8k_strategic_review | +1 | -0.0% | +7.3% | $95.7M | 58.49 | 57.62 | 55.39 | -5.3% | -3.9% | -0.9% | -3.0% | 19 |
@@ -2470,29 +2470,29 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-25 | AYTU | tender_third_party | +0 | +0.4% | +0.4% | $1.0M | 2.68 | 2.67 | 2.69 | +0.4% | +0.8% | -4.0% |  | 17 |
 | 2026-11-25 | AZR | registration_effective | -1 | +4.1% | -0.8% | $260k | 3.79 | 3.99 | 3.99 | +5.3% | +0.0% | -4.0% | -4.0% | 17 |
 | 2026-11-25 | BFRG | 8k_reverse_split | -1 | -10.0% | -6.8% | $88k ⚠ | 3.44 | 3.41 | 2.10 | -39.0% | -38.4% | -4.0% | +34.4% | 17 |
-| 2026-11-25 | BGL | registration_effective | -1 | -7.1% | +2.2% | $475k | 1.86 | 1.77 | 0.71 | -61.7% | -59.9% | -4.0% | +55.9% | 17 |
+| 2026-11-25 | BGL | registration_effective | -1 | -7.1% | +2.2% | $474k | 1.86 | 1.78 | 0.55 | -70.7% | -69.3% | -4.0% | +65.3% | 18 |
 | 2026-11-25 | BKHA | activist_13d | +1 | -88.7% | -24.4% | $1.4M | 0.74 | 0.70 | 0.67 | -9.5% | -4.6% | -4.0% | -0.6% | 17 |
 | 2026-11-25 | BKHA | 8k_lock_up | +0 | -88.7% | -24.4% | $1.4M | 0.74 | 0.70 | 0.67 | -9.5% | -4.6% | -4.0% |  | 17 |
 | 2026-11-25 | BLNK | 8k_reverse_split | -1 | -16.8% | +7.7% | $853k | 10.53 | 10.68 | 4.36 | -58.6% | -59.2% | -4.0% | +55.2% | 17 |
-| 2026-11-25 | BTCY | share_registration | -1 | +38.0% | -0.1% | $4k ⚠ | 0.07 | 0.07 | 0.05 | -29.6% | -23.2% | -4.0% | +19.2% | 17 |
+| 2026-11-25 | BTCY | share_registration | -1 | +38.0% | -0.1% | $4k ⚠ | 0.07 | 0.07 | 0.05 | -29.6% | -23.2% | -4.0% | +19.2% | 18 |
 | 2026-11-25 | CISO | 8k_reverse_split | -1 | -36.0% | +2.6% | $105k ⚠ | 0.12 | 0.12 | 0.10 | -12.0% | -14.2% | -4.0% | +10.2% | 17 |
 | 2026-11-25 | CLYD | activist_13d | +1 |  | -12.7% | $201k | 4.35 | 4.93 | 5.72 | +31.5% | +16.0% | -4.0% | +20.0% | 17 |
 | 2026-11-25 | CRBU | 8k_reverse_split | -1 | +2.1% | -1.7% | $869k | 0.34 | 0.34 | 0.30 | -11.1% | -10.1% | -4.0% | +6.0% | 17 |
-| 2026-11-25 | CRCW | activist_13d | +1 | +0.0% | +0.0% | $21k ⚠ | 0.00 | 0.00 | 0.00 | +0.0% | +0.0% | -4.0% | +4.0% | 17 |
+| 2026-11-25 | CRCW | activist_13d | +1 | +0.0% | +0.0% | $21k ⚠ | 0.00 | 0.00 | 0.00 | -50.0% | -50.0% | -4.0% | -46.0% | 18 |
 | 2026-11-25 | CTW | registration_effective | -1 | -20.4% | -7.7% | $21k ⚠ | 1.08 | 1.08 | 1.05 | -2.8% | -2.8% | -4.0% | -1.2% | 17 |
 | 2026-11-25 | DAIO | share_registration | -1 | -1.9% | +0.8% | $80k ⚠ | 2.62 | 2.62 | 2.59 | -1.1% | -1.1% | -4.0% | -2.9% | 17 |
 | 2026-11-25 | DARE | 8k_reverse_split | -1 | +11.2% | -0.2% | $115k ⚠ | 0.48 | 0.37 | 0.36 | -23.5% | -1.6% | -4.0% | -2.4% | 17 |
-| 2026-11-25 | DPLS | share_registration | -1 | -21.6% | +0.0% | $63k ⚠ | 0.00 | 0.00 | 0.00 | -20.4% | -22.2% | -4.0% | +18.2% | 17 |
-| 2026-11-25 | DRMA | 8k_reverse_split | -1 | -5.3% | -6.9% | $45k ⚠ | 0.50 | 0.53 | 0.10 | -80.7% | -81.8% | -4.0% | +77.8% | 17 |
+| 2026-11-25 | DPLS | share_registration | -1 | -21.6% | +0.0% | $63k ⚠ | 0.00 | 0.00 | 0.00 | -36.4% | -37.8% | -4.0% | +33.8% | 18 |
+| 2026-11-25 | DRMA | 8k_reverse_split | -1 |  |  |  ⚠ |  | 0.14 | 0.10 |  | -29.2% | -1.6% | +27.7% | 0 |
 | 2026-11-25 | FBDT | 8k_reverse_split | -1 | -8.0% | -4.9% | $178k | 0.77 | 0.77 | 0.99 | +28.6% | +28.6% | -4.0% | -32.6% | 17 |
 | 2026-11-25 | FE | 8k_spin_off | +0 | +0.6% | +0.5% | $232.3M | 47.62 | 47.53 | 44.35 | -6.9% | -6.7% | -4.0% |  | 17 |
 | 2026-11-25 | FFR | 8k_reverse_split | -1 | +7.7% | +0.0% | $1.1M | 0.51 | 0.55 | 0.54 | +4.8% | -1.8% | -4.0% | -2.2% | 17 |
 | 2026-11-25 | GOSS | registration_effective | -1 | +17.8% | +8.1% | $2.4M | 14.07 | 14.18 | 7.83 | -44.4% | -44.8% | -4.0% | +40.8% | 17 |
 | 2026-11-25 | IRT | 8k_merger_agreement | +0 | +0.7% | +0.9% | $47.2M | 14.97 | 15.05 | 15.17 | +1.3% | +0.8% | -4.0% |  | 17 |
-| 2026-11-25 | JACS | 8k_tender_offer | +0 |  |  |  ⚠ |  | 10.88 | 10.88 |  | +0.0% | -3.3% |  | 0 |
+| 2026-11-25 | JACS | 8k_tender_offer | +0 |  |  |  ⚠ |  | 10.88 | 10.88 |  | +0.0% | -1.6% |  | 0 |
 | 2026-11-25 | JL | registration_effective | -1 | -5.4% | +13.8% | $18k ⚠ | 4.55 | 4.74 | 3.60 | -20.9% | -24.1% | -4.0% | +20.0% | 17 |
 | 2026-11-25 | LYEL | registration_effective | -1 | +16.2% | -2.6% | $4.0M | 15.48 | 15.53 | 13.12 | -15.2% | -15.5% | -4.0% | +11.5% | 17 |
-| 2026-11-25 | NIMU | 8k_merger_agreement | +0 | +0.0% | +0.0% | $1k ⚠ | 8.26 | 8.26 | 8.26 | +0.0% | +0.0% | -4.0% |  | 14 |
+| 2026-11-25 | NIMU | 8k_merger_agreement | +0 | +0.0% | +0.0% | $1k ⚠ | 8.26 | 8.26 | 8.26 | +0.0% | +0.0% | -4.0% |  | 17 |
 | 2026-11-25 | OGEN | 8k_reverse_split | -1 | -28.6% | -20.0% | $777k | 0.78 | 0.72 | 0.72 | -8.2% | +0.1% | -4.0% | -4.2% | 17 |
 | 2026-11-25 | OTLY | activist_13d | +1 | +75.3% | +26.1% | $11.8M | 16.08 | 13.92 | 12.26 | -23.8% | -11.9% | -4.0% | -7.9% | 17 |
 | 2026-11-25 | PLRX | 8k_reverse_split | -1 | -4.8% | +0.6% | $368k | 0.63 | 0.63 | 0.59 | -7.1% | -7.3% | -4.0% | +3.3% | 17 |
@@ -2531,8 +2531,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-27 | CDRO | delisting | +0 | -4.5% | +2.0% | $207k | 8.08 | 8.17 | 7.78 | -3.7% | -4.8% | -5.0% |  | 14 |
 | 2026-11-27 | CHGA | 8k_reverse_split | -1 | -12.7% | +6.5% | $43k ⚠ | 0.76 | 0.76 | 0.98 | +29.1% | +29.1% | -5.0% | -34.1% | 14 |
 | 2026-11-27 | DSGR | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 35.15 | 35.15 |  | +0.0% | -5.2% |  | 2 |
-| 2026-11-27 | ELVG | share_registration | -1 | +0.0% | +0.0% | $0k ⚠ | 6.30 | 6.30 | 6.30 | +0.0% | +0.0% | -5.0% | -5.0% | 11 |
-| 2026-11-27 | FULC | 8k_merger_agreement | +0 | +1.6% | +0.0% | $4.6M | 3.78 | 3.83 | 3.87 | +2.4% | +1.0% | -5.0% |  | 14 |
+| 2026-11-27 | ELVG | share_registration | -1 | +0.0% | +0.0% | $0k ⚠ | 6.30 | 6.30 | 6.30 | +0.0% | +0.0% | -5.0% | -5.0% | 14 |
+| 2026-11-27 | FULC | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 3.90 | 3.87 |  | -0.8% | -1.6% |  | 0 |
 | 2026-11-27 | HSCS | 8k_merger_agreement | +0 | -11.4% | +1.6% | $191k | 1.89 | 1.88 | 1.33 | -29.6% | -29.3% | -5.0% |  | 14 |
 | 2026-11-27 | IQST | 8k_reverse_split | -1 | -14.5% | -1.7% | $104k ⚠ | 0.58 | 0.59 | 0.60 | +3.5% | +1.0% | -5.0% | -6.0% | 14 |
 | 2026-11-27 | JAGX | 8k_reverse_split | -1 | +48.6% | -6.6% | $9.0M | 12.25 | 11.02 | 6.50 | -46.9% | -41.0% | -5.0% | +36.0% | 14 |
@@ -2567,7 +2567,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-30 | BCO | 8k_merger_agreement | +0 | +10.1% | -0.2% | $54.4M | 125.04 | 124.94 | 125.74 | +0.6% | +0.6% | -4.8% |  | 13 |
 | 2026-11-30 | BCPC | 8k_merger_agreement | +0 | +1.4% | -0.8% | $41.3M | 166.46 | 166.25 | 165.87 | -0.3% | -0.2% | -4.8% |  | 13 |
 | 2026-11-30 | BIAF | registration_effective | -1 | -21.1% | +1.4% | $140k ⚠ | 1.48 | 1.48 | 1.53 | +3.4% | +3.4% | -4.8% | -8.2% | 13 |
-| 2026-11-30 | BIPH | registration_effective | -1 | +0.1% | -0.4% | $495k | 14.18 | 14.30 | 14.18 | +0.0% | -0.8% | -4.8% | -4.0% | 13 |
+| 2026-11-30 | BIPH | registration_effective | -1 | +0.1% | -0.4% | $495k | 14.18 | 14.30 | 14.02 | -1.1% | -1.9% | -4.8% | -2.9% | 14 |
 | 2026-11-30 | BRZE | merger_vote | +0 | +0.6% | +0.1% | $203.1M | 46.55 | 46.51 | 46.66 | +0.2% | +0.3% | -4.8% |  | 13 |
 | 2026-11-30 | CCC | merger_vote | +0 | +0.7% | -0.6% | $152.5M | 7.69 | 7.71 | 7.71 | +0.3% | +0.0% | -4.8% |  | 13 |
 | 2026-11-30 | CHRW | 8k_merger_agreement | +0 | +6.6% | -2.2% | $232.9M | 143.68 | 147.06 | 143.02 | -0.5% | -2.8% | -4.8% |  | 13 |
@@ -2578,9 +2578,9 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-30 | DAN | 8k_merger_agreement | +0 | -4.5% | +0.2% | $38.5M | 22.79 | 22.81 | 18.70 | -17.9% | -18.0% | -4.8% |  | 13 |
 | 2026-11-30 | DJT | 8k_merger_agreement | +0 | -3.2% | +3.5% | $37.1M | 4.10 | 4.23 | 3.05 | -25.6% | -27.9% | -4.8% |  | 13 |
 | 2026-11-30 | DTCX | 8k_reverse_split | -1 | -25.9% | +31.3% | $124k ⚠ | 1.09 | 0.99 | 1.02 | -6.4% | +3.0% | -4.8% | -7.9% | 13 |
-| 2026-11-30 | EIIA | tender_issuer_buyback | +1 | +0.1% | +0.3% | $132k ⚠ | 24.95 | 25.05 | 25.08 | +0.5% | +0.1% | -4.8% | +5.0% | 13 |
+| 2026-11-30 | EIIA | tender_issuer_buyback | +1 | +0.1% | +0.3% | $132k ⚠ | 24.95 | 25.05 | 25.14 | +0.8% | +0.3% | -4.8% | +5.2% | 14 |
 | 2026-11-30 | EVRL | activist_13d | +1 | -89.7% | -1.5% | $1.0M | 0.83 | 0.81 | 0.38 | -54.8% | -53.5% | -4.8% | -48.7% | 13 |
-| 2026-11-30 | GLOH | registration_effective | -1 | +0.0% | +0.0% | $0k ⚠ | 0.02 | 0.02 | 0.93 | +4550.0% | +4550.0% | -4.8% | -4554.8% | 13 |
+| 2026-11-30 | GLOH | registration_effective | -1 | +0.0% | +0.0% | $0k ⚠ | 0.02 | 0.02 | 0.97 | +4750.0% | +4750.0% | -4.8% | -4754.8% | 14 |
 | 2026-11-30 | GNPX | 8k_strategic_review | +1 | -4.2% | +22.5% | $222k | 1.96 | 2.05 | 1.62 | -17.4% | -21.0% | -4.8% | -16.1% | 13 |
 | 2026-11-30 | GOVX | 8k_reverse_split | -1 | +19.9% | +4.8% | $1.3M | 2.40 | 2.35 | 2.50 | +4.2% | +6.4% | -4.8% | -11.2% | 13 |
 | 2026-11-30 | GPRE | 8k_strategic_review | +1 | -6.9% | +2.4% | $17.4M | 11.11 | 11.19 | 12.30 | +10.7% | +9.9% | -4.8% | +14.8% | 13 |
@@ -2598,7 +2598,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-11-30 | QSPC | 8k_reverse_split | -1 |  | -19.8% | $1.2M | 6.66 | 6.50 | 3.55 | -46.7% | -45.4% | -4.8% | +40.5% | 13 |
 | 2026-11-30 | REF | share_registration | -1 | +8.0% | -2.7% | $9.9M | 20.42 | 18.37 | 18.04 | -11.7% | -1.8% | -4.8% | -3.0% | 13 |
 | 2026-11-30 | RIME | 8k_lock_up | +0 | -8.0% | -2.2% | $918k | 0.45 | 0.45 | 0.21 | -53.3% | -53.3% | -4.8% |  | 13 |
-| 2026-11-30 | RMTX | 8k_merger_agreement | +0 | +4.4% | +16.3% | $179k | 26.31 | 27.00 | 38.94 | +48.0% | +44.2% | -4.8% |  | 13 |
+| 2026-11-30 | RMTX | 8k_merger_agreement | +0 | +4.4% | +16.3% | $179k | 26.31 | 27.00 | 39.36 | +49.6% | +45.8% | -4.8% |  | 14 |
 | 2026-11-30 | SEER | tender_issuer_buyback | +1 | +3.2% | +26.6% | $1.5M | 1.81 | 1.83 | 1.84 | +1.7% | +0.6% | -4.8% | +5.4% | 13 |
 | 2026-11-30 | SILO | registration_effective | -1 | +12.0% | +5.5% | $102k ⚠ | 2.22 | 2.28 | 2.15 | -3.1% | -5.7% | -4.8% | +0.9% | 13 |
 | 2026-11-30 | SRTM | 8k_spin_off | +0 | -67.1% | -13.8% | $886k | 0.25 | 0.34 | 0.10 | -59.2% | -70.1% | -4.8% |  | 13 |
@@ -2621,10 +2621,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-01 | DSGR | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 35.15 | 35.15 |  | +0.0% | -5.2% |  | 2 |
 | 2026-12-01 | ENHA | 8k_lock_up | +0 | +11.2% | +2.4% | $680k | 6.92 | 6.84 | 6.63 | -4.2% | -3.1% | -5.2% |  | 12 |
 | 2026-12-01 | FE | registration_effective | -1 | -0.1% | -0.2% | $225.4M | 46.88 | 46.95 | 44.35 | -5.4% | -5.5% | -5.2% | +0.3% | 12 |
-| 2026-12-01 | FJDI | activist_13d | +1 | +0.3% | +0.0% | $270k | 9.92 | 9.94 | 9.94 | +0.2% | +0.0% | -5.2% | +5.2% | 12 |
+| 2026-12-01 | FJDI | activist_13d | +1 | +0.3% | +0.0% | $270k | 9.92 | 9.94 | 9.94 | +0.2% | +0.0% | -5.2% | +5.2% | 13 |
 | 2026-12-01 | GRAB | delisting | +0 | +4.0% | -0.3% | $298.0M | 2.85 | 2.86 | 2.80 | -1.8% | -2.1% | -5.2% |  | 12 |
 | 2026-12-01 | GUER | share_registration | -1 | +14.2% | +2.4% | $235k | 6.42 | 6.21 | 8.67 | +35.0% | +39.6% | -5.2% | -44.9% | 12 |
-| 2026-12-01 | HRNNF | registration_effective | -1 | +0.8% | -1.6% | $7.0M | 39.77 | 40.38 | 41.02 | +3.1% | +1.6% | -5.2% | -6.8% | 12 |
+| 2026-12-01 | HRNNF | registration_effective | -1 | +0.8% | -1.6% | $7.0M | 39.77 | 40.38 | 40.79 | +2.6% | +1.0% | -5.2% | -6.3% | 13 |
 | 2026-12-01 | IBRX | 8k_merger_agreement | +0 | -6.6% | -0.4% | $91.1M | 5.60 | 5.57 | 4.41 | -21.2% | -20.9% | -5.2% |  | 12 |
 | 2026-12-01 | INMB | registration_effective | -1 | +28.2% | +7.5% | $448k | 1.14 | 1.17 | 0.86 | -24.6% | -26.5% | -5.2% | +21.2% | 12 |
 | 2026-12-01 | INSP | 8k_spin_off | +0 | -1.8% | +4.0% | $39.8M | 56.31 | 56.66 | 55.91 | -0.7% | -1.3% | -5.2% |  | 12 |
@@ -2638,7 +2638,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-01 | OGN | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 13.91 | 13.94 |  | +0.2% | -3.3% |  | 0 |
 | 2026-12-01 | OMH | registration_effective | -1 |  |  |  ⚠ |  | 2.89 | 1.54 |  | -46.7% | -5.1% | +41.6% | 7 |
 | 2026-12-01 | OPEN | setup_supply_atm | +0 | -10.7% | +1.7% | $60.2M | 1.18 | 1.17 | 0.92 | -22.2% | -21.5% | -5.2% |  | 12 |
-| 2026-12-01 | OXLC | activist_13d | +1 | +3.4% | +1.0% | $12.6M | 5.16 | 5.25 | 5.58 | +8.1% | +6.3% | -5.2% | +11.5% | 12 |
+| 2026-12-01 | OXLC | activist_13d | +1 | +3.4% | +1.0% | $12.6M | 5.16 | 5.25 | 5.54 | +7.4% | +5.5% | -5.2% | +10.8% | 13 |
 | 2026-12-01 | PACB | setup_supply_atm | +0 | +1.2% | -3.0% | $23.1M | 1.60 | 1.58 | 1.31 | -18.1% | -17.1% | -5.2% |  | 12 |
 | 2026-12-01 | PCSA | 8k_reverse_split | -1 | -9.6% | +10.6% | $53k ⚠ | 14.04 | 13.59 | 16.51 | +17.6% | +21.5% | -5.2% | -26.7% | 12 |
 | 2026-12-01 | POAS | registration_effective | -1 | +15.2% | -7.5% | $21.0M | 2.60 | 3.05 | 1.62 | -37.7% | -46.9% | -5.2% | +41.6% | 12 |
@@ -2663,7 +2663,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-02 | AES | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 15.03 | 15.04 |  | +0.0% | -5.8% |  | 0 |
 | 2026-12-02 | AIRI | activist_13d | +0 | +37.7% | -1.7% | $237k | 2.91 | 2.91 | 2.54 | -12.7% | -12.7% | -5.0% |  | 11 |
 | 2026-12-02 | AKAN | registration_effective | -1 | +75.6% | -12.1% | $80.1M | 3.98 | 3.56 | 1.87 | -53.0% | -47.5% | -5.0% | +42.4% | 11 |
-| 2026-12-02 | ANG-PD | 8k_strategic_review | +1 | +2.1% | +0.6% | $750k | 21.48 | 21.12 | 18.70 | -12.9% | -11.5% | -5.0% | -6.4% | 8 |
+| 2026-12-02 | ANG-PD | 8k_strategic_review | +1 | +2.1% | +0.6% | $750k | 21.48 | 21.12 | 19.16 | -10.8% | -9.3% | -5.0% | -4.2% | 12 |
 | 2026-12-02 | BACC | 8k_lock_up | +0 | +0.1% | +0.2% | $3.1M | 10.50 | 10.48 | 10.51 | +0.1% | +0.3% | -5.0% |  | 11 |
 | 2026-12-02 | BBCI | activist_13d | +1 | +168.3% | -0.6% | $360k | 3.36 | 3.48 | 4.61 | +37.2% | +32.5% | -5.0% | +37.5% | 11 |
 | 2026-12-02 | BHR | insider_cluster | +0 | +21.1% | +12.2% | $979k | 1.93 | 1.91 | 1.60 | -17.1% | -16.2% | -5.0% |  | 11 |
@@ -2673,7 +2673,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-02 | CHRW | 8k_merger_agreement | +0 | +6.1% | -0.9% | $236.6M | 144.24 | 143.87 | 143.02 | -0.8% | -0.6% | -5.0% |  | 11 |
 | 2026-12-02 | CING | delisting | +0 | +9.7% | +4.3% | $1.9M | 5.33 | 5.33 | 4.50 | -15.6% | -15.6% | -5.0% |  | 11 |
 | 2026-12-02 | CJMB | share_registration | -1 | +15.8% | +1.1% | $1.3M | 0.36 | 0.35 | 0.23 | -36.5% | -33.6% | -5.0% | +28.6% | 11 |
-| 2026-12-02 | CRSF | 8k_lock_up | +0 | -5.0% | +0.0% | $0k ⚠ | 0.01 | 0.01 | 0.02 | +155.8% | +155.8% | -5.0% |  | 8 |
+| 2026-12-02 | CRSF | 8k_lock_up | +0 | -5.0% | +0.0% | $0k ⚠ | 0.01 | 0.01 | 0.02 | +155.8% | +155.8% | -5.0% |  | 11 |
 | 2026-12-02 | DTI | 8k_lock_up | +0 | +12.9% | +0.0% | $364k | 1.84 | 1.79 | 1.59 | -13.6% | -11.2% | -5.0% |  | 11 |
 | 2026-12-02 | ELMT | registration_effective | -1 | +9.8% | -0.4% | $11.0M | 19.94 | 20.00 | 17.26 | -13.4% | -13.7% | -5.0% | +8.7% | 11 |
 | 2026-12-02 | EPSN | insider_buy | +0 | +11.8% | +1.1% | $527k | 5.38 | 5.35 | 5.13 | -4.7% | -4.1% | -5.0% |  | 11 |
@@ -2689,16 +2689,16 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-02 | OBAI | registration_effective | -1 | -34.0% | -22.9% | $196k | 0.54 | 0.55 | 0.17 | -68.5% | -69.1% | -5.0% | +64.0% | 11 |
 | 2026-12-02 | OMEX | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 13.05 | 12.70 |  | -2.7% | -3.5% |  | 0 |
 | 2026-12-02 | OMH | setup_supply_equity_line | +0 |  |  |  ⚠ |  | 2.89 | 1.54 |  | -46.7% | -5.1% |  | 7 |
-| 2026-12-02 | OXLC | activist_13d | +0 | +0.6% | +4.3% | $12.7M | 5.38 | 5.39 | 5.58 | +3.7% | +3.5% | -5.0% |  | 11 |
+| 2026-12-02 | OXLC | activist_13d | +0 | +0.6% | +4.3% | $12.7M | 5.38 | 5.39 | 5.54 | +3.0% | +2.8% | -5.0% |  | 12 |
 | 2026-12-02 | PIII | delisting | +0 | +31.8% | +8.9% | $195k | 2.44 | 2.48 | 1.86 | -23.8% | -25.0% | -5.0% |  | 11 |
-| 2026-12-02 | RAKR | 8k_lock_up | +0 | +50.0% | +16.7% | $0k ⚠ | 0.00 | 0.00 | 0.00 | +185.7% | +185.7% | -5.0% |  | 8 |
+| 2026-12-02 | RAKR | 8k_lock_up | +0 | +50.0% | +16.7% | $0k ⚠ | 0.00 | 0.00 | 0.00 | +185.7% | +185.7% | -5.0% |  | 11 |
 | 2026-12-02 | SLE | 8k_reverse_split | -1 |  |  | $541k | 4.38 | 3.85 | 3.06 | -30.1% | -20.5% | -5.0% | +15.5% | 11 |
 | 2026-12-02 | STRR | 8k_merger_agreement | +0 | +4.8% | +5.5% | $71k ⚠ | 9.03 | 9.09 | 8.83 | -2.2% | -2.9% | -5.0% |  | 11 |
 | 2026-12-02 | SWAG | 8k_merger_agreement | +0 | +6.3% | +37.8% | $71k ⚠ | 1.64 | 1.64 | 1.42 | -13.4% | -13.4% | -5.0% |  | 11 |
 | 2026-12-02 | TOVX | 8k_reverse_split | -1 | +0.0% | +1.7% | $94k ⚠ | 2.44 | 2.32 | 1.82 | -25.4% | -21.6% | -5.0% | +16.5% | 11 |
-| 2026-12-02 | UKSK | activist_13d | +1 | +0.0% | +0.0% | $0k ⚠ | 0.13 | 0.13 | 0.13 | +0.0% | +0.0% | -5.0% | +5.0% | 8 |
+| 2026-12-02 | UKSK | activist_13d | +1 |  |  |  ⚠ |  | 0.13 | 0.13 |  | +0.0% | -1.6% | +1.6% | 0 |
 | 2026-12-02 | UPXI | 8k_reverse_split | -1 | -2.0% | -2.0% | $719k | 0.48 | 0.42 | 0.32 | -34.2% | -25.0% | -5.0% | +19.9% | 11 |
-| 2026-12-02 | VDTA | share_registration | -1 | +3.4% | +3.3% | $37k ⚠ | 3.10 | 2.95 | 3.35 | +8.1% | +13.6% | -5.0% | -18.6% | 8 |
+| 2026-12-02 | VDTA | share_registration | -1 | +3.4% | +3.3% | $37k ⚠ | 3.10 | 2.95 | 3.49 | +12.6% | +18.3% | -5.0% | -23.4% | 11 |
 | 2026-12-02 | VIVS | 8k_reverse_split | -1 | -20.0% | +0.0% | $15.5M | 5.60 | 4.60 | 3.55 | -36.6% | -22.8% | -5.0% | +17.8% | 11 |
 | 2026-12-02 | VWAV | 8k_reverse_split | -1 | -90.1% | +7.1% | $5.0M | 3.00 | 2.20 | 1.34 | -55.3% | -39.1% | -5.0% | +34.0% | 11 |
 | 2026-12-02 | XCUR | 8k_strategic_review | +1 | +145.1% | -22.9% | $462k | 1.75 | 1.68 | 1.09 | -38.0% | -35.4% | -5.0% | -30.4% | 11 |
@@ -2711,7 +2711,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-03 | APVO | registration_effective | -1 | +10.8% | -9.2% | $182k | 0.35 | 0.35 | 0.27 | -23.7% | -22.9% | -5.8% | +17.1% | 10 |
 | 2026-12-03 | APVO | ipo_priced | +0 | +10.8% | -9.2% | $182k | 0.35 | 0.35 | 0.27 | -23.7% | -22.9% | -5.8% |  | 10 |
 | 2026-12-03 | ATEN | 8k_tender_offer | +0 | +10.9% | +0.1% | $42.5M | 34.35 | 34.25 | 37.30 | +8.6% | +8.9% | -5.8% |  | 10 |
-| 2026-12-03 | BAMGF | delisting | +0 | -0.3% | +0.0% | $1k ⚠ | 15.78 | 15.78 | 15.78 | +0.0% | +0.0% | -5.8% |  | 7 |
+| 2026-12-03 | BAMGF | delisting | +0 | -0.3% | +0.0% | $1k ⚠ | 15.78 | 15.78 | 15.78 | +0.0% | +0.0% | -5.8% |  | 10 |
 | 2026-12-03 | BCO | 8k_merger_agreement | +0 | +4.3% | -0.4% | $51.1M | 123.97 | 124.07 | 125.74 | +1.4% | +1.4% | -5.8% |  | 10 |
 | 2026-12-03 | BIVI | registration_effective | -1 | -9.0% | +1.5% | $224k | 0.86 | 0.88 | 0.78 | -9.2% | -11.5% | -5.8% | +5.7% | 10 |
 | 2026-12-03 | BMEA | 8k_reverse_split | -1 | -15.1% | -6.8% | $623k | 0.62 | 0.62 | 0.49 | -20.3% | -20.6% | -5.8% | +14.8% | 10 |
@@ -2721,16 +2721,16 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-03 | CODX | registration_effective | -1 | -55.6% | -6.9% | $2.0M | 1.63 | 1.64 | 0.85 | -47.9% | -48.2% | -5.8% | +42.4% | 10 |
 | 2026-12-03 | COO | 8k_strategic_review | +1 | -2.9% | -3.0% | $195.5M | 57.78 | 59.02 | 59.77 | +3.4% | +1.3% | -5.8% | +7.1% | 10 |
 | 2026-12-03 | CPSS | registration_effective | -1 | -5.3% | -1.7% | $258k | 7.92 | 7.99 | 7.74 | -2.3% | -3.1% | -5.8% | -2.7% | 10 |
-| 2026-12-03 | CRMTQ | 8k_strategic_review | +1 | -36.4% | +14.3% | $839k | 0.24 | 0.30 | 0.34 | +41.7% | +13.3% | -5.8% | +19.1% | 10 |
+| 2026-12-03 | CRMTQ | 8k_strategic_review | +1 | -36.4% | +14.3% | $839k | 0.24 | 0.30 | 0.31 | +29.6% | +3.7% | -5.8% | +9.5% | 11 |
 | 2026-12-03 | CTAS | 8k_merger_agreement | +0 | -0.9% | -2.4% | $463.1M | 218.39 | 220.74 | 220.56 | +1.0% | -0.1% | -5.8% |  | 10 |
 | 2026-12-03 | CWBC | insider_cluster | +0 | -2.5% | -2.2% | $5.1M | 23.37 | 23.64 | 21.70 | -7.2% | -8.2% | -5.8% |  | 10 |
 | 2026-12-03 | DXLG | 8k_merger_agreement | +0 | +15.4% | -15.6% | $52k ⚠ | 0.38 | 0.37 | 0.39 | +2.6% | +5.4% | -5.8% |  | 10 |
-| 2026-12-03 | EMF | 8k_tender_offer | +0 | +8.3% | +1.8% | $759k | 20.23 | 20.01 | 19.11 | -5.5% | -4.5% | -5.8% |  | 10 |
+| 2026-12-03 | EMF | 8k_tender_offer | +0 | +8.3% | +1.8% | $759k | 20.23 | 20.01 | 18.92 | -6.5% | -5.5% | -5.8% |  | 11 |
 | 2026-12-03 | FMBH | 8k_merger_agreement | +0 | -2.5% | -1.2% | $5.9M | 47.22 | 47.80 | 43.33 | -8.2% | -9.3% | -5.8% |  | 10 |
 | 2026-12-03 | FPI | 8k_strategic_review | +1 | -4.5% | -1.8% | $8.7M | 9.19 | 9.60 | 10.16 | +10.6% | +5.8% | -5.8% | +11.6% | 10 |
-| 2026-12-03 | FT | 8k_tender_offer | +0 | +1.7% | +0.3% | $389k | 7.38 | 7.37 | 7.15 | -3.1% | -3.0% | -5.8% |  | 10 |
-| 2026-12-03 | FTF | 8k_tender_offer | +0 | +1.1% | -0.9% | $1.4M | 5.30 | 5.32 | 5.26 | -0.8% | -1.1% | -5.8% |  | 10 |
-| 2026-12-03 | FULC | 8k_merger_agreement | +0 | +2.7% | +0.3% | $5.5M | 3.87 | 3.87 | 3.87 | +0.0% | +0.0% | -5.8% |  | 10 |
+| 2026-12-03 | FT | 8k_tender_offer | +0 | +1.7% | +0.3% | $389k | 7.38 | 7.37 | 7.31 | -0.9% | -0.8% | -5.8% |  | 11 |
+| 2026-12-03 | FTF | 8k_tender_offer | +0 | +1.1% | -0.9% | $1.4M | 5.30 | 5.32 | 5.26 | -0.8% | -1.1% | -5.8% |  | 11 |
+| 2026-12-03 | FULC | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 3.90 | 3.87 |  | -0.8% | -1.6% |  | 0 |
 | 2026-12-03 | GPRE | insider_cluster | +0 | +9.6% | +2.5% | $17.9M | 12.06 | 12.17 | 12.30 | +2.0% | +1.1% | -5.8% |  | 10 |
 | 2026-12-03 | GPRO | merger_vote | +0 | +2.2% | -1.9% | $4.6M | 0.51 | 0.56 | 0.47 | -8.8% | -17.7% | -5.8% |  | 10 |
 | 2026-12-03 | GRDX | activist_13d | +1 | +3.1% | -3.6% | $610k | 3.53 | 3.52 | 3.31 | -6.2% | -5.8% | -5.8% | -0.0% | 10 |
@@ -2746,22 +2746,21 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-03 | OMEX | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 13.05 | 12.70 |  | -2.7% | -3.5% |  | 0 |
 | 2026-12-03 | ONEN | activist_13d | +1 | +24.6% | +1.1% | $73k ⚠ | 0.63 | 0.63 | 0.50 | -20.0% | -20.0% | -5.8% | -14.2% | 10 |
 | 2026-12-03 | OPNW | 8k_reverse_split | -1 | +13.7% | -20.4% | $171k | 4.39 | 4.50 | 3.24 | -26.1% | -27.9% | -5.8% | +22.1% | 10 |
-| 2026-12-03 | OXLC | delisting | +0 | +7.8% | +4.8% | $12.7M | 5.64 | 5.70 | 5.58 | -1.1% | -2.1% | -5.8% |  | 10 |
-| 2026-12-03 | RACV | 8k_tender_offer | +0 |  | +1.5% | $3.1M | 10.49 | 10.49 | 10.35 | -1.3% | -1.3% | -5.8% |  | 10 |
+| 2026-12-03 | OXLC | delisting | +0 | +7.8% | +4.8% | $12.7M | 5.64 | 5.70 | 5.54 | -1.8% | -2.8% | -5.8% |  | 11 |
+| 2026-12-03 | RACV | 8k_tender_offer | +0 |  | +1.5% | $3.1M | 10.49 | 10.49 | 10.40 | -0.9% | -0.9% | -5.8% |  | 11 |
 | 2026-12-03 | REED | registration_effective | -1 | -6.9% | +18.7% | $92k ⚠ | 1.59 | 1.59 | 2.65 | +66.7% | +66.7% | -5.8% | -72.5% | 10 |
 | 2026-12-03 | REF | registration_effective | -1 | -1.5% | -6.5% | $15.3M | 18.01 | 18.26 | 18.04 | +0.2% | -1.2% | -5.8% | -4.6% | 10 |
 | 2026-12-03 | REF | ipo_priced | +0 | -1.5% | -6.5% | $15.3M | 18.01 | 18.26 | 18.04 | +0.2% | -1.2% | -5.8% |  | 10 |
-| 2026-12-03 | RHNO | 8k_merger_agreement | +0 | +0.0% | +0.0% | $0k ⚠ | 9.00 | 9.00 | 9.00 | +0.0% | +0.0% | -5.8% |  | 7 |
+| 2026-12-03 | RHNO | 8k_merger_agreement | +0 | +0.0% | +0.0% | $0k ⚠ | 9.00 | 9.00 | 9.00 | +0.0% | +0.0% | -5.8% |  | 10 |
 | 2026-12-03 | RNXT | registration_effective | -1 | -13.5% | +1.9% | $548k | 0.87 | 0.91 | 0.94 | +8.5% | +3.9% | -5.8% | -9.7% | 10 |
 | 2026-12-03 | SGRY | merger_vote | +0 | -1.5% | +0.1% | $83.6M | 26.45 | 26.10 | 25.66 | -3.0% | -1.7% | -5.8% |  | 10 |
 | 2026-12-03 | SVAQ | merger_vote | +0 | +0.5% | +3.5% | $6.0M | 10.61 | 10.35 | 10.32 | -2.7% | -0.3% | -5.8% |  | 10 |
-| 2026-12-03 | TEI | 8k_tender_offer | +0 | +4.2% | -3.0% | $1.0M | 5.84 | 5.77 | 5.78 | -1.0% | +0.2% | -5.8% |  | 10 |
+| 2026-12-03 | TEI | 8k_tender_offer | +0 | +4.2% | -3.0% | $1.0M | 5.84 | 5.77 | 5.78 | -1.0% | +0.2% | -5.8% |  | 11 |
 | 2026-12-03 | UNF | 8k_merger_agreement | +0 | -7.3% | -7.1% | $79.0M | 200.90 | 200.00 | 189.65 | -5.6% | -5.2% | -5.8% |  | 10 |
 | 2026-12-03 | UVV | insider_cluster | +0 | +10.1% | +2.1% | $20.4M | 36.26 | 36.55 | 35.29 | -2.7% | -3.5% | -5.8% |  | 10 |
 | 2026-12-03 | VSXY | 8k_strategic_review | +1 | +3.5% | -28.3% | $192.2M | 69.26 | 72.77 | 80.29 | +15.9% | +10.3% | -5.8% | +16.1% | 10 |
-| 2026-12-03 | WAMFF | share_registration | -1 | +2.0% | -2.3% | $9k ⚠ | 0.32 | 0.33 | 0.32 | -1.5% | -2.5% | -5.8% | -3.3% | 7 |
+| 2026-12-03 | WAMFF | share_registration | -1 | +2.0% | -2.3% | $9k ⚠ | 0.32 | 0.33 | 0.32 | -3.0% | -4.0% | -5.8% | -1.9% | 10 |
 | 2026-12-03 | XPO | 8k_spin_off | +0 | +11.0% | +2.0% | $190.9M | 195.00 | 199.20 | 187.59 | -3.8% | -5.8% | -5.8% |  | 10 |
-| 2026-12-04 | ACCH | 8k_reverse_split | -1 | +175.0% | +9.1% | $346k | 0.12 | 0.10 | 0.08 | -33.3% | -20.0% | -5.1% | +14.9% | 7 |
 | 2026-12-04 | AEI | 8k_reverse_split | -1 | +37.9% | +2.2% | $356k | 3.20 | 3.13 | 2.30 | -28.1% | -26.5% | -5.1% | +21.4% | 7 |
 | 2026-12-04 | AIRE | 8k_reverse_split | -1 | +33.0% | +1.3% | $58k ⚠ | 0.47 | 0.44 | 0.23 | -51.9% | -48.6% | -5.1% | +43.5% | 7 |
 | 2026-12-04 | APD | 8k_spin_off | +0 | +3.0% | -1.6% | $287.1M | 318.48 | 319.60 | 291.97 | -8.3% | -8.7% | -5.1% |  | 7 |
@@ -2772,15 +2771,15 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-04 | CBIO | 8k_reverse_split | -1 | +83.2% | +2.6% | $13.4M | 23.88 | 23.61 | 22.61 | -5.3% | -4.2% | -5.1% | -0.8% | 7 |
 | 2026-12-04 | CLBT | activist_13d | +1 | -1.2% | +0.6% | $26.0M | 11.84 | 11.98 | 11.26 | -4.9% | -6.0% | -5.1% | -0.9% | 7 |
 | 2026-12-04 | COHN | 8k_lock_up | +0 | -2.1% | -1.6% | $119k ⚠ | 8.67 | 9.00 | 8.51 | -1.9% | -5.4% | -5.1% |  | 7 |
-| 2026-12-04 | CURLF | 8k_tender_offer | +0 | +5.8% | -0.3% | $1.4M | 7.33 | 7.23 | 6.62 | -9.7% | -8.4% | -5.1% |  | 7 |
+| 2026-12-04 | CURLF | 8k_tender_offer | +0 | +5.8% | -0.3% | $1.4M | 7.33 | 7.23 | 6.11 | -16.6% | -15.5% | -5.1% |  | 8 |
 | 2026-12-04 | DCGO | 8k_merger_agreement | +0 | -20.7% | -7.8% | $1.5M | 0.20 | 0.21 | 0.18 | -10.9% | -12.6% | -5.1% |  | 7 |
-| 2026-12-04 | DPLS | registration_effective | -1 | -13.6% | +31.6% | $72k ⚠ | 0.00 | 0.00 | 0.00 | -30.0% | -30.0% | -5.1% | +24.9% | 7 |
+| 2026-12-04 | DPLS | registration_effective | -1 | -13.6% | +31.6% | $72k ⚠ | 0.00 | 0.00 | 0.00 | -44.0% | -44.0% | -5.1% | +38.9% | 8 |
 | 2026-12-04 | EGP | 8k_strategic_review | +1 | -2.5% | +2.7% | $93.1M | 201.05 | 201.51 | 196.48 | -2.3% | -2.5% | -5.1% | +2.6% | 7 |
 | 2026-12-04 | ENS | tender_third_party | +0 | +9.8% | -2.2% | $99.2M | 137.19 | 133.16 | 129.66 | -5.5% | -2.6% | -5.1% |  | 7 |
 | 2026-12-04 | ET | registration_effective | -1 | +3.3% | -1.1% | $175.7M | 19.22 | 19.25 | 18.73 | -2.5% | -2.7% | -5.1% | -2.4% | 7 |
 | 2026-12-04 | EVRL | 8k_lock_up | +0 | -52.3% | +170.2% | $13.7M | 1.24 | 1.09 | 0.38 | -69.7% | -65.5% | -5.1% |  | 7 |
-| 2026-12-04 | FBLL | registration_effective | -1 |  |  |  ⚠ |  | 9.95 | 9.90 |  | -0.5% | -1.6% | -1.1% | 0 |
-| 2026-12-04 | FBLL | ipo_priced | +0 |  |  |  ⚠ |  | 9.95 | 9.90 |  | -0.5% | -1.6% |  | 0 |
+| 2026-12-04 | FBLL | registration_effective | -1 |  |  |  ⚠ |  | 9.95 | 9.91 |  | -0.4% | -1.6% | -1.2% | 1 |
+| 2026-12-04 | FBLL | ipo_priced | +0 |  |  |  ⚠ |  | 9.95 | 9.91 |  | -0.4% | -1.6% |  | 1 |
 | 2026-12-04 | FFAI | 8k_reverse_split | -1 | +4.7% | -3.6% | $1.2M | 0.11 | 0.11 | 0.11 | -0.9% | -0.9% | -5.1% | -4.2% | 7 |
 | 2026-12-04 | FLL | 8k_reverse_split | -1 | +22.9% | -4.7% | $216k | 0.41 | 0.41 | 0.31 | -24.4% | -24.4% | -5.1% | +19.3% | 7 |
 | 2026-12-04 | FSP | 8k_strategic_review | +1 | +0.0% | +18.4% | $312k | 0.45 | 0.43 | 0.36 | -20.0% | -16.3% | -5.1% | -11.2% | 7 |
@@ -2805,7 +2804,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-04 | QNT | share_registration | -1 | +72.8% | -8.2% | $157.1M | 51.52 | 50.04 | 50.79 | -1.4% | +1.5% | -5.1% | -6.6% | 7 |
 | 2026-12-04 | RDVT | activist_13d | +1 | +4.8% | +1.6% | $12.3M | 73.69 | 73.06 | 66.02 | -10.4% | -9.6% | -5.1% | -4.5% | 7 |
 | 2026-12-04 | REF | 8k_tender_offer | +0 | -10.0% | +1.1% | $15.7M | 18.20 | 18.02 | 18.04 | -0.9% | +0.1% | -5.1% |  | 7 |
-| 2026-12-04 | RPID | tender_third_party | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
+| 2026-12-04 | RPID | tender_third_party | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
 | 2026-12-04 | SKYX | 8k_reverse_split | -1 | +8.6% | +5.6% | $583k | 0.64 | 0.63 | 0.56 | -11.8% | -10.9% | -5.1% | +5.8% | 7 |
 | 2026-12-04 | SXTP | 8k_reverse_split | -1 | +57.4% | -5.5% | $1.5M | 3.54 | 3.55 | 2.76 | -22.0% | -22.2% | -5.1% | +17.2% | 7 |
 | 2026-12-04 | SYNA | 8k_merger_agreement | +0 | -0.5% | -0.6% | $184.6M | 115.25 | 115.26 | 116.00 | +0.7% | +0.6% | -5.1% |  | 7 |
@@ -2823,7 +2822,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-07 | ADGM | 8k_reverse_split | -1 | +33.1% | +0.6% | $220k | 1.58 | 1.59 | 1.33 | -15.8% | -16.4% | -4.1% | +12.3% | 6 |
 | 2026-12-07 | AGXI | 8k_lock_up | +0 | +123.2% | +513.2% | $775k | 130.00 | 135.00 | 14.50 | -88.8% | -89.3% | -4.1% |  | 6 |
 | 2026-12-07 | ARXS | share_registration | -1 | +6.0% | -7.5% | $40.2M | 51.50 | 51.45 | 54.37 | +5.6% | +5.7% | -4.1% | -9.7% | 6 |
-| 2026-12-07 | BAMGF | registration_effective | -1 | -0.3% | +0.0% | $1k ⚠ | 15.78 | 15.78 | 15.78 | +0.0% | +0.0% | -4.1% | -4.1% | 3 |
+| 2026-12-07 | BAMGF | registration_effective | -1 | -0.3% | +0.0% | $1k ⚠ | 15.78 | 15.78 | 15.78 | +0.0% | +0.0% | -4.1% | -4.1% | 6 |
 | 2026-12-07 | BBAI | delisting | +0 | +11.2% | -5.8% | $38.5M | 1.78 | 1.81 | 1.59 | -10.7% | -12.2% | -4.1% |  | 6 |
 | 2026-12-07 | BCAB | delisting | +0 | +15.9% | -3.8% | $28k ⚠ | 1.54 | 1.54 | 1.38 | -10.3% | -10.4% | -4.1% |  | 6 |
 | 2026-12-07 | BFC | 8k_merger_agreement | +0 | -3.2% | -3.3% | $11.2M | 135.56 | 136.50 | 122.51 | -9.6% | -10.2% | -4.1% |  | 6 |
@@ -2839,8 +2838,8 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-07 | CTGO | activist_13d | +1 | +4.5% | -1.6% | $7.4M | 10.78 | 10.76 | 9.61 | -10.8% | -10.7% | -4.1% | -6.6% | 6 |
 | 2026-12-07 | DAN | 8k_merger_agreement | +0 | -9.8% | -4.1% | $42.0M | 19.67 | 19.97 | 18.70 | -4.9% | -6.4% | -4.1% |  | 6 |
 | 2026-12-07 | DDI | tender_third_party | +0 | +0.7% | +0.7% | $6.5M | 15.76 | 15.72 | 16.17 | +2.6% | +2.9% | -4.1% |  | 6 |
-| 2026-12-07 | ELVG | registration_effective | -1 | +0.0% | +0.0% | $0k ⚠ | 6.30 | 6.30 | 6.30 | +0.0% | +0.0% | -4.1% | -4.1% | 3 |
-| 2026-12-07 | FBLL | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.95 | 9.90 |  | -0.5% | -1.6% |  | 0 |
+| 2026-12-07 | ELVG | registration_effective | -1 | +0.0% | +0.0% | $0k ⚠ | 6.30 | 6.30 | 6.30 | +0.0% | +0.0% | -4.1% | -4.1% | 6 |
+| 2026-12-07 | FBLL | 8k_tender_offer | +0 |  |  |  ⚠ |  | 9.95 | 9.91 |  | -0.4% | -1.6% |  | 1 |
 | 2026-12-07 | FLNA | activist_13d | +1 | +17.1% | +0.0% | $387k | 0.96 | 0.97 | 0.72 | -25.0% | -25.8% | -4.1% | -21.7% | 6 |
 | 2026-12-07 | GOVX | ipo_priced | +0 | +262.9% | -51.1% | $10.8M | 4.06 | 4.01 | 2.50 | -38.4% | -37.7% | -4.1% |  | 6 |
 | 2026-12-07 | GP | registration_effective | -1 | -16.4% | -19.6% | $27.3M | 1.23 | 1.28 | 0.93 | -24.3% | -27.3% | -4.1% | +23.2% | 6 |
@@ -2850,7 +2849,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-07 | INGM | 8k_tender_offer | +0 | -3.2% | -0.0% | $114.0M | 27.05 | 27.28 | 25.19 | -6.9% | -7.7% | -4.1% |  | 6 |
 | 2026-12-07 | LIEN | 8k_merger_agreement | +0 | -2.3% | -0.2% | $407k | 8.50 | 8.55 | 8.53 | +0.3% | -0.2% | -4.1% |  | 6 |
 | 2026-12-07 | LNZA | activist_13d | +1 | -16.2% | -7.0% | $199k | 2.26 | 2.29 | 1.32 | -41.6% | -42.4% | -4.1% | -38.3% | 6 |
-| 2026-12-07 | MHUAF | delisting | +0 | -2.9% | +0.0% | $1k ⚠ | 5.00 | 5.00 | 5.30 | +6.0% | +6.0% | -4.1% |  | 6 |
+| 2026-12-07 | MHUAF | delisting | +0 | -2.9% | +0.0% | $1k ⚠ | 5.00 | 5.00 | 4.62 | -7.6% | -7.6% | -4.1% |  | 7 |
 | 2026-12-07 | MWH | share_registration | -1 | +16.0% | -11.6% | $66.8M | 27.89 | 28.26 | 26.66 | -4.4% | -5.7% | -4.1% | +1.6% | 6 |
 | 2026-12-07 | NAAS | registration_effective | -1 | +6.9% | -5.3% | $27k ⚠ | 1.61 | 1.56 | 1.46 | -9.3% | -6.4% | -4.1% | +2.4% | 6 |
 | 2026-12-07 | OBAI | ipo_priced | +0 | -34.8% | -20.9% | $181k | 0.34 | 0.34 | 0.17 | -50.0% | -50.0% | -4.1% |  | 6 |
@@ -2934,13 +2933,13 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-09 | BV | 8k_tender_offer | +0 | +11.1% | +0.0% | $16.7M | 9.97 | 9.85 | 9.29 | -6.8% | -5.7% | -3.3% |  | 4 |
 | 2026-12-09 | CJMB | 8k_reverse_split | -1 | -17.2% | -2.7% | $1.3M | 0.29 | 0.29 | 0.23 | -20.3% | -20.6% | -3.3% | +17.4% | 4 |
 | 2026-12-09 | CMBMF | delisting | +0 | +100.0% | +0.0% | $0k ⚠ | 0.00 | 0.00 | 0.00 | +50.0% | +50.0% | -3.3% |  | 4 |
-| 2026-12-09 | CMCAF | 8k_merger_agreement | +0 | +0.0% | +0.0% | $87k ⚠ | 13.00 | 13.00 | 12.05 | -7.3% | -7.3% | -3.3% |  | 4 |
+| 2026-12-09 | CMCAF | 8k_merger_agreement | +0 | +0.0% | +0.0% | $87k ⚠ | 13.00 | 13.00 | 13.00 | +0.0% | +0.0% | -3.3% |  | 5 |
 | 2026-12-09 | CMCT | setup_supply_convertible_preferred | +0 | -22.4% | +2.6% | $293k | 4.70 | 4.63 | 4.92 | +4.7% | +6.3% | -3.3% |  | 4 |
 | 2026-12-09 | CRWV | 8k_tender_offer | +0 | -12.1% | +4.6% | $3398.5M | 46.94 | 45.22 | 39.55 | -15.7% | -12.5% | -3.3% |  | 4 |
 | 2026-12-09 | CTOR | 8k_lock_up | +0 | +3.6% | -4.2% | $152k | 0.50 | 0.50 | 0.65 | +29.7% | +29.7% | -3.3% |  | 4 |
 | 2026-12-09 | CYAB | share_registration | -1 | -3.5% | +16.2% | $6.8M | 1.58 | 1.65 | 1.54 | -2.5% | -6.7% | -3.3% | +3.4% | 4 |
 | 2026-12-09 | CYPH | 8k_reverse_split | -1 | -23.2% | +0.7% | $22.5M | 14.00 | 14.00 | 9.36 | -33.1% | -33.1% | -3.3% | +29.9% | 4 |
-| 2026-12-09 | EVF | activist_13d | +1 | -1.0% | +0.6% | $530k | 4.80 | 4.80 | 4.79 | -0.2% | -0.2% | -3.3% | +3.1% | 4 |
+| 2026-12-09 | EVF | activist_13d | +1 | -1.0% | +0.6% | $530k | 4.80 | 4.80 | 4.81 | +0.2% | +0.2% | -3.3% | +3.5% | 5 |
 | 2026-12-09 | FFAI | 8k_reverse_split | -1 | -4.2% | +57.6% | $7.0M | 0.14 | 0.12 | 0.11 | -26.2% | -12.3% | -3.3% | +9.0% | 4 |
 | 2026-12-09 | GPC | 8k_spin_off | +0 | +0.2% | +1.9% | $125.8M | 126.62 | 125.39 | 118.18 | -6.7% | -5.8% | -3.3% |  | 4 |
 | 2026-12-09 | KNOP | 13d_activist | +0 | +6.9% | -2.0% | $1.5M | 10.08 | 10.01 | 9.19 | -8.8% | -8.2% | -3.3% |  | 4 |
@@ -2957,9 +2956,9 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-09 | PPBT | ipo_priced | +0 | -40.1% | -5.7% | $2.4M | 0.83 | 0.82 | 0.64 | -22.5% | -21.6% | -3.3% |  | 4 |
 | 2026-12-09 | PTC | 8k_merger_agreement | +0 | +0.3% | -0.0% | $281.0M | 196.85 | 196.49 | 196.45 | -0.2% | -0.0% | -3.3% |  | 4 |
 | 2026-12-09 | PW | activist_13d | +1 | -15.1% | +6.5% | $68k ⚠ | 2.94 | 3.16 | 3.21 | +9.2% | +1.6% | -3.3% | +4.8% | 4 |
-| 2026-12-09 | RPID | tender_third_party | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
-| 2026-12-09 | RPID | delisting | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
-| 2026-12-09 | RPID | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 1 |
+| 2026-12-09 | RPID | tender_third_party | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
+| 2026-12-09 | RPID | delisting | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
+| 2026-12-09 | RPID | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.75 | 0.75 |  | +0.0% | -3.3% |  | 4 |
 | 2026-12-09 | RWAY | 13d_activist | +0 | -1.1% | +0.5% | $2.7M | 6.24 | 6.24 | 6.22 | -0.3% | -0.3% | -3.3% |  | 4 |
 | 2026-12-09 | SSEA | 8k_merger_agreement | +0 | +0.2% | -0.1% | $11k ⚠ | 10.54 | 10.54 | 10.54 | +0.0% | +0.0% | -3.3% |  | 4 |
 | 2026-12-09 | TISI | insider_cluster | +0 | +1.7% | +1.5% | $742k | 26.39 | 26.50 | 27.58 | +4.5% | +4.1% | -3.3% |  | 4 |
@@ -2970,7 +2969,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-09 | XRN | insider_cluster | +0 | +6.0% | -2.8% | $7.1M | 32.32 | 32.13 | 37.31 | +15.4% | +16.1% | -3.3% |  | 4 |
 | 2026-12-10 | AA | 8k_tender_offer | +0 | -1.4% | -4.2% | $156.9M | 34.96 | 35.50 | 34.59 | -1.1% | -2.6% | -1.1% |  | 3 |
 | 2026-12-10 | ABVC | share_registration | -1 | +6.0% | -3.8% | $48k ⚠ | 1.02 | 1.04 | 1.03 | +1.0% | -1.0% | -1.1% | -0.2% | 3 |
-| 2026-12-10 | ACP | activist_13d | +1 | -1.4% | -0.5% | $4.1M | 16.31 | 16.16 | 16.52 | +1.3% | +2.2% | -1.1% | +3.4% | 3 |
+| 2026-12-10 | ACP | activist_13d | +1 | -1.4% | -0.5% | $4.1M | 16.31 | 16.16 | 16.59 | +1.7% | +2.7% | -1.1% | +3.8% | 4 |
 | 2026-12-10 | ALLR | 8k_reverse_split | -1 | -16.0% | -6.7% | $204k | 0.39 | 0.38 | 0.34 | -12.1% | -9.3% | -1.1% | +8.2% | 3 |
 | 2026-12-10 | AMST | 8k_reverse_split | -1 | -6.1% | +0.2% | $549k | 0.45 | 0.43 | 0.45 | -0.2% | +4.2% | -1.1% | -5.3% | 3 |
 | 2026-12-10 | ATCH | 8k_reverse_split | -1 | +0.0% | +6.2% | $142k ⚠ | 0.05 | 0.05 | 0.05 | -5.9% | -4.0% | -1.1% | +2.9% | 3 |
@@ -2978,20 +2977,20 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-10 | AVX | 8k_reverse_split | -1 | -16.1% | -7.6% | $328k | 2.79 | 2.83 | 2.88 | +3.2% | +1.8% | -1.1% | -2.9% | 3 |
 | 2026-12-10 | BIYA | registration_effective | -1 | -7.9% | +6.8% | $39k ⚠ | 1.25 | 1.21 | 1.89 | +51.2% | +56.2% | -1.1% | -57.3% | 3 |
 | 2026-12-10 | BPAC | merger_vote | +0 | +0.1% | -0.1% | $138k ⚠ | 10.33 | 10.35 | 10.36 | +0.3% | +0.1% | -1.1% |  | 3 |
-| 2026-12-10 | BRKH | 8k_merger_agreement | +0 | +0.6% | -0.5% | $152k | 10.14 | 10.12 | 10.13 | -0.1% | +0.1% | -1.1% |  | 3 |
+| 2026-12-10 | BRKH | 8k_merger_agreement | +0 | +0.6% | -0.5% | $152k | 10.14 | 10.12 | 10.15 | +0.1% | +0.3% | -1.1% |  | 4 |
 | 2026-12-10 | BRNX | registration_effective | -1 | -50.1% | +11.6% | $936k | 0.56 | 0.71 | 0.55 | -2.1% | -23.8% | -1.1% | +22.7% | 3 |
-| 2026-12-10 | BTAIQ | delisting | +0 | -16.7% | +40.0% | $2k ⚠ | 0.01 | 0.00 | 0.00 | -28.6% | +0.0% | -1.1% |  | 3 |
+| 2026-12-10 | BTAIQ | delisting | +0 | -16.7% | +40.0% | $2k ⚠ | 0.01 | 0.00 | 0.00 | -42.9% | -20.0% | -1.1% |  | 4 |
 | 2026-12-10 | CLDX | 8k_reverse_split | -1 | -10.4% | -0.2% | $28.5M | 28.06 | 28.04 | 28.88 | +2.9% | +3.0% | -1.1% | -4.1% | 3 |
 | 2026-12-10 | COCH | 8k_reverse_split | -1 | -1.4% | +0.1% | $166k | 6.95 | 7.06 | 6.85 | -1.5% | -3.0% | -1.1% | +1.9% | 3 |
 | 2026-12-10 | COST | 8k_special_dividend | +0 | -0.8% | -1.4% | $2764.8M | 1066.32 | 1069.44 | 1036.56 | -2.8% | -3.1% | -1.1% |  | 3 |
 | 2026-12-10 | CYPH | setup_supply_atm | +0 | -20.9% | -15.7% | $21.3M | 11.80 | 11.67 | 9.36 | -20.7% | -19.8% | -1.1% |  | 3 |
 | 2026-12-10 | DEI | insider_cluster | +0 | -3.2% | +3.5% | $24.4M | 9.59 | 9.55 | 9.74 | +1.6% | +2.0% | -1.1% |  | 3 |
 | 2026-12-10 | EDVA | 8k_reverse_split | -1 | +1.9% | -3.7% | $212k | 0.15 | 0.15 | 0.15 | -1.3% | +4.1% | -1.1% | -5.2% | 3 |
-| 2026-12-10 | EVF | 13d_activist | +0 | +0.0% | -0.2% | $541k | 4.79 | 4.77 | 4.79 | +0.0% | +0.4% | -1.1% |  | 3 |
+| 2026-12-10 | EVF | 13d_activist | +0 | +0.0% | -0.2% | $541k | 4.79 | 4.77 | 4.81 | +0.4% | +0.8% | -1.1% |  | 4 |
 | 2026-12-10 | EVMN | registration_effective | -1 | -0.5% | -6.6% | $3.6M | 8.18 | 7.76 | 7.90 | -3.4% | +1.8% | -1.1% | -2.9% | 3 |
 | 2026-12-10 | FISN | registration_effective | -1 | +1.0% | -14.1% | $2.3M | 3.36 | 3.32 | 4.00 | +19.1% | +20.5% | -1.1% | -21.6% | 3 |
-| 2026-12-10 | FSCO | 8k_merger_agreement | +0 | -2.7% | -1.2% | $5.4M | 4.97 | 4.92 | 4.63 | -6.8% | -5.9% | -1.1% |  | 3 |
-| 2026-12-10 | FSSL | 8k_merger_agreement | +0 | -2.4% | -1.3% | $3.2M | 11.60 | 11.83 | 11.40 | -1.7% | -3.6% | -1.1% |  | 3 |
+| 2026-12-10 | FSCO | 8k_merger_agreement | +0 | -2.7% | -1.2% | $5.4M | 4.97 | 4.92 | 4.62 | -7.0% | -6.1% | -1.1% |  | 4 |
+| 2026-12-10 | FSSL | 8k_merger_agreement | +0 | -2.4% | -1.3% | $3.2M | 11.60 | 11.83 | 11.45 | -1.3% | -3.2% | -1.1% |  | 4 |
 | 2026-12-10 | GOVX | 8k_reverse_split | -1 | -11.2% | -16.8% | $11.1M | 3.02 | 2.90 | 2.50 | -17.2% | -13.8% | -1.1% | +12.7% | 3 |
 | 2026-12-10 | GPUS | tender_issuer_buyback | +1 | -6.7% | -14.3% | $1.6M | 0.12 | 0.12 | 0.12 | +0.0% | +0.0% | -1.1% | +1.1% | 3 |
 | 2026-12-10 | HPQ | 8k_tender_offer | +0 | -2.1% | -5.7% | $439.8M | 29.35 | 29.09 | 27.52 | -6.2% | -5.4% | -1.1% |  | 3 |
@@ -3004,18 +3003,18 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-10 | OBAI | 8k_spin_off | +0 | -37.0% | -29.4% | $195k | 0.24 | 0.17 | 0.17 | -29.2% | +0.0% | -1.1% |  | 3 |
 | 2026-12-10 | ORA | 8k_tender_offer | +0 | -7.2% | -1.6% | $85.5M | 80.54 | 82.00 | 85.05 | +5.6% | +3.7% | -1.1% |  | 3 |
 | 2026-12-10 | ORI | 8k_special_dividend | +0 | -2.1% | -2.2% | $48.9M | 38.56 | 38.51 | 38.07 | +2.6% | +2.8% | -1.1% |  | 3 |
-| 2026-12-10 | ORISF | delisting | +0 | -26.1% | +12.9% | $0k ⚠ | 0.07 | 0.06 | 0.07 | -2.3% | +10.3% | -1.1% |  | 3 |
+| 2026-12-10 | ORISF | delisting | +0 | -26.1% | +12.9% | $0k ⚠ | 0.07 | 0.06 | 0.06 | -11.4% | +0.0% | -1.1% |  | 4 |
 | 2026-12-10 | OXBR | 8k_reverse_split | -1 | -22.5% | +2.6% | $1.6M | 0.63 | 0.61 | 0.50 | -20.9% | -17.5% | -1.1% | +16.4% | 3 |
 | 2026-12-10 | PBFS | 8k_merger_agreement | +0 | -0.4% | -0.5% | $298k | 17.60 | 17.51 | 17.22 | -2.2% | -1.7% | -1.1% |  | 3 |
 | 2026-12-10 | PCSA | 8k_reverse_split | -1 | -8.7% | +14.0% | $60k ⚠ | 16.11 | 16.02 | 16.51 | +2.5% | +3.1% | -1.1% | -4.2% | 3 |
-| 2026-12-10 | PLNH | 8k_merger_agreement | +0 | -13.1% | +0.0% | $26k ⚠ | 0.07 | 0.07 | 0.08 | +13.7% | +23.9% | -1.1% |  | 3 |
+| 2026-12-10 | PLNH | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 0.07 | 0.08 |  | +16.4% | -1.6% |  | 0 |
 | 2026-12-10 | PRFX | activist_13d | +1 | -4.4% | -4.6% | $234k | 1.25 | 1.21 | 1.14 | -8.8% | -5.8% | -1.1% | -4.7% | 3 |
 | 2026-12-10 | PRTH | merger_vote | +0 | +0.1% | +0.0% | $3.5M | 7.94 | 7.94 | 7.93 | -0.1% | -0.1% | -1.1% |  | 3 |
 | 2026-12-10 | PWCM | 8k_reverse_split | -1 | -12.1% | -1.8% | $373k | 0.28 | 0.26 | 0.32 | +17.3% | +24.5% | -1.1% | -25.6% | 3 |
-| 2026-12-10 | RACV | activist_13d | +1 | +0.9% | -0.7% | $994k | 10.35 | 10.38 | 10.35 | +0.0% | -0.3% | -1.1% | +0.8% | 3 |
-| 2026-12-10 | RACV | 8k_tender_offer | +0 | +0.9% | -0.7% | $994k | 10.35 | 10.38 | 10.35 | +0.0% | -0.3% | -1.1% |  | 3 |
-| 2026-12-10 | RITE | 8k_reverse_split | -1 | +3.3% | -6.5% | $24k ⚠ | 0.00 | 0.00 | 0.00 | -24.1% | -21.4% | -1.1% | +20.3% | 0 |
-| 2026-12-10 | RNAQ | 8k_tender_offer | +0 | +0.0% | +0.5% | $301k | 10.05 | 10.07 | 10.08 | +0.3% | +0.1% | -1.1% |  | 3 |
+| 2026-12-10 | RACV | activist_13d | +1 | +0.9% | -0.7% | $994k | 10.35 | 10.38 | 10.40 | +0.5% | +0.2% | -1.1% | +1.3% | 4 |
+| 2026-12-10 | RACV | 8k_tender_offer | +0 | +0.9% | -0.7% | $994k | 10.35 | 10.38 | 10.40 | +0.5% | +0.2% | -1.1% |  | 4 |
+| 2026-12-10 | RITE | 8k_reverse_split | -1 | +3.3% | -6.5% | $24k ⚠ | 0.00 | 0.00 | 0.00 | -17.2% | -14.3% | -1.1% | +13.2% | 3 |
+| 2026-12-10 | RNAQ | 8k_tender_offer | +0 | +0.0% | +0.5% | $301k | 10.05 | 10.07 | 10.08 | +0.3% | +0.1% | -1.1% |  | 4 |
 | 2026-12-10 | RVSB | 13d_activist | +0 | -5.1% | -1.5% | $360k | 6.11 | 6.14 | 6.08 | -0.5% | -1.0% | -1.1% |  | 3 |
 | 2026-12-10 | RVSN | registration_effective | -1 | -12.2% | -3.9% | $34k ⚠ | 1.48 | 1.48 | 1.36 | -8.4% | -8.4% | -1.1% | +7.3% | 3 |
 | 2026-12-10 | RXO | merger_vote | +0 | +0.9% | -1.8% | $112.8M | 28.99 | 29.11 | 29.25 | +0.9% | +0.5% | -1.1% |  | 3 |
@@ -3033,7 +3032,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-11 | BFLR | 8k_reverse_split | -1 | -77.8% | +25.0% | $2.7M | 0.00 | 0.00 | 0.00 | -20.0% | -20.0% | -1.6% | +18.4% | 0 |
 | 2026-12-11 | BLNK | 8k_reverse_split | -1 | -19.7% | -10.3% | $805k | 5.38 | 5.29 | 4.36 | -19.0% | -17.6% | -1.6% | +16.0% | 0 |
 | 2026-12-11 | BPAC | 8k_merger_agreement | +0 | +0.0% | +0.3% | $163k | 10.36 | 10.34 | 10.36 | +0.0% | +0.2% | -1.6% |  | 0 |
-| 2026-12-11 | BUKS | 8k_reverse_split | -1 | -0.2% | -10.3% | $465k | 4.63 | 4.58 | 4.49 | -3.0% | -2.0% | -1.6% | +0.4% | 0 |
+| 2026-12-11 | BUKS | 8k_reverse_split | -1 | -0.2% | -10.3% | $465k | 4.63 | 4.58 | 4.26 | -8.0% | -7.0% | -1.6% | +5.4% | 1 |
 | 2026-12-11 | BWIN | 8k_merger_agreement | +0 | -0.3% | +0.3% | $31.1M | 32.23 | 32.22 | 32.24 | +0.0% | +0.1% | -1.6% |  | 0 |
 | 2026-12-11 | CELU | 8k_reverse_split | -1 | -14.8% | -2.6% | $101k ⚠ | 0.57 | 0.56 | 0.53 | -6.7% | -4.8% | -1.6% | +3.3% | 0 |
 | 2026-12-11 | CIRC | 8k_reverse_split | -1 | -45.5% | +0.0% | $15.1M | 0.28 | 0.30 | 0.29 | +0.7% | -3.7% | -1.6% | +2.1% | 0 |
@@ -3042,7 +3041,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-11 | FIZZ | 8k_special_dividend | +0 | +4.0% | -11.2% | $12.8M | 35.19 | 35.59 | 34.75 | -1.2% | -2.4% | -1.6% |  | 0 |
 | 2026-12-11 | FLEX | 8k_spin_off | +0 | -16.9% | +6.4% | $357.3M | 70.91 | 70.81 | 71.54 | +0.9% | +1.0% | -1.6% |  | 0 |
 | 2026-12-11 | FLUX | 8k_strategic_review | +1 | -15.5% | +12.7% | $31k ⚠ | 0.24 | 0.23 | 0.22 | -9.6% | -6.9% | -1.6% | -5.3% | 0 |
-| 2026-12-11 | FULC | 8k_merger_agreement | +0 | +0.3% | +0.3% | $7.7M | 3.89 | 3.90 | 3.87 | -0.5% | -0.8% | -1.6% |  | 0 |
+| 2026-12-11 | FULC | 8k_merger_agreement | +0 |  |  |  ⚠ |  | 3.90 | 3.87 |  | -0.8% | -1.6% |  | 0 |
 | 2026-12-11 | GLED | 8k_merger_agreement | +0 | +0.9% | -1.0% | $7k ⚠ | 10.11 | 10.11 | 10.11 | +0.0% | +0.0% | -1.6% |  | 0 |
 | 2026-12-11 | GLNG | activist_13d | +1 | +6.9% | -1.3% | $74.7M | 42.90 | 42.83 | 42.42 | -1.1% | -1.0% | -1.6% | +0.6% | 0 |
 | 2026-12-11 | GNLN | 8k_strategic_review | +1 | -9.7% | +137.1% | $8.1M | 1.15 | 1.94 | 2.07 | +80.0% | +6.7% | -1.6% | +8.3% | 0 |
@@ -3050,9 +3049,10 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-11 | IMNN | 8k_reverse_split | -1 | -11.8% | +3.3% | $193k | 0.31 | 0.32 | 0.31 | +0.0% | -3.1% | -1.6% | +1.6% | 0 |
 | 2026-12-11 | IP | 8k_spin_off | +0 | -8.2% | +2.7% | $257.1M | 30.31 | 30.63 | 30.56 | +0.8% | -0.2% | -1.6% |  | 0 |
 | 2026-12-11 | KAPA | 8k_reverse_split | -1 | -31.9% | +7.4% | $801k | 0.32 | 0.37 | 0.25 | -23.1% | -33.2% | -1.6% | +31.7% | 0 |
-| 2026-12-11 | LESLQ | delisting | +0 | +0.0% | +0.0% | $6k ⚠ | 0.03 | 0.02 | 0.02 | -4.0% | +9.1% | -1.6% |  | 0 |
+| 2026-12-11 | LESLQ | delisting | +0 | +0.0% | +0.0% | $6k ⚠ | 0.03 | 0.02 | 0.02 | -11.6% | +0.5% | -1.6% |  | 1 |
 | 2026-12-11 | LFT | 8k_reverse_split | -1 | -13.3% | -0.3% | $117k ⚠ | 3.11 | 3.11 | 3.06 | -1.6% | -1.6% | -1.6% | +0.1% | 0 |
 | 2026-12-11 | MBX | 8k_tender_offer | +0 | +36.6% | -4.9% | $79.9M | 78.91 | 79.24 | 80.33 | +1.8% | +1.4% | -1.6% |  | 0 |
+| 2026-12-11 | MITI | 8k_spin_off | +0 |  | +15.4% | $5k ⚠ | 0.00 | 0.00 | 0.00 | +1.3% | +16.9% | -1.6% |  | 0 |
 | 2026-12-11 | MTTN | 8k_reverse_split | -1 | +0.0% | +0.0% | $8k ⚠ | 3.55 | 3.55 | 3.55 | +0.0% | +0.0% | -1.6% | -1.6% | 0 |
 | 2026-12-11 | MTVA | 8k_lock_up | +0 | -20.7% | +0.0% | $53k ⚠ | 0.75 | 0.82 | 0.67 | -10.8% | -17.9% | -1.6% |  | 0 |
 | 2026-12-11 | MYPS | tender_issuer_buyback | +1 | +3.3% | +10.8% | $499k | 5.97 | 5.93 | 5.75 | -3.7% | -3.0% | -1.6% | -1.5% | 0 |
@@ -3067,7 +3067,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-11 | RANI | 8k_lock_up | +0 | -12.9% | +0.2% | $919k | 0.62 | 0.64 | 0.59 | -5.5% | -7.8% | -1.6% |  | 0 |
 | 2026-12-11 | SES | 8k_reverse_split | -1 | -38.4% | -11.9% | $7.6M | 0.31 | 0.33 | 0.36 | +15.1% | +9.1% | -1.6% | -10.7% | 0 |
 | 2026-12-11 | SOBR | delisting | +0 | -12.5% | +9.5% | $0k ⚠ | 0.02 | 0.02 | 0.03 | +30.4% | +42.9% | -1.6% |  | 0 |
-| 2026-12-11 | SPKLF | delisting | +0 | +2.3% | -0.4% | $48k ⚠ | 11.77 | 11.90 | 11.77 | +0.0% | -1.1% | -1.6% |  | 0 |
+| 2026-12-11 | SPKLF | delisting | +0 | +2.3% | -0.4% | $48k ⚠ | 11.77 | 11.90 | 11.75 | -0.1% | -1.3% | -1.6% |  | 1 |
 | 2026-12-11 | TMS | delisting | +0 | -4.9% | -1.1% | $803k | 3.44 | 3.46 | 3.61 | +4.9% | +4.3% | -1.6% |  | 0 |
 | 2026-12-11 | TNYA | 8k_reverse_split | -1 | -14.4% | -2.1% | $1.1M | 0.32 | 0.32 | 0.31 | -3.7% | -2.2% | -1.6% | +0.6% | 0 |
 | 2026-12-11 | WELL | 8k_merger_agreement | +0 | +0.0% | +0.2% | $723.4M | 251.32 | 253.01 | 253.83 | +1.0% | +0.3% | -1.6% |  | 0 |
@@ -3077,7 +3077,7 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-13 | ATRA | setup_supply_atm | +0 | +1.3% | +4.5% | $300k | 8.12 | 8.10 | 8.36 | +3.0% | +3.2% | -1.6% |  | 0 |
 | 2026-12-13 | BKV | insider_cluster | +0 | -40.3% | +3.6% | $37.6M | 11.39 | 11.38 | 11.11 | -2.5% | -2.4% | -1.6% |  | 0 |
 | 2026-12-13 | CLF | insider_cluster | +0 | -5.3% | -3.9% | $183.4M | 10.42 | 10.38 | 10.14 | -2.7% | -2.3% | -1.6% |  | 0 |
-| 2026-12-13 | FSSL | merger_arb | +0 | -1.7% | -2.2% | $3.4M | 11.34 | 11.26 | 11.40 | +0.5% | +1.2% | -1.6% |  | 0 |
+| 2026-12-13 | FSSL | merger_arb | +0 | -1.7% | -2.2% | $3.4M | 11.34 | 11.26 | 11.45 | +1.0% | +1.7% | -1.6% |  | 1 |
 | 2026-12-13 | GNLN | idea_catalyst | +0 | -9.7% | +137.1% | $8.1M | 1.15 | 1.94 | 2.07 | +80.0% | +6.7% | -1.6% |  | 0 |
 | 2026-12-13 | GRDX | setup_supply_resale | +0 | -7.6% | +3.1% | $530k | 3.36 | 3.20 | 3.31 | -1.5% | +3.4% | -1.6% |  | 0 |
 | 2026-12-13 | JSPR | setup_supply_resale | +0 | -27.0% | -0.8% | $465k | 11.69 | 11.69 | 10.84 | -7.3% | -7.3% | -1.6% |  | 0 |
@@ -3094,11 +3094,14 @@ Entry = next session's open after the item was found. Control = IWM over the sam
 | 2026-12-13 | UEC | insider_cluster | +0 | -21.6% | +2.2% | $71.2M | 5.16 | 5.27 | 5.37 | +4.1% | +1.9% | -1.6% |  | 0 |
 | 2026-12-13 | UTI | holder_buying | +0 | +3.5% | +3.9% | $30.6M | 21.94 | 22.10 | 24.86 | +13.3% | +12.5% | -1.6% |  | 0 |
 | 2026-12-13 | XRN | 8k_merger_agreement | +0 | -3.7% | +9.1% | $7.7M | 35.09 | 35.00 | 37.31 | +6.3% | +6.6% | -1.6% |  | 0 |
+| 2026-12-14 | FBLL | 8k_tender_offer | +0 |  |  | $2.1M | 9.90 | 9.90 | 9.91 | +0.1% | +0.1% |  |  | 0 |
+| 2026-12-14 | TLWR | 8k_tender_offer | +0 | -13.4% | +1.2% | $476k | 9.10 | 9.10 | 9.43 | +3.6% | +3.7% |  |  | 0 |
+| 2026-12-14 | VREOF | 8k_merger_agreement | +0 | -6.9% | +14.0% | $164k | 5.55 | 5.60 | 6.23 | +12.2% | +11.2% |  |  | 0 |
 
-## Pending (88): enter at the next session open
+## Pending (149): enter at the next session open
 
-ACA, ACVA, AES, AIXC, ALIS, ATKR, BIPC, BNT, BOW, BWOW, BZH, CBZ, CCO, CCXI, DEVSF, DV, DYNC, ELME, GBTG, HZO, IAE, IBO, IHD, IPFX, IPXG, ITGR, IVHI, JATT, KTF, KVUE, LAB, LGMK, LXFR, LXP, MITI, NATH, NWE, OGN, OMEX, PERF, QRVO, RAMP, ROKU, SNUS-PI, SSTI, TECH, TWO-PC, UTZ, VAL, WALD, WEAV, WSKEF
+ACA, ACCH, ACVA, AES, AGTX, AIXC, ALDFF, ALIS, APVO, ARCT, ASCBF, ATKR, ATLC, AXNX, BARK, BBDC, BCSF, BHR, BIPC, BKR, BNT, BOW, BWOW, BZH, CBNK, CBZ, CCO, CCXI, CHRN, CIVB, DASH, DEVSF, DJT, DNTH, DSX, DV, DYNC, ELME, ENSC, EVRL, FFAI, FLEX, GBTG, GOAI, HOWL, HZO, IAE, IBO, IHD, INR, INSM, IPFX, IPXG, ISPC, ITGR, IVHI, JACS, JATT, KTF, KVUE, LAB, LENZ, LGMK, LXFR, LXP, MYPS, NANO, NATH, NEN, NWCL, NWE, OGN, OMEX, OSS, PERF, PERI, PLNH, QNT, QRVO, QTEX, RAMP, RFL, ROKU, RWT, SEER, SEI, SLXN, SMDS, SMHI, SNUS-PI, SPWH, SSTI, STEM, SWRD, TECH, TMQ, TRMK, TWO-PC, USAR, UTZ, VAL, WALD, WAMFF, WEAV, WHF, WSKEF, XPRO, ZBH
 
-## No price data (42): delisted, units/warrants or bad symbol
+## No price data (45): delisted, units/warrants or bad symbol
 
-ABGC, ADVI, AICP, APCD, AXM, BCRP, BDI, BIAI, BLFS, BWMN, COLA, CORE, CPTKW, EUEV, GBCS, GOTV, HFG, ILXP, KUBE, NCL, NIAA, ODRS, OPAY, PGIM, RFX, SGST, SLP, STWI, TDSPRV, TEGO, TZIC, VACI, VTAK, WBD, ZEC, ZENO
+ABGC, ADVI, AICP, APCD, AXM, BCRP, BDI, BIAI, BLFS, BWMN, COLA, CORE, CPTKW, EUEV, GBCS, GOTV, HFG, ILXP, KUBE, LIS, NCL, NIAA, ODRS, OPAY, PGIM, RFX, SGST, SLP, STWI, TDSPRV, TEGO, TZIC, VACI, VTAK, WBD, ZEC, ZENO

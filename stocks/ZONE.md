@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md))
-- **Latest price:** $2.44 (2026-12-14, ledger) · 1d +1.2%, 5d +12.4%, 20d -32.2% (market context, 2026-12-14)
+- **Latest price:** $2.30 (2026-12-15, market context) · 1d -5.7%, 5d -15.8%, 20d -27.0% (market context, 2026-12-15)
 - **Since first found:** **-57.2%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -50.3% vs IWM -7.5% = **-42.8 pts** vs IWM; direction -1 → excess +42.8% (45 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ZONE +12.4% 5d vs peer median -2.2%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: ZONE -15.8% 5d vs peer median -2.8%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 24 Feb 2027: ZONE: T027 deadline (Jacob Field 9.48%; UP call #20)
   - Fri 2 Apr 2027: ZONE: $100M Texas project contribution due (if unpaid, only its project interest is diluted)

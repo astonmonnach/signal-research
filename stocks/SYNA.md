@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $116.00 (2026-12-14, ledger) · 1d -0.5%, 5d +0.6%, 20d -1.8% (market context, 2026-12-14)
+- **Latest price:** $116.57 (2026-12-15, market context) · 1d +0.5%, 5d +0.7%, 20d -0.8% (market context, 2026-12-15)
 - **Since first found:** **-2.6%** (found 2026-10-08 via `merger_vote` at $119.08). From the next open $119.95: -3.3% vs IWM -6.2% = **+2.9 pts** vs IWM; direction 0, tracked only (66 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.6% vs peer median -4.6%). Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: peer median -6.7% 5d vs SYNA +0.7%; peers moved, it didn't. Peer groups: SIC 3674 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `4` 14 Dec
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `144` ×2 11 Dec, `4` ×4 10 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `144` ×2 9 Dec
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **SYNA**: CEO sold 37,240 at $116.00 (no plan box; shares from 280G-accelerated restricted stock). Dismissed. ([triage](../watch/digests/2026-12-09-triage.md)) · Filings: `4` 8 Dec, `144` 8 Dec

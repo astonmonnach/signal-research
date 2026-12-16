@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $56.92 (2026-12-14, ledger)
+- **Latest price:** $57.02 (2026-12-15, market context) · 1d +0.2%, 5d -0.2%, 20d -0.6% (market context, 2026-12-15)
 - **Since first found:** **+3.0%** (found 2026-10-15 via `linked_peer` at $55.25). From the next open $54.49: +4.5% vs IWM -5.3% = **+9.8 pts** vs IWM; direction 0, tracked only (59 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** missed_peer_move: peer median -8.1% 5d vs RKLB -0.2%; peers moved, it didn't. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys’ Global Direct-to-Device and Advanced… (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html))
 - **[2026-11-27](../scans/2026-11-27.md#press-releases)**: Press: MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/27/3411054/0/en/mission-success-rocket-lab-launches-101st-electron-mission.html))
 - **[2026-11-14](../scans/2026-11-14.md#press-releases)**: Press: Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/14/3403041/0/en/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone.html))
 - **[2026-11-13](../scans/2026-11-13.md#press-releases)**: Press: Rocket Lab To Launch Milestone 100th Electron Rocket This Week (GlobeNewswire, published Thu 12 Nov) ([release](https://www.globenewswire.com/news-release/2026/11/12/3402322/0/en/rocket-lab-to-launch-milestone-100th-electron-rocket-this-week.html))

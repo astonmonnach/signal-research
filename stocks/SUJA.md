@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $6.93 (2026-12-14, ledger) · 1d +6.7%, 5d +25.9%, 20d -1.6% (market context, 2026-12-14)
+- **Latest price:** $7.40 (2026-12-15, market context) · 1d +6.8%, 5d +39.1%, 20d +12.1% (market context, 2026-12-15)
 - **Since first found:** **+6.8%** (found 2026-12-13 via `going_private` at $6.49). From the next open $6.52: +6.3% vs IWM -1.6% = **+7.8 pts** vs IWM; direction 0, tracked only (0 days)
-- **Peers / sympathy:** solo_move: SUJA +25.9% 5d vs peer median -4.1%; peers didn't move with it. Peer groups: SIC 2080 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: SUJA +39.1% 5d vs peer median -4.2%; peers didn't move with it. Peer groups: SIC 2080 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

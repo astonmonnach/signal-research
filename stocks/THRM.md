@@ -103,10 +103,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_merger` logged 2026-09-29 (watchlist thread (X 29 Sep)); `insider_cluster` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $26.99 (2026-12-14, ledger) · 1d -0.1%, 5d -3.8%, 20d -7.2% (market context, 2026-12-14)
+- **Latest price:** $26.25 (2026-12-15, market context) · 1d -2.7%, 5d -3.4%, 20d -8.0% (market context, 2026-12-15)
 - **Since first found:** **-14.3%** (found 2026-09-29 via `idea_merger` at $33.92). From the next open $34.08: -14.7% vs IWM -6.9% = **-7.9 pts** vs IWM; direction 0, tracked only (75 days). Includes +$2.07 cash (special_dividend)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -3.8% vs peer median -5.5%). Peer groups: auto parts (6), SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -3.4% vs peer median -6.6%). Peer groups: auto parts (6), SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

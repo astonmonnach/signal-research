@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md)); `value_gap` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md)); `merger_cvr` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $4.56 (2026-12-14, ledger) · 1d -1.3%, 5d +10.7%, 20d +13.7% (market context, 2026-12-14)
+- **Latest price:** $4.53 (2026-12-15, market context) · 1d -0.7%, 5d +14.7%, 20d +14.4% (market context, 2026-12-15)
 - **Since first found:** **+6.8%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: +4.8% vs IWM -6.9% = **+11.8 pts** vs IWM; direction +1 → excess +11.8% (47 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ARTV +10.7% 5d vs peer median -4.9%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: ARTV +14.7% 5d vs peer median -4.3%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 25 Jan 2027: ARTV: about $200M first cash dividend due to be declared by about this date (within 45 days of 11 Dec, subject to board approval; T018)
   - Fri 10 Sep 2027: ARTV: outside date of the Pinnacle Medicines reverse merger (closing expected H1 2027; T018)
@@ -19,6 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` 14 Dec
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1817241/000134682426000310/0001346824-26-000310-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **ARTV (watchlist, T018).** The 8-K came at 06:47 on 11 Dec. ARTV does a reverse merger into Pinnacle Medicines, and Artiva holders keep… ([triage](../watch/digests/2026-12-13-triage.md)) · Press: $HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Artiva Biotherapeutics, Inc.… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/13/3420376/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-artiva-biotherapeutics-inc-nasdaq-artv.html)) · Logged as `merger_cvr` (direction 0): Reverse merger into Pinnacle Medicines plus about $240M of cash dividends and a CVR; $1M fee; value $4.64-5.04 plus CVR vs $4.62 before UK withholding (arith); +17.6% on 11 Dec; tracked, no call (T018); source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `DEFA14A` ×2 11 Dec, `425` ×2 11 Dec, `8-K` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (2. ARTV: the merger agreement landed inside our range, and UK tax takes the gap away) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: Artiva Biotherapeutics and Pinnacle Medicines Announce Merger Agreement to Advance a Pipeline of Oral… (GlobeNewswire, published Fri 11 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/11/3419805/0/en/artiva-biotherapeutics-and-pinnacle-medicines-announce-merger-agreement-to-advance-a-pipeline-of-oral-macrocyclic-peptide-medicines-for-chronic-diseases.html))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, strategic alternatives, reverse stock split, lock-up, tender offer" (8k merger agreement) (5d before -5.8%, found day +17.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1817241/000119312526493831/d521596d8k.htm))

@@ -86,9 +86,9 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-30 (watchlist)
-- **Latest price:** $98.34 (2026-12-14, ledger) · 1d -0.1%, 5d -9.6%, 20d -11.9% (market context, 2026-12-14)
+- **Latest price:** $101.34 (2026-12-15, market context) · 1d +3.0%, 5d -11.2%, 20d -3.5% (market context, 2026-12-15)
 - **Since first found:** **-49.1%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -49.1% vs IWM -5.9% = **-43.1 pts** vs IWM; direction 0, tracked only (74 days)
-- **Peers / sympathy:** no flag (self 5d -9.6% vs peer median -7.0%). Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -11.2% vs peer median -9.2%). Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

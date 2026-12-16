@@ -8,6 +8,7 @@ _Deep dive pending._
 - **Tracked because:** `strategic_placement` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
 - **Latest price:** $8.99 (2026-12-14, ledger)
 - **Since first found:** **+12.8%** (found 2026-11-17 via `strategic_placement` at $7.97). From the next open $8.00: +12.4% vs IWM -2.7% = **+15.1 pts** vs IWM; direction 0, tracked only (26 days)
+  - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 31 May 2027: ARCT: Meiji license deadline; otherwise ARCT refunds about $11.1M of Meiji premium
@@ -17,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -4.6%, found day +0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1768224/999999999526003797/9999999995-26-003797-index.htm))
 - **[2026-11-25](../scans/2026-11-25.md#press-releases)**: Press: Arcturus Therapeutics to Present at Citi’s 2026 Global Healthcare Conference (Business Wire) ([release](http://www.businesswire.com/news/home/20261125087160/en/Arcturus-Therapeutics-to-Present-at-Citi%E2%80%99s-2026-Global-Healthcare-Conference/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1768224/000119312526467309/0001193125-26-467309-index.htm))
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **ARCT**: Meiji bought 2,466,395 shares for $50.0M, an 80% premium to the 30-day average; half the premium is refundable by 31 May 2027; 9.9%… ([triage](../watch/digests/2026-11-17-triage.md)) · Logged as `strategic_placement` (direction 0): Meiji bought 2,466,395 shares for $50.0M (80% premium to the 30-day average, about $20.27); half the premium refundable by 31 May 2027; 9.9% standstill; stock faded to $7.91; tracked; source: daily research 17 Nov (research/daily/2026-11-17.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 17 Nov 2026 (3. ARCT: a partner paid 2.6 times the price, and the stock gave it back) ([note](../research/daily/2026-11-17.md))
@@ -29,3 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for ARCT ([rules](../ledger/RULES.md)): 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-17 | `strategic_placement` | 0 | -12.4% | -4.1% | $6.8M | $7.97 | $8.00 | $8.99 | +12.8% | +12.4% | -2.7% |  | 26 | live |
+| 2026-12-14 | `registration_effective` | -1 | -4.6% | +0.6% | $4.8M | $8.99 |  | $8.99 |  |  |  |  |  | pending |

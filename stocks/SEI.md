@@ -8,7 +8,7 @@ _Deep dive pending._
 - **Tracked because:** `insider_cluster` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
 - **Latest price:** $59.85 (2026-12-14, ledger)
 - **Since first found:** **-1.8%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: -3.3% vs IWM -4.1% = **+0.8 pts** vs IWM; direction 0, tracked only (27 days)
-  - 1 more ledger row: see Performance since found
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -16.0%, found day -2.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000119312526495951/d151076dex993.htm))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000162828026076231/0001628280-26-076231-index.htm))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1697500/000162828026076084/0001628280-26-076084-index.htm))
 - **[2026-11-21](../scans/2026-11-21.md#triage-notes)**: Triage: **SEI**: Co-CEO 5,000 at $53.78, Chairman 4,000 at $53.11, President 3,000 at $53.25 on 20 Nov (no plan box), the day it fell 11%. Tracked. ([triage](../watch/digests/2026-11-21-triage.md)) · Logged as `insider_cluster` (direction 0): Co-CEO, Chairman and President bought 12,000 at $53.11-53.78 on 20 Nov (no plan box), the day it fell 11%; tracked; source: daily research 21 Nov (research/daily/2026-11-21.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sat 21 Nov 2026 (- **Holders:** BKD's Carronade 13D (board, portfolio, REIT conversion; already on Reuters; about $2.1B).…) ([note](../research/daily/2026-11-21.md))
@@ -33,3 +34,4 @@ Every [ledger](../ledger/LEDGER.md) row for SEI ([rules](../ledger/RULES.md)): f
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $59.85 | -1.8% | -3.3% | -4.1% |  | 27 | live |
 | 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $59.85 | +9.5% | -3.8% | -1.9% |  | 21 | live |
+| 2026-12-14 | `8k_merger_agreement` | 0 | -16.0% | -2.0% | $147.8M | $59.85 |  | $59.85 |  |  |  |  |  | pending |

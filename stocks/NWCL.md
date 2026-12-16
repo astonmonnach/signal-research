@@ -8,7 +8,7 @@ _Deep dive pending._
 - **Tracked because:** `registration_effective` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
 - **Latest price:** $2.26 (2026-12-14, ledger)
 - **Since first found:** **-52.4%** (found 2026-10-19 via `registration_effective` at $4.75). From the next open $4.80: -52.9% vs IWM -3.9% = **-49.0 pts** vs IWM; direction -1 → excess +49.0% (55 days)
-  - 1 more ledger row: see Performance since found
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sat 20 Mar 2027: NWCL: 180-day lock-up ends on 162.9M de-SPAC shares (my arithmetic)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -22.3%, found day +8.1%) ([filing](https://www.sec.gov/Archives/edgar/data/2131813/999999999526003801/9999999995-26-003801-index.htm))
 - **[2026-11-11](../scans/2026-11-11.md)**: Research: Research: Wed 11 Nov 2026 (- **Linked names:** AMRC (customer: the Aberdeen Proving Ground selection; AMRC +23.0% on 10 Nov on its own…) ([note](../research/daily/2026-11-11.md))
 - **[2026-11-02](../scans/2026-11-02.md#press-releases)**: Press: newcleo Completes Acquisition of Bonifait Pesage, Bringing Nuclear-Grade Scales In-House (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/02/3393143/0/en/newcleo-completes-acquisition-of-bonifait-pesage-bringing-nuclear-grade-scales-in-house.html))
 - **[2026-10-20](../scans/2026-10-20.md#new-setups)**: Logged as `registration_effective` (direction 0): resale F-1 effective: 71% of shares registered, PIPE at $10 now 52% underwater; -19% on 19 Oct; AVOID; source: daily research 20 Oct (research/daily/2026-10-20.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 20 Oct 2026 (- **AVOID:** NWCL (71% of shares registered, PIPE 52% under water, -19%), AIAI (equity line as big as the…) ([note](../research/daily/2026-10-20.md))
@@ -32,3 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for NWCL ([rules](../ledger/RULES.md)): 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-10-19 | `registration_effective` | -1 | -21.3% | -19.2% | $2.1M | $4.75 | $4.80 | $2.26 | -52.4% | -52.9% | -3.9% | +49.0% | 55 | live |
 | 2026-10-20 | `registration_effective` | 0 | -35.5% | -9.9% | $2.0M | $4.28 | $4.50 | $2.26 | -47.2% | -49.8% | -5.8% |  | 54 | live |
+| 2026-12-14 | `registration_effective` | -1 | -22.3% | +8.1% | $1.7M | $2.26 |  | $2.26 |  |  |  |  |  | pending |

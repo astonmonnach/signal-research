@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $1.51 (2026-12-14, ledger) · 1d -4.4%, 5d -19.7%, 20d -16.1% (market context, 2026-12-14)
+- **Latest price:** $1.43 (2026-12-15, market context) · 1d -5.3%, 5d -16.9%, 20d -26.7% (market context, 2026-12-15)
 - **Since first found:** **-26.3%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: -23.0% vs IWM -1.2% = **-21.8 pts** vs IWM; direction +1 → excess -21.8% (20 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: MNTS -19.7% 5d vs peer median -3.1%; peers didn't move with it. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: MNTS -16.9% 5d vs peer median -5.6%; peers didn't move with it. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 23 Feb 2027: MNTS: T026 deadline (Burkle OA3 10.6%; wrong on a close below $1.86)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

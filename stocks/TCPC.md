@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md)); `holder_13d` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `activist_13d` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $4.03 (2026-12-14, ledger) · 1d +1.3%, 5d -1.0%, 20d -1.9% (market context, 2026-12-14)
+- **Latest price:** $3.95 (2026-12-15, market context) · 1d -2.0%, 5d -1.5%, 20d -3.4% (market context, 2026-12-15)
 - **Since first found:** **-1.2%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -1.2% vs IWM -3.9% = **+2.6 pts** vs IWM; direction +1 → excess +2.6% (60 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 17 Dec 2026: TCPC: record date for the $0.17 dividend (UK holders withheld)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `4` 14 Dec
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1370755/000151028126000541/0001510281-26-000541-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **TCPC** (10 Dec, $1,364,046, and 11 Dec, $1,463,337): Saba, the activist 13D filer, bought on 9 and 10 Dec. TF1 fails (under $5). Tracked. ([triage](../watch/digests/2026-12-13-triage.md)) · Triage: **TCPC.** Saba's 13D/A No.4: 11.08% after buying 1,228,876 shares on 7-10 Dec. Item 4 is unchanged, and it is a BDC. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `activist_13d` (direction 0): Saba 11.08% after buying 1,228,876 shares on 7-10 Dec; Item 4 unchanged; BDC, probably not UK-buyable; note; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `4` ×2 11 Dec, `SCHEDULE 13D/A` ×2 10 Dec, `4` ×2 10 Dec
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1370755/000151028126000537/0001510281-26-000537-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1370755/000151028126000530/0001510281-26-000530-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1370755/000106299326006481/0001062993-26-006481-index.htm)) · Research: Research: Thu 10 Dec 2026 (- **EVF:** Saba's first 13D (5.86%) on a closed-end fund at about a 13.5% discount (arith). Same pattern as…) ([note](../research/daily/2026-12-10.md))

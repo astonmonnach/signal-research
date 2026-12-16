@@ -12,12 +12,14 @@ _Deep dive pending._
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 31 Dec 2026: MEDS: public DOWN call #24 ends (20 trading days)
+  - Mon 4 Jan 2027: MEDS: holder approval to issue past the 19.99% cap takes effect (about; DOWN call #24)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md)**: Research: Research: Tue 15 Dec 2026 (3. MEDS (call #24): the cap comes off about 4 Jan) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-09](../scans/2026-12-09.md)**: Research: Research: Wed 9 Dec 2026 (- **Register:** 36 new rows and 16 updates (494 active). The takeable new names are UROY, GLOO, CMCT, INDP…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "at-the-market, sales agreement" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226055851/form8-k.htm))
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **MEDS** (#24): $2M licence fee to REBOOT. ([triage](../watch/digests/2026-12-03-triage.md)) · Research: Research: Thu 3 Dec 2026 (- **MEDS (#24, entered today):** a 2 Dec 8-K licence from REBOOT Health AI with "an aggregate nonrefundable…) ([note](../research/daily/2026-12-03.md))

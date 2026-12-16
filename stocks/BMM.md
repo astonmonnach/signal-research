@@ -6,16 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `strategic_placement` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.30 (2026-12-14, ledger) · 1d -7.4%, 5d -14.5%, 20d -25.1% (market context, 2026-12-14)
+- **Latest price:** $2.21 (2026-12-15, market context) · 1d -3.7%, 5d -14.8%, 20d -28.2% (market context, 2026-12-15)
 - **Since first found:** **-46.5%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -46.9% vs IWM -5.8% = **-41.1 pts** vs IWM; direction 0, tracked only (54 days)
-- **Peers / sympathy:** no flag (self 5d -14.5% vs peer median -7.3%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-14)
-- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
+- **Peers / sympathy:** no flag (self 5d -14.8% vs peer median -8.3%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Tue 22 Dec 2026: BMM: C$30M bought-deal placement at $3.00 expected to close (supply)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **BMM (watchlist):** C$30M bought deal at $3.00, closing about 22 Dec. Supply. ([triage](../watch/digests/2026-12-15-triage.md)) · Filings: `6-K` 15 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `6-K` 3 Dec
 - **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: Blue Moon Reports Multiple Assays from Bulk Samples at Apex, Initial Positive Ore Sorting Results and… (PR Newswire, published Thu 3 Dec) ([release](https://www.prnewswire.com/news-releases/blue-moon-reports-multiple-assays-from-bulk-samples-at-apex-initial-positive-ore-sorting-results-and-provides-project-update-302957322.html))
 - **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Blue Moon Completes Sale of Blue Moon Norway to ACG Metals Limited and Sale of Nye Sulitjelma Gruver AS to… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/blue-moon-completes-sale-of-blue-moon-norway-to-acg-metals-limited-and-sale-of-nye-sulitjelma-gruver-as-to-vms-explorations-as-302954691.html)) · Filings: `6-K` 2 Dec

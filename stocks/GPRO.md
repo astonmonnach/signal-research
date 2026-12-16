@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md)); `merger_arb` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md)); `merger_arb` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md)); `8k_merger_agreement` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.465 (2026-12-14, ledger) · 1d -2.7%, 5d -7.0%, 20d -26.5% (market context, 2026-12-14)
+- **Latest price:** $0.460 (2026-12-15, market context) · 1d -1.1%, 5d -8.7%, 20d -24.8% (market context, 2026-12-15)
 - **Since first found:** **-55.7%** (found 2026-10-16 via `8k_merger_agreement` at $1.05). From the next open $1.12: -58.7% vs IWM -4.0% = **-54.7 pts** vs IWM; direction 0, tracked only (56 days)
   - 9 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -7.0% vs peer median +5.0%). Peer groups: SIC 3861 (3) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: GPRO -8.7% 5d vs peer median +1.6%; peers didn't move with it. Peer groups: SIC 3861 (3) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 4 Jan 2027: GPRO: special meeting on the takeover; cash part now expected about $0.99 after the working-capital adjustment (was $1.14) plus 0.1 share; commitment letter lapses 31 Dec unless extended
   - Wed 31 Mar 2027: GPRO: outside date for the $1.14 cash plus stock takeover, moved from 31 Dec 2026 by Amendment No. 1 (6 Nov; buyer still needs its commitment letter extended)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `8-K/A` 14 Dec
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: : meeting 4 Jan 2027; the cash part is now expected to be about $0.99 after the working-capital adjustment (was $1.14) plus 0.1 share; the financing… ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `8k_merger_agreement` (direction 0): Proxy: cash now about $0.99, meeting 4 Jan 2027; under $1; tracked; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `DEFM14A` 3 Dec · Research: Research: Tue 8 Dec 2026 (- **Deals:** GPRO's proxy now expects about $0.99 of cash, not $1.14, plus 0.1 share; meeting 4 Jan. MYPS's…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: merger vote (`DEFM14A`) (5d before +2.2%, found day -1.9%) ([filing](https://www.sec.gov/Archives/edgar/data/1500435/000162828026077117/0001628280-26-077117-index.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: GPRO deadline (no filing yet). TRMD moved to 9 Dec (same entry, corrected). BMBL HSR (no filing). WORX and NIVF calls end at the close. ([triage](../watch/digests/2026-11-25-triage.md)) · Calendar: GPRO: deadline to extend Midtown commitment letter to 31 Mar 2027, or minimum liquidity becomes $25M tested daily (cash $33.5M at 30 Sep) ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Wed 25 Nov 2026 (- GPRO: no 8-K on the 25 Nov commitment deadline yet; $0.495 against the $1.14 deal.) ([note](../research/daily/2026-11-25.md))

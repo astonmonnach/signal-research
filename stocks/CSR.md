@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-08 (daily research 8 Oct (research/daily/2026-10-08.md))
-- **Latest price:** $57.52 (2026-12-14, ledger) · 1d +3.8%, 5d +1.2%, 20d +1.0% (market context, 2026-12-14)
+- **Latest price:** $57.73 (2026-12-15, market context) · 1d +0.4%, 5d +1.5%, 20d +2.0% (market context, 2026-12-15)
 - **Since first found:** **+5.7%** (found 2026-10-07 via `merger_vote` at $54.42). From the next open $54.37: +5.8% vs IWM -5.6% = **+11.4 pts** vs IWM; direction 0, tracked only (67 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.2% vs peer median -2.0%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d +1.5% vs peer median -0.9%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

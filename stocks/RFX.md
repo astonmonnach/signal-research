@@ -11,6 +11,7 @@ _Deep dive pending._
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: RFX: CMA Phase 1 decision deadline on FirstCash's 675p Ramsdens takeover (T031)
+  - Mon 31 May 2027: RFX: long-stop date of FirstCash's 675p Ramsdens takeover (T031)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline

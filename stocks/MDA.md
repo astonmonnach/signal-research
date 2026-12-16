@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $29.65 (2026-12-14, ledger) · 1d -3.0%, 5d -3.7%, 20d +2.6% (market context, 2026-12-14)
+- **Latest price:** $29.69 (2026-12-15, market context) · 1d +0.1%, 5d -5.6%, 20d +6.2% (market context, 2026-12-15)
 - **Since first found:** **+7.5%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +9.3% vs IWM -3.9% = **+13.2 pts** vs IWM; direction +1 → excess +13.2% (60 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -3.7% vs peer median -4.6%). Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -5.6% vs peer median -8.1%). Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 31 Aug 2027: MDA: latest end of the hedging period on CSG's cash-settled swap
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

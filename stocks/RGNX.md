@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.93 (2026-12-14, ledger)
+- **Latest price:** $6.95 (2026-12-15, market context) · 1d +0.3%, 5d +4.3%, 20d -5.0% (market context, 2026-12-15)
 - **Since first found:** **-9.1%** (found 2026-11-06 via `setup_supply_atm` at $7.62). From the next open $7.77: -10.8% vs IWM -6.0% = **-4.9 pts** vs IWM; direction 0, tracked only (35 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** no flag (self 5d +4.3% vs peer median -4.3%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: REGENXBIO Strengthens Board of Directors with Appointment of Christine Mikail (PR Newswire, published Mon 14 Dec) ([release](https://www.prnewswire.com/news-releases/regenxbio-strengthens-board-of-directors-with-appointment-of-christine-mikail-302966973.html))
 - **[2026-11-06](../scans/2026-11-06.md#new-setups)**: Logged as `setup_supply_atm` (direction 0): Mechanical new going concern plus ATM in use; binary Q4 readout; register only; source: daily research 6 Nov (research/daily/2026-11-06.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 6 Nov 2026 (- **RGNX:** a new going-concern line, but only because the 12-month test window now reaches Q4 2027; the…) ([note](../research/daily/2026-11-06.md))
 - **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1590877/000119312526448581/rgnx-20260930.htm))
 

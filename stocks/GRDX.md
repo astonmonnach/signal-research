@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_resale` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.31 (2026-12-14, ledger) · 1d -1.5%, 5d -2.6%, 20d -11.5% (market context, 2026-12-14)
+- **Latest price:** $3.21 (2026-12-15, market context) · 1d -3.0%, 5d -5.3%, 20d -2.7% (market context, 2026-12-15)
 - **Since first found:** **-28.5%** (found 2026-10-20 via `registration_effective` at $4.63). From the next open $4.55: -27.2% vs IWM -5.8% = **-21.5 pts** vs IWM; direction -1 → excess +21.5% (54 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -2.6% vs peer median -4.6%). Peer groups: SIC 4931 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -5.3% vs peer median -4.3%). Peer groups: SIC 4931 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 19 Jan 2027: GRDX: annual meeting; the share exchange then gives the Sellers about 55.3% and Sigma9 35.2% fully diluted (AVOID register)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md)**: Research: Research: Tue 15 Dec 2026 (**Headline:** Monday's filings had two hard numbers and no new public call. Bass Pro's owner agreed to buy…) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 11 Dec, `8-K` 11 Dec, `SCHEDULE 13G/A` 8 Dec; +32 older (Jul – Dec 2026) first picked up
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **GRDX: candidate #1.** The 8-K came after Friday's close (Item 4.01): its auditor MGO "had resigned, effective immediately", and no successor is… ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `setup_supply_resale` (direction 0): Auditor MGO resigned after the 11 Dec close; $239,834 cash and an $11.0M working-capital deficit at 30 Sep; effective resale of 9,908,766 shares (88%, arith); warrants in the money; $3.36, $339k a day. AVOID; offered as possible public DOWN #25 (his call: the 19 Jan vote gives the Sellers 55.3%); source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (1. GRDX: the auditor quit, cash was $240k, and the resale shares equal 88% of the stock) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: 8-K trigger phrase "going concern: ".scope or accounting principles, except that each such report contained an explanatory paragraph regarding substantial doubt about the Company’s ability to continue as a going concern"; auditor change (Item 4.01)" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm)) · Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1604191/000110465926136652/0001104659-26-136652-index.htm))

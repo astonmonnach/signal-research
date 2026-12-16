@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $5.08 (2026-12-14, ledger) · 1d -0.8%, 5d -6.1%, 20d -11.2% (market context, 2026-12-14)
+- **Latest price:** $5.10 (2026-12-15, market context) · 1d +0.4%, 5d -5.2%, 20d -11.2% (market context, 2026-12-15)
 - **Since first found:** **+18.1%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +18.1% vs IWM -5.8% = **+23.9 pts** vs IWM; direction 0, tracked only (54 days)
-- **Peers / sympathy:** solo_move: DIBS -6.1% 5d vs peer median -1.9%; peers didn't move with it. Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -5.2% vs peer median -4.3%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `144` 14 Dec
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `144` ×2 11 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` ×3 10 Dec
 - **[2026-11-17](../scans/2026-11-17.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 16 Nov

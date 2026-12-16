@@ -101,10 +101,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $4.78 (2026-12-14, ledger) · 1d -4.4%, 5d -9.1%, 20d -15.4% (market context, 2026-12-14)
+- **Latest price:** $4.64 (2026-12-15, market context) · 1d -2.9%, 5d -8.3%, 20d -12.4% (market context, 2026-12-15)
 - **Since first found:** **-41.4%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -41.4% vs IWM -6.9% = **-34.5 pts** vs IWM; direction +1 → excess -34.5% (76 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
   - Wed 31 Mar 2027: RYAM: company targets the end of its strategic review in Q1 2027 (was a Q4 2026 'clear path forward')

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md)); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `8k_merger_agreement` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $37.31 (2026-12-14, ledger) · 1d +6.3%, 5d +12.0%, 20d +39.3% (market context, 2026-12-14)
+- **Latest price:** $38.23 (2026-12-15, market context) · 1d +2.5%, 5d +15.0%, 20d +44.8% (market context, 2026-12-15)
 - **Since first found:** **+18.0%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +19.4% vs IWM -8.1% = **+27.4 pts** vs IWM; direction -1 → excess -27.4% (39 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: XRN +12.0% 5d vs peer median -2.0%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: XRN +15.0% 5d vs peer median -0.9%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 29 Jan 2027: XRN: Phase 1 ($1,080,750,000) of the medical office sale to a TPG affiliate expected to close; new dividend rate due (T036)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

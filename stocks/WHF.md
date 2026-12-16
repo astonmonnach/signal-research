@@ -88,20 +88,21 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.28 (2026-12-14, ledger) · 1d -2.1%, 5d -1.0%, 20d +0.2% (market context, 2026-12-14)
+- **Latest price:** $8.28 (2026-12-15, market context) · 1d +0.0%, 5d +0.1%, 20d +2.0% (market context, 2026-12-15)
 - **Since first found:** **+18.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +19.1% vs IWM -6.9% = **+26.0 pts** vs IWM; direction +1 → excess +26.0% (76 days)
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-14)
+  - 1 more ledger row: see Performance since found
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 15 Dec 2026: WHF: $75M 4.000% notes due (T003)
-  - Tue 15 Dec 2026: WHF: redeems 100% of its $34.5M notes
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
+  - Mon 1 Mar 2027: WHF: Macquarie bridge facility matures (T003 expired 15 Dec)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage, dismissed: UTI awards; WHF fidelity-bond 40-17G; NXTC listing certificate. ([triage](../watch/digests/2026-12-14-triage.md))
+- **[2026-12-15](../scans/2026-12-15.md)**: Calendar: WHF: $75M 4.000% notes due (T003) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: WHF: redeems 100% of its $34.5M notes ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 15 Dec 2026 (- **WHF:** T003 expired with no sale and only a bridge loan.) ([note](../research/daily/2026-12-15.md))
+- **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before +3.5%, found day -2.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1552198/000135445726001193/0001354457-26-001193-index.htm)) · Triage, dismissed: UTI awards; WHF fidelity-bond 40-17G; NXTC listing certificate. ([triage](../watch/digests/2026-12-14-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `8-K` 7 Dec
 - **[2026-12-04](../scans/2026-12-04.md)**: Calendar: WHF: $10M 5.375% notes due (T003; no refinancing announced yet) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-01](../scans/2026-12-01.md)**: Calendar: WHF: $85M notes mature in December, check refinancing ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
@@ -126,3 +127,4 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.28 | +18.8% | +19.1% | -6.9% | +26.0% | 76 | live |
+| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 |  | $8.28 |  |  |  |  |  | pending |

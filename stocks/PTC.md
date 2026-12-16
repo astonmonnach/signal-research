@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md)); `merger_arb` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $196.45 (2026-12-14, ledger) · 1d +0.1%, 5d +0.2%, 20d +0.2% (market context, 2026-12-14)
+- **Latest price:** $196.30 (2026-12-15, market context) · 1d -0.1%, 5d -0.3%, 20d -0.0% (market context, 2026-12-15)
 - **Since first found:** **+2.2%** (found 2026-10-05 via `8k_merger_agreement` at $192.26). From the next open $193.00: +1.8% vs IWM -8.3% = **+10.1 pts** vs IWM; direction 0, tracked only (69 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.2% vs peer median -4.8%). Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** missed_peer_move: peer median -8.0% 5d vs PTC -0.3%; peers moved, it didn't. Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 17 Dec 2026: PTC: vote on Schneider $205 cash (11am ET); HSR, CFIUS and foreign approvals; closing by Q3 2027
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

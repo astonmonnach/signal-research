@@ -79,10 +79,10 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $90.75 (2026-12-14, ledger) · 1d -1.9%, 5d -6.1%, 20d -9.0% (market context, 2026-12-14)
+- **Latest price:** $90.46 (2026-12-15, market context) · 1d -0.3%, 5d -4.6%, 20d -8.7% (market context, 2026-12-15)
 - **Since first found:** **+19.9%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +19.4% vs IWM -6.9% = **+26.3 pts** vs IWM; direction +1 → excess +26.3% (76 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CHDN -6.1% 5d vs peer median +1.2%; peers didn't move with it. Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: CHDN -4.6% 5d vs peer median -1.5%; peers didn't move with it. Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

@@ -89,10 +89,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-29 (watchlist thread (X 29 Sep)); `supply_effective` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `insider_buy` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $11.46 (2026-12-14, ledger) · 1d +2.1%, 5d -7.4%, 20d -7.0% (market context, 2026-12-14)
+- **Latest price:** $11.38 (2026-12-15, market context) · 1d -0.7%, 5d -10.8%, 20d -1.8% (market context, 2026-12-15)
 - **Since first found:** **-40.6%** (found 2026-09-28 via `share_registration` at $19.28). From the next open $18.87: -39.3% vs IWM -6.9% = **-32.4 pts** vs IWM; direction -1 → excess +32.4% (76 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -7.4% vs peer median -6.8%). Peer groups: oilfield equipment (5), SIC 3533 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** no flag (self 5d -10.8% vs peer median -9.2%). Peer groups: oilfield equipment (5), SIC 3533 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

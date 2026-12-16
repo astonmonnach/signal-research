@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $11.98 (2026-12-14, ledger) · 1d -3.7%, 5d +27.6%, 20d +2.3% (market context, 2026-12-14)
+- **Latest price:** $12.02 (2026-12-15, market context) · 1d +0.3%, 5d +27.3%, 20d +11.7% (market context, 2026-12-15)
 - **Since first found:** **-6.5%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -8.1% vs IWM -3.9% = **-4.3 pts** vs IWM; direction 0, tracked only (60 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: PED +27.6% 5d vs peer median -7.7%; peers didn't move with it | missed_peer_move: peer median -7.7% 5d vs PED +27.6%; peers moved, it didn't. Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** solo_move: PED +27.3% 5d vs peer median -10.0%; peers didn't move with it | missed_peer_move: peer median -10.0% 5d vs PED +27.3%; peers moved, it didn't. Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

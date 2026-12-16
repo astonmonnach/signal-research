@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_merger_agreement` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $5.19 (2026-12-14, ledger) · 1d -1.7%, 5d +40.3%, 20d +28.8% (market context, 2026-12-14)
+- **Latest price:** $5.20 (2026-12-15, market context) · 1d +0.2%, 5d +44.0%, 20d +32.3% (market context, 2026-12-15)
 - **Since first found:** **+0.6%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.4% vs IWM -3.3% = **+4.6 pts** vs IWM; direction 0, tracked only (4 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NUS +40.3% 5d vs peer median -2.3%; peers didn't move with it. Peer groups: SIC 5122 (5) ([market context](../watch/context/latest.json), 2026-12-14)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NUS +44.0% 5d vs peer median -3.3%; peers didn't move with it. Peer groups: SIC 5122 (6) ([market context](../watch/context/latest.json), 2026-12-15)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
