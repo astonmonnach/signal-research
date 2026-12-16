@@ -117,10 +117,10 @@ signal_date,run_utc,late,ticker,name,signal,price_at_run,volume_so_far,avg20_vol
 2026-12-12,10:17,True,ACIU,AC Immune SA Common Stock,S2,1.9976,4760594,517455,9.2,588325,,,,,,,,open
 2026-12-12,10:17,True,CYPH,Cypherpunk Technologies Inc. Common Stock,S2,1.175,10186565,1326865,7.68,20663394,2026-12-11,0.1,,,,,,open
 2026-12-12,10:17,True,CYPH,Cypherpunk Technologies Inc. Common Stock,S1,1.175,10186565,1326865,7.68,20663394,2026-12-11,0.1,,,,,,open
-2026-12-15,14:48,False,SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,S2,1.38,5040841,664540,7.59,417547,,,,,,,,open
-2026-12-15,14:48,False,STI,Solidion Technology Inc. Common Stock,S2,2.93,3553847,298605,11.9,268675,,,,,,,,open
-2026-12-15,14:48,False,XLAB,Exascale Labs Holdings Inc. Class A Common Stock,S2,2.4,11564778,1556130,7.43,1140086,,,,,,,,open
-2026-12-15,14:48,False,YMAT,J-Star Holding Co. Ltd. Class A Ordinary Shares,S2,2.19,6830849,873281,7.82,344655,2026-12-07,0.1,,,,,,open
-2026-12-15,14:48,False,YMAT,J-Star Holding Co. Ltd. Class A Ordinary Shares,S1,2.19,6830849,873281,7.82,344655,2026-12-07,0.1,,,,,,open
+2026-12-15,14:48,False,SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,S2,1.38,5040841,664540,7.59,417547,,,2.68,2.66,2026-12-16,-0.007463,-0.027463,filled
+2026-12-15,14:48,False,STI,Solidion Technology Inc. Common Stock,S2,2.93,3553847,298605,11.9,268675,,,2.69,2.7451,2026-12-16,0.020483,0.000483,filled
+2026-12-15,14:48,False,XLAB,Exascale Labs Holdings Inc. Class A Common Stock,S2,2.4,11564778,1556130,7.43,1140086,,,2.19,2.09,2026-12-16,-0.045662,-0.065662,filled
+2026-12-15,14:48,False,YMAT,J-Star Holding Co. Ltd. Class A Ordinary Shares,S2,2.19,6830849,873281,7.82,344655,2026-12-07,0.1,1.82,2.22,2026-12-16,0.21978,0.19978,filled
+2026-12-15,14:48,False,YMAT,J-Star Holding Co. Ltd. Class A Ordinary Shares,S1,2.19,6830849,873281,7.82,344655,2026-12-07,0.1,1.82,2.22,2026-12-16,0.21978,0.19978,filled
 2026-12-16,08:59,True,ADAG,Adagene Inc. American Depositary Shares,S2,1.2,9295349,853620,10.89,1066177,,,,,,,,open
 2026-12-16,08:59,True,SPWH,Sportsman's Warehouse Holdings Inc. Common Stock,S2,2.67,19039036,701930,27.12,417547,,,,,,,,open
