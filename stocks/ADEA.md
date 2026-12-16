@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $15.99 (2026-12-14, ledger)
-- **Since first found:** **+2.9%** (found 2026-12-08 via `insider_cluster` at $15.54). From the next open $15.45: +3.5% vs IWM -3.5% = **+7.0 pts** vs IWM; direction 0, tracked only (5 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $16.37 (2026-12-16, ledger) · 1d +1.5%, 5d +4.7%, 20d +11.1% (market context, 2026-12-16)
+- **Since first found:** **+5.3%** (found 2026-12-08 via `insider_cluster` at $15.54). From the next open $15.45: +6.0% vs IWM -4.9% = **+10.8 pts** vs IWM; direction 0, tracked only (7 days)
+- **Peers / sympathy:** missed_peer_move: peer median -5.8% 5d vs ADEA +4.7%; peers moved, it didn't. Peer groups: SIC 4841 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Adeia Renews Multi-Year IP License Agreement with Verizon (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422550/0/en/adeia-renews-multi-year-ip-license-agreement-with-verizon.html))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **ADEA**: two directors, $261k. TF1 fails. Tracked, no call. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `insider_cluster` (direction 0): Two directors $261k; TF1 fail; tracked, no call; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **Tracked insider buys that fail TF1:** FIVN (CEO $1.5M, missed on 1 Dec, already +13.9%), KRT (CEO…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for ADEA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_cluster` | 0 | -5.0% | +2.8% | $20.3M | $15.54 | $15.45 | $15.99 | +2.9% | +3.5% | -3.5% |  | 5 | live |
+| 2026-12-08 | `insider_cluster` | 0 | -5.0% | +2.8% | $20.3M | $15.54 | $15.45 | $16.37 | +5.3% | +6.0% | -4.9% |  | 7 | live |

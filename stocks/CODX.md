@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_resale` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.849 (2026-12-14, ledger)
-- **Since first found:** **-79.4%** (found 2026-11-19 via `8k_reverse_split` at $4.12). From the next open $3.50: -75.7% vs IWM -0.9% = **-74.8 pts** vs IWM; direction -1 → excess +74.8% (24 days)
+- **Latest price:** $0.587 (2026-12-16, ledger) · 1d -13.2%, 5d -56.8%, 20d -88.0% (market context, 2026-12-16)
+- **Since first found:** **-85.8%** (found 2026-11-19 via `8k_reverse_split` at $4.12). From the next open $3.50: -83.2% vs IWM -2.3% = **-81.0 pts** vs IWM; direction -1 → excess +81.0% (26 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** solo_move: CODX -56.8% 5d vs peer median -0.1%; peers didn't move with it. Peer groups: SIC 3841 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Co-Diagnostics to Participate in Virtual Fireside Chat on December 16, 2026 (PR Newswire) ([release](https://www.prnewswire.com/news-releases/co-diagnostics-to-participate-in-virtual-fireside-chat-on-december-16-2026-302968652.html))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **CODX:** the ATM was raised to $30M and the stock fell 44% to $0.755. ([triage](../watch/digests/2026-12-13-triage.md)) · Research: Research: Sun 13 Dec 2026 (- **ATRA, JSPR, PROK, CODX, FISN:** register updates; see the triage.) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1692415/000149315226056118/0001493152-26-056118-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **CODX**: the resale of 39.6M conversion shares (3.0x the shares) went effective 2 Dec; now takeable at $1.18. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `setup_supply_convertible_resale` (direction 0): Resale of 39.6M conversion shares effective 2 Dec; register only (tiny company, already -38%); source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (**Headline:** A catch-up run covering the Thursday 3 Dec and Friday 4 Dec filings. There is no new public…) ([note](../research/daily/2026-12-08.md))
@@ -34,7 +35,7 @@ Every [ledger](../ledger/LEDGER.md) row for CODX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `8k_reverse_split` | -1 | -28.8% | -16.7% | $1.7M | $4.12 | $3.50 | $0.849 | -79.4% | -75.7% | -0.9% | +74.8% | 24 | live |
-| 2026-11-20 | `8k_reverse_split` | -1 | -38.9% | -21.2% | $1.7M | $3.25 | $3.35 | $0.849 | -73.9% | -74.7% | -1.9% | +72.7% | 21 | live |
-| 2026-12-03 | `registration_effective` | -1 | -55.6% | -6.9% | $2.0M | $1.63 | $1.64 | $0.849 | -47.9% | -48.2% | -5.8% | +42.4% | 10 | live |
-| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -44.9% | -2.5% | $1.7M | $1.15 | $2.68 | $0.849 | -26.2% | -68.3% | -3.5% |  | 5 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -28.8% | -16.7% | $1.7M | $4.12 | $3.50 | $0.587 | -85.8% | -83.2% | -2.3% | +81.0% | 26 | live |
+| 2026-11-20 | `8k_reverse_split` | -1 | -38.9% | -21.2% | $1.7M | $3.25 | $3.35 | $0.587 | -82.0% | -82.5% | -3.3% | +79.2% | 23 | live |
+| 2026-12-03 | `registration_effective` | -1 | -55.6% | -6.9% | $2.0M | $1.63 | $1.64 | $0.587 | -64.0% | -64.2% | -7.1% | +57.1% | 12 | live |
+| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -44.9% | -2.5% | $1.7M | $1.15 | $2.68 | $0.587 | -49.0% | -78.1% | -4.9% |  | 7 | live |

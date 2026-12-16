@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $0.980 (2026-12-14, ledger)
-- **Since first found:** **-76.2%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -76.4% vs IWM -5.5% = **-70.9 pts** vs IWM; direction -1 → excess +70.9% (49 days)
+- **Latest price:** $0.591 (2026-12-16, ledger)
+- **Since first found:** **-85.6%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -85.8% vs IWM -6.8% = **-79.0 pts** vs IWM; direction -1 → excess +79.0% (51 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -36,6 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $0.980 | -76.2% | -76.4% | -5.5% | +70.9% | 49 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $0.980 | -74.7% | -74.9% | -6.1% |  | 48 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $0.980 | -36.0% | -20.0% | -5.2% | +14.8% | 12 | live |
+| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $0.591 | -85.6% | -85.8% | -6.8% | +79.0% | 51 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $0.591 | -84.7% | -84.9% | -7.4% |  | 50 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $0.591 | -61.4% | -51.8% | -6.5% | +45.2% | 14 | live |

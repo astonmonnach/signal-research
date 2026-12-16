@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md))
-- **Latest price:** $6.73 (2026-12-14, ledger)
-- **Since first found:** **-7.3%** (found 2026-11-04 via `insider_cluster` at $7.26). From the next open $7.32: -8.1% vs IWM -8.1% = **-0.0 pts** vs IWM; direction 0, tracked only (39 days)
+- **Latest price:** $6.52 (2026-12-16, ledger)
+- **Since first found:** **-10.2%** (found 2026-11-04 via `insider_cluster` at $7.26). From the next open $7.32: -10.9% vs IWM -9.3% = **-1.6 pts** vs IWM; direction 0, tracked only (41 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for TRTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `insider_cluster` | 0 | +8.1% | +6.6% | $11.5M | $7.26 | $7.32 | $6.73 | -7.3% | -8.1% | -8.1% |  | 39 | live |
+| 2026-11-04 | `insider_cluster` | 0 | +8.1% | +6.6% | $11.5M | $7.26 | $7.32 | $6.52 | -10.2% | -10.9% | -9.3% |  | 41 | live |

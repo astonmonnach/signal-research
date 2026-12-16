@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $8.75 (2026-12-14, ledger)
-- **Since first found:** **-46.4%** (found 2026-10-13 via `registration_effective` at $16.31). From the next open $16.00: -45.3% vs IWM -4.5% = **-40.8 pts** vs IWM; direction -1 → excess +40.8% (61 days)
+- **Latest price:** $7.99 (2026-12-16, ledger)
+- **Since first found:** **-51.0%** (found 2026-10-13 via `registration_effective` at $16.31). From the next open $16.00: -50.0% vs IWM -5.8% = **-44.2 pts** vs IWM; direction -1 → excess +44.2% (63 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -35,7 +35,7 @@ Every [ledger](../ledger/LEDGER.md) row for CHRN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -3.9% | -8.8% | $2.4M | $16.31 | $16.00 | $8.75 | -46.4% | -45.3% | -4.5% | +40.8% | 61 | live |
-| 2026-11-18 | `8k_reverse_split` | -1 | -9.7% | -1.7% | $2.2M | $9.57 | $9.62 | $8.75 | -8.6% | -9.0% | -3.8% | +5.3% | 25 | live |
-| 2026-12-08 | `setup_supply_resale` | 0 | +18.3% | -1.0% | $2.7M | $11.25 | $11.00 | $8.75 | -22.2% | -20.4% | -3.5% |  | 5 | live |
-| 2026-12-14 | `registration_effective` | -1 | -28.1% | -1.8% | $3.0M | $8.75 |  | $8.75 |  |  |  |  |  | pending |
+| 2026-10-13 | `registration_effective` | -1 | -3.9% | -8.8% | $2.4M | $16.31 | $16.00 | $7.99 | -51.0% | -50.0% | -5.8% | +44.2% | 63 | live |
+| 2026-11-18 | `8k_reverse_split` | -1 | -9.7% | -1.7% | $2.2M | $9.57 | $9.62 | $7.99 | -16.5% | -16.9% | -5.1% | +11.8% | 27 | live |
+| 2026-12-08 | `setup_supply_resale` | 0 | +18.3% | -1.0% | $2.7M | $11.25 | $11.00 | $7.99 | -28.9% | -27.3% | -4.9% |  | 7 | live |
+| 2026-12-14 | `registration_effective` | -1 | -28.1% | -1.8% | $3.0M | $8.75 | $8.70 | $7.99 | -8.6% | -8.1% | -1.4% | +6.7% | 1 | live |

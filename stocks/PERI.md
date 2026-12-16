@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md)); `merger_arb` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $11.68 (2026-12-14, ledger)
-- **Since first found:** **+3.7%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: +4.2% vs IWM -4.0% = **+8.2 pts** vs IWM; direction 0, tracked only (17 days)
+- **Latest price:** $11.70 (2026-12-16, ledger)
+- **Since first found:** **+3.9%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: +4.4% vs IWM -5.3% = **+9.7 pts** vs IWM; direction 0, tracked only (19 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -35,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for PERI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.68 | +3.7% | +4.2% | -4.0% |  | 17 | live |
-| 2026-12-15 | `merger_arb` | 0 | +0.5% | +3.4% | $11.7M | $11.68 |  | $11.68 |  |  |  |  |  | pending |
+| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.70 | +3.9% | +4.4% | -5.3% |  | 19 | live |
+| 2026-12-15 | `merger_arb` | 0 | +3.3% | -0.1% | $11.0M | $11.67 | $11.66 | $11.70 | +0.3% | +0.3% | +0.1% |  | 0 | live |

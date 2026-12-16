@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $13.83 (2026-12-14, ledger)
-- **Since first found:** **-23.3%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -22.1% vs IWM -7.8% = **-14.3 pts** vs IWM; direction 0, tracked only (33 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $13.89 (2026-12-16, ledger) · 1d +0.6%, 5d -5.7%, 20d -11.6% (market context, 2026-12-16)
+- **Since first found:** **-23.0%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -21.8% vs IWM -9.1% = **-12.7 pts** vs IWM; direction 0, tracked only (35 days)
+- **Peers / sympathy:** missed_peer_move: peer median -12.2% 5d vs ETD -5.7%; peers moved, it didn't. Peer groups: SIC 2511 (2) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Ethan Allen Continues Execution of 100-Day Plan Under New Leadership (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422692/31475/en/ethan-allen-continues-execution-of-100-day-plan-under-new-leadership.html))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039531/0001437749-26-039531-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039265/0001437749-26-039265-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039145/0001437749-26-039145-index.htm))
@@ -29,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for ETD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $13.83 | -23.3% | -22.1% | -7.8% |  | 33 | live |
+| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $13.89 | -23.0% | -21.8% | -9.1% |  | 35 | live |

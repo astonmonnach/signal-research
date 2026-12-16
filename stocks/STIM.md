@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $1.43 (2026-12-14, ledger)
-- **Since first found:** **-41.1%** (found 2026-11-05 via `setup_supply_atm` at $2.43). From the next open $2.46: -41.9% vs IWM -4.1% = **-37.8 pts** vs IWM; direction 0, tracked only (38 days)
+- **Latest price:** $1.52 (2026-12-16, ledger)
+- **Since first found:** **-37.2%** (found 2026-11-05 via `setup_supply_atm` at $2.43). From the next open $2.46: -38.0% vs IWM -5.4% = **-32.6 pts** vs IWM; direction 0, tracked only (40 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for STIM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `setup_supply_atm` | 0 | +19.7% | -10.2% | $2.3M | $2.43 | $2.46 | $1.43 | -41.1% | -41.9% | -4.1% |  | 38 | live |
-| 2026-11-12 | `8k_lock_up` | 0 | -40.1% | -11.7% | $4.1M | $1.43 | $1.21 | $1.43 | +0.0% | +18.2% | -6.5% |  | 31 | live |
+| 2026-11-05 | `setup_supply_atm` | 0 | +19.7% | -10.2% | $2.3M | $2.43 | $2.46 | $1.52 | -37.2% | -38.0% | -5.4% |  | 40 | live |
+| 2026-11-12 | `8k_lock_up` | 0 | -40.1% | -11.7% | $4.1M | $1.43 | $1.21 | $1.52 | +6.6% | +26.0% | -7.7% |  | 33 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md)); `value_gap` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md)); `merger_cvr` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $4.53 (2026-12-15, market context) · 1d -0.7%, 5d +14.7%, 20d +14.4% (market context, 2026-12-15)
-- **Since first found:** **+6.8%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: +4.8% vs IWM -6.9% = **+11.8 pts** vs IWM; direction +1 → excess +11.8% (47 days)
+- **Latest price:** $4.55 (2026-12-16, ledger) · 1d +0.3%, 5d +14.5%, 20d +17.8% (market context, 2026-12-16)
+- **Since first found:** **+6.4%** (found 2026-10-27 via `8k_strategic_review` at $4.27). From the next open $4.35: +4.5% vs IWM -8.2% = **+12.7 pts** vs IWM; direction +1 → excess +12.7% (49 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ARTV +14.7% 5d vs peer median -4.3%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Peers / sympathy:** solo_move: ARTV +14.5% 5d vs peer median -4.5%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 25 Jan 2027: ARTV: about $200M first cash dividend due to be declared by about this date (within 45 days of 11 Dec, subject to board approval; T018)
   - Fri 10 Sep 2027: ARTV: outside date of the Pinnacle Medicines reverse merger (closing expected H1 2027; T018)
@@ -43,9 +43,9 @@ Every [ledger](../ledger/LEDGER.md) row for ARTV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `8k_strategic_review` | +1 | +4.6% | -30.7% | $4.6M | $4.27 | $4.35 | $4.56 | +6.8% | +4.8% | -6.9% | +11.8% | 47 | live |
-| 2026-10-28 | `below_cash` | 0 | -34.9% | +0.1% | $5.1M | $4.28 | $4.22 | $4.56 | +6.7% | +8.1% | -7.6% |  | 46 | live |
-| 2026-11-09 | `8k_strategic_review` | +1 | -1.0% | +1.7% | $5.8M | $4.22 | $4.19 | $4.56 | +8.1% | +8.8% | -6.7% | +15.6% | 34 | live |
-| 2026-11-10 | `value_gap` | 0 | +0.7% | -3.8% | $5.9M | $4.06 | $4.10 | $4.56 | +12.3% | +11.2% | -7.8% |  | 33 | live |
-| 2026-12-11 | `8k_merger_agreement` | 0 | -5.8% | +17.6% | $5.9M | $4.62 | $4.62 | $4.56 | -1.3% | -1.3% | -1.6% |  | 0 | live |
-| 2026-12-13 | `merger_cvr` | 0 | -5.8% | +17.6% | $5.9M | $4.62 | $4.62 | $4.56 | -1.3% | -1.3% | -1.6% |  | 0 | live |
+| 2026-10-27 | `8k_strategic_review` | +1 | +4.6% | -30.7% | $4.6M | $4.27 | $4.35 | $4.55 | +6.4% | +4.5% | -8.2% | +12.7% | 49 | live |
+| 2026-10-28 | `below_cash` | 0 | -34.9% | +0.1% | $5.1M | $4.28 | $4.22 | $4.55 | +6.3% | +7.7% | -8.9% |  | 48 | live |
+| 2026-11-09 | `8k_strategic_review` | +1 | -1.0% | +1.7% | $5.8M | $4.22 | $4.19 | $4.55 | +7.7% | +8.5% | -8.0% | +16.5% | 36 | live |
+| 2026-11-10 | `value_gap` | 0 | +0.7% | -3.8% | $5.9M | $4.06 | $4.10 | $4.55 | +11.9% | +10.8% | -9.1% |  | 35 | live |
+| 2026-12-11 | `8k_merger_agreement` | 0 | -5.8% | +17.6% | $5.9M | $4.62 | $4.62 | $4.55 | -1.6% | -1.6% | -2.9% |  | 2 | live |
+| 2026-12-13 | `merger_cvr` | 0 | -5.8% | +17.6% | $5.9M | $4.62 | $4.62 | $4.55 | -1.6% | -1.6% | -2.9% |  | 2 | live |

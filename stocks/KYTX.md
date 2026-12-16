@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $3.96 (2026-12-14, ledger)
-- **Since first found:** **-32.8%** (found 2026-10-28 via `linked_peer` at $5.89). From the next open $5.91: -33.0% vs IWM -7.6% = **-25.4 pts** vs IWM; direction 0, tracked only (46 days)
+- **Latest price:** $4.86 (2026-12-16, ledger)
+- **Since first found:** **-17.6%** (found 2026-10-28 via `linked_peer` at $5.89). From the next open $5.91: -17.9% vs IWM -8.9% = **-9.0 pts** vs IWM; direction 0, tracked only (48 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for KYTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -6.8% | +4.6% | $5.1M | $5.89 | $5.91 | $3.96 | -32.8% | -33.0% | -7.6% |  | 46 | live |
+| 2026-10-28 | `linked_peer` | 0 | -6.8% | +4.6% | $5.1M | $5.89 | $5.91 | $4.86 | -17.6% | -17.9% | -8.9% |  | 48 | live |

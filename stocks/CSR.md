@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-08 (daily research 8 Oct (research/daily/2026-10-08.md))
-- **Latest price:** $57.73 (2026-12-15, market context) · 1d +0.4%, 5d +1.5%, 20d +2.0% (market context, 2026-12-15)
-- **Since first found:** **+5.7%** (found 2026-10-07 via `merger_vote` at $54.42). From the next open $54.37: +5.8% vs IWM -5.6% = **+11.4 pts** vs IWM; direction 0, tracked only (67 days)
+- **Latest price:** $57.53 (2026-12-16, ledger) · 1d -0.3%, 5d +1.9%, 20d +2.8% (market context, 2026-12-16)
+- **Since first found:** **+5.7%** (found 2026-10-07 via `merger_vote` at $54.42). From the next open $54.37: +5.8% vs IWM -6.9% = **+12.7 pts** vs IWM; direction 0, tracked only (69 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.5% vs peer median -0.9%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Peers / sympathy:** no flag (self 5d +1.9% vs peer median -1.7%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -33,7 +33,7 @@ Every [ledger](../ledger/LEDGER.md) row for CSR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 | `merger_vote` | 0 | +0.6% | -1.9% | $19.2M | $54.42 | $54.37 | $57.52 | +5.7% | +5.8% | -5.6% |  | 67 | live |
-| 2026-10-08 | `merger_arb` | 0 | +0.0% | +0.9% | $18.4M | $54.91 | $55.52 | $57.52 | +4.8% | +3.6% | -6.2% |  | 66 | live |
-| 2026-11-02 | `8k_strategic_review` | +1 | +2.6% | +1.2% | $12.6M | $59.17 | $59.90 | $57.52 | -2.8% | -4.0% | -6.8% | +2.8% | 41 | live |
-| 2026-11-10 | `8k_merger_agreement` | 0 | -2.8% | -0.6% | $12.0M | $57.17 | $56.52 | $57.52 | +0.6% | +1.8% | -7.8% |  | 33 | live |
+| 2026-10-07 | `merger_vote` | 0 | +0.6% | -1.9% | $19.2M | $54.42 | $54.37 | $57.53 | +5.7% | +5.8% | -6.9% |  | 69 | live |
+| 2026-10-08 | `merger_arb` | 0 | +0.0% | +0.9% | $18.4M | $54.91 | $55.52 | $57.53 | +4.8% | +3.6% | -7.5% |  | 68 | live |
+| 2026-11-02 | `8k_strategic_review` | +1 | +2.6% | +1.2% | $12.6M | $59.17 | $59.90 | $57.53 | -2.8% | -4.0% | -8.0% | +4.1% | 43 | live |
+| 2026-11-10 | `8k_merger_agreement` | 0 | -2.8% | -0.6% | $12.0M | $57.17 | $56.52 | $57.53 | +0.6% | +1.8% | -9.1% |  | 35 | live |

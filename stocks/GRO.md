@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $1.40 (2026-12-14, ledger)
-- **Since first found:** **-13.0%** (found 2026-11-05 via `setup_supply_eloc` at $1.61). From the next open $1.61: -13.0% vs IWM -4.1% = **-9.0 pts** vs IWM; direction 0, tracked only (38 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $1.37 (2026-12-16, ledger) · 1d +5.8%, 5d -11.9%, 20d -5.9% (market context, 2026-12-16)
+- **Since first found:** **-15.2%** (found 2026-11-05 via `setup_supply_eloc` at $1.61). From the next open $1.61: -15.2% vs IWM -5.4% = **-9.8 pts** vs IWM; direction 0, tracked only (40 days)
+- **Peers / sympathy:** no flag (self 5d -11.9% vs peer median -9.1%). Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: BRAZIL POTASH ASSINA MOU COM A ALUPAR PARA CONTRATO BOOT DA LINHA DE TRANSMISSÃO DE AUTAZES (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422455/0/pt/brazil-potash-assina-mou-com-a-alupar-para-contrato-boot-da-linha-de-transmiss%C3%A3o-de-autazes.html)) · Press: Brazil Potash Signs MOU with Alupar for BOOT Contract for Autazes Power Line (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422456/0/en/brazil-potash-signs-mou-with-alupar-for-boot-contract-for-autazes-power-line.html))
 - **[2026-11-05](../scans/2026-11-05.md#press-releases)**: Press: A Brazil Potash divulga atualização do terceiro trimestre de 2026 com o avanço da prontidão para construção e… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/05/3396283/0/pt/a-brazil-potash-divulga-atualiza%C3%A7%C3%A3o-do-terceiro-trimestre-de-2026-com-o-avan%C3%A7o-da-prontid%C3%A3o-para-constru%C3%A7%C3%A3o-e-da-estrat%C3%A9gia-de-financiamento.html)) · Press: Brazil Potash Provides Third Quarter 2026 Update as Construction Readiness and Financing Strategy Advance (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/05/3396276/0/en/brazil-potash-provides-third-quarter-2026-update-as-construction-readiness-and-financing-strategy-advance.html)) · Logged as `setup_supply_eloc` (direction 0): $125M ATM plus $75M Alumni line vs ~$104M value; register only until the baby-shelf cap is checked; source: daily research 5 Nov (research/daily/2026-11-05.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 5 Nov 2026 (- GRO: the baby-shelf cap on its $125M ATM isn't checked yet (NIVF rule).) ([note](../research/daily/2026-11-05.md))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1472326/000119312526447607/gro-ex99_2.htm))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for GRO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `setup_supply_eloc` | 0 | -6.1% | -4.2% | $489k | $1.61 | $1.61 | $1.40 | -13.0% | -13.0% | -4.1% |  | 38 | live |
+| 2026-11-05 | `setup_supply_eloc` | 0 | -6.1% | -4.2% | $489k | $1.61 | $1.61 | $1.37 | -15.2% | -15.2% | -5.4% |  | 40 | live |

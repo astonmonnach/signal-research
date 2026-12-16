@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $11.11 (2026-12-14, ledger)
-- **Since first found:** **-2.5%** (found 2026-12-13 via `insider_cluster` at $11.39). From the next open $11.38: -2.4% vs IWM -1.6% = **-0.8 pts** vs IWM; direction 0, tracked only (0 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $9.93 (2026-12-16, ledger) · 1d -7.5%, 5d -13.2%, 20d -46.7% (market context, 2026-12-16)
+- **Since first found:** **-12.8%** (found 2026-12-13 via `insider_cluster` at $11.39). From the next open $11.38: -12.7% vs IWM -2.9% = **-9.8 pts** vs IWM; direction 0, tracked only (2 days)
+- **Peers / sympathy:** no flag (self 5d -13.2% vs peer median -10.5%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: BKV Corporation Announces $300 Million Series A Mandatory Convertible Preferred Stock Investment by Banpu (Business Wire) ([release](http://www.businesswire.com/news/home/20261215487304/en/BKV-Corporation-Announces-300-Million-Series-A-Mandatory-Convertible-Preferred-Stock-Investment-by-Banpu/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **BKV** (10 Dec, $582,215 and $501,108): a director and the CEO bought after a -35.8% day. Banpu owns 64.1%. TF1 fails. Tracked. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `insider_cluster` (direction 0): Director and CEO bought $1.08M on 9 Dec after a -35.8% day; Banpu owns 64.1%; TF1 fails; tracked; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1838406/000162828026078489/0001628280-26-078489-index.htm))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for BKV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `insider_cluster` | 0 | -40.3% | +3.6% | $37.6M | $11.39 | $11.38 | $11.11 | -2.5% | -2.4% | -1.6% |  | 0 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -40.3% | +3.6% | $37.6M | $11.39 | $11.38 | $9.93 | -12.8% | -12.7% | -2.9% |  | 2 | live |

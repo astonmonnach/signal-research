@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $28.83 (2026-12-15, market context) · 1d -1.4%, 5d -2.2%, 20d +1.7% (market context, 2026-12-15)
-- **Since first found:** **+2.1%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +1.8% vs IWM -8.3% = **+10.1 pts** vs IWM; direction 0, tracked only (69 days)
+- **Latest price:** $28.73 (2026-12-16, ledger) · 1d -0.3%, 5d -2.7%, 20d +0.2% (market context, 2026-12-16)
+- **Since first found:** **+0.3%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +0.0% vs IWM -9.5% = **+9.5 pts** vs IWM; direction 0, tracked only (71 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -7.7% 5d vs RXO -2.2%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Peers / sympathy:** missed_peer_move: peer median -8.1% 5d vs RXO -2.7%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 12 Jan 2027: RXO: special meeting on the C.H. Robinson merger (record date 7 Dec; mix worth $29.49 against $29.30 on 11 Dec, arith)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -37,7 +37,7 @@ Every [ledger](../ledger/LEDGER.md) row for RXO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.25 | +2.1% | +1.8% | -8.3% |  | 69 | live |
-| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $29.25 | +2.1% | +1.8% | -8.3% | +10.1% | 69 | live |
-| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $29.25 | +2.5% | +3.2% | -6.2% |  | 68 | live |
-| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $29.25 | +0.9% | +0.5% | -1.1% |  | 3 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.73 | +0.3% | +0.0% | -9.5% |  | 71 | live |
+| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.73 | +0.3% | +0.0% | -9.5% | +9.5% | 71 | live |
+| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $28.73 | +0.7% | +1.4% | -7.5% |  | 70 | live |
+| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $28.73 | -0.9% | -1.3% | -2.5% |  | 5 | live |

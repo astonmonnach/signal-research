@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `issuer_tender_intent` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `tender_issuer` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md)); `tender_issuer` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md)); `tender_issuer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md)); `tender_issuer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $1.10 (2026-12-15, market context) · 1d -12.0%, 5d -46.9%, 20d -47.9% (market context, 2026-12-15)
-- **Since first found:** **-51.9%** (found 2026-10-12 via `issuer_tender_intent` at $2.60). From the next open $2.51: -50.2% vs IWM -6.1% = **-44.1 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $1.09 (2026-12-16, ledger) · 1d -1.4%, 5d -40.1%, 20d -50.0% (market context, 2026-12-16)
+- **Since first found:** **-58.3%** (found 2026-10-12 via `issuer_tender_intent` at $2.60). From the next open $2.51: -56.8% vs IWM -7.4% = **-49.4 pts** vs IWM; direction 0, tracked only (64 days)
   - 16 more ledger rows: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SKYA -46.9% 5d vs peer median -8.2%; peers didn't move with it. Peer groups: SIC 6199 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SKYA -40.1% 5d vs peer median -10.1%; peers didn't move with it. Peer groups: SIC 6199 (8) ([market context](../watch/context/latest.json), 2026-12-16)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -53,20 +53,20 @@ Every [ledger](../ledger/LEDGER.md) row for SKYA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `issuer_tender_intent` | 0 | -1.1% | +42.9% | $6.2M | $2.60 | $2.51 | $1.25 | -51.9% | -50.2% | -6.1% |  | 62 | live |
-| 2026-10-13 | `8k_tender_offer` | 0 | +39.0% | +0.4% | $6.5M | $2.61 | $2.57 | $1.25 | -52.1% | -51.4% | -4.5% |  | 61 | live |
-| 2026-10-15 | `8k_tender_offer` | 0 | +40.9% | +7.5% | $6.9M | $2.74 | $2.68 | $1.25 | -54.4% | -53.4% | -5.3% |  | 59 | live |
-| 2026-10-16 | `tender_issuer` | 0 | +62.1% | -3.3% | $7.1M | $2.65 | $2.75 | $1.25 | -52.8% | -54.5% | -4.0% |  | 56 | live |
-| 2026-10-16 | `tender_issuer_buyback` | +1 | +62.1% | -3.3% | $7.1M | $2.65 | $2.75 | $1.25 | -52.8% | -54.5% | -4.0% | -50.5% | 56 | live |
-| 2026-10-18 | `tender_issuer` | 0 | +62.1% | -3.3% | $7.1M | $2.65 | $2.75 | $1.25 | -52.8% | -54.5% | -4.0% |  | 56 | live |
-| 2026-10-19 | `8k_tender_offer` | 0 | +45.6% | +5.3% | $7.4M | $2.79 | $2.80 | $1.25 | -55.2% | -55.4% | -3.9% |  | 55 | live |
-| 2026-10-20 | `tender_issuer_buyback` | +1 | +7.3% | +1.4% | $7.8M | $2.83 | $2.83 | $1.25 | -55.8% | -55.8% | -5.8% | -50.1% | 54 | live |
-| 2026-10-28 | `8k_tender_offer` | 0 | +2.8% | +1.4% | $9.0M | $2.95 | $2.94 | $1.25 | -57.6% | -57.5% | -7.6% |  | 46 | live |
-| 2026-10-28 | `tender_issuer` | 0 | +2.8% | +1.4% | $9.0M | $2.95 | $2.94 | $1.25 | -57.6% | -57.5% | -7.6% |  | 46 | live |
-| 2026-10-28 | `tender_issuer_buyback` | +1 | +2.8% | +1.4% | $9.0M | $2.95 | $2.94 | $1.25 | -57.6% | -57.5% | -7.6% | -49.9% | 46 | live |
-| 2026-10-29 | `tender_issuer_buyback` | +1 | +2.4% | -0.7% | $9.1M | $2.93 | $2.91 | $1.25 | -57.3% | -57.0% | -7.5% | -49.6% | 45 | live |
-| 2026-11-02 | `tender_issuer_buyback` | +1 | +2.8% | -1.3% | $9.3M | $2.93 | $2.96 | $1.25 | -57.3% | -57.8% | -6.8% | -51.0% | 41 | live |
-| 2026-11-12 | `tender_issuer` | 0 | +0.7% | -17.5% | $3.9M | $2.45 | $2.39 | $1.25 | -49.0% | -47.7% | -6.5% |  | 31 | live |
-| 2026-11-12 | `tender_issuer_buyback` | +1 | +0.7% | -17.5% | $3.9M | $2.45 | $2.39 | $1.25 | -49.0% | -47.7% | -6.5% | -41.2% | 31 | live |
-| 2026-11-16 | `tender_issuer_buyback` | +1 | -21.4% | -9.1% | $3.4M | $2.11 | $2.07 | $1.25 | -40.8% | -39.6% | -4.1% | -35.5% | 27 | live |
-| 2026-11-18 | `tender_issuer_buyback` | +1 | -26.7% | +90.3% | $5.8M | $4.13 | $3.98 | $1.25 | -69.7% | -68.6% | -3.8% | -64.8% | 25 | live |
+| 2026-10-12 | `issuer_tender_intent` | 0 | -1.1% | +42.9% | $6.2M | $2.60 | $2.51 | $1.09 | -58.3% | -56.8% | -7.4% |  | 64 | live |
+| 2026-10-13 | `8k_tender_offer` | 0 | +39.0% | +0.4% | $6.5M | $2.61 | $2.57 | $1.09 | -58.4% | -57.8% | -5.8% |  | 63 | live |
+| 2026-10-15 | `8k_tender_offer` | 0 | +40.9% | +7.5% | $6.9M | $2.74 | $2.68 | $1.09 | -60.4% | -59.5% | -6.6% |  | 61 | live |
+| 2026-10-16 | `tender_issuer` | 0 | +62.1% | -3.3% | $7.1M | $2.65 | $2.75 | $1.09 | -59.1% | -60.5% | -5.3% |  | 58 | live |
+| 2026-10-16 | `tender_issuer_buyback` | +1 | +62.1% | -3.3% | $7.1M | $2.65 | $2.75 | $1.09 | -59.1% | -60.5% | -5.3% | -55.2% | 58 | live |
+| 2026-10-18 | `tender_issuer` | 0 | +62.1% | -3.3% | $7.1M | $2.65 | $2.75 | $1.09 | -59.1% | -60.5% | -5.3% |  | 58 | live |
+| 2026-10-19 | `8k_tender_offer` | 0 | +45.6% | +5.3% | $7.4M | $2.79 | $2.80 | $1.09 | -61.1% | -61.2% | -5.2% |  | 57 | live |
+| 2026-10-20 | `tender_issuer_buyback` | +1 | +7.3% | +1.4% | $7.8M | $2.83 | $2.83 | $1.09 | -61.7% | -61.7% | -7.0% | -54.6% | 56 | live |
+| 2026-10-28 | `8k_tender_offer` | 0 | +2.8% | +1.4% | $9.0M | $2.95 | $2.94 | $1.09 | -63.2% | -63.1% | -8.9% |  | 48 | live |
+| 2026-10-28 | `tender_issuer` | 0 | +2.8% | +1.4% | $9.0M | $2.95 | $2.94 | $1.09 | -63.2% | -63.1% | -8.9% |  | 48 | live |
+| 2026-10-28 | `tender_issuer_buyback` | +1 | +2.8% | +1.4% | $9.0M | $2.95 | $2.94 | $1.09 | -63.2% | -63.1% | -8.9% | -54.2% | 48 | live |
+| 2026-10-29 | `tender_issuer_buyback` | +1 | +2.4% | -0.7% | $9.1M | $2.93 | $2.91 | $1.09 | -63.0% | -62.7% | -8.7% | -54.0% | 47 | live |
+| 2026-11-02 | `tender_issuer_buyback` | +1 | +2.8% | -1.3% | $9.3M | $2.93 | $2.96 | $1.09 | -63.0% | -63.3% | -8.0% | -55.3% | 43 | live |
+| 2026-11-12 | `tender_issuer` | 0 | +0.7% | -17.5% | $3.9M | $2.45 | $2.39 | $1.09 | -55.7% | -54.6% | -7.7% |  | 33 | live |
+| 2026-11-12 | `tender_issuer_buyback` | +1 | +0.7% | -17.5% | $3.9M | $2.45 | $2.39 | $1.09 | -55.7% | -54.6% | -7.7% | -46.9% | 33 | live |
+| 2026-11-16 | `tender_issuer_buyback` | +1 | -21.4% | -9.1% | $3.4M | $2.11 | $2.07 | $1.09 | -48.6% | -47.6% | -5.4% | -42.2% | 29 | live |
+| 2026-11-18 | `tender_issuer_buyback` | +1 | -26.7% | +90.3% | $5.8M | $4.13 | $3.98 | $1.09 | -73.7% | -72.7% | -5.1% | -67.7% | 27 | live |

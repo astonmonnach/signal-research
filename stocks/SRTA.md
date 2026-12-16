@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md))
-- **Latest price:** $4.53 (2026-12-15, market context) · 1d -0.0%, 5d -4.2%, 20d -16.4% (market context, 2026-12-15)
-- **Since first found:** **+4.4%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: -0.4% vs IWM -5.3% = **+4.9 pts** vs IWM; direction +1 → excess +4.9% (59 days)
+- **Latest price:** $4.49 (2026-12-16, ledger) · 1d -0.9%, 5d -5.9%, 20d -14.3% (market context, 2026-12-16)
+- **Since first found:** **+3.5%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: -1.3% vs IWM -6.6% = **+5.3 pts** vs IWM; direction +1 → excess +5.3% (61 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -4.2% vs peer median -7.0%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Peers / sympathy:** no flag (self 5d -5.9% vs peer median -7.0%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for SRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.53 | +4.4% | -0.4% | -5.3% | +4.9% | 59 | live |
-| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.53 | -0.2% | -0.7% | -4.0% |  | 56 | live |
+| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.49 | +3.5% | -1.3% | -6.6% | +5.3% | 61 | live |
+| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.49 | -1.1% | -1.5% | -5.3% |  | 58 | live |

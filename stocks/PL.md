@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $11.78 (2026-12-14, ledger)
-- **Since first found:** **-19.0%** (found 2026-10-15 via `linked_peer` at $14.54). From the next open $14.30: -17.6% vs IWM -5.3% = **-12.3 pts** vs IWM; direction 0, tracked only (59 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Latest price:** $11.40 (2026-12-16, ledger) · 1d -3.7%, 5d -3.6%, 20d -8.8% (market context, 2026-12-16)
+- **Since first found:** **-21.6%** (found 2026-10-15 via `linked_peer` at $14.54). From the next open $14.30: -20.3% vs IWM -6.6% = **-13.7 pts** vs IWM; direction 0, tracked only (61 days)
+- **Peers / sympathy:** no flag (self 5d -3.6% vs peer median -3.3%). Peer groups: SIC 3663 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: CORRECTING and REPLACING Planet Announces Multi-Year Contract Renewal to Deliver High-Frequency Satellite… (Business Wire) ([release](http://www.businesswire.com/news/home/20261214132452/en/CORRECTING-and-REPLACING-Planet-Announces-Multi-Year-Contract-Renewal-to-Deliver-High-Frequency-Satellite-Monitoring-to-the-Brazilian-Federal-Police/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Brazilian Federal Police Renews & Expands Multi-Year Contract with Planet to Provide High-Frequency Satellite… (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214132452/en/Brazilian-Federal-Police-Renews-Expands-Multi-Year-Contract-with-Planet-to-Provide-High-Frequency-Satellite-Monitoring-Across-Brazil/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-11](../scans/2026-12-11.md#press-releases)**: Press: Planet Reports Financial Results for Third Quarter of Fiscal Year 2027 (Business Wire, published Thu 10 Dec) ([release](http://www.businesswire.com/news/home/20261210881965/en/Planet-Reports-Financial-Results-for-Third-Quarter-of-Fiscal-Year-2027/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-02](../scans/2026-12-02.md#press-releases)**: Press: Planet and Exolaunch Sign Multi-Launch Agreement (Business Wire) ([release](http://www.businesswire.com/news/home/20261202505158/en/Planet-and-Exolaunch-Sign-Multi-Launch-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
@@ -32,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for PL ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -20.4% | +2.9% | $183.7M | $14.54 | $14.30 | $11.78 | -19.0% | -17.6% | -5.3% |  | 59 | live |
+| 2026-10-15 | `linked_peer` | 0 | -20.4% | +2.9% | $183.7M | $14.54 | $14.30 | $11.40 | -21.6% | -20.3% | -6.6% |  | 61 | live |

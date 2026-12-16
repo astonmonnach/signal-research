@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $6.66 (2026-12-14, ledger)
-- **Since first found:** **-3.8%** (found 2026-11-04 via `insider_cluster` at $6.92). From the next open $6.97: -4.5% vs IWM -8.1% = **+3.6 pts** vs IWM; direction 0, tracked only (39 days)
+- **Latest price:** $6.67 (2026-12-16, ledger)
+- **Since first found:** **-3.6%** (found 2026-11-04 via `insider_cluster` at $6.92). From the next open $6.97: -4.3% vs IWM -9.3% = **+5.0 pts** vs IWM; direction 0, tracked only (41 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for SEVN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `insider_cluster` | 0 | +6.2% | +4.2% | $1.3M | $6.92 | $6.97 | $6.66 | -3.8% | -4.5% | -8.1% |  | 39 | live |
+| 2026-11-04 | `insider_cluster` | 0 | +6.2% | +4.2% | $1.3M | $6.92 | $6.97 | $6.67 | -3.6% | -4.3% | -9.3% |  | 41 | live |
