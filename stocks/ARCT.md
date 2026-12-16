@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `strategic_placement` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $7.78 (2026-12-16, ledger)
-- **Since first found:** **-2.5%** (found 2026-11-17 via `strategic_placement` at $7.97). From the next open $8.00: -2.8% vs IWM -4.0% = **+1.2 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $7.75 (2026-12-16, ledger)
+- **Since first found:** **-2.8%** (found 2026-11-17 via `strategic_placement` at $7.97). From the next open $8.00: -3.1% vs IWM -4.0% = **+0.9 pts** vs IWM; direction 0, tracked only (28 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for ARCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-17 | `strategic_placement` | 0 | -12.4% | -4.1% | $6.8M | $7.97 | $8.00 | $7.78 | -2.5% | -2.8% | -4.0% |  | 28 | live |
-| 2026-12-14 | `registration_effective` | -1 | -4.6% | +0.6% | $4.8M | $8.99 | $8.98 | $7.78 | -13.5% | -13.4% | -1.4% | +12.0% | 1 | live |
+| 2026-11-17 | `strategic_placement` | 0 | -12.4% | -4.1% | $6.8M | $7.97 | $8.00 | $7.75 | -2.8% | -3.1% | -4.0% |  | 28 | live |
+| 2026-12-14 | `registration_effective` | -1 | -4.6% | +0.6% | $4.8M | $8.99 | $8.98 | $7.75 | -13.8% | -13.7% | -1.4% | +12.3% | 1 | live |

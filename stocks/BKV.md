@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $9.93 (2026-12-16, ledger) · 1d -7.5%, 5d -13.2%, 20d -46.7% (market context, 2026-12-16)
-- **Since first found:** **-12.8%** (found 2026-12-13 via `insider_cluster` at $11.39). From the next open $11.38: -12.7% vs IWM -2.9% = **-9.8 pts** vs IWM; direction 0, tracked only (2 days)
-- **Peers / sympathy:** no flag (self 5d -13.2% vs peer median -10.5%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $9.83 (2026-12-16, ledger) · 1d -8.9%, 5d -14.6%, 20d -47.5% (market context, 2026-12-16)
+- **Since first found:** **-13.7%** (found 2026-12-13 via `insider_cluster` at $11.39). From the next open $11.38: -13.6% vs IWM -2.9% = **-10.8 pts** vs IWM; direction 0, tracked only (2 days)
+- **Peers / sympathy:** no flag (self 5d -14.6% vs peer median -10.4%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for BKV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `insider_cluster` | 0 | -40.3% | +3.6% | $37.6M | $11.39 | $11.38 | $9.93 | -12.8% | -12.7% | -2.9% |  | 2 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -40.3% | +3.6% | $37.6M | $11.39 | $11.38 | $9.83 | -13.7% | -13.6% | -2.9% |  | 2 | live |

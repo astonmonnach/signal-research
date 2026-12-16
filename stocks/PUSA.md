@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_contract_press` logged 2026-10-05 (press release (Business Wire)); `holder_13g_supply` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $2.13 (2026-12-16, ledger) · 1d +1.7%, 5d +7.8%, 20d +45.9% (market context, 2026-12-16)
-- **Since first found:** **-26.2%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -29.1% vs IWM -9.5% = **-19.6 pts** vs IWM; direction +1 → excess -19.6% (71 days)
+- **Latest price:** $2.16 (2026-12-16, ledger) · 1d +2.1%, 5d +8.3%, 20d +46.6% (market context, 2026-12-16)
+- **Since first found:** **-25.5%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -28.3% vs IWM -9.4% = **-18.9 pts** vs IWM; direction +1 → excess -18.9% (71 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -5.8% 5d vs PUSA +7.8%; peers moved, it didn't. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** missed_peer_move: peer median -5.9% 5d vs PUSA +8.3%; peers moved, it didn't. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 30 Dec 2026: PUSA: second third of merger lock-up shares released (90 days after the 1 Oct close; date is our arithmetic)
   - Tue 30 Mar 2027: PUSA: last third of merger lock-up shares released (180 days after the 1 Oct close; date is our arithmetic)
@@ -57,10 +57,10 @@ Every [ledger](../ledger/LEDGER.md) row for PUSA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `idea_contract_press` | +1 | -15.1% | -8.4% | $3.0M | $2.89 | $3.01 | $2.13 | -26.2% | -29.1% | -9.5% | -19.6% | 71 | live |
-| 2026-10-08 | `activist_13d` | +1 | -34.7% | +0.6% | $3.5M | $2.55 | $2.58 | $2.13 | -16.3% | -17.2% | -7.5% | -9.8% | 68 | live |
-| 2026-10-12 | `holder_13g_supply` | 0 | -18.2% | -11.0% | $3.6M | $2.30 | $2.30 | $2.13 | -7.2% | -7.2% | -7.4% |  | 64 | live |
-| 2026-10-13 | `activist_13d` | +1 | -20.6% | -1.3% | $3.7M | $2.27 | $2.21 | $2.13 | -6.0% | -3.4% | -5.8% | +2.5% | 63 | live |
-| 2026-10-16 | `8k_merger_agreement` | 0 | -12.9% | -7.2% | $3.7M | $2.06 | $2.04 | $2.13 | +3.6% | +4.7% | -5.3% |  | 58 | live |
-| 2026-10-29 | `registration_effective` | -1 | -11.3% | +0.6% | $2.9M | $1.81 | $1.77 | $2.13 | +18.0% | +20.6% | -8.7% | -29.4% | 47 | live |
-| 2026-11-16 | `8k_merger_agreement` | 0 | -12.4% | +11.9% | $1.3M | $1.50 | $1.52 | $2.13 | +42.3% | +40.5% | -5.4% |  | 29 | live |
+| 2026-10-05 | `idea_contract_press` | +1 | -15.1% | -8.4% | $3.0M | $2.89 | $3.01 | $2.16 | -25.5% | -28.3% | -9.4% | -18.9% | 71 | live |
+| 2026-10-08 | `activist_13d` | +1 | -34.7% | +0.6% | $3.5M | $2.55 | $2.58 | $2.16 | -15.4% | -16.4% | -7.4% | -8.9% | 68 | live |
+| 2026-10-12 | `holder_13g_supply` | 0 | -18.2% | -11.0% | $3.6M | $2.30 | $2.30 | $2.16 | -6.2% | -6.2% | -7.4% |  | 64 | live |
+| 2026-10-13 | `activist_13d` | +1 | -20.6% | -1.3% | $3.7M | $2.27 | $2.21 | $2.16 | -5.0% | -2.4% | -5.8% | +3.4% | 63 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | -12.9% | -7.2% | $3.7M | $2.06 | $2.04 | $2.16 | +4.7% | +5.8% | -5.3% |  | 58 | live |
+| 2026-10-29 | `registration_effective` | -1 | -11.3% | +0.6% | $2.9M | $1.81 | $1.77 | $2.16 | +19.2% | +21.9% | -8.7% | -30.6% | 47 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | -12.4% | +11.9% | $1.3M | $1.50 | $1.52 | $2.16 | +43.8% | +41.9% | -5.3% |  | 29 | live |

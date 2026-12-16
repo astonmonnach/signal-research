@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.850 (2026-12-16, ledger)
-- **Since first found:** **-80.5%** (found 2026-10-28 via `setup_supply_atm` at $4.35). From the next open $4.35: -80.5% vs IWM -8.9% = **-71.6 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $0.860 (2026-12-16, ledger)
+- **Since first found:** **-80.2%** (found 2026-10-28 via `setup_supply_atm` at $4.35). From the next open $4.35: -80.2% vs IWM -8.8% = **-71.4 pts** vs IWM; direction 0, tracked only (48 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for ZURA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `setup_supply_atm` | 0 | +6.7% | +1.9% | $19.9M | $4.35 | $4.35 | $0.850 | -80.5% | -80.5% | -8.9% |  | 48 | live |
-| 2026-11-04 | `registration_effective` | -1 | -6.6% | +0.8% | $20.4M | $4.02 | $4.00 | $0.850 | -78.9% | -78.8% | -9.3% | +69.5% | 41 | live |
+| 2026-10-28 | `setup_supply_atm` | 0 | +6.7% | +1.9% | $19.9M | $4.35 | $4.35 | $0.860 | -80.2% | -80.2% | -8.8% |  | 48 | live |
+| 2026-11-04 | `registration_effective` | -1 | -6.6% | +0.8% | $20.4M | $4.02 | $4.00 | $0.860 | -78.6% | -78.5% | -9.2% | +69.2% | 41 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $27.33 (2026-12-16, ledger) · 1d -1.3%, 5d +3.6%, 20d +15.2% (market context, 2026-12-16)
-- **Since first found:** **+3.6%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +3.1% vs IWM -4.6% = **+7.7 pts** vs IWM; direction 0, tracked only (6 days)
+- **Latest price:** $26.11 (2026-12-16, ledger) · 1d -5.7%, 5d -1.1%, 20d +10.0% (market context, 2026-12-16)
+- **Since first found:** **-1.1%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: -1.5% vs IWM -4.5% = **+3.1 pts** vs IWM; direction 0, tracked only (6 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -13.4% 5d vs TISI +3.6%; peers moved, it didn't. Peer groups: SIC 7600 (1) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** missed_peer_move: peer median -13.4% 5d vs TISI -1.1%; peers moved, it didn't. Peer groups: SIC 7600 (1) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -33,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for TISI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $27.33 | +3.6% | +3.1% | -4.6% |  | 6 | live |
-| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $27.33 | -0.7% | +0.7% | -2.9% |  | 2 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $26.11 | -1.1% | -1.5% | -4.5% |  | 6 | live |
+| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $26.11 | -5.2% | -3.8% | -2.9% |  | 2 | live |

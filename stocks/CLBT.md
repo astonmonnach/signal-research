@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $10.90 (2026-12-16, ledger) · 1d -2.8%, 5d -7.8%, 20d +2.3% (market context, 2026-12-16)
-- **Since first found:** **-8.0%** (found 2026-12-04 via `activist_13d` at $11.84). From the next open $11.98: -9.1% vs IWM -6.4% = **-2.7 pts** vs IWM; direction +1 → excess -2.7% (9 days)
+- **Latest price:** $10.98 (2026-12-16, ledger) · 1d -2.0%, 5d -7.1%, 20d +3.1% (market context, 2026-12-16)
+- **Since first found:** **-7.2%** (found 2026-12-04 via `activist_13d` at $11.84). From the next open $11.98: -8.3% vs IWM -6.3% = **-2.0 pts** vs IWM; direction +1 → excess -2.0% (9 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -7.8% vs peer median -4.4%). Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -7.1% vs peer median -4.7%). Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for CLBT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | `activist_13d` | +1 | -1.2% | +0.6% | $26.0M | $11.84 | $11.98 | $10.90 | -8.0% | -9.1% | -6.4% | -2.7% | 9 | live |
-| 2026-12-08 | `activist_13d` | 0 | -2.9% | +3.7% | $25.5M | $12.01 | $11.95 | $10.90 | -9.3% | -8.8% | -4.9% |  | 7 | live |
+| 2026-12-04 | `activist_13d` | +1 | -1.2% | +0.6% | $26.0M | $11.84 | $11.98 | $10.98 | -7.2% | -8.3% | -6.3% | -2.0% | 9 | live |
+| 2026-12-08 | `activist_13d` | 0 | -2.9% | +3.7% | $25.5M | $12.01 | $11.95 | $10.98 | -8.5% | -8.1% | -4.8% |  | 7 | live |

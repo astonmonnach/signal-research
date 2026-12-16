@@ -7,9 +7,9 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-13 (nth run 13 Oct (research/BMBL-2026-10-13.html))
 - **Latest price:** $6.01 (2026-12-16, ledger) · 1d +0.1%, 5d +0.1%, 20d +0.2% (market context, 2026-12-16)
-- **Since first found:** **+0.9%** (found 2026-10-13 via `8k_merger_agreement` at $5.95). From the next open $5.95: +0.9% vs IWM -5.8% = **+6.8 pts** vs IWM; direction 0, tracked only (63 days)
+- **Since first found:** **+0.9%** (found 2026-10-13 via `8k_merger_agreement` at $5.95). From the next open $5.95: +0.9% vs IWM -5.8% = **+6.7 pts** vs IWM; direction 0, tracked only (63 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.1% vs peer median -3.5%). Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d +0.1% vs peer median -4.1%). Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 12 Jul 2027: BMBL: last date for the $6.05 Ithaca deal to close
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

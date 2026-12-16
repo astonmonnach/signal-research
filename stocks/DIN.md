@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `takeover_proposal` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $35.24 (2026-12-16, ledger)
-- **Since first found:** **+0.2%** (found 2026-10-29 via `8k_tender_offer` at $35.16). From the next open $34.86: +1.1% vs IWM -8.7% = **+9.8 pts** vs IWM; direction 0, tracked only (47 days)
+- **Latest price:** $35.44 (2026-12-16, ledger)
+- **Since first found:** **+0.8%** (found 2026-10-29 via `8k_tender_offer` at $35.16). From the next open $34.86: +1.7% vs IWM -8.7% = **+10.3 pts** vs IWM; direction 0, tracked only (47 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,6 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for DIN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_tender_offer` | 0 | +11.5% | +1.4% | $22.2M | $35.16 | $34.86 | $35.24 | +0.2% | +1.1% | -8.7% |  | 47 | live |
-| 2026-11-02 | `activist_13d` | +1 | +14.2% | +2.8% | $22.0M | $36.49 | $36.50 | $35.24 | -3.4% | -3.5% | -8.0% | +4.6% | 43 | live |
-| 2026-11-04 | `takeover_proposal` | 0 | +10.3% | +3.3% | $22.5M | $36.49 | $36.66 | $35.24 | -3.4% | -3.9% | -9.3% |  | 41 | live |
+| 2026-10-29 | `8k_tender_offer` | 0 | +11.5% | +1.4% | $22.2M | $35.16 | $34.86 | $35.44 | +0.8% | +1.7% | -8.7% |  | 47 | live |
+| 2026-11-02 | `activist_13d` | +1 | +14.2% | +2.8% | $22.0M | $36.49 | $36.50 | $35.44 | -2.9% | -2.9% | -8.0% | +5.1% | 43 | live |
+| 2026-11-04 | `takeover_proposal` | 0 | +10.3% | +3.3% | $22.5M | $36.49 | $36.66 | $35.44 | -2.9% | -3.3% | -9.2% |  | 41 | live |

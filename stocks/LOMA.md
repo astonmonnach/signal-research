@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.26 (2026-12-16, ledger) · 1d -1.9%, 5d -3.5%, 20d +12.6% (market context, 2026-12-16)
-- **Since first found:** **-2.0%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: -2.1% vs IWM -4.9% = **+2.7 pts** vs IWM; direction 0, tracked only (7 days)
-- **Peers / sympathy:** missed_peer_move: peer median -9.4% 5d vs LOMA -3.5%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $9.23 (2026-12-16, ledger) · 1d -2.3%, 5d -3.9%, 20d +12.2% (market context, 2026-12-16)
+- **Since first found:** **-2.3%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: -2.4% vs IWM -4.8% = **+2.4 pts** vs IWM; direction 0, tracked only (7 days)
+- **Peers / sympathy:** missed_peer_move: peer median -9.6% 5d vs LOMA -3.9%; peers moved, it didn't. Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for LOMA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_buy` | 0 | +7.9% | -0.9% | $4.1M | $9.45 | $9.46 | $9.26 | -2.0% | -2.1% | -4.9% |  | 7 | live |
+| 2026-12-08 | `insider_buy` | 0 | +7.9% | -0.9% | $4.1M | $9.45 | $9.46 | $9.23 | -2.3% | -2.4% | -4.8% |  | 7 | live |

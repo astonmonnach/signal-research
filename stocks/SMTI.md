@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md))
-- **Latest price:** $33.13 (2026-12-16, ledger) · 1d +0.7%, 5d +0.4%, 20d +1.2% (market context, 2026-12-16)
-- **Since first found:** **-0.1%** (found 2026-10-16 via `8k_merger_agreement` at $33.16). From the next open $32.89: +0.7% vs IWM -5.3% = **+6.1 pts** vs IWM; direction 0, tracked only (58 days)
+- **Latest price:** $33.19 (2026-12-16, ledger) · 1d +0.7%, 5d +0.5%, 20d +1.3% (market context, 2026-12-16)
+- **Since first found:** **+0.1%** (found 2026-10-16 via `8k_merger_agreement` at $33.16). From the next open $32.89: +0.9% vs IWM -5.3% = **+6.2 pts** vs IWM; direction 0, tracked only (58 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.4% vs peer median -1.4%). Peer groups: SIC 3842 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d +0.5% vs peer median -1.7%). Peer groups: SIC 3842 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 29 Jul 2027: SMTI/MDXG: merger end date (extendable to 29 Jan 2028 for antitrust; FTC Second Request 15 Oct)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for SMTI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | +0.1% | -5.5% | $7.0M | $33.16 | $32.89 | $33.13 | -0.1% | +0.7% | -5.3% |  | 58 | live |
-| 2026-10-18 | `merger_arb` | 0 | +0.1% | -5.5% | $7.0M | $33.16 | $32.89 | $33.13 | -0.1% | +0.7% | -5.3% |  | 58 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | +0.1% | -5.5% | $7.0M | $33.16 | $32.89 | $33.19 | +0.1% | +0.9% | -5.3% |  | 58 | live |
+| 2026-10-18 | `merger_arb` | 0 | +0.1% | -5.5% | $7.0M | $33.16 | $32.89 | $33.19 | +0.1% | +0.9% | -5.3% |  | 58 | live |

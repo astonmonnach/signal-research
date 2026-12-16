@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_warrants` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
 - **Latest price:** $0.882 (2026-12-16, ledger)
-- **Since first found:** **-27.1%** (found 2026-10-26 via `setup_supply_warrants` at $1.21). From the next open $1.22: -27.7% vs IWM -7.4% = **-20.3 pts** vs IWM; direction 0, tracked only (50 days)
+- **Since first found:** **-27.1%** (found 2026-10-26 via `setup_supply_warrants` at $1.21). From the next open $1.22: -27.7% vs IWM -7.4% = **-20.4 pts** vs IWM; direction 0, tracked only (50 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

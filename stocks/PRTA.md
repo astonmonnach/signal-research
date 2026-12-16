@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `holder_buying` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $7.91 (2026-12-16, ledger)
-- **Since first found:** **-10.2%** (found 2026-10-27 via `holder_buying` at $8.81). From the next open $8.64: -8.4% vs IWM -8.2% = **-0.2 pts** vs IWM; direction 0, tracked only (49 days)
+- **Latest price:** $7.93 (2026-12-16, ledger)
+- **Since first found:** **-10.0%** (found 2026-10-27 via `holder_buying` at $8.81). From the next open $8.64: -8.2% vs IWM -8.2% = **-0.1 pts** vs IWM; direction 0, tracked only (49 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for PRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `holder_buying` | 0 | -0.9% | +4.9% | $4.8M | $8.81 | $8.64 | $7.91 | -10.2% | -8.4% | -8.2% |  | 49 | live |
-| 2026-10-29 | `8k_strategic_review` | +1 | +13.3% | -2.4% | $4.8M | $8.88 | $8.79 | $7.91 | -10.9% | -10.0% | -8.7% | -1.3% | 47 | live |
-| 2026-12-13 | `holder_buying` | 0 | -5.9% | +1.8% | $3.8M | $8.30 | $8.36 | $7.91 | -4.7% | -5.4% | -2.9% |  | 2 | live |
+| 2026-10-27 | `holder_buying` | 0 | -0.9% | +4.9% | $4.8M | $8.81 | $8.64 | $7.93 | -10.0% | -8.2% | -8.2% |  | 49 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | +13.3% | -2.4% | $4.8M | $8.88 | $8.79 | $7.93 | -10.7% | -9.8% | -8.7% | -1.1% | 47 | live |
+| 2026-12-13 | `holder_buying` | 0 | -5.9% | +1.8% | $3.8M | $8.30 | $8.36 | $7.93 | -4.5% | -5.1% | -2.9% |  | 2 | live |

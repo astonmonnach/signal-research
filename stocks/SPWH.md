@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $2.64 (2026-12-16, ledger) · 1d -1.5%, 5d +62.0%, 20d +129.6% (market context, 2026-12-16)
-- **Since first found:** **+89.8%** (found 2026-12-14 via `8k_merger_agreement` at $1.39). From the next open $2.82: -6.4% vs IWM -1.4% = **-5.0 pts** vs IWM; direction 0, tracked only (1 days)
+- **Latest price:** $2.63 (2026-12-16, ledger) · 1d -2.0%, 5d +61.2%, 20d +128.4% (market context, 2026-12-16)
+- **Since first found:** **+89.0%** (found 2026-12-14 via `8k_merger_agreement` at $1.39). From the next open $2.82: -6.8% vs IWM -1.4% = **-5.5 pts** vs IWM; direction 0, tracked only (1 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SPWH +62.0% 5d vs peer median -2.8%; peers didn't move with it. Peer groups: SIC 5940 (4) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SPWH +61.2% 5d vs peer median -3.6%; peers didn't move with it. Peer groups: SIC 5940 (4) ([market context](../watch/context/latest.json), 2026-12-16)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: SPWH: Bass Pro owner's $3.05 cash tender must start by about this date (10 business days after 14 Dec, arith)
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for SPWH ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | `8k_merger_agreement` | 0 | -15.2% | -0.7% | $986k | $1.39 | $2.82 | $2.64 | +89.8% | -6.4% | -1.4% |  | 1 | live |
-| 2026-12-15 | `merger_arb` | 0 | -12.6% | +92.8% | $3.5M | $2.68 | $2.66 | $2.64 | -1.6% | -0.8% | +0.1% |  | 0 | live |
+| 2026-12-14 | `8k_merger_agreement` | 0 | -15.2% | -0.7% | $986k | $1.39 | $2.82 | $2.63 | +89.0% | -6.8% | -1.4% |  | 1 | live |
+| 2026-12-15 | `merger_arb` | 0 | -12.6% | +92.8% | $3.5M | $2.68 | $2.66 | $2.63 | -2.0% | -1.2% | +0.1% |  | 0 | live |

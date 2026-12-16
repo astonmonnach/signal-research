@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_merger_agreement` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
 - **Latest price:** $5.18 (2026-12-16, ledger) · 1d -0.3%, 5d +0.5%, 20d +37.2% (market context, 2026-12-16)
-- **Since first found:** **+0.5%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.3% vs IWM -4.6% = **+5.9 pts** vs IWM; direction 0, tracked only (6 days)
+- **Since first found:** **+0.5%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.3% vs IWM -4.5% = **+5.8 pts** vs IWM; direction 0, tracked only (6 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (self 5d +0.5% vs peer median -2.6%). Peer groups: SIC 5122 (6) ([market context](../watch/context/latest.json), 2026-12-16)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for NUS ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_merger_agreement` | 0 | -11.3% | +42.9% | $6.8M | $5.16 | $5.12 | $5.18 | +0.5% | +1.3% | -4.6% |  | 6 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | +32.0% | +1.2% | $7.5M | $5.22 | $5.20 | $5.18 | -0.7% | -0.3% | -2.5% |  | 5 | live |
+| 2026-12-09 | `8k_merger_agreement` | 0 | -11.3% | +42.9% | $6.8M | $5.16 | $5.12 | $5.18 | +0.5% | +1.3% | -4.5% |  | 6 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | +32.0% | +1.2% | $7.5M | $5.22 | $5.20 | $5.18 | -0.7% | -0.3% | -2.4% |  | 5 | live |
