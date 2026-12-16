@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
 - **Latest price:** $4.55 (2026-12-16, ledger)
-- **Since first found:** **-14.5%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: -13.3% vs IWM -5.3% = **-8.0 pts** vs IWM; direction -1 → excess +8.0% (29 days)
+- **Since first found:** **-14.5%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: -13.3% vs IWM -4.8% = **-8.5 pts** vs IWM; direction -1 → excess +8.6% (29 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $4.55 | -14.5% | -13.3% | -5.3% | +8.0% | 29 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $4.55 | -21.8% | -22.5% | -6.1% | -16.4% | 15 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $4.55 | -3.2% | -1.7% | -4.5% |  | 6 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $4.55 | -14.5% | -13.3% | -4.8% | +8.6% | 29 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $4.55 | -21.8% | -22.5% | -5.5% | -16.9% | 15 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $4.55 | -3.2% | -1.7% | -4.0% |  | 6 | live |

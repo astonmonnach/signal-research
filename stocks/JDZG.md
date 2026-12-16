@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $1.30 (2026-12-16, ledger)
-- **Since first found:** **-9.7%** (found 2026-12-10 via `setup_supply_deficiency` at $1.44). From the next open $1.57: -17.2% vs IWM -2.4% = **-14.8 pts** vs IWM; direction 0, tracked only (5 days)
+- **Latest price:** $1.29 (2026-12-16, ledger)
+- **Since first found:** **-10.4%** (found 2026-12-10 via `setup_supply_deficiency` at $1.44). From the next open $1.57: -17.8% vs IWM -1.8% = **-16.0 pts** vs IWM; direction 0, tracked only (5 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -35,4 +35,4 @@ Every [ledger](../ledger/LEDGER.md) row for JDZG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `setup_supply_deficiency` | 0 | +1.2% | -15.3% | $1.0M | $1.44 | $1.57 | $1.30 | -9.7% | -17.2% | -2.4% |  | 5 | live |
+| 2026-12-10 | `setup_supply_deficiency` | 0 | +1.2% | -15.3% | $1.0M | $1.44 | $1.57 | $1.29 | -10.4% | -17.8% | -1.8% |  | 5 | live |

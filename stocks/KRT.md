@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $35.74 (2026-12-16, ledger)
-- **Since first found:** **-6.1%** (found 2026-12-08 via `insider_buy` at $38.05). From the next open $38.19: -6.4% vs IWM -4.8% = **-1.6 pts** vs IWM; direction 0, tracked only (7 days)
+- **Latest price:** $35.73 (2026-12-16, ledger)
+- **Since first found:** **-6.1%** (found 2026-12-08 via `insider_buy` at $38.05). From the next open $38.19: -6.4% vs IWM -4.3% = **-2.2 pts** vs IWM; direction 0, tracked only (7 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for KRT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_buy` | 0 | +6.5% | +4.8% | $9.5M | $38.05 | $38.19 | $35.74 | -6.1% | -6.4% | -4.8% |  | 7 | live |
+| 2026-12-08 | `insider_buy` | 0 | +6.5% | +4.8% | $9.5M | $38.05 | $38.19 | $35.73 | -6.1% | -6.4% | -4.3% |  | 7 | live |

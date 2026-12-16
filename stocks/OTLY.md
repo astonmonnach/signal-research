@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $11.72 (2026-12-16, ledger)
-- **Since first found:** **+69.0%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +70.6% vs IWM -3.2% = **+73.8 pts** vs IWM; direction 0, tracked only (23 days)
+- **Latest price:** $11.66 (2026-12-16, ledger)
+- **Since first found:** **+68.1%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +69.7% vs IWM -2.6% = **+72.4 pts** vs IWM; direction 0, tracked only (23 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -31,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for OTLY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $11.72 | +69.0% | +70.6% | -3.2% |  | 23 | live |
-| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.72 | -27.1% | -15.8% | -5.3% | -10.5% | 19 | live |
-| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.72 | -27.1% | -15.8% | -5.3% |  | 19 | live |
+| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $11.66 | +68.1% | +69.7% | -2.6% |  | 23 | live |
+| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.66 | -27.5% | -16.2% | -4.7% | -11.5% | 19 | live |
+| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.66 | -27.5% | -16.2% | -4.7% |  | 19 | live |

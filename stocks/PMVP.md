@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
 - **Latest price:** $1.06 (2026-12-16, ledger)
-- **Since first found:** **-14.5%** (found 2026-12-13 via `setup_supply_atm` at $1.24). From the next open $1.20: -11.7% vs IWM -2.9% = **-8.8 pts** vs IWM; direction 0, tracked only (2 days)
+- **Since first found:** **-14.5%** (found 2026-12-13 via `setup_supply_atm` at $1.24). From the next open $1.20: -11.7% vs IWM -2.3% = **-9.4 pts** vs IWM; direction 0, tracked only (2 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for PMVP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `setup_supply_atm` | 0 | +3.7% | -0.8% | $1.4M | $1.24 | $1.20 | $1.06 | -14.5% | -11.7% | -2.9% |  | 2 | live |
+| 2026-12-13 | `setup_supply_atm` | 0 | +3.7% | -0.8% | $1.4M | $1.24 | $1.20 | $1.06 | -14.5% | -11.7% | -2.3% |  | 2 | live |

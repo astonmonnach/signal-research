@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md)); `holder_13d` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `activist_13d` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.91 (2026-12-16, ledger) · 1d -0.9%, 5d -1.9%, 20d -3.6% (market context, 2026-12-16)
-- **Since first found:** **-4.0%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -4.0% vs IWM -5.1% = **+1.1 pts** vs IWM; direction +1 → excess +1.1% (62 days)
+- **Latest price:** $3.92 (2026-12-16, ledger) · 1d -0.6%, 5d -1.6%, 20d -3.3% (market context, 2026-12-16)
+- **Since first found:** **-3.9%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -3.9% vs IWM -4.6% = **+0.7 pts** vs IWM; direction +1 → excess +0.7% (62 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -41,9 +41,9 @@ Every [ledger](../ledger/LEDGER.md) row for TCPC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -0.3% | +2.5% | $2.9M | $4.08 | $4.08 | $3.91 | -4.0% | -4.0% | -5.1% | +1.1% | 62 | live |
-| 2026-10-15 | `activist_13d` | 0 | +3.6% | +3.4% | $2.9M | $4.22 | $4.23 | $3.91 | -7.2% | -7.5% | -6.5% |  | 61 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | +5.3% | -2.3% | $3.2M | $4.27 | $4.25 | $3.91 | -8.3% | -7.9% | -5.3% | -2.6% | 40 | live |
-| 2026-11-06 | `activist_13d` | 0 | +1.2% | +0.7% | $3.5M | $4.30 | $4.29 | $3.91 | -8.9% | -8.7% | -7.2% |  | 37 | live |
-| 2026-11-19 | `holder_13d` | 0 | -1.7% | -0.2% | $3.6M | $4.07 | $4.04 | $3.91 | -3.8% | -3.1% | -2.2% |  | 26 | live |
-| 2026-12-13 | `activist_13d` | 0 | -4.6% | +1.5% | $3.2M | $3.98 | $4.02 | $3.91 | -1.6% | -2.6% | -2.9% |  | 2 | live |
+| 2026-10-14 | `activist_13d` | +1 | -0.3% | +2.5% | $2.9M | $4.08 | $4.08 | $3.92 | -3.9% | -3.9% | -4.6% | +0.7% | 62 | live |
+| 2026-10-15 | `activist_13d` | 0 | +3.6% | +3.4% | $2.9M | $4.22 | $4.23 | $3.92 | -7.1% | -7.3% | -6.0% |  | 61 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | +5.3% | -2.3% | $3.2M | $4.27 | $4.25 | $3.92 | -8.2% | -7.8% | -4.8% | -3.0% | 40 | live |
+| 2026-11-06 | `activist_13d` | 0 | +1.2% | +0.7% | $3.5M | $4.30 | $4.29 | $3.92 | -8.8% | -8.6% | -6.6% |  | 37 | live |
+| 2026-11-19 | `holder_13d` | 0 | -1.7% | -0.2% | $3.6M | $4.07 | $4.04 | $3.92 | -3.7% | -3.0% | -1.6% |  | 26 | live |
+| 2026-12-13 | `activist_13d` | 0 | -4.6% | +1.5% | $3.2M | $3.98 | $4.02 | $3.92 | -1.5% | -2.5% | -2.3% |  | 2 | live |

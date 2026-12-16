@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d_not_activism` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $0.986 (2026-12-16, ledger)
-- **Since first found:** **-65.0%** (found 2026-10-26 via `holder_13d_not_activism` at $2.82). From the next open $2.89: -65.9% vs IWM -7.4% = **-58.5 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $1.00 (2026-12-16, ledger)
+- **Since first found:** **-64.5%** (found 2026-10-26 via `holder_13d_not_activism` at $2.82). From the next open $2.89: -65.4% vs IWM -6.8% = **-58.6 pts** vs IWM; direction 0, tracked only (50 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for RENT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `holder_13d_not_activism` | 0 | +30.7% | +22.6% | $4.7M | $2.82 | $2.89 | $0.986 | -65.0% | -65.9% | -7.4% |  | 50 | live |
+| 2026-10-26 | `holder_13d_not_activism` | 0 | +30.7% | +22.6% | $4.7M | $2.82 | $2.89 | $1.00 | -64.5% | -65.4% | -6.8% |  | 50 | live |
