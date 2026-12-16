@@ -59,13 +59,13 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 
 | ticker | company | latest | since first found | vs IWM | last mention |
 |---|---|---|---|---|---|
-| [ACB](ACB.md) | Aurora Cannabis Inc | $3.76 (15 Dec) | -7.0% since 20 Oct | -1.5 pts | [2026-12-13](../scans/2026-12-13.md) |
+| [ACB](ACB.md) | Aurora Cannabis Inc | $3.76 (15 Dec) | -7.0% since 20 Oct | -1.5 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [ALEC](ALEC.md) | Alector, Inc. | $3.29 (15 Dec) | +69.6% since 16 Oct | +72.7 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [ARTV](ARTV.md) | Artiva Biotherapeutics, Inc. | $4.53 (15 Dec) | +6.8% since 27 Oct | +11.8 pts | [2026-12-15](../scans/2026-12-15.md) |
 | [BMBL](BMBL.md) | Bumble Inc. | $6.00 (15 Dec) | +0.8% since 13 Oct | +5.4 pts | [2026-12-14](../scans/2026-12-14.md) |
 | [BMEZ](BMEZ.md) | BlackRock Health Sciences Term Trust | $16.35 (15 Dec) | +0.4% since 16 Oct | +4.2 pts | [2026-11-21](../scans/2026-11-21.md) |
 | [BMM](BMM.md) | private placement [6-K](https://www.sec.gov/Archives/edgar/data/1732379/000155485526002139/ex991_1.htm) | $2.21 (15 Dec) | -46.5% since 20 Oct | -41.1 pts | [2026-12-15](../scans/2026-12-15.md) |
-| [BORR](BORR.md) | Borr Drilling Ltd | $4.38 (15 Dec) | -13.4% since 12 Oct | -8.1 pts | [2026-12-13](../scans/2026-12-13.md) |
+| [BORR](BORR.md) | Borr Drilling Ltd | $4.38 (15 Dec) | -13.4% since 12 Oct | -8.1 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [BRSP](BRSP.md) | BrightSpire Capital, Inc. | $3.02 (15 Dec) | -20.8% since 29 Sep | -11.5 pts | [2026-12-09](../scans/2026-12-09.md) |
 | [BYRN](BYRN.md) | Roth Adam L. (director) bought 15,000 shares at $4.69 = $70,375 on 2026-10-15 | $2.27 (15 Dec) | -48.8% since 18 Oct | -46.8 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [CCAP](CCAP.md) | Crescent Capital BDC, Inc. | $9.63 (15 Dec) | +6.3% since 09 Nov | +5.9 pts | [2026-12-03](../scans/2026-12-03.md) |
@@ -156,10 +156,10 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [ADSK](ADSK.md) | Autodesk, Inc. | $225.81 (14 Dec) | -2.4% since 06 Oct | +3.8 pts | [2026-11-24](../scans/2026-11-24.md) |
 | [ADTN](ADTN.md) | STANTON THOMAS R (director, Chairman & CEO) bought 150,000 shares at $4.01 = $600,900 on 2026-11-06 | $5.62 (14 Dec) | +27.4% since 10 Nov | +32.7 pts | [2026-11-12](../scans/2026-11-12.md) |
 | [AEHL](AEHL.md) | Antelope Enterprise Holdings Ltd | $9.96 (14 Dec) | +12.4% since 23 Oct | +17.9 pts | [2026-11-11](../scans/2026-11-11.md) |
-| [AFCG](AFCG.md) | TANNENBAUM LEONARD M (director, 10% owner) bought 18,500 shares at $3.08 = $56,980 on 2026-11-06 | $3.32 (14 Dec) | -4.9% since 10 Nov | +3.1 pts | [2026-11-26](../scans/2026-11-26.md) |
+| [AFCG](AFCG.md) | TANNENBAUM LEONARD M (director, 10% owner) bought 18,500 shares at $3.08 = $56,980 on 2026-11-06 | $3.10 (15 Dec) | -4.9% since 10 Nov | +3.1 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [AFYA](AFYA.md) | merger agreement [6-K](https://www.sec.gov/Archives/edgar/data/1771007/000129281426005404/ex99-1.htm) | $11.06 (14 Dec) | +8.9% since 26 Nov | -1.5 pts | [2026-11-26](../scans/2026-11-26.md) |
 | [AGMB](AGMB.md) | Epstein David R (director) bought 10,000 shares at $8.88 = $88,800 on 2026-10-21 | $5.23 (14 Dec) | -42.2% since 23 Oct | -37.0 pts | [2026-12-14](../scans/2026-12-14.md) |
-| [AIRI](AIRI.md) | Air Industries Group | $2.52 (15 Dec) | -15.3% since 10 Nov | -3.4 pts | [2026-12-15](../scans/2026-12-15.md) |
+| [AIRI](AIRI.md) | Air Industries Group | $2.54 (14 Dec) | -15.3% since 10 Nov | -3.4 pts | [2026-12-15](../scans/2026-12-15.md) |
 | [AKAN](AKAN.md) | Akanda Corp. | $1.87 (14 Dec) | -53.0% since 02 Dec | -42.4 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [ALLO](ALLO.md) | Allogene Therapeutics, Inc. | $0.790 (14 Dec) | -39.2% since 28 Oct | -33.0 pts | [2026-12-13](../scans/2026-12-13.md) |
 | [ALT](ALT.md) | Sohn Catherine A. (director) bought 10,000 shares at $1.43 = $14,300 on 2026-11-24 | $1.28 (14 Dec) | -11.7% since 26 Nov | -10.4 pts | [2026-11-26](../scans/2026-11-26.md) |
@@ -192,7 +192,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [COUR](COUR.md) | Pale Fire Capital SE (10% owner) + Pale Fire Capital SICAV a.s. (10% owner) + Pale Fire Capital investicni spolecnost a.s. (10% owner) + 2 more bought 8,355,251 shares at $3.76 = $31,450,844 on 2026-11-05 | $3.70 (14 Dec) | -1.1% since 06 Nov | +0.8 pts | [2026-11-13](../scans/2026-11-13.md) |
 | [CPSH](CPSH.md) | Cps Technologies Corp/de/ | $3.19 (14 Dec) | -8.9% since 26 Oct | -3.0 pts | [2026-11-03](../scans/2026-11-03.md) |
 | [CTEV](CTEV.md) | ARES MANAGEMENT LLC (10% owner) + ASOF II Holdings I, L.P. (10% owner) + ASOF II A (DE) Holdings I, L.P. (10% owner) + 1 more bought 70,834 shares at $23.69 = $1,678,106 on 2026-10-26 | $20.72 (14 Dec) | -9.9% since 28 Oct | -3.7 pts | [2026-12-08](../scans/2026-12-08.md) |
-| [CVI](CVI.md) | Cvr Energy Inc | $26.13 (14 Dec) | -34.4% since 05 Nov | -29.1 pts | [2026-11-20](../scans/2026-11-20.md) |
+| [CVI](CVI.md) | Cvr Energy Inc | $26.13 (14 Dec) | -34.4% since 05 Nov | -29.1 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [CVV](CVV.md) | Cvd Equipment Corp | $4.87 (14 Dec) | +34.9% since 05 Nov | +35.0 pts | [2026-12-10](../scans/2026-12-10.md) |
 | [CVX](CVX.md) | Chevron Corp | $196.88 (14 Dec) | -8.4% since 12 Oct | -3.1 pts | [2026-11-12](../scans/2026-11-12.md) |
 | [CWBC](CWBC.md) | GILL JAGROOP (director) bought 6,500 shares at $23.95 = $155,675 on 2026-12-02 | $21.70 (14 Dec) | -7.2% since 03 Dec | -2.4 pts | [2026-12-14](../scans/2026-12-14.md) |
@@ -272,9 +272,9 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [NCT](NCT.md) | Intercont (Cayman) Ltd | $6.41 (14 Dec) | +333.1% since 26 Oct | +319.7 pts | [2026-12-13](../scans/2026-12-13.md) |
 | [NE](NE.md) | Noble Corp plc | $39.11 (14 Dec) | -8.9% since 12 Oct | -4.2 pts | [2026-12-10](../scans/2026-12-10.md) |
 | [NEN](NEN.md) | NEW ENGLAND REALTY ASSOCIATES LIMITED PARTNERSHIP, filed by Brown Jameson Pruitt | $37.03 (14 Dec) | pending since 15 Dec |  | [2026-12-15](../scans/2026-12-15.md) |
-| [NIVF](NIVF.md) | private placement, securities purchase agreement, merger agreement [6-K](https://www.sec.gov/Archives/edgar/data/1981662/000121390026112647/ea030961701ex99-1.htm) | $0.035 (15 Dec) | -100.0% since 29 Sep | -93.1 pts | [2026-12-15](../scans/2026-12-15.md) |
+| [NIVF](NIVF.md) | private placement, securities purchase agreement, merger agreement [6-K](https://www.sec.gov/Archives/edgar/data/1981662/000121390026112647/ea030961701ex99-1.htm) | $0.054 (14 Dec) | -100.0% since 29 Sep | -93.1 pts | [2026-12-15](../scans/2026-12-15.md) |
 | [NKTX](NKTX.md) | Nkarta, Inc. | $0.958 (14 Dec) | -44.3% since 28 Oct | -37.3 pts | [2026-12-13](../scans/2026-12-13.md) |
-| [NNBR](NNBR.md) | Nn Inc | $3.21 (15 Dec) | +2.7% since 26 Oct | +7.3 pts | [2026-12-15](../scans/2026-12-15.md) |
+| [NNBR](NNBR.md) | Nn Inc | $3.21 (15 Dec) | +2.7% since 26 Oct | +7.3 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [NNDM](NNDM.md) | Nano Dimension Ltd., filed by Murchinson Ltd. | $1.11 (14 Dec) | -15.9% since 06 Nov | -10.0 pts | [2026-11-12](../scans/2026-11-12.md) |
 | [NNE](NNE.md) | Nano Nuclear Energy Inc.: SEC staff letter dated 2025-08-21 | $6.96 (14 Dec) | -55.4% since 02 Oct | -48.2 pts | [2026-11-11](../scans/2026-11-11.md) |
 | [NVDA](NVDA.md) | Nvidia Corp | $123.62 (14 Dec) | -24.1% since 13 Nov | -16.8 pts | [2026-12-10](../scans/2026-12-10.md) |
@@ -292,7 +292,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [PCOR](PCOR.md) | Procore Technologies, Inc. | $74.17 (14 Dec) | +36.4% since 06 Oct | +43.5 pts | [2026-11-09](../scans/2026-11-09.md) |
 | [PCRX](PCRX.md) | Pacira BioSciences, Inc. | $36.48 (18 Nov) | live since 08 Oct | +2.7 pts | [2026-12-02](../scans/2026-12-02.md) |
 | [PERI](PERI.md) | merger agreement [6-K](https://www.sec.gov/Archives/edgar/data/1338940/000117891326005370/exhibit_99-1.htm) | $11.68 (14 Dec) | +3.7% since 26 Nov | +8.2 pts | [2026-12-15](../scans/2026-12-15.md) |
-| [PL](PL.md) | Planet Labs PBC | $11.83 (15 Dec) | -19.0% since 15 Oct | -12.3 pts | [2026-12-15](../scans/2026-12-15.md) |
+| [PL](PL.md) | Planet Labs PBC | $11.78 (14 Dec) | -19.0% since 15 Oct | -12.3 pts | [2026-12-15](../scans/2026-12-15.md) |
 | [PMI](PMI.md) | Picard Medical, Inc. | $5.58 (14 Dec) | -21.3% since 23 Oct | -16.3 pts | [2026-11-27](../scans/2026-11-27.md) |
 | [PMVP](PMVP.md) | PMV Pharmaceuticals, Inc. | $1.21 (14 Dec) | -2.4% since 13 Dec | +2.4 pts | [2026-12-13](../scans/2026-12-13.md) |
 | [POLA](POLA.md) | Polar Power, Inc. | $0.220 (14 Dec) | -82.5% since 28 Sep | -75.9 pts | [2026-12-10](../scans/2026-12-10.md) |
@@ -302,9 +302,9 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [RAPP](RAPP.md) | Sanchez Ramiro (director) bought 3,600 shares at $27.35 = $98,478 on 2026-10-23 | $23.00 (14 Dec) | -9.2% since 26 Oct | -2.3 pts | [2026-10-30](../scans/2026-10-30.md) |
 | [RENT](RENT.md) | Nexus Capital Management LP (director, 10% owner) + Gateway Runway, LLC (director, 10% owner) + Gateway Runway Intermediate Holdings, Inc. (director, 10% owner) + 7 more bought 632,922 shares at $3.55 = $2,246,873 on 2026-10-21 | $0.900 (14 Dec) | -68.1% since 26 Oct | -62.7 pts | [2026-10-26](../scans/2026-10-26.md) |
 | [RFX](RFX.md) | RFX |  | no since 09 Dec |  | [2026-12-14](../scans/2026-12-14.md) |
-| [RGNX](RGNX.md) | going concern: "These conditions raise substantial doubt about the Company's ability to continue as a going concern within 12 months from the date these consolidated financial statements" | $6.95 (15 Dec) | -9.1% since 06 Nov | -4.9 pts | [2026-12-15](../scans/2026-12-15.md) |
+| [RGNX](RGNX.md) | going concern: "These conditions raise substantial doubt about the Company's ability to continue as a going concern within 12 months from the date these consolidated financial statements" | $6.93 (14 Dec) | -9.1% since 06 Nov | -4.9 pts | [2026-12-15](../scans/2026-12-15.md) |
 | [RIG](RIG.md) | Transocean Ltd. | $4.29 (14 Dec) | -23.4% since 12 Oct | -17.8 pts | [2026-12-14](../scans/2026-12-14.md) |
-| [RKLB](RKLB.md) | Rocket Lab Corp | $57.02 (15 Dec) | +3.0% since 15 Oct | +9.8 pts | [2026-12-15](../scans/2026-12-15.md) |
+| [RKLB](RKLB.md) | Rocket Lab Corp | $57.02 (15 Dec) | +3.0% since 15 Oct | +9.8 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [RMIX](RMIX.md) | Suncrete, Inc. | $5.96 (14 Dec) | -14.5% since 25 Nov | -11.9 pts | [2026-12-03](../scans/2026-12-03.md) |
 | [RSSS](RSSS.md) | Research Solutions, Inc. | $3.15 (14 Dec) | +0.6% since 23 Nov | +1.2 pts | [2026-12-08](../scans/2026-12-08.md) |
 | [RVSB](RVSB.md) | RIVERVIEW BANCORP INC, filed by Nierenberg Investment Management Company, LLC | $6.08 (14 Dec) | -0.5% since 10 Dec | +0.1 pts | [2026-12-10](../scans/2026-12-10.md) |
@@ -327,7 +327,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [TACT](TACT.md) | TRANSACT TECHNOLOGIES INC, filed by Gillman Charles M | $4.50 (14 Dec) | -8.7% since 11 Nov | +0.5 pts | [2026-11-13](../scans/2026-11-13.md) |
 | [TBBK](TBBK.md) | Cohn Matthew (director) bought 1,000 shares at $45.54 = $45,540 on 2026-11-03 | $44.79 (14 Dec) | -6.2% since 05 Nov | -2.0 pts | [2026-11-24](../scans/2026-11-24.md) |
 | [TE](TE.md) | T1 Energy Inc. | $1.02 (14 Dec) | -31.5% since 16 Nov | -27.5 pts | [2026-12-03](../scans/2026-12-03.md) |
-| [THO](THO.md) | Thor Industries Inc | $63.41 (14 Dec) | -3.1% since 14 Oct | -1.4 pts | [2026-11-24](../scans/2026-11-24.md) |
+| [THO](THO.md) | Thor Industries Inc | $60.97 (15 Dec) | -3.1% since 14 Oct | -1.4 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [TKNO](TKNO.md) | Alpha Teknova, Inc. | $7.75 (14 Dec) | +32.5% since 21 Oct | +43.4 pts | [2026-10-27](../scans/2026-10-27.md) |
 | [TMCR](TMCR.md) | Metals Royalty Co Inc. | $1.28 (14 Dec) | -39.6% since 23 Oct | -35.0 pts | [2026-11-27](../scans/2026-11-27.md) |
 | [TMS](TMS.md) | Moore Evan Charles (director) bought 58,208 shares at $4.41 = $256,406 on 2026-11-24 | $3.61 (14 Dec) | -9.2% since 26 Nov | -7.7 pts | [2026-12-11](../scans/2026-12-11.md) |

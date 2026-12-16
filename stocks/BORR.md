@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Borr Drilling Limited - Appoints Rafael Andrade Chief Financial Officer (PR Newswire, published Tue 15 Dec) ([release](https://www.prnewswire.com/news-releases/borr-drilling-limited---appoints-rafael-andrade-chief-financial-officer-302968473.html))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **BORR** (11 Dec, $913,000): **a cashless option exercise** (M 550,000 at $1.66, S 379,525, P 550,000 at $1.66), not a buy. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **Rule 2026-12-13, insider rows (OIG, BORR, GAME):**) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md)**: Research: Research: Thu 10 Dec 2026 (- **NE:** APMH Invest bought $35.9M to get back to 20.01% for governance rights. Already +6.4%. Tracked, no…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-01](../scans/2026-12-01.md#watchlist-filings)**: Filings: `4` 30 Nov · Research: Research: Tue 1 Dec 2026 (- **Insider buys (116 Form 4s, all read):** nothing to act on. WKHS, NMAD and VANI clusters fail our avoid…) ([note](../research/daily/2026-12-01.md))

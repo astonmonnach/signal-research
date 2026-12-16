@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-16T03:15:20Z",
- "runtime_s": 138.4,
+ "generated_utc": "2026-12-16T03:47:51Z",
+ "runtime_s": 179.8,
  "commodities": [
   {
    "symbol": "HRC=F",
@@ -34,11 +34,11 @@
    "symbol": "GC=F",
    "name": "Gold futures",
    "theme": "metals",
-   "last": 3712.4,
-   "chg_1d": 0.62,
-   "chg_5d": -2.23,
-   "chg_20d": -3.65,
-   "z_1d": 0.37,
+   "last": 3703.3,
+   "chg_1d": 0.37,
+   "chg_5d": -2.47,
+   "chg_20d": -3.89,
+   "z_1d": 0.22,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -48,11 +48,11 @@
    "symbol": "SI=F",
    "name": "Silver futures",
    "theme": "metals",
-   "last": 42.725,
-   "chg_1d": 2.38,
-   "chg_5d": -4.89,
-   "chg_20d": -8.68,
-   "z_1d": 0.78,
+   "last": 42.705,
+   "chg_1d": 2.34,
+   "chg_5d": -4.94,
+   "chg_20d": -8.72,
+   "z_1d": 0.77,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -62,11 +62,11 @@
    "symbol": "HG=F",
    "name": "Copper futures",
    "theme": "metals",
-   "last": 5.352,
-   "chg_1d": 2.23,
-   "chg_5d": -2.74,
-   "chg_20d": -10.76,
-   "z_1d": 1.26,
+   "last": 5.3465,
+   "chg_1d": 2.13,
+   "chg_5d": -2.84,
+   "chg_20d": -10.85,
+   "z_1d": 1.2,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -76,11 +76,11 @@
    "symbol": "PL=F",
    "name": "Platinum futures",
    "theme": "metals",
-   "last": 1284.9,
-   "chg_1d": 1.6,
-   "chg_5d": -3.35,
-   "chg_20d": -11.26,
-   "z_1d": 0.67,
+   "last": 1281.9,
+   "chg_1d": 1.36,
+   "chg_5d": -3.57,
+   "chg_20d": -11.47,
+   "z_1d": 0.57,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -90,11 +90,11 @@
    "symbol": "PA=F",
    "name": "Palladium futures",
    "theme": "metals",
-   "last": 886.5,
-   "chg_1d": 1.86,
-   "chg_5d": -4.05,
-   "chg_20d": -8.78,
-   "z_1d": 0.67,
+   "last": 885.0,
+   "chg_1d": 1.69,
+   "chg_5d": -4.21,
+   "chg_20d": -8.93,
+   "z_1d": 0.61,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -104,11 +104,11 @@
    "symbol": "ALI=F",
    "name": "Aluminium futures (COMEX)",
    "theme": "metals",
-   "last": 2744.75,
-   "chg_1d": -5.54,
-   "chg_5d": -3.94,
-   "chg_20d": -12.15,
-   "z_1d": -3.81,
+   "last": 2780.0,
+   "chg_1d": -4.33,
+   "chg_5d": -2.7,
+   "chg_20d": -11.03,
+   "z_1d": -2.98,
    "unusual": true,
    "thin": false,
    "as_of": "2026-12-15",
@@ -146,11 +146,11 @@
    "symbol": "NG=F",
    "name": "Henry Hub natural gas futures",
    "theme": "energy",
-   "last": 3.918,
-   "chg_1d": -0.53,
-   "chg_5d": 8.62,
-   "chg_20d": 25.5,
-   "z_1d": -0.15,
+   "last": 3.892,
+   "chg_1d": -1.19,
+   "chg_5d": 7.9,
+   "chg_20d": 24.66,
+   "z_1d": -0.33,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -286,11 +286,11 @@
    "symbol": "ZS=F",
    "name": "Soybean futures",
    "theme": "agriculture",
-   "last": 1246.0,
-   "chg_1d": -0.64,
-   "chg_5d": -1.46,
-   "chg_20d": 1.38,
-   "z_1d": -0.66,
+   "last": 1244.75,
+   "chg_1d": -0.74,
+   "chg_5d": -1.56,
+   "chg_20d": 1.28,
+   "z_1d": -0.77,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -342,11 +342,11 @@
    "symbol": "DX-Y.NYB",
    "name": "US Dollar Index",
    "theme": "dollar",
-   "last": 105.962,
-   "chg_1d": 0.04,
-   "chg_5d": 1.17,
-   "chg_20d": 2.33,
-   "z_1d": 0.12,
+   "last": 105.996,
+   "chg_1d": 0.07,
+   "chg_5d": 1.2,
+   "chg_20d": 2.36,
+   "z_1d": 0.22,
    "unusual": false,
    "thin": false,
    "as_of": "2026-12-15",
@@ -367,7 +367,18 @@
    "proxy_note": null
   }
  ],
- "failed_symbols": [],
+ "failed_symbols": [
+  {
+   "symbol": "ACB;OGI",
+   "reason": "HTTP 404",
+   "role": "ticker"
+  },
+  {
+   "symbol": "CVI;MPC;MPLX",
+   "reason": "HTTP 404",
+   "role": "ticker"
+  }
+ ],
  "no_direct_price": [
   {
    "item": "tungsten",
@@ -2323,8 +2334,7 @@
    "sic": "7997",
    "sic_description": "Services-Membership Sports & Recreation Clubs",
    "universe_sources": [
-    "watchlist",
-    "press"
+    "watchlist"
    ],
    "last": 2.11,
    "self_1d": 8.76,
@@ -2619,7 +2629,8 @@
    "sic": "1381",
    "sic_description": "Drilling Oil & Gas Wells",
    "universe_sources": [
-    "watchlist"
+    "watchlist",
+    "press"
    ],
    "last": 4.38,
    "self_1d": 2.58,
@@ -2637,8 +2648,8 @@
    ],
    "theme_matches": [
     {
-     "keyword": "oil",
-     "hits": 1,
+     "keyword": "drilling",
+     "hits": 2,
      "themes": [
       "energy"
      ],
@@ -2650,11 +2661,12 @@
      "no_direct_price": null,
      "note": null,
      "sources": {
+      "press": 1,
       "sec_sic": 1
      }
     },
     {
-     "keyword": "drilling",
+     "keyword": "oil",
      "hits": 1,
      "themes": [
       "energy"
@@ -6441,8 +6453,7 @@
    "sic": "3826",
    "sic_description": "Laboratory Analytical Instruments",
    "universe_sources": [
-    "watchlist",
-    "press"
+    "watchlist"
    ],
    "last": 1.92,
    "self_1d": 4.35,
@@ -6611,8 +6622,7 @@
    "sic": "4400",
    "sic_description": "Water Transportation",
    "universe_sources": [
-    "watchlist",
-    "press"
+    "watchlist"
    ],
    "last": 9.34,
    "self_1d": 1.63,
@@ -8918,486 +8928,168 @@
     "a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted"
    ]
   },
-  "RGNX": {
-   "name": "REGENXBIO Inc.",
-   "cik": 1590877,
-   "sic": "2836",
-   "sic_description": "Biological Products, (No Diagnostic Substances)",
+  "ACB;OGI": {
+   "name": null,
+   "cik": null,
+   "sic": null,
+   "sic_description": null,
    "universe_sources": [
     "press"
    ],
-   "last": 6.95,
-   "self_1d": 0.29,
-   "self_5d": 4.35,
-   "self_20d": -5.05,
-   "self_z_1d": 0.06,
-   "as_of": "2026-12-15",
+   "last": null,
+   "self_1d": null,
+   "self_5d": null,
+   "self_20d": null,
+   "self_z_1d": null,
+   "as_of": null,
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "AMGN",
-     "name": "AMGEN INC",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -2.26,
-     "chg_5d": -3.54,
-     "chg_20d": 0.38,
-     "excluded": null
-    },
-    {
-     "ticker": "GILD",
-     "name": "GILEAD SCIENCES, INC.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -3.25,
-     "chg_5d": -10.07,
-     "chg_20d": -7.85,
-     "excluded": null
-    },
-    {
-     "ticker": "MRNA",
-     "name": "Moderna, Inc.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -3.76,
-     "chg_5d": -14.82,
-     "chg_20d": 1.56,
-     "excluded": null
-    },
-    {
-     "ticker": "ARGX",
-     "name": "ARGENX SE",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": 0.16,
-     "chg_5d": -4.98,
-     "chg_20d": 18.52,
-     "excluded": null
-    },
-    {
-     "ticker": "BIIB",
-     "name": "BIOGEN INC.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -1.97,
-     "chg_5d": -1.89,
-     "chg_20d": 16.99,
-     "excluded": null
-    },
-    {
-     "ticker": "RVMD",
-     "name": "Revolution Medicines, Inc.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -1.25,
-     "chg_5d": -0.45,
-     "chg_20d": 5.06,
-     "excluded": null
-    },
-    {
-     "ticker": "BNTX",
-     "name": "BioNTech SE",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -4.63,
-     "chg_5d": -11.65,
-     "chg_20d": -2.26,
-     "excluded": null
-    },
-    {
-     "ticker": "NBIX",
-     "name": "NEUROCRINE BIOSCIENCES INC",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -2.82,
-     "chg_5d": 0.13,
-     "chg_20d": -0.88,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -2.54,
-   "peer_median_5d": -4.26,
-   "peer_median_20d": 0.97,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 2836": {
-     "n": 8,
-     "median_1d": -2.54,
-     "median_5d": -4.26,
-     "median_20d": 0.97
-    }
-   },
-   "sic_peer_median_5d": -4.26,
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
    "sympathy_flag": null,
    "warnings": []
   },
-  "AIRI": {
-   "name": "AIR INDUSTRIES GROUP",
-   "cik": 1009891,
-   "sic": "3728",
-   "sic_description": "Aircraft Parts & Auxiliary Equipment, NEC",
+  "THO": {
+   "name": "THOR INDUSTRIES INC",
+   "cik": 730263,
+   "sic": "3716",
+   "sic_description": "Motor Homes",
    "universe_sources": [
     "press"
    ],
-   "last": 2.52,
-   "self_1d": -0.79,
-   "self_5d": -9.35,
-   "self_20d": 0.8,
-   "self_z_1d": -0.14,
+   "last": 60.97,
+   "self_1d": -3.85,
+   "self_5d": -10.44,
+   "self_20d": -21.12,
+   "self_z_1d": -1.22,
    "as_of": "2026-12-15",
-   "themes": [
-    "defence"
-   ],
-   "theme_symbols": [
-    "ITA"
-   ],
-   "theme_matches": [
-    {
-     "keyword": "aerospace",
-     "hits": 1,
-     "themes": [
-      "defence"
-     ],
-     "symbols": [
-      "ITA"
-     ],
-     "no_direct_price": null,
-     "note": null,
-     "sources": {
-      "sec_sic": 1
-     }
-    }
-   ],
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
    "peers": [
     {
-     "ticker": "TDG",
-     "name": "TransDigm Group INC",
-     "group": "SIC 3728",
+     "ticker": "WGO",
+     "name": "WINNEBAGO INDUSTRIES INC",
+     "group": "SIC 3716",
      "source": "sic",
-     "chg_1d": -0.65,
-     "chg_5d": 3.41,
-     "chg_20d": 3.82,
-     "excluded": null
-    },
-    {
-     "ticker": "ESLT",
-     "name": "ELBIT SYSTEMS LTD",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": 2.21,
-     "chg_5d": 10.64,
-     "chg_20d": 20.17,
-     "excluded": null
-    },
-    {
-     "ticker": "ARXS",
-     "name": "Arxis, Inc.",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": -1.54,
-     "chg_5d": -0.22,
-     "chg_20d": 2.33,
-     "excluded": null
-    },
-    {
-     "ticker": "LOAR",
-     "name": "Loar Holdings Inc.",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": 0.29,
-     "chg_5d": 6.95,
-     "chg_20d": 5.89,
-     "excluded": null
-    },
-    {
-     "ticker": "KRMN",
-     "name": "Karman Holdings Inc.",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": -1.4,
-     "chg_5d": 15.38,
-     "chg_20d": -5.97,
-     "excluded": null
-    },
-    {
-     "ticker": "ATRO",
-     "name": "ASTRONICS CORP",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": 2.11,
-     "chg_5d": 10.14,
-     "chg_20d": 26.8,
-     "excluded": null
-    },
-    {
-     "ticker": "DCO",
-     "name": "DUCOMMUN INC /DE/",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": -2.09,
-     "chg_5d": 1.1,
-     "chg_20d": 9.24,
-     "excluded": null
-    },
-    {
-     "ticker": "AADX",
-     "name": "Applied Aerospace & Defense, Inc.",
-     "group": "SIC 3728",
-     "source": "sic",
-     "chg_1d": -2.73,
-     "chg_5d": -5.43,
-     "chg_20d": 14.98,
+     "chg_1d": -8.15,
+     "chg_5d": -18.25,
+     "chg_20d": -24.68,
      "excluded": null
     }
    ],
-   "peer_median_1d": -1.02,
-   "peer_median_5d": 5.18,
-   "peer_median_20d": 7.56,
+   "peer_median_1d": -8.15,
+   "peer_median_5d": -18.25,
+   "peer_median_20d": -24.68,
    "peer_median_basis": "sic",
    "peer_groups": {
-    "SIC 3728": {
-     "n": 8,
-     "median_1d": -1.02,
-     "median_5d": 5.18,
-     "median_20d": 7.56
+    "SIC 3716": {
+     "n": 1,
+     "median_1d": -8.15,
+     "median_5d": -18.25,
+     "median_20d": -24.68
     }
    },
-   "sic_peer_median_5d": 5.18,
-   "sympathy_flag": "missed_peer_move: peer median +5.2% 5d vs AIRI -9.3%; peers moved, it didn't",
+   "sic_peer_median_5d": -18.25,
+   "sympathy_flag": null,
    "warnings": []
   },
-  "NIVF": {
-   "name": "NewGenIvf Group Ltd",
-   "cik": 1981662,
-   "sic": "8090",
-   "sic_description": "Services-Misc Health & Allied Services, NEC",
+  "CVI;MPC;MPLX": {
+   "name": null,
+   "cik": null,
+   "sic": null,
+   "sic_description": null,
    "universe_sources": [
     "press"
    ],
-   "last": 0.0346,
-   "self_1d": -35.93,
-   "self_5d": -90.11,
-   "self_20d": -99.83,
-   "self_z_1d": -1.26,
-   "as_of": "2026-12-15",
+   "last": null,
+   "self_1d": null,
+   "self_5d": null,
+   "self_20d": null,
+   "self_z_1d": null,
+   "as_of": null,
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "FMS",
-     "name": "Fresenius Medical Care AG",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": -1.24,
-     "chg_5d": -2.74,
-     "chg_20d": -9.01,
-     "excluded": null
-    },
-    {
-     "ticker": "DVA",
-     "name": "DAVITA INC.",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": -2.29,
-     "chg_5d": -1.46,
-     "chg_20d": -9.63,
-     "excluded": null
-    },
-    {
-     "ticker": "SHC",
-     "name": "Sotera Health Co",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": 0.31,
-     "chg_5d": -3.54,
-     "chg_20d": 0.62,
-     "excluded": null
-    },
-    {
-     "ticker": "PGNY",
-     "name": "Progyny, Inc.",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": -0.88,
-     "chg_5d": -6.38,
-     "chg_20d": -5.6,
-     "excluded": null
-    },
-    {
-     "ticker": "AGL",
-     "name": "agilon health, inc.",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": -3.52,
-     "chg_5d": -3.89,
-     "chg_20d": -16.81,
-     "excluded": null
-    },
-    {
-     "ticker": "MCTA",
-     "name": "Charming Medical Ltd",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": 0.0,
-     "chg_5d": 0.0,
-     "chg_20d": null,
-     "excluded": null
-    },
-    {
-     "ticker": "VMD",
-     "name": "VIEMED HEALTHCARE, INC.",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": -0.44,
-     "chg_5d": -3.0,
-     "chg_20d": -1.2,
-     "excluded": null
-    },
-    {
-     "ticker": "PARK",
-     "name": "Park Dental Partners, Inc.",
-     "group": "SIC 8090",
-     "source": "sic",
-     "chg_1d": 1.07,
-     "chg_5d": -2.53,
-     "chg_20d": -20.77,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -0.66,
-   "peer_median_5d": -2.87,
-   "peer_median_20d": -9.01,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 8090": {
-     "n": 8,
-     "median_1d": -0.66,
-     "median_5d": -2.87,
-     "median_20d": -9.01
-    }
-   },
-   "sic_peer_median_5d": -2.87,
-   "sympathy_flag": "UNRELIABLE (possible corporate action in window): solo_move: NIVF -90.1% 5d vs peer median -2.9%; peers didn't move with it",
-   "warnings": [
-    "a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted"
-   ]
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
+   "sympathy_flag": null,
+   "warnings": []
   },
-  "PL": {
-   "name": "Planet Labs PBC",
-   "cik": 1836833,
-   "sic": "3663",
-   "sic_description": "Radio & Tv Broadcasting & Communications Equipment",
+  "NNBR": {
+   "name": "NN INC",
+   "cik": 918541,
+   "sic": "3540",
+   "sic_description": "Metalworkg Machinery & Equipment",
    "universe_sources": [
     "press"
    ],
-   "last": 11.83,
-   "self_1d": 0.42,
-   "self_5d": 9.54,
-   "self_20d": -7.0,
-   "self_z_1d": 0.08,
+   "last": 3.21,
+   "self_1d": -6.96,
+   "self_5d": 0.31,
+   "self_20d": 13.03,
+   "self_z_1d": -0.99,
    "as_of": "2026-12-15",
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
    "peers": [
     {
-     "ticker": "QCOM",
-     "name": "QUALCOMM INC/DE",
-     "group": "SIC 3663",
+     "ticker": "LECO",
+     "name": "LINCOLN ELECTRIC HOLDINGS INC",
+     "group": "SIC 3540",
      "source": "sic",
-     "chg_1d": -1.6,
-     "chg_5d": -6.84,
-     "chg_20d": -13.38,
+     "chg_1d": -1.37,
+     "chg_5d": -4.78,
+     "chg_20d": -10.07,
      "excluded": null
     },
     {
-     "ticker": "MSI",
-     "name": "Motorola Solutions, Inc.",
-     "group": "SIC 3663",
+     "ticker": "SPXC",
+     "name": "SPX Technologies, Inc.",
+     "group": "SIC 3540",
      "source": "sic",
-     "chg_1d": -2.25,
-     "chg_5d": -2.03,
-     "chg_20d": 1.49,
+     "chg_1d": -0.31,
+     "chg_5d": 0.99,
+     "chg_20d": -1.72,
      "excluded": null
     },
     {
-     "ticker": "UI",
-     "name": "Ubiquiti Inc.",
-     "group": "SIC 3663",
+     "ticker": "CVR",
+     "name": "CHICAGO RIVET & MACHINE CO",
+     "group": "SIC 3540",
      "source": "sic",
-     "chg_1d": -1.1,
-     "chg_5d": -2.4,
-     "chg_20d": 7.71,
-     "excluded": null
-    },
-    {
-     "ticker": "NOK",
-     "name": "NOKIA CORP",
-     "group": "SIC 3663",
-     "source": "sic",
-     "chg_1d": -0.53,
-     "chg_5d": -4.97,
-     "chg_20d": -3.12,
-     "excluded": null
-    },
-    {
-     "ticker": "ERIC",
-     "name": "ERICSSON LM TELEPHONE CO",
-     "group": "SIC 3663",
-     "source": "sic",
-     "chg_1d": -1.61,
-     "chg_5d": -7.21,
-     "chg_20d": -6.95,
-     "excluded": null
-    },
-    {
-     "ticker": "ONDS",
-     "name": "Ondas Inc.",
-     "group": "SIC 3663",
-     "source": "sic",
-     "chg_1d": -2.42,
-     "chg_5d": -8.1,
-     "chg_20d": -22.93,
-     "excluded": null
-    },
-    {
-     "ticker": "HLIT",
-     "name": "HARMONIC INC.",
-     "group": "SIC 3663",
-     "source": "sic",
-     "chg_1d": -1.67,
-     "chg_5d": -3.37,
-     "chg_20d": -1.18,
-     "excluded": null
-    },
-    {
-     "ticker": "VISN",
-     "name": "Vistance Networks, Inc.",
-     "group": "SIC 3663",
-     "source": "sic",
-     "chg_1d": -1.2,
-     "chg_5d": 1.99,
-     "chg_20d": 3.8,
+     "chg_1d": -0.64,
+     "chg_5d": -3.47,
+     "chg_20d": -17.63,
      "excluded": null
     }
    ],
-   "peer_median_1d": -1.6,
-   "peer_median_5d": -4.17,
-   "peer_median_20d": -2.15,
+   "peer_median_1d": -0.64,
+   "peer_median_5d": -3.47,
+   "peer_median_20d": -10.07,
    "peer_median_basis": "sic",
    "peer_groups": {
-    "SIC 3663": {
-     "n": 8,
-     "median_1d": -1.6,
-     "median_5d": -4.17,
-     "median_20d": -2.15
+    "SIC 3540": {
+     "n": 3,
+     "median_1d": -0.64,
+     "median_5d": -3.47,
+     "median_20d": -10.07
     }
    },
-   "sic_peer_median_5d": -4.17,
-   "sympathy_flag": "solo_move: PL +9.5% 5d vs peer median -4.2%; peers didn't move with it",
+   "sic_peer_median_5d": -3.47,
+   "sympathy_flag": null,
    "warnings": []
   },
   "RKLB": {
@@ -9537,217 +9229,264 @@
    "sympathy_flag": "missed_peer_move: peer median -8.1% 5d vs RKLB -0.2%; peers moved, it didn't",
    "warnings": []
   },
-  "NNBR": {
-   "name": "NN INC",
-   "cik": 918541,
-   "sic": "3540",
-   "sic_description": "Metalworkg Machinery & Equipment",
+  "AFCG": {
+   "name": "Advanced Flower Capital Inc.",
+   "cik": 1822523,
+   "sic": "0000",
+   "sic_description": null,
    "universe_sources": [
     "press"
    ],
-   "last": 3.21,
-   "self_1d": -6.96,
-   "self_5d": 0.31,
-   "self_20d": 13.03,
-   "self_z_1d": -0.99,
+   "last": 3.1,
+   "self_1d": -6.63,
+   "self_5d": -6.91,
+   "self_20d": 0.32,
+   "self_z_1d": -1.92,
    "as_of": "2026-12-15",
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
    "peers": [
     {
-     "ticker": "LECO",
-     "name": "LINCOLN ELECTRIC HOLDINGS INC",
-     "group": "SIC 3540",
+     "ticker": "MYN",
+     "name": "BLACKROCK MUNIYIELD NEW YORK QUALITY FUND, INC.",
+     "group": "SIC 0000",
      "source": "sic",
-     "chg_1d": -1.37,
-     "chg_5d": -4.78,
-     "chg_20d": -10.07,
+     "chg_1d": -0.23,
+     "chg_5d": -1.39,
+     "chg_20d": -5.34,
      "excluded": null
     },
     {
-     "ticker": "SPXC",
-     "name": "SPX Technologies, Inc.",
-     "group": "SIC 3540",
+     "ticker": "LEO",
+     "name": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+     "group": "SIC 0000",
      "source": "sic",
-     "chg_1d": -0.31,
-     "chg_5d": 0.99,
-     "chg_20d": -1.72,
+     "chg_1d": -1.06,
+     "chg_5d": -2.27,
+     "chg_20d": -3.45,
      "excluded": null
     },
     {
-     "ticker": "CVR",
-     "name": "CHICAGO RIVET & MACHINE CO",
-     "group": "SIC 3540",
+     "ticker": "DSM",
+     "name": "BNY MELLON STRATEGIC MUNICIPAL BOND FUND, INC.",
+     "group": "SIC 0000",
      "source": "sic",
-     "chg_1d": -0.64,
-     "chg_5d": -3.47,
-     "chg_20d": -17.63,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -0.64,
-   "peer_median_5d": -3.47,
-   "peer_median_20d": -10.07,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 3540": {
-     "n": 3,
-     "median_1d": -0.64,
-     "median_5d": -3.47,
-     "median_20d": -10.07
-    }
-   },
-   "sic_peer_median_5d": -3.47,
-   "sympathy_flag": null,
-   "warnings": []
-  },
-  "VLGEA": {
-   "name": "VILLAGE SUPER MARKET INC",
-   "cik": 103595,
-   "sic": "5411",
-   "sic_description": "Retail-Grocery Stores",
-   "universe_sources": [
-    "press"
-   ],
-   "last": 33.32,
-   "self_1d": 0.6,
-   "self_5d": -3.53,
-   "self_20d": -22.31,
-   "self_z_1d": 0.22,
-   "as_of": "2026-12-15",
-   "themes": [],
-   "theme_symbols": [],
-   "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "KR",
-     "name": "KROGER CO",
-     "group": "SIC 5411",
-     "source": "sic",
-     "chg_1d": -3.16,
-     "chg_5d": -4.79,
-     "chg_20d": -6.35,
+     "chg_1d": -0.38,
+     "chg_5d": -3.12,
+     "chg_20d": -3.65,
      "excluded": null
     },
     {
-     "ticker": "TBBB",
-     "name": "BBB FOODS INC",
-     "group": "SIC 5411",
+     "ticker": "BCV",
+     "name": "BANCROFT FUND LTD",
+     "group": "SIC 0000",
      "source": "sic",
-     "chg_1d": -0.11,
-     "chg_5d": 0.37,
-     "chg_20d": -5.65,
+     "chg_1d": -0.52,
+     "chg_5d": -3.74,
+     "chg_20d": -6.03,
      "excluded": null
     },
     {
-     "ticker": "ACI",
-     "name": "Albertsons Companies, Inc.",
-     "group": "SIC 5411",
+     "ticker": "CET",
+     "name": "CENTRAL SECURITIES CORP",
+     "group": "SIC 0000",
      "source": "sic",
-     "chg_1d": -11.24,
-     "chg_5d": -14.54,
-     "chg_20d": -18.05,
-     "excluded": null
-    },
-    {
-     "ticker": "SFM",
-     "name": "Sprouts Farmers Market, Inc.",
-     "group": "SIC 5411",
-     "source": "sic",
-     "chg_1d": -0.78,
-     "chg_5d": -5.88,
-     "chg_20d": -3.93,
-     "excluded": null
-    },
-    {
-     "ticker": "IMKTA",
-     "name": "INGLES MARKETS INC",
-     "group": "SIC 5411",
-     "source": "sic",
-     "chg_1d": -0.64,
-     "chg_5d": -0.74,
-     "chg_20d": -17.31,
-     "excluded": null
-    },
-    {
-     "ticker": "GO",
-     "name": "Grocery Outlet Holding Corp.",
-     "group": "SIC 5411",
-     "source": "sic",
-     "chg_1d": 4.33,
-     "chg_5d": -0.48,
-     "chg_20d": -8.56,
-     "excluded": null
-    },
-    {
-     "ticker": "YSWY",
-     "name": "Yesway, Inc.",
-     "group": "SIC 5411",
-     "source": "sic",
-     "chg_1d": 0.77,
-     "chg_5d": -5.8,
-     "chg_20d": -12.43,
-     "excluded": null
-    },
-    {
-     "ticker": "NGVC",
-     "name": "Natural Grocers by Vitamin Cottage, Inc.",
-     "group": "SIC 5411",
-     "source": "sic",
-     "chg_1d": 0.37,
-     "chg_5d": 0.51,
-     "chg_20d": -3.44,
+     "chg_1d": -0.04,
+     "chg_5d": -2.1,
+     "chg_20d": -1.93,
      "excluded": null
     }
    ],
    "peer_median_1d": -0.38,
-   "peer_median_5d": -2.77,
-   "peer_median_20d": -7.46,
+   "peer_median_5d": -2.27,
+   "peer_median_20d": -3.65,
    "peer_median_basis": "sic",
    "peer_groups": {
-    "SIC 5411": {
-     "n": 8,
+    "SIC 0000": {
+     "n": 5,
      "median_1d": -0.38,
-     "median_5d": -2.77,
-     "median_20d": -7.46
+     "median_5d": -2.27,
+     "median_20d": -3.65
     }
    },
-   "sic_peer_median_5d": -2.77,
-   "sympathy_flag": null,
+   "sic_peer_median_5d": -2.27,
+   "sympathy_flag": "solo_move: AFCG -6.9% 5d vs peer median -2.3%; peers didn't move with it",
    "warnings": []
   },
-  "FRD": {
-   "name": "FRIEDMAN INDUSTRIES INC",
-   "cik": 39092,
-   "sic": "3310",
-   "sic_description": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+  "HBCP": {
+   "name": "HOME BANCORP, INC.",
+   "cik": 1436425,
+   "sic": "6036",
+   "sic_description": "Savings Institutions, Not Federally Chartered",
    "universe_sources": [
     "press"
    ],
-   "last": 38.35,
-   "self_1d": 6.74,
-   "self_5d": 4.3,
-   "self_20d": 8.0,
-   "self_z_1d": 2.44,
+   "last": 53.71,
+   "self_1d": -1.49,
+   "self_5d": -5.74,
+   "self_20d": -13.3,
+   "self_z_1d": -0.93,
+   "as_of": "2026-12-15",
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
+   "peers": [
+    {
+     "ticker": "FLG",
+     "name": "FLAGSTAR BANK, NATIONAL ASSOCIATION",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": 0.55,
+     "chg_5d": -5.57,
+     "chg_20d": -11.92,
+     "excluded": null
+    },
+    {
+     "ticker": "BBT",
+     "name": "Beacon Financial Corp",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -3.02,
+     "chg_5d": -7.81,
+     "chg_20d": -14.61,
+     "excluded": null
+    },
+    {
+     "ticker": "HFWA",
+     "name": "HERITAGE FINANCIAL CORP /WA/",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -2.06,
+     "chg_5d": -5.33,
+     "chg_20d": -14.84,
+     "excluded": null
+    },
+    {
+     "ticker": "NBBK",
+     "name": "NB Bancorp, Inc.",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -1.22,
+     "chg_5d": -5.89,
+     "chg_20d": -10.67,
+     "excluded": null
+    },
+    {
+     "ticker": "SMBC",
+     "name": "SOUTHERN MISSOURI BANCORP, INC.",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -2.2,
+     "chg_5d": -6.91,
+     "chg_20d": -16.79,
+     "excluded": null
+    },
+    {
+     "ticker": "TCBX",
+     "name": "Third Coast Bancshares, Inc.",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -1.6,
+     "chg_5d": -7.3,
+     "chg_20d": -17.07,
+     "excluded": null
+    },
+    {
+     "ticker": "GCBC",
+     "name": "GREENE BANCORP, INC.",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -2.04,
+     "chg_5d": -5.84,
+     "chg_20d": -11.14,
+     "excluded": null
+    },
+    {
+     "ticker": "PBFS",
+     "name": "Pioneer Bancorp, Inc./MD",
+     "group": "SIC 6036",
+     "source": "sic",
+     "chg_1d": -0.81,
+     "chg_5d": -3.34,
+     "chg_20d": -5.16,
+     "excluded": null
+    }
+   ],
+   "peer_median_1d": -1.82,
+   "peer_median_5d": -5.87,
+   "peer_median_20d": -13.27,
+   "peer_median_basis": "sic",
+   "peer_groups": {
+    "SIC 6036": {
+     "n": 8,
+     "median_1d": -1.82,
+     "median_5d": -5.87,
+     "median_20d": -13.27
+    }
+   },
+   "sic_peer_median_5d": -5.87,
+   "sympathy_flag": null,
+   "warnings": []
+  },
+  "OPTT": {
+   "name": "Ocean Power Technologies, Inc.",
+   "cik": 1378140,
+   "sic": "4911",
+   "sic_description": "Electric Services",
+   "universe_sources": [
+    "press"
+   ],
+   "last": 0.24,
+   "self_1d": -38.46,
+   "self_5d": -59.73,
+   "self_20d": -88.31,
+   "self_z_1d": -2.73,
+   "as_of": "2026-12-15",
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
+   "sympathy_flag": null,
+   "warnings": []
+  },
+  "EE": {
+   "name": "Excelerate Energy, Inc.",
+   "cik": 1888447,
+   "sic": "4924",
+   "sic_description": "Natural Gas Distribution",
+   "universe_sources": [
+    "press"
+   ],
+   "last": 37.07,
+   "self_1d": -0.08,
+   "self_5d": -4.29,
+   "self_20d": -1.85,
+   "self_z_1d": -0.03,
    "as_of": "2026-12-15",
    "themes": [
-    "steel"
+    "energy"
    ],
    "theme_symbols": [
-    "HRC=F",
-    "SLX"
+    "NG=F",
+    "XLE"
    ],
    "theme_matches": [
     {
-     "keyword": "steel",
+     "keyword": "natural gas",
      "hits": 1,
      "themes": [
-      "steel"
+      "energy"
      ],
      "symbols": [
-      "HRC=F",
-      "SLX"
+      "NG=F",
+      "XLE"
      ],
      "no_direct_price": null,
      "note": null,
@@ -9756,922 +9495,177 @@
      }
     }
    ],
-   "peers": [
-    {
-     "ticker": "GGB",
-     "name": "GERDAU S.A.",
-     "group": "SIC 3310",
-     "source": "sic",
-     "chg_1d": 0.0,
-     "chg_5d": -8.72,
-     "chg_20d": -3.77,
-     "excluded": null
-    },
-    {
-     "ticker": "WOR",
-     "name": "WORTHINGTON ENTERPRISES, INC.",
-     "group": "SIC 3310",
-     "source": "sic",
-     "chg_1d": -1.67,
-     "chg_5d": -5.02,
-     "chg_20d": -7.39,
-     "excluded": null
-    },
-    {
-     "ticker": "WS",
-     "name": "Worthington Steel, Inc.",
-     "group": "SIC 3310",
-     "source": "sic",
-     "chg_1d": -1.02,
-     "chg_5d": -15.04,
-     "chg_20d": -13.03,
-     "excluded": null
-    },
-    {
-     "ticker": "ROCK",
-     "name": "GIBRALTAR INDUSTRIES, INC.",
-     "group": "SIC 3310",
-     "source": "sic",
-     "chg_1d": -6.45,
-     "chg_5d": -12.88,
-     "chg_20d": -15.49,
-     "excluded": null
-    },
-    {
-     "ticker": "SID",
-     "name": "NATIONAL STEEL CO",
-     "group": "SIC 3310",
-     "source": "sic",
-     "chg_1d": -2.62,
-     "chg_5d": -18.85,
-     "chg_20d": -29.32,
-     "excluded": null
-    },
-    {
-     "ticker": "IIIN",
-     "name": "INSTEEL INDUSTRIES INC",
-     "group": "SIC 3310",
-     "source": "sic",
-     "chg_1d": -1.53,
-     "chg_5d": -8.89,
-     "chg_20d": -12.64,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -1.6,
-   "peer_median_5d": -10.89,
-   "peer_median_20d": -12.84,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 3310": {
-     "n": 6,
-     "median_1d": -1.6,
-     "median_5d": -10.89,
-     "median_20d": -12.84
-    }
-   },
-   "sic_peer_median_5d": -10.89,
-   "sympathy_flag": "missed_peer_move: peer median -10.9% 5d vs FRD +4.3%; peers moved, it didn't",
-   "warnings": []
-  },
-  "CMI": {
-   "name": "CUMMINS INC",
-   "cik": 26172,
-   "sic": "3510",
-   "sic_description": "Engines & Turbines",
-   "universe_sources": [
-    "press"
-   ],
-   "last": 423.63,
-   "self_1d": -0.02,
-   "self_5d": -3.06,
-   "self_20d": -2.1,
-   "self_z_1d": -0.01,
-   "as_of": "2026-12-15",
-   "themes": [],
-   "theme_symbols": [],
-   "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "BWXT",
-     "name": "BWX Technologies, Inc.",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": -1.34,
-     "chg_5d": -3.87,
-     "chg_20d": 7.84,
-     "excluded": null
-    },
-    {
-     "ticker": "BC",
-     "name": "BRUNSWICK CORP",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": -1.58,
-     "chg_5d": -10.34,
-     "chg_20d": -13.72,
-     "excluded": null
-    },
-    {
-     "ticker": "PSIX",
-     "name": "POWER SOLUTIONS INTERNATIONAL, INC.",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": -1.86,
-     "chg_5d": -11.39,
-     "chg_20d": -5.85,
-     "excluded": null
-    },
-    {
-     "ticker": "TACO",
-     "name": "Berto Acquisition Corp.",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": 0.05,
-     "chg_5d": 0.09,
-     "chg_20d": 0.38,
-     "excluded": null
-    },
-    {
-     "ticker": "CEPL",
-     "name": "Capstone Energy Plus, Inc.",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": -6.57,
-     "chg_5d": -19.11,
-     "chg_20d": -24.33,
-     "excluded": null
-    },
-    {
-     "ticker": "AETR",
-     "name": "AETHERION TECHNOLOGIES INC.",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": -9.69,
-     "chg_5d": -20.75,
-     "chg_20d": -31.07,
-     "excluded": null
-    },
-    {
-     "ticker": "CYD",
-     "name": "CHINA YUCHAI INTERNATIONAL LTD",
-     "group": "SIC 3510",
-     "source": "sic",
-     "chg_1d": -0.78,
-     "chg_5d": -6.38,
-     "chg_20d": -10.5,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -1.58,
-   "peer_median_5d": -10.34,
-   "peer_median_20d": -10.5,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 3510": {
-     "n": 7,
-     "median_1d": -1.58,
-     "median_5d": -10.34,
-     "median_20d": -10.5
-    }
-   },
-   "sic_peer_median_5d": -10.34,
-   "sympathy_flag": "missed_peer_move: peer median -10.3% 5d vs CMI -3.1%; peers moved, it didn't",
-   "warnings": []
-  },
-  "SMHI": {
-   "name": "SEACOR Marine Holdings Inc.",
-   "cik": 1690334,
-   "sic": "4412",
-   "sic_description": "Deep Sea Foreign Transportation of  Freight",
-   "universe_sources": [
-    "press"
-   ],
-   "last": 9.25,
-   "self_1d": 14.06,
-   "self_5d": 8.95,
-   "self_20d": 22.03,
-   "self_z_1d": 3.4,
-   "as_of": "2026-12-15",
-   "themes": [],
-   "theme_symbols": [],
-   "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "FRO",
-     "name": "Frontline plc",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": -0.48,
-     "chg_5d": -19.81,
-     "chg_20d": -8.98,
-     "excluded": null
-    },
-    {
-     "ticker": "CMBT",
-     "name": "CMB.TECH NV",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": -0.4,
-     "chg_5d": -12.98,
-     "chg_20d": 4.17,
-     "excluded": null
-    },
-    {
-     "ticker": "STNG",
-     "name": "Scorpio Tankers Inc.",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": -1.09,
-     "chg_5d": -13.01,
-     "chg_20d": -12.45,
-     "excluded": null
-    },
-    {
-     "ticker": "ZIM",
-     "name": "ZIM Integrated Shipping Services Ltd.",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": 0.75,
-     "chg_5d": -1.05,
-     "chg_20d": 10.58,
-     "excluded": null
-    },
-    {
-     "ticker": "DHT",
-     "name": "DHT Holdings, Inc.",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": -2.45,
-     "chg_5d": -15.35,
-     "chg_20d": -9.17,
-     "excluded": null
-    },
-    {
-     "ticker": "TRMD",
-     "name": "TORM plc",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": 0.75,
-     "chg_5d": -10.58,
-     "chg_20d": -6.88,
-     "excluded": null
-    },
-    {
-     "ticker": "SBLK",
-     "name": "Star Bulk Carriers Corp.",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": -1.03,
-     "chg_5d": -10.06,
-     "chg_20d": -5.66,
-     "excluded": null
-    },
-    {
-     "ticker": "ECO",
-     "name": "Okeanis Eco Tankers Corp.",
-     "group": "SIC 4412",
-     "source": "sic",
-     "chg_1d": -0.76,
-     "chg_5d": -16.24,
-     "chg_20d": -14.1,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -0.62,
-   "peer_median_5d": -13.0,
-   "peer_median_20d": -7.93,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 4412": {
-     "n": 8,
-     "median_1d": -0.62,
-     "median_5d": -13.0,
-     "median_20d": -7.93
-    }
-   },
-   "sic_peer_median_5d": -13.0,
-   "sympathy_flag": "missed_peer_move: peer median -13.0% 5d vs SMHI +8.9%; peers moved, it didn't",
-   "warnings": []
-  },
-  "KOD": {
-   "name": "Kodiak Sciences Inc.",
-   "cik": 1468748,
-   "sic": "2836",
-   "sic_description": "Biological Products, (No Diagnostic Substances)",
-   "universe_sources": [
-    "press"
-   ],
-   "last": 123.09,
-   "self_1d": 3.4,
-   "self_5d": 8.1,
-   "self_20d": 22.2,
-   "self_z_1d": 0.15,
-   "as_of": "2026-12-15",
-   "themes": [],
-   "theme_symbols": [],
-   "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "AMGN",
-     "name": "AMGEN INC",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -2.26,
-     "chg_5d": -3.54,
-     "chg_20d": 0.38,
-     "excluded": null
-    },
-    {
-     "ticker": "GILD",
-     "name": "GILEAD SCIENCES, INC.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -3.25,
-     "chg_5d": -10.07,
-     "chg_20d": -7.85,
-     "excluded": null
-    },
-    {
-     "ticker": "MRNA",
-     "name": "Moderna, Inc.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -3.76,
-     "chg_5d": -14.82,
-     "chg_20d": 1.56,
-     "excluded": null
-    },
-    {
-     "ticker": "ARGX",
-     "name": "ARGENX SE",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": 0.16,
-     "chg_5d": -4.98,
-     "chg_20d": 18.52,
-     "excluded": null
-    },
-    {
-     "ticker": "BIIB",
-     "name": "BIOGEN INC.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -1.97,
-     "chg_5d": -1.89,
-     "chg_20d": 16.99,
-     "excluded": null
-    },
-    {
-     "ticker": "RVMD",
-     "name": "Revolution Medicines, Inc.",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -1.25,
-     "chg_5d": -0.45,
-     "chg_20d": 5.06,
-     "excluded": null
-    },
-    {
-     "ticker": "BNTX",
-     "name": "BioNTech SE",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -4.63,
-     "chg_5d": -11.65,
-     "chg_20d": -2.26,
-     "excluded": null
-    },
-    {
-     "ticker": "NBIX",
-     "name": "NEUROCRINE BIOSCIENCES INC",
-     "group": "SIC 2836",
-     "source": "sic",
-     "chg_1d": -2.82,
-     "chg_5d": 0.13,
-     "chg_20d": -0.88,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -2.54,
-   "peer_median_5d": -4.26,
-   "peer_median_20d": 0.97,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 2836": {
-     "n": 8,
-     "median_1d": -2.54,
-     "median_5d": -4.26,
-     "median_20d": 0.97
-    }
-   },
-   "sic_peer_median_5d": -4.26,
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
    "sympathy_flag": null,
    "warnings": []
   },
-  "CIVB": {
-   "name": "CIVISTA BANCSHARES, INC.",
-   "cik": 944745,
-   "sic": "6022",
-   "sic_description": "State Commercial Banks",
-   "universe_sources": [
-    "press"
-   ],
-   "last": 23.81,
-   "self_1d": -2.06,
-   "self_5d": -8.21,
-   "self_20d": -16.69,
-   "self_z_1d": -1.57,
-   "as_of": "2026-12-15",
-   "themes": [
-    "agriculture"
-   ],
-   "theme_symbols": [
-    "ZC=F",
-    "ZS=F",
-    "ZW=F"
-   ],
-   "theme_matches": [
-    {
-     "keyword": "seed",
-     "hits": 2,
-     "themes": [
-      "agriculture"
-     ],
-     "symbols": [
-      "ZC=F",
-      "ZS=F",
-      "ZW=F"
-     ],
-     "no_direct_price": null,
-     "note": null,
-     "sources": {
-      "press": 2
-     }
-    }
-   ],
-   "peers": [
-    {
-     "ticker": "BNS",
-     "name": "BANK OF NOVA SCOTIA",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -0.28,
-     "chg_5d": -7.15,
-     "chg_20d": -14.37,
-     "excluded": null
-    },
-    {
-     "ticker": "BNY",
-     "name": "Bank of New York Mellon Corp",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -2.5,
-     "chg_5d": -9.68,
-     "chg_20d": -12.42,
-     "excluded": null
-    },
-    {
-     "ticker": "ITUB",
-     "name": "Itau Unibanco Holding S.A.",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -1.82,
-     "chg_5d": -4.85,
-     "chg_20d": -9.26,
-     "excluded": null
-    },
-    {
-     "ticker": "DB",
-     "name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -2.81,
-     "chg_5d": -8.79,
-     "chg_20d": -15.21,
-     "excluded": null
-    },
-    {
-     "ticker": "FITB",
-     "name": "FIFTH THIRD BANCORP",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -2.08,
-     "chg_5d": -9.2,
-     "chg_20d": -16.61,
-     "excluded": null
-    },
-    {
-     "ticker": "NTRS",
-     "name": "NORTHERN TRUST CORP",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -1.82,
-     "chg_5d": -11.56,
-     "chg_20d": -14.67,
-     "excluded": null
-    },
-    {
-     "ticker": "MTB",
-     "name": "M&T BANK CORP",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -2.0,
-     "chg_5d": -9.44,
-     "chg_20d": -16.15,
-     "excluded": null
-    },
-    {
-     "ticker": "BBD",
-     "name": "BANK BRADESCO",
-     "group": "SIC 6022",
-     "source": "sic",
-     "chg_1d": -0.86,
-     "chg_5d": -4.94,
-     "chg_20d": -5.33,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -1.91,
-   "peer_median_5d": -8.99,
-   "peer_median_20d": -14.52,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 6022": {
-     "n": 8,
-     "median_1d": -1.91,
-     "median_5d": -8.99,
-     "median_20d": -14.52
-    }
-   },
-   "sic_peer_median_5d": -8.99,
-   "sympathy_flag": null,
-   "warnings": []
-  },
-  "NVCT": {
-   "name": "Nuvectis Pharma, Inc.",
-   "cik": 1875558,
+  "ANNX": {
+   "name": "Annexon, Inc.",
+   "cik": 1528115,
    "sic": "2834",
    "sic_description": "Pharmaceutical Preparations",
    "universe_sources": [
     "press"
    ],
-   "last": 19.9,
-   "self_1d": 1.32,
-   "self_5d": -7.4,
-   "self_20d": 4.13,
-   "self_z_1d": 0.29,
+   "last": 2.77,
+   "self_1d": -2.29,
+   "self_5d": 17.37,
+   "self_20d": -22.41,
+   "self_z_1d": -0.35,
    "as_of": "2026-12-15",
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "LLY",
-     "name": "ELI LILLY & Co",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -1.16,
-     "chg_5d": -5.38,
-     "chg_20d": -5.88,
-     "excluded": null
-    },
-    {
-     "ticker": "JNJ",
-     "name": "JOHNSON & JOHNSON",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -1.49,
-     "chg_5d": -4.54,
-     "chg_20d": -9.51,
-     "excluded": null
-    },
-    {
-     "ticker": "ABBV",
-     "name": "AbbVie Inc.",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -2.11,
-     "chg_5d": -3.57,
-     "chg_20d": -4.76,
-     "excluded": null
-    },
-    {
-     "ticker": "AZN",
-     "name": "ASTRAZENECA PLC",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -1.77,
-     "chg_5d": -5.77,
-     "chg_20d": -3.65,
-     "excluded": null
-    },
-    {
-     "ticker": "ABT",
-     "name": "ABBOTT LABORATORIES",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -0.21,
-     "chg_5d": -3.92,
-     "chg_20d": -3.72,
-     "excluded": null
-    },
-    {
-     "ticker": "BMY",
-     "name": "BRISTOL MYERS SQUIBB CO",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -2.5,
-     "chg_5d": -13.82,
-     "chg_20d": -14.98,
-     "excluded": null
-    },
-    {
-     "ticker": "GSK",
-     "name": "GSK plc",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -1.51,
-     "chg_5d": -6.7,
-     "chg_20d": -3.02,
-     "excluded": null
-    },
-    {
-     "ticker": "ONC",
-     "name": "BeOne Medicines Ltd.",
-     "group": "SIC 2834",
-     "source": "sic",
-     "chg_1d": -2.26,
-     "chg_5d": -3.35,
-     "chg_20d": 5.46,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -1.64,
-   "peer_median_5d": -4.96,
-   "peer_median_20d": -4.24,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 2834": {
-     "n": 8,
-     "median_1d": -1.64,
-     "median_5d": -4.96,
-     "median_20d": -4.24
-    }
-   },
-   "sic_peer_median_5d": -4.96,
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
    "sympathy_flag": null,
    "warnings": []
   },
-  "ATLC": {
-   "name": "Atlanticus Holdings Corp",
-   "cik": 1464343,
-   "sic": "6141",
-   "sic_description": "Personal Credit Institutions",
+  "LHX": {
+   "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+   "cik": 202058,
+   "sic": "3812",
+   "sic_description": "Search, Detection, Navigation, Guidance, Aeronautical Sys",
    "universe_sources": [
     "press"
    ],
-   "last": 72.67,
-   "self_1d": 0.32,
-   "self_5d": -4.48,
-   "self_20d": -10.85,
-   "self_z_1d": 0.1,
+   "last": 262.19,
+   "self_1d": -1.46,
+   "self_5d": 0.07,
+   "self_20d": 0.17,
+   "self_z_1d": -0.77,
    "as_of": "2026-12-15",
    "themes": [],
    "theme_symbols": [],
    "theme_matches": [],
-   "peers": [
-    {
-     "ticker": "AFRM",
-     "name": "Affirm Holdings, Inc.",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -0.45,
-     "chg_5d": 1.32,
-     "chg_20d": 2.54,
-     "excluded": null
-    },
-    {
-     "ticker": "OMF",
-     "name": "OneMain Holdings, Inc.",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -2.98,
-     "chg_5d": -6.7,
-     "chg_20d": -6.21,
-     "excluded": null
-    },
-    {
-     "ticker": "CACC",
-     "name": "CREDIT ACCEPTANCE CORP",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -2.36,
-     "chg_5d": -7.26,
-     "chg_20d": -10.07,
-     "excluded": null
-    },
-    {
-     "ticker": "ENVA",
-     "name": "Enova International, Inc.",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -0.91,
-     "chg_5d": -4.39,
-     "chg_20d": -3.7,
-     "excluded": null
-    },
-    {
-     "ticker": "NNI",
-     "name": "NELNET INC",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -2.86,
-     "chg_5d": -7.11,
-     "chg_20d": -12.68,
-     "excluded": null
-    },
-    {
-     "ticker": "BFH",
-     "name": "BREAD FINANCIAL HOLDINGS, INC.",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -3.32,
-     "chg_5d": -9.41,
-     "chg_20d": -17.46,
-     "excluded": null
-    },
-    {
-     "ticker": "SLM",
-     "name": "SLM Corp",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -2.57,
-     "chg_5d": -10.24,
-     "chg_20d": -11.83,
-     "excluded": null
-    },
-    {
-     "ticker": "HAPN",
-     "name": "Happen, Inc.",
-     "group": "SIC 6141",
-     "source": "sic",
-     "chg_1d": -3.63,
-     "chg_5d": -5.26,
-     "chg_20d": -8.67,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -2.71,
-   "peer_median_5d": -6.91,
-   "peer_median_20d": -9.37,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 6141": {
-     "n": 8,
-     "median_1d": -2.71,
-     "median_5d": -6.91,
-     "median_20d": -9.37
-    }
-   },
-   "sic_peer_median_5d": -6.91,
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
    "sympathy_flag": null,
    "warnings": []
   },
-  "YSS": {
-   "name": "York Space Systems Inc.",
-   "cik": 2086587,
-   "sic": "3760",
-   "sic_description": "Guided Missiles & Space Vehicles & Parts",
+  "IRON": {
+   "name": "Disc Medicine, Inc.",
+   "cik": 1816736,
+   "sic": "2834",
+   "sic_description": "Pharmaceutical Preparations",
    "universe_sources": [
     "press"
    ],
-   "last": 3.18,
-   "self_1d": -5.36,
-   "self_5d": -10.67,
-   "self_20d": -35.37,
-   "self_z_1d": -0.75,
+   "last": 82.7,
+   "self_1d": 0.9,
+   "self_5d": -1.19,
+   "self_20d": 7.98,
+   "self_z_1d": 0.15,
    "as_of": "2026-12-15",
-   "themes": [
-    "defence"
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
+   "sympathy_flag": null,
+   "warnings": []
+  },
+  "PFE": {
+   "name": "PFIZER INC",
+   "cik": 78003,
+   "sic": "2834",
+   "sic_description": "Pharmaceutical Preparations",
+   "universe_sources": [
+    "press"
    ],
-   "theme_symbols": [
-    "ITA",
-    "XAR"
+   "last": 26.59,
+   "self_1d": -4.9,
+   "self_5d": -7.45,
+   "self_20d": -7.87,
+   "self_z_1d": -3.63,
+   "as_of": "2026-12-15",
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
+   "sympathy_flag": null,
+   "warnings": []
+  },
+  "IACQ": {
+   "name": "Irenic Acquisition Corp.",
+   "cik": 2122505,
+   "sic": "6770",
+   "sic_description": "Blank Checks",
+   "universe_sources": [
+    "press"
    ],
-   "theme_matches": [
-    {
-     "keyword": "missile",
-     "hits": 1,
-     "themes": [
-      "defence"
-     ],
-     "symbols": [
-      "ITA",
-      "XAR"
-     ],
-     "no_direct_price": null,
-     "note": null,
-     "sources": {
-      "sec_sic": 1
-     }
-    }
+   "last": 10.22,
+   "self_1d": 2.3,
+   "self_5d": 2.2,
+   "self_20d": 2.82,
+   "self_z_1d": 12.72,
+   "as_of": "2026-12-15",
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
+   "sympathy_flag": null,
+   "warnings": [
+    "thinly traded: many unchanged days, so the z-score overstates how unusual a move is"
+   ]
+  },
+  "MRK": {
+   "name": "Merck & Co., Inc.",
+   "cik": 310158,
+   "sic": "2834",
+   "sic_description": "Pharmaceutical Preparations",
+   "universe_sources": [
+    "press"
    ],
-   "peers": [
-    {
-     "ticker": "LMT",
-     "name": "LOCKHEED MARTIN CORP",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": -3.62,
-     "chg_5d": -5.58,
-     "chg_20d": 0.51,
-     "excluded": null
-    },
-    {
-     "ticker": "RKLB",
-     "name": "Rocket Lab Corp",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": 0.18,
-     "chg_5d": -0.21,
-     "chg_20d": -0.61,
-     "excluded": null
-    },
-    {
-     "ticker": "KTOS",
-     "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": -0.31,
-     "chg_5d": 6.63,
-     "chg_20d": 2.62,
-     "excluded": null
-    },
-    {
-     "ticker": "MDA",
-     "name": "MDA Space Ltd.",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": 0.13,
-     "chg_5d": -5.6,
-     "chg_20d": 6.15,
-     "excluded": null
-    },
-    {
-     "ticker": "FLY",
-     "name": "Firefly Aerospace Inc.",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": -2.28,
-     "chg_5d": -12.21,
-     "chg_20d": -16.24,
-     "excluded": null
-    },
-    {
-     "ticker": "RDW",
-     "name": "Redwire Corp",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": -5.66,
-     "chg_5d": -12.86,
-     "chg_20d": -17.3,
-     "excluded": null
-    },
-    {
-     "ticker": "VOYG",
-     "name": "Voyager Technologies, Inc./TX",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": -1.47,
-     "chg_5d": -11.81,
-     "chg_20d": -25.07,
-     "excluded": null
-    },
-    {
-     "ticker": "XTND",
-     "name": "Xtend AI Robotics, Inc.",
-     "group": "SIC 3760",
-     "source": "sic",
-     "chg_1d": 20.08,
-     "chg_5d": 14.34,
-     "chg_20d": 95.24,
-     "excluded": null
-    }
-   ],
-   "peer_median_1d": -0.89,
-   "peer_median_5d": -5.59,
-   "peer_median_20d": -0.05,
-   "peer_median_basis": "sic",
-   "peer_groups": {
-    "SIC 3760": {
-     "n": 8,
-     "median_1d": -0.89,
-     "median_5d": -5.59,
-     "median_20d": -0.05
-    }
-   },
-   "sic_peer_median_5d": -5.59,
+   "last": 135.94,
+   "self_1d": -2.19,
+   "self_5d": -5.5,
+   "self_20d": -5.9,
+   "self_z_1d": -1.17,
+   "as_of": "2026-12-15",
+   "themes": [],
+   "theme_symbols": [],
+   "theme_matches": [],
+   "peers": [],
+   "peer_median_1d": null,
+   "peer_median_5d": null,
+   "peer_median_20d": null,
+   "peer_median_basis": null,
+   "peer_groups": {},
+   "sic_peer_median_5d": null,
    "sympathy_flag": null,
    "warnings": []
   }
@@ -10679,6 +9673,8 @@
  "notes": [
   "No free tungsten, antimony, molybdenum or HF-1 price exists in this feed. Themes that need them point at labelled proxies (XME/REMX mining ETFs; HRC=F/SLX general steel), not prices.",
   "Futures (=F) are Yahoo's front-month continuous series; a contract roll can show as an artificial 1-day jump. ^TNX is the 10y yield in % points (chg is % change of the yield).",
+  "EDGAR SIC 4911 browse failed (TimeoutError); using cache if any",
+  "Time budget (160s) reached; some peers were skipped this run",
   "Peer median uses curated peers when there are any, else same-SIC peers. SIC peers come from EDGAR's company browse by SIC (largest listed first, max 8); they're a best-effort industry read, not hand-picked comparables.",
   "sympathy_flag: solo_move = ticker 5d move >2x its peer median and >=3%; missed_peer_move = peer median beyond +-5% over 5d while the ticker did under half of it or went the other way."
  ]

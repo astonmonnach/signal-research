@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: NN, Inc. Announces New Business Wins and Ramp-up for Humanoid AI-Robotics Manufacturer (GlobeNewswire, published Tue 15 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/15/3422155/0/en/nn-inc-announces-new-business-wins-and-ramp-up-for-humanoid-ai-robotics-manufacturer.html))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: NN, Inc. Accelerates Strategic Transformation with Expanded Corporate Development and Growth Initiatives (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420600/0/en/nn-inc-accelerates-strategic-transformation-with-expanded-corporate-development-and-growth-initiatives.html))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Posted on X, closed:** 10, with 7 right and 3 wrong (MTUS, NNBR, ZONE). The 8 closed DOWN calls: 7 right…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-24](../scans/2026-11-24.md)**: Calendar: CALLS: review date of AVOID calls #6-7 (NNBR, NAUT) ([calendar](../calendar/catalyst-dates.ics))

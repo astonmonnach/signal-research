@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.95 (2026-12-15, market context) · 1d +0.3%, 5d +4.3%, 20d -5.0% (market context, 2026-12-15)
+- **Latest price:** $6.93 (2026-12-14, ledger)
 - **Since first found:** **-9.1%** (found 2026-11-06 via `setup_supply_atm` at $7.62). From the next open $7.77: -10.8% vs IWM -6.0% = **-4.9 pts** vs IWM; direction 0, tracked only (35 days)
-- **Peers / sympathy:** no flag (self 5d +4.3% vs peer median -4.3%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-15)
+- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 

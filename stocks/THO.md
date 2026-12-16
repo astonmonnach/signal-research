@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $63.41 (2026-12-14, ledger)
+- **Latest price:** $60.97 (2026-12-15, market context) · 1d -3.9%, 5d -10.4%, 20d -21.1% (market context, 2026-12-15)
 - **Since first found:** **-3.1%** (found 2026-10-14 via `linked_peer` at $65.47). From the next open $66.93: -5.3% vs IWM -3.9% = **-1.4 pts** vs IWM; direction 0, tracked only (60 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** no flag (self 5d -10.4% vs peer median -18.2%). Peer groups: SIC 3716 (1) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: THOR INDUSTRIES ANNOUNCES REGULAR QUARTERLY DIVIDEND (PR Newswire, published Tue 15 Dec) ([release](https://www.prnewswire.com/news-releases/thor-industries-announces-regular-quarterly-dividend-302968184.html))
 - **[2026-11-24](../scans/2026-11-24.md#press-releases)**: Press: THOR INDUSTRIES ANNOUNCES DATE FOR ITS FISCAL 2027 FIRST QUARTER EARNINGS RELEASE (PR Newswire, published Mon 23 Nov) ([release](https://www.prnewswire.com/news-releases/thor-industries-announces-date-for-its-fiscal-2027-first-quarter-earnings-release-302948614.html))
 - **[2026-10-14](../scans/2026-10-14.md#press-releases)**: Press: THOR INDUSTRIES ANNOUNCES INCREASED REGULAR QUARTERLY DIVIDEND (PR Newswire, published Tue 13 Oct) ([release](https://www.prnewswire.com/news-releases/thor-industries-announces-increased-regular-quarterly-dividend-302907480.html)) · Logged as `linked_peer` (direction 0): LCII peer (RV maker): -13.2% from 30 Jun to 13 Oct vs LCII -25.1%; source: daily research 14 Oct (research/daily/2026-10-14.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 14 Oct 2026 (- **Both have fallen hard:** 30 Jun to 13 Oct: LCII -25.1%, PATK -28.3%, Thor (THO) -13.2%, Winnebago (WGO)…) ([note](../research/daily/2026-10-14.md))
 

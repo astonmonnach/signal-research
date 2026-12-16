@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $3.32 (2026-12-14, ledger)
+- **Latest price:** $3.10 (2026-12-15, market context) · 1d -6.6%, 5d -6.9%, 20d +0.3% (market context, 2026-12-15)
 - **Since first found:** **-4.9%** (found 2026-11-10 via `insider_cluster` at $3.49). From the next open $3.48: -4.7% vs IWM -7.8% = **+3.1 pts** vs IWM; direction 0, tracked only (33 days)
-- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
+- **Peers / sympathy:** solo_move: AFCG -6.9% 5d vs peer median -2.3%; peers didn't move with it. Peer groups: SIC 0000 (5) ([market context](../watch/context/latest.json), 2026-12-15)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: AFC Announces Dividend for the Fourth Quarter 2026 and New $5.0 Million Share Repurchase Program (GlobeNewswire, published Tue 15 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/15/3422145/0/en/afc-announces-dividend-for-the-fourth-quarter-2026-and-new-5-0-million-share-repurchase-program.html))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **AFCG:** Tannenbaum to 33.7% (bought at $3.22-3.50). Tracked. ([triage](../watch/digests/2026-11-26-triage.md)) · Research: Research: Thu 26 Nov 2026 (- **Holders:** VISN (a fourth insider, about $1.25M in all; tracked), MX (CEO still buying; cash $86.9M vs an…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1822523/000162828026076003/0001628280-26-076003-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1822523/000182912626012890/0001829126-26-012890-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1822523/000162828026075135/0001628280-26-075135-index.htm))

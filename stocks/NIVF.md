@@ -6,11 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.035 (2026-12-15, market context) · 1d -35.9%, 5d -90.1%, 20d -99.8% (market context, 2026-12-15)
+- **Latest price:** $0.054 (2026-12-14, ledger)
 - **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -100.0% vs IWM -6.9% = **-93.1 pts** vs IWM; direction -1 → excess +93.1% (75 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: NIVF -90.1% 5d vs peer median -2.9%; peers didn't move with it. Peer groups: SIC 8090 (8) ([market context](../watch/context/latest.json), 2026-12-15)
-  - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
+- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
