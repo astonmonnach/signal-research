@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $11.17 (2026-12-16, ledger) · 1d +7.5%, 5d +9.9%, 20d +3.3% (market context, 2026-12-16)
-- **Since first found:** **+7.1%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: +7.6% vs IWM -6.8% = **+14.4 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $11.16 (2026-12-16, ledger) · 1d +7.4%, 5d +9.8%, 20d +3.2% (market context, 2026-12-16)
+- **Since first found:** **+7.0%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: +7.5% vs IWM -6.9% = **+14.4 pts** vs IWM; direction 0, tracked only (50 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -8.2% 5d vs SAMG +9.9%; peers moved, it didn't. Peer groups: SIC 6282 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** missed_peer_move: peer median -8.1% 5d vs SAMG +9.8%; peers moved, it didn't. Peer groups: SIC 6282 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for SAMG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `holder_buying` | 0 | -4.7% | +3.1% | $908k | $10.43 | $10.38 | $11.17 | +7.1% | +7.6% | -6.8% |  | 50 | live |
-| 2026-12-10 | `13d_activist` | 0 | -3.1% | -2.0% | $476k | $9.96 | $9.77 | $11.17 | +12.2% | +14.3% | -1.8% |  | 5 | live |
+| 2026-10-26 | `holder_buying` | 0 | -4.7% | +3.1% | $908k | $10.43 | $10.38 | $11.16 | +7.0% | +7.5% | -6.9% |  | 50 | live |
+| 2026-12-10 | `13d_activist` | 0 | -3.1% | -2.0% | $476k | $9.96 | $9.77 | $11.16 | +12.1% | +14.2% | -1.9% |  | 5 | live |

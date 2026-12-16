@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `idea_catalyst` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $1.93 (2026-12-16, ledger)
-- **Since first found:** **-34.6%** (found 2026-10-07 via `8k_reverse_split` at $2.95). From the next open $2.87: -32.6% vs IWM -6.3% = **-26.4 pts** vs IWM; direction -1 → excess +26.4% (69 days)
+- **Latest price:** $1.94 (2026-12-16, ledger)
+- **Since first found:** **-34.2%** (found 2026-10-07 via `8k_reverse_split` at $2.95). From the next open $2.87: -32.3% vs IWM -6.4% = **-25.9 pts** vs IWM; direction -1 → excess +25.9% (69 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,6 +28,6 @@ Every [ledger](../ledger/LEDGER.md) row for GNLN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 | `8k_reverse_split` | -1 | +9.1% | -5.1% | $92k ⚠ | $2.95 | $2.87 | $1.93 | -34.6% | -32.6% | -6.3% | +26.4% | 69 | live |
-| 2026-12-11 | `8k_strategic_review` | +1 | -9.7% | +137.1% | $8.1M | $1.15 | $1.94 | $1.93 | +67.8% | -0.5% | -2.3% | +1.8% | 2 | live |
-| 2026-12-13 | `idea_catalyst` | 0 | -9.7% | +137.1% | $8.1M | $1.15 | $1.94 | $1.93 | +67.8% | -0.5% | -2.3% |  | 2 | live |
+| 2026-10-07 | `8k_reverse_split` | -1 | +9.1% | -5.1% | $92k ⚠ | $2.95 | $2.87 | $1.94 | -34.2% | -32.3% | -6.4% | +25.9% | 69 | live |
+| 2026-12-11 | `8k_strategic_review` | +1 | -9.7% | +137.1% | $8.1M | $1.15 | $1.94 | $1.94 | +68.7% | +0.0% | -2.4% | +2.4% | 2 | live |
+| 2026-12-13 | `idea_catalyst` | 0 | -9.7% | +137.1% | $8.1M | $1.15 | $1.94 | $1.94 | +68.7% | +0.0% | -2.4% |  | 2 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $49.64 (2026-12-16, ledger)
-- **Since first found:** **+11.6%** (found 2026-11-26 via `setup_supply_atm` at $44.49). From the next open $46.64: +6.4% vs IWM -4.7% = **+11.1 pts** vs IWM; direction 0, tracked only (19 days)
+- **Latest price:** $49.86 (2026-12-16, ledger)
+- **Since first found:** **+12.1%** (found 2026-11-26 via `setup_supply_atm` at $44.49). From the next open $46.64: +6.9% vs IWM -4.8% = **+11.7 pts** vs IWM; direction 0, tracked only (19 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for VPG ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `setup_supply_atm` | 0 | -12.7% | +5.0% | $17.7M | $44.49 | $46.64 | $49.64 | +11.6% | +6.4% | -4.7% |  | 19 | live |
+| 2026-11-26 | `setup_supply_atm` | 0 | -12.7% | +5.0% | $17.7M | $44.49 | $46.64 | $49.86 | +12.1% | +6.9% | -4.8% |  | 19 | live |

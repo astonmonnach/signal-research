@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.67 (2026-12-16, ledger)
-- **Since first found:** **-12.5%** (found 2026-11-06 via `setup_supply_atm` at $7.62). From the next open $7.77: -14.2% vs IWM -6.6% = **-7.5 pts** vs IWM; direction 0, tracked only (37 days)
+- **Latest price:** $6.59 (2026-12-16, ledger)
+- **Since first found:** **-13.4%** (found 2026-11-06 via `setup_supply_atm` at $7.62). From the next open $7.77: -15.1% vs IWM -6.7% = **-8.4 pts** vs IWM; direction 0, tracked only (37 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for RGNX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `setup_supply_atm` | 0 | -0.4% | +3.3% | $9.4M | $7.62 | $7.77 | $6.67 | -12.5% | -14.2% | -6.6% |  | 37 | live |
+| 2026-11-06 | `setup_supply_atm` | 0 | -0.4% | +3.3% | $9.4M | $7.62 | $7.77 | $6.59 | -13.4% | -15.1% | -6.7% |  | 37 | live |

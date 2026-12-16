@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $28.95 (2026-12-16, ledger) · 1d +0.3%, 5d -2.0%, 20d +0.9% (market context, 2026-12-16)
-- **Since first found:** **+1.1%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +0.8% vs IWM -8.9% = **+9.7 pts** vs IWM; direction 0, tracked only (71 days)
+- **Latest price:** $28.92 (2026-12-16, ledger) · 1d +0.3%, 5d -2.0%, 20d +0.9% (market context, 2026-12-16)
+- **Since first found:** **+0.9%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +0.7% vs IWM -9.0% = **+9.7 pts** vs IWM; direction 0, tracked only (71 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** missed_peer_move: peer median -8.0% 5d vs RXO -2.0%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -37,7 +37,7 @@ Every [ledger](../ledger/LEDGER.md) row for RXO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.95 | +1.1% | +0.8% | -8.9% |  | 71 | live |
-| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.95 | +1.1% | +0.8% | -8.9% | +9.7% | 71 | live |
-| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $28.95 | +1.4% | +2.1% | -6.9% |  | 70 | live |
-| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $28.95 | -0.1% | -0.6% | -1.8% |  | 5 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.92 | +0.9% | +0.7% | -9.0% |  | 71 | live |
+| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.92 | +0.9% | +0.7% | -9.0% | +9.7% | 71 | live |
+| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $28.92 | +1.3% | +2.0% | -7.0% |  | 70 | live |
+| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $28.92 | -0.2% | -0.7% | -1.9% |  | 5 | live |

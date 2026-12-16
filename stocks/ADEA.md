@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $16.64 (2026-12-16, ledger) · 1d +3.1%, 5d +6.3%, 20d +12.8% (market context, 2026-12-16)
-- **Since first found:** **+7.1%** (found 2026-12-08 via `insider_cluster` at $15.54). From the next open $15.45: +7.7% vs IWM -4.3% = **+12.0 pts** vs IWM; direction 0, tracked only (7 days)
-- **Peers / sympathy:** missed_peer_move: peer median -5.6% 5d vs ADEA +6.3%; peers moved, it didn't. Peer groups: SIC 4841 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $16.68 (2026-12-16, ledger) · 1d +3.5%, 5d +6.7%, 20d +13.2% (market context, 2026-12-16)
+- **Since first found:** **+7.4%** (found 2026-12-08 via `insider_cluster` at $15.54). From the next open $15.45: +8.0% vs IWM -4.4% = **+12.4 pts** vs IWM; direction 0, tracked only (7 days)
+- **Peers / sympathy:** missed_peer_move: peer median -5.6% 5d vs ADEA +6.7%; peers moved, it didn't. Peer groups: SIC 4841 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for ADEA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_cluster` | 0 | -5.0% | +2.8% | $20.3M | $15.54 | $15.45 | $16.64 | +7.1% | +7.7% | -4.3% |  | 7 | live |
+| 2026-12-08 | `insider_cluster` | 0 | -5.0% | +2.8% | $20.3M | $15.54 | $15.45 | $16.68 | +7.4% | +8.0% | -4.4% |  | 7 | live |

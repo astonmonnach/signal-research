@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $3.53 (2026-12-16, ledger)
-- **Since first found:** **+4.9%** (found 2026-10-26 via `registration_effective` at $3.36). From the next open $3.41: +3.4% vs IWM -6.8% = **+10.2 pts** vs IWM; direction -1 → excess -10.2% (50 days)
+- **Latest price:** $3.54 (2026-12-16, ledger)
+- **Since first found:** **+5.2%** (found 2026-10-26 via `registration_effective` at $3.36). From the next open $3.41: +3.7% vs IWM -6.9% = **+10.6 pts** vs IWM; direction -1 → excess -10.6% (50 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for NNBR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `registration_effective` | -1 | -3.2% | +1.8% | $11.8M | $3.36 | $3.41 | $3.53 | +4.9% | +3.4% | -6.8% | -10.2% | 50 | live |
-| 2026-10-27 | `setup_supply_resale` | 0 | -9.2% | +4.5% | $11.3M | $3.51 | $3.60 | $3.53 | +0.4% | -2.1% | -7.6% |  | 49 | live |
+| 2026-10-26 | `registration_effective` | -1 | -3.2% | +1.8% | $11.8M | $3.36 | $3.41 | $3.54 | +5.2% | +3.7% | -6.9% | -10.6% | 50 | live |
+| 2026-10-27 | `setup_supply_resale` | 0 | -9.2% | +4.5% | $11.3M | $3.51 | $3.60 | $3.54 | +0.7% | -1.8% | -7.7% |  | 49 | live |

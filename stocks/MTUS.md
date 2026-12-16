@@ -121,11 +121,11 @@ Log control: **IIIN at $29.56** (2 Oct) against MTUS at $19.89. IIIN on 5 Oct: $
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $15.57 (2026-12-16, ledger) · 1d -0.0%, 5d -8.5%, 20d -5.8% (market context, 2026-12-16)
-- **Since first found:** **-17.4%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -20.1% vs IWM -7.6% = **-12.5 pts** vs IWM; direction +1 → excess -12.6% (79 days)
+- **Latest price:** $15.54 (2026-12-16, ledger) · 1d -0.1%, 5d -8.5%, 20d -5.9% (market context, 2026-12-16)
+- **Since first found:** **-17.5%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -20.3% vs IWM -7.7% = **-12.6 pts** vs IWM; direction +1 → excess -12.6% (79 days)
   - 1 more ledger row: see Performance since found
 - **Position:** trade #1 (S1_CONTRACT_MCAP) closed 2026-11-05: LONG @ $19.368 → $16.970 (Sold intraday below the $17.00 line the morning after the Q4-guide sell-off (limit 16.90 day, filled 16.97 on IBKRATS))
-- **Peers / sympathy:** solo_move: MTUS -8.5% 5d vs defence metals median +0.0%. Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** solo_move: MTUS -8.5% 5d vs defence metals median +0.1%. Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/MTUS.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -168,8 +168,8 @@ Every [ledger](../ledger/LEDGER.md) row for MTUS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-25 | `s1_dod_contract` | +1 | -2.3% | -0.5% | $6.5M | $18.84 | $19.50 | $15.57 | -17.4% | -20.1% | -7.6% | -12.6% | 79 | live |
-| 2026-10-05 | `longterm_research` | 0 | +5.6% | +5.8% | $6.7M | $21.04 | $21.13 | $15.57 | -26.0% | -26.3% | -8.9% |  | 71 | live |
+| 2026-09-25 | `s1_dod_contract` | +1 | -2.3% | -0.5% | $6.5M | $18.84 | $19.50 | $15.54 | -17.5% | -20.3% | -7.7% | -12.6% | 79 | live |
+| 2026-10-05 | `longterm_research` | 0 | +5.6% | +5.8% | $6.7M | $21.04 | $21.13 | $15.54 | -26.1% | -26.5% | -9.0% |  | 71 | live |
 
 **Trades** ([journal](../journal/trades.csv))
 

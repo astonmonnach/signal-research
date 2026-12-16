@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
 - **Latest price:** $0.973 (2026-12-16, ledger)
-- **Since first found:** **-82.4%** (found 2026-10-05 via `8k_reverse_split` at $5.52). From the next open $5.70: -82.9% vs IWM -8.9% = **-74.0 pts** vs IWM; direction -1 → excess +74.0% (71 days)
+- **Since first found:** **-82.4%** (found 2026-10-05 via `8k_reverse_split` at $5.52). From the next open $5.70: -82.9% vs IWM -9.0% = **-73.9 pts** vs IWM; direction -1 → excess +73.9% (71 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -41,6 +41,6 @@ Every [ledger](../ledger/LEDGER.md) row for WORX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_reverse_split` | -1 | +18.6% | +33.0% | $17k ⚠ | $5.52 | $5.70 | $0.973 | -82.4% | -82.9% | -8.9% | +74.0% | 71 | live |
-| 2026-10-27 | `registration_effective` | -1 | -23.5% | -6.8% | $35.2M | $1.91 | $1.98 | $0.973 | -49.1% | -50.9% | -7.6% | +43.3% | 49 | live |
-| 2026-10-28 | `setup_supply_resale` | 0 | -47.8% | +0.0% | $35.2M | $1.91 | $1.83 | $0.973 | -49.1% | -46.9% | -8.3% |  | 48 | live |
+| 2026-10-05 | `8k_reverse_split` | -1 | +18.6% | +33.0% | $17k ⚠ | $5.52 | $5.70 | $0.973 | -82.4% | -82.9% | -9.0% | +73.9% | 71 | live |
+| 2026-10-27 | `registration_effective` | -1 | -23.5% | -6.8% | $35.2M | $1.91 | $1.98 | $0.973 | -49.1% | -50.9% | -7.7% | +43.2% | 49 | live |
+| 2026-10-28 | `setup_supply_resale` | 0 | -47.8% | +0.0% | $35.2M | $1.91 | $1.83 | $0.973 | -49.1% | -46.9% | -8.4% |  | 48 | live |
