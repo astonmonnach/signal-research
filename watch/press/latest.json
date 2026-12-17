@@ -1,82 +1,18 @@
 [
  {
-  "published_utc": "2026-12-16T21:37:00Z",
+  "published_utc": "2026-12-17T00:41:00Z",
   "wire": "GlobeNewswire",
-  "ticker": "FEIM",
-  "title": "Frequency Electronics Announces Approximately $19 Million Award Supporting Next-Generation Space Architectures",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html",
-  "matched_on": "signal;keyword:contract award"
- },
- {
-  "published_utc": "2026-12-16T21:30:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "TISI",
-  "title": "Team, Inc. Announces Multi-Year Valve Inspection Agreement With Bilfinger for UK Nuclear Project",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423152/0/en/team-inc-announces-multi-year-valve-inspection-agreement-with-bilfinger-for-uk-nuclear-project.html",
-  "matched_on": "watchlist"
- },
- {
-  "published_utc": "2026-12-16T21:30:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "WGO",
-  "title": "Winnebago Industries Board of Directors Approves Quarterly Cash Dividend",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423147/0/en/winnebago-industries-board-of-directors-approves-quarterly-cash-dividend.html",
+  "ticker": "TE",
+  "title": "T1 Energy Announces Launch of Proposed Public Offering",
+  "link": "https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html",
   "matched_on": "manual_call"
  },
  {
-  "published_utc": "2026-12-16T20:00:00Z",
+  "published_utc": "2026-12-17T02:13:00Z",
   "wire": "Business Wire",
-  "ticker": "ASTS;T",
-  "title": "AST SpaceMobile and FirstNet®, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
-  "link": "http://www.businesswire.com/news/home/20261216444151/en/AST-SpaceMobile-and-FirstNet%C2%AE-Built-with-ATT-Advance-Public-Safety-Service-Readiness-with-Seamless-Voice-and-Data-Handoff-Integration/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
-  "matched_on": "manual_call"
- },
- {
-  "published_utc": "2026-12-16T22:30:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "AZO",
-  "title": "AutoZone Authorizes Additional Stock Repurchase",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423187/3935/en/autozone-authorizes-additional-stock-repurchase.html",
-  "matched_on": "keyword:share repurchase;keyword:stock repurchase"
- },
- {
-  "published_utc": "2026-12-16T21:30:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "HST",
-  "title": "Host Hotels & Resorts Announces Fourth Quarter Dividend and Special Dividend on Common Stock",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423145/0/en/host-hotels-resorts-announces-fourth-quarter-dividend-and-special-dividend-on-common-stock.html",
-  "matched_on": "keyword:special dividend"
- },
- {
-  "published_utc": "2026-12-16T21:15:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "KBR",
-  "title": "KBR Board of Directors Approves Spin-Off of Trinzic",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423140/0/en/kbr-board-of-directors-approves-spin-off-of-trinzic.html",
-  "matched_on": "keyword:spin-off"
- },
- {
-  "published_utc": "2026-12-16T21:08:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "ORC",
-  "title": "Orchid Island Capital Announces Completion of Stock Repurchase Program and Authorization of New Program",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423130/24811/en/orchid-island-capital-announces-completion-of-stock-repurchase-program-and-authorization-of-new-program.html",
-  "matched_on": "keyword:stock repurchase"
- },
- {
-  "published_utc": "2026-12-16T21:05:00Z",
-  "wire": "GlobeNewswire",
-  "ticker": "RZLT",
-  "title": "Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersodetug in Tumor Hyperinsulinism",
-  "link": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
-  "matched_on": "keyword:Phase 3"
- },
- {
-  "published_utc": "2026-12-16T19:31:00Z",
-  "wire": "Business Wire",
-  "ticker": "MSI",
-  "title": "Motorola Solutions Strengthens U.S. Military Airspace Defense with up to $200 Million Counter-Drone Award",
-  "link": "http://www.businesswire.com/news/home/20261216838477/en/Motorola-Solutions-Strengthens-U.S.-Military-Airspace-Defense-with-up-to-200-Million-Counter-Drone-Award/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==",
-  "matched_on": "keyword:indefinite-delivery;keyword:Department of War"
+  "ticker": "EWBC",
+  "title": "East West Bancorp Announces Completion of 2025 Share Repurchase Program and Authorization of New $500 Million Share Repurchase Program",
+  "link": "http://www.businesswire.com/news/home/20261216133968/en/East-West-Bancorp-Announces-Completion-of-2025-Share-Repurchase-Program-and-Authorization-of-New-500-Million-Share-Repurchase-Program/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
+  "matched_on": "keyword:share repurchase"
  }
 ]
