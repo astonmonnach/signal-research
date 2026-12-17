@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $23.90 (2026-12-16, ledger)
-- **Since first found:** **+3.5%** (found 2026-10-14 via `linked_peer` at $23.09). From the next open $23.49: +1.8% vs IWM -4.7% = **+6.4 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $23.95 (2026-12-16, ledger)
+- **Since first found:** **+3.7%** (found 2026-10-14 via `linked_peer` at $23.09). From the next open $23.49: +2.0% vs IWM -4.8% = **+6.7 pts** vs IWM; direction 0, tracked only (62 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Winnebago Industries Board of Directors Approves Quarterly Cash Dividend (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3423147/0/en/winnebago-industries-board-of-directors-approves-quarterly-cash-dividend.html))
 - **[2026-10-23](../scans/2026-10-23.md#press-releases)**: Press: Winnebago Industries Announces Intention to Nominate Jay L. Johnson to Board of Directors at 2026 Annual… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/10/23/3387208/0/en/winnebago-industries-announces-intention-to-nominate-jay-l-johnson-to-board-of-directors-at-2026-annual-meeting.html))
 - **[2026-10-14](../scans/2026-10-14.md#new-setups)**: Logged as `linked_peer` (direction 0): LCII peer (RV maker): -25.8% from 30 Jun to 13 Oct vs LCII -25.1%; source: daily research 14 Oct (research/daily/2026-10-14.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 14 Oct 2026 (- **Both have fallen hard:** 30 Jun to 13 Oct: LCII -25.1%, PATK -28.3%, Thor (THO) -13.2%, Winnebago (WGO)…) ([note](../research/daily/2026-10-14.md))
 
@@ -25,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for WGO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `linked_peer` | 0 | -7.1% | -0.3% | $17.5M | $23.09 | $23.49 | $23.90 | +3.5% | +1.8% | -4.7% |  | 62 | live |
+| 2026-10-14 | `linked_peer` | 0 | -7.1% | -0.3% | $17.5M | $23.09 | $23.49 | $23.95 | +3.7% | +2.0% | -4.8% |  | 62 | live |

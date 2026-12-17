@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md)); `merger_arb` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $20.26 (2026-12-16, ledger) · 1d +0.1%, 5d -0.2%, 20d +0.4% (market context, 2026-12-16)
-- **Since first found:** **-2.0%** (found 2026-10-15 via `merger_vote` at $20.67). From the next open $20.99: -3.5% vs IWM -6.1% = **+2.6 pts** vs IWM; direction 0, tracked only (61 days)
+- **Latest price:** $20.29 (2026-12-16, ledger) · 1d +0.2%, 5d -0.1%, 20d +0.5% (market context, 2026-12-16)
+- **Since first found:** **-1.8%** (found 2026-10-15 via `merger_vote` at $20.67). From the next open $20.99: -3.3% vs IWM -6.2% = **+2.8 pts** vs IWM; direction 0, tracked only (61 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.2% vs peer median -1.0%). Peer groups: SIC 8711 (7) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -0.1% vs peer median -1.4%). Peer groups: SIC 8711 (7) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,7 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `4` ×2 15 Dec, `SCHEDULE 13D/A` 15 Dec
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1436126/000208228926000016/0002082289-26-000016-index.htm)) · Filings: `4` ×2 15 Dec, `SCHEDULE 13D/A` 15 Dec
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: **Deals:** RSSS 3.5% (illiquid), MG 0.74%, AYTU, RPID, TRMK/HWC (needs a short), RWT exchange to 15 Dec, CSTA 9 Dec. All tracked or dismissed. ([triage](../watch/digests/2026-11-27-triage.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **MG:** approved, 26,547,220 for; 0.6% gap. ([triage](../watch/digests/2026-11-25-triage.md)) · Filings: `8-K` 24 Nov · Research: Research: Wed 25 Nov 2026 (**Headline:** An outside buyer has turned up at a company trading at less than half its cash. Jacob Field…) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **Dated:** MG vote 24 Nov (no 8-K yet); BMBL HSR 25 Nov and TRMD/Hafnia 25 Nov (no filings yet). ([triage](../watch/digests/2026-11-24-triage.md)) · Triage: MG vote (24 Nov): no 8-K yet. ([triage](../watch/digests/2026-11-24-triage.md)) · Triage: T014 MG expired at the vote, unfired. ([triage](../watch/digests/2026-11-24-triage.md)) · Press: MISTRAS Group, Inc. Stockholders Approve Acquisition by H.I.G. Capital (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/24/3409895/12235/en/mistras-group-inc-stockholders-approve-acquisition-by-h-i-g-capital.html)) · Market scan: 8-K trigger phrase "strategic alternatives, go-shop" (strategic review / alternatives) (5d before +0.3%, found day +0.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1436126/000114036126045518/ef20086431_ex99-1.htm)) · Calendar: MG: merger vote on H.I.G.'s $20.35 cash offer (9am New York) ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 24 Nov 2026 (- **Triggers:** T026 MNTS new. T014 MG expires today with the vote (no close below $20.00; $20.30). T024…) ([note](../research/daily/2026-11-24.md))
@@ -44,10 +44,10 @@ Every [ledger](../ledger/LEDGER.md) row for MG ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `merger_vote` | 0 | -0.9% | -0.1% | $10.8M | $20.67 | $20.99 | $20.26 | -2.0% | -3.5% | -6.1% |  | 61 | live |
-| 2026-10-16 | `merger_arb` | 0 | -0.1% | +3.8% | $8.6M | $21.46 | $21.52 | $20.26 | -5.6% | -5.8% | -4.8% |  | 58 | live |
-| 2026-10-27 | `merger_arb` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.26 | -0.9% | -0.9% | -7.7% |  | 49 | live |
-| 2026-10-27 | `merger_vote` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.26 | -0.9% | -0.9% | -7.7% |  | 49 | live |
-| 2026-10-28 | `8k_merger_agreement` | 0 | -5.3% | +0.1% | $6.4M | $20.47 | $20.40 | $20.26 | -1.0% | -0.7% | -8.4% |  | 48 | live |
-| 2026-11-13 | `8k_merger_agreement` | 0 | +0.2% | +0.0% | $7.6M | $20.20 | $20.23 | $20.26 | +0.3% | +0.2% | -6.3% |  | 30 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 | +0.3% | +0.1% | $8.0M | $20.26 | $20.28 | $20.26 | +0.0% | -0.1% | -1.7% | +1.6% | 21 | live |
+| 2026-10-15 | `merger_vote` | 0 | -0.9% | -0.1% | $10.8M | $20.67 | $20.99 | $20.29 | -1.8% | -3.3% | -6.2% |  | 61 | live |
+| 2026-10-16 | `merger_arb` | 0 | -0.1% | +3.8% | $8.6M | $21.46 | $21.52 | $20.29 | -5.5% | -5.7% | -4.9% |  | 58 | live |
+| 2026-10-27 | `merger_arb` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.29 | -0.8% | -0.8% | -7.8% |  | 49 | live |
+| 2026-10-27 | `merger_vote` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.29 | -0.8% | -0.8% | -7.8% |  | 49 | live |
+| 2026-10-28 | `8k_merger_agreement` | 0 | -5.3% | +0.1% | $6.4M | $20.47 | $20.40 | $20.29 | -0.9% | -0.5% | -8.4% |  | 48 | live |
+| 2026-11-13 | `8k_merger_agreement` | 0 | +0.2% | +0.0% | $7.6M | $20.20 | $20.23 | $20.29 | +0.5% | +0.3% | -6.4% |  | 30 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 | +0.3% | +0.1% | $8.0M | $20.26 | $20.28 | $20.29 | +0.1% | +0.1% | -1.8% | +1.8% | 21 | live |

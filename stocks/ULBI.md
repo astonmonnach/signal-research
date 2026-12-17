@@ -7,9 +7,9 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
 - **Latest price:** $15.57 (2026-12-16, ledger) · 1d +0.3%, 5d -1.1%, 20d -0.6% (market context, 2026-12-16)
-- **Since first found:** **-0.3%** (found 2026-10-28 via `8k_merger_agreement` at $15.61). From the next open $15.61: -0.3% vs IWM -8.4% = **+8.1 pts** vs IWM; direction 0, tracked only (48 days)
+- **Since first found:** **-0.3%** (found 2026-10-28 via `8k_merger_agreement` at $15.61). From the next open $15.61: -0.3% vs IWM -8.4% = **+8.2 pts** vs IWM; direction 0, tracked only (48 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -1.1% vs peer median -4.5%). Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -1.1% vs peer median -4.2%). Peer groups: SIC 3690 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 30 Dec 2026: ULBI: (moved) EnerSys $16.00 cash tender now expires 5pm New York 30 Dec, extended 4 Dec for UK and US antitrust clearance; about 65.4% tendered
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -48,5 +48,5 @@ Every [ledger](../ledger/LEDGER.md) row for ULBI ([rules](../ledger/RULES.md)): 
 | 2026-10-28 | `8k_merger_agreement` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.57 | -0.3% | -0.3% | -8.4% |  | 48 | live |
 | 2026-10-28 | `merger_arb` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.57 | -0.3% | -0.3% | -8.4% |  | 48 | live |
 | 2026-10-28 | `tender_third_party` | 0 | +1.1% | +145.4% | $2.4M | $15.61 | $15.61 | $15.57 | -0.3% | -0.3% | -8.4% |  | 48 | live |
-| 2026-11-13 | `tender_third_party` | 0 | +1.0% | -0.3% | $4.3M | $15.73 | $15.71 | $15.57 | -1.0% | -0.9% | -6.3% |  | 30 | live |
-| 2026-12-04 | `tender_third_party` | 0 | +0.6% | +0.0% | $1.9M | $15.70 | $15.68 | $15.57 | -0.8% | -0.7% | -5.9% |  | 9 | live |
+| 2026-11-13 | `tender_third_party` | 0 | +1.0% | -0.3% | $4.3M | $15.73 | $15.71 | $15.57 | -1.0% | -0.9% | -6.4% |  | 30 | live |
+| 2026-12-04 | `tender_third_party` | 0 | +0.6% | +0.0% | $1.9M | $15.70 | $15.68 | $15.57 | -0.8% | -0.7% | -6.0% |  | 9 | live |

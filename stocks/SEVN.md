@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-04 (daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md))
-- **Latest price:** $6.63 (2026-12-16, ledger)
-- **Since first found:** **-4.2%** (found 2026-11-04 via `insider_cluster` at $6.92). From the next open $6.97: -4.9% vs IWM -8.8% = **+3.9 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $6.59 (2026-12-16, ledger)
+- **Since first found:** **-4.8%** (found 2026-11-04 via `insider_cluster` at $6.92). From the next open $6.97: -5.5% vs IWM -8.9% = **+3.4 pts** vs IWM; direction 0, tracked only (41 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **SVC, ILPT, SEVN:** Portnoy's ABP Trust bought again (200k, 150k, 75k shares). A regular buyer. ([triage](../watch/digests/2026-12-16-triage.md))
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1452477/000110465926137462/0001104659-26-137462-index.htm))
 - **[2026-11-04](../scans/2026-11-04.md#new-setups)**: Logged as `insider_cluster` (direction 0): Director and President/CIO bought $98.6k at ~$6.57 on 30 Oct; 0.47x book; tracked; source: daily research 3 Nov, written 4 Nov (research/daily/2026-11-03.md) ([manual_calls.csv](../ledger/manual_calls.csv))
 - **[2026-11-03](../scans/2026-11-03.md#triage-notes)**: Triage: **SEVN**: two insiders bought at 0.47x book. Tracked. ([triage](../watch/digests/2026-11-03-triage.md)) · Research: Research: Tue 3 Nov 2026 (Also: a second activist, BML, has written to Seer's board urging it to "reconsider the offers" (T019 stays…) ([note](../research/daily/2026-11-03.md))
 - **[2026-11-02](../scans/2026-11-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1452477/000110465926121333/0001104659-26-121333-index.htm))
@@ -26,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for SEVN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `insider_cluster` | 0 | +6.2% | +4.2% | $1.3M | $6.92 | $6.97 | $6.63 | -4.2% | -4.9% | -8.8% |  | 41 | live |
+| 2026-11-04 | `insider_cluster` | 0 | +6.2% | +4.2% | $1.3M | $6.92 | $6.97 | $6.59 | -4.8% | -5.5% | -8.9% |  | 41 | live |

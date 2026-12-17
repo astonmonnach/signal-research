@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $1.65 (2026-12-16, ledger)
-- **Since first found:** **+18.7%** (found 2026-10-26 via `8k_spin_off` at $1.39). From the next open $1.40: +17.9% vs IWM -6.9% = **+24.8 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $1.66 (2026-12-16, ledger)
+- **Since first found:** **+19.4%** (found 2026-10-26 via `8k_spin_off` at $1.39). From the next open $1.40: +18.6% vs IWM -7.0% = **+25.6 pts** vs IWM; direction 0, tracked only (50 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1574085/000110465926137336/0001104659-26-137336-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic review, spin-off" (strategic review / alternatives) (5d before -9.9%, found day -7.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/tm2631833d1_ex99-2.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1574085/000110465926134466/0001104659-26-134466-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#new-setups)**: Logged as `insider_cluster` (direction 0): CEO, CFO and CLO open-market buys about $378k; proxy fight, AGM 21 Dec; fails TF1 on price; tracked; source: daily research 2 Dec (research/daily/2026-12-02.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 2 Dec 2026 (- **Insider buys:** BHR (three executives, $378k; fails TF1 on price; AGM and proxy fight 21 Dec), EPSN (CEO…) ([note](../research/daily/2026-12-02.md))
@@ -33,8 +34,8 @@ Every [ledger](../ledger/LEDGER.md) row for BHR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `8k_spin_off` | 0 | -1.4% | -1.4% | $1.1M | $1.39 | $1.40 | $1.65 | +18.7% | +17.9% | -6.9% |  | 50 | live |
-| 2026-11-05 | `8k_lock_up` | 0 | +21.1% | -4.3% | $1.1M | $1.54 | $1.55 | $1.65 | +7.1% | +6.5% | -4.9% |  | 40 | live |
-| 2026-11-10 | `8k_strategic_review` | +1 | +12.6% | +1.2% | $974k | $1.63 | $1.65 | $1.65 | +1.2% | +0.0% | -8.6% | +8.6% | 35 | live |
-| 2026-12-02 | `insider_cluster` | 0 | +21.1% | +12.2% | $979k | $1.93 | $1.91 | $1.65 | -14.5% | -13.6% | -5.8% |  | 13 | live |
-| 2026-12-14 | `8k_strategic_review` | +1 | -9.9% | -7.5% | $1.9M | $1.60 | $1.67 | $1.65 | +3.1% | -1.2% | -0.9% | -0.3% | 1 | live |
+| 2026-10-26 | `8k_spin_off` | 0 | -1.4% | -1.4% | $1.1M | $1.39 | $1.40 | $1.66 | +19.4% | +18.6% | -7.0% |  | 50 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | +21.1% | -4.3% | $1.1M | $1.54 | $1.55 | $1.66 | +7.8% | +7.1% | -4.9% |  | 40 | live |
+| 2026-11-10 | `8k_strategic_review` | +1 | +12.6% | +1.2% | $974k | $1.63 | $1.65 | $1.66 | +1.8% | +0.6% | -8.6% | +9.2% | 35 | live |
+| 2026-12-02 | `insider_cluster` | 0 | +21.1% | +12.2% | $979k | $1.93 | $1.91 | $1.66 | -14.0% | -13.1% | -5.9% |  | 13 | live |
+| 2026-12-14 | `8k_strategic_review` | +1 | -9.9% | -7.5% | $1.9M | $1.60 | $1.67 | $1.66 | +3.8% | -0.6% | -1.0% | +0.4% | 1 | live |

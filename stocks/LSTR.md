@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_peer` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $145.23 (2026-12-16, ledger)
-- **Since first found:** **-14.1%** (found 2026-10-06 via `deal_peer` at $169.05). From the next open $166.81: -12.9% vs IWM -7.0% = **-5.9 pts** vs IWM; direction 0, tracked only (70 days)
+- **Latest price:** $144.62 (2026-12-16, ledger)
+- **Since first found:** **-14.4%** (found 2026-10-06 via `deal_peer` at $169.05). From the next open $166.81: -13.3% vs IWM -7.1% = **-6.2 pts** vs IWM; direction 0, tracked only (70 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,6 +28,6 @@ Every [ledger](../ledger/LEDGER.md) row for LSTR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 | `deal_peer` | 0 | +3.5% | -1.3% | $60.5M | $169.05 | $166.81 | $145.23 | -14.1% | -12.9% | -7.0% |  | 70 | live |
-| 2026-10-27 | `8k_strategic_review` | +1 | -1.9% | +2.2% | $54.2M | $168.78 | $143.13 | $145.23 | -14.0% | +1.5% | -7.7% | +9.2% | 49 | live |
-| 2026-12-08 | `8k_special_dividend` | 0 | -0.2% | +2.1% | $59.4M | $157.83 | $159.98 | $145.23 | -8.0% | -9.2% | -4.4% |  | 7 | live |
+| 2026-10-06 | `deal_peer` | 0 | +3.5% | -1.3% | $60.5M | $169.05 | $166.81 | $144.62 | -14.4% | -13.3% | -7.1% |  | 70 | live |
+| 2026-10-27 | `8k_strategic_review` | +1 | -1.9% | +2.2% | $54.2M | $168.78 | $143.13 | $144.62 | -14.3% | +1.0% | -7.8% | +8.8% | 49 | live |
+| 2026-12-08 | `8k_special_dividend` | 0 | -0.2% | +2.1% | $59.4M | $157.83 | $159.98 | $144.62 | -8.4% | -9.6% | -4.4% |  | 7 | live |

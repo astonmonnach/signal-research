@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $5.31 (2026-12-16, ledger) · 1d +4.1%, 5d -2.8%, 20d -8.0% (market context, 2026-12-16)
-- **Since first found:** **+23.5%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +23.5% vs IWM -6.5% = **+30.0 pts** vs IWM; direction 0, tracked only (56 days)
-- **Peers / sympathy:** no flag (self 5d -2.8% vs peer median -2.6%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $5.32 (2026-12-16, ledger) · 1d +4.3%, 5d -2.6%, 20d -7.8% (market context, 2026-12-16)
+- **Since first found:** **+23.7%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +23.7% vs IWM -6.6% = **+30.3 pts** vs IWM; direction 0, tracked only (56 days)
+- **Peers / sympathy:** no flag (self 5d -2.6% vs peer median -3.3%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **DIBS:** the CFO sold 8,000 + 6,687 + 10,870 shares at about $5.10-5.17 on the open market; the plan box is not ticked. ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `4` 15 Dec, `144` 15 Dec
 - **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `144` 14 Dec
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `144` ×2 11 Dec
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` ×3 10 Dec
@@ -34,4 +35,4 @@ Every [ledger](../ledger/LEDGER.md) row for DIBS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `holder_13d` | 0 | +15.8% | +1.2% | $501k | $4.30 | $4.30 | $5.31 | +23.5% | +23.5% | -6.5% |  | 56 | live |
+| 2026-10-20 | `holder_13d` | 0 | +15.8% | +1.2% | $501k | $4.30 | $4.30 | $5.32 | +23.7% | +23.7% | -6.6% |  | 56 | live |

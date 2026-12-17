@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $14.02 (2026-12-16, ledger) · 1d +1.2%, 5d -5.1%, 20d -11.0% (market context, 2026-12-16)
-- **Since first found:** **-22.2%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -21.0% vs IWM -8.6% = **-12.5 pts** vs IWM; direction 0, tracked only (35 days)
-- **Peers / sympathy:** missed_peer_move: peer median -11.8% 5d vs ETD -5.1%; peers moved, it didn't. Peer groups: SIC 2511 (2) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $14.06 (2026-12-16, ledger)
+- **Since first found:** **-22.0%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -20.8% vs IWM -8.6% = **-12.2 pts** vs IWM; direction 0, tracked only (35 days)
+- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -30,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for ETD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $14.02 | -22.2% | -21.0% | -8.6% |  | 35 | live |
+| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $14.06 | -22.0% | -20.8% | -8.6% |  | 35 | live |

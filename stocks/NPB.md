@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $13.33 (2026-12-16, ledger) · 1d +0.9%, 5d -3.8%, 20d -10.1% (market context, 2026-12-16)
-- **Since first found:** **-17.7%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -19.3% vs IWM -8.4% = **-10.9 pts** vs IWM; direction 0, tracked only (48 days)
-- **Peers / sympathy:** no flag (self 5d -3.8% vs peer median -5.0%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $13.26 (2026-12-16, ledger) · 1d +0.4%, 5d -4.3%, 20d -10.5% (market context, 2026-12-16)
+- **Since first found:** **-18.1%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -19.7% vs IWM -8.4% = **-11.3 pts** vs IWM; direction 0, tracked only (48 days)
+- **Peers / sympathy:** no flag (self 5d -4.3% vs peer median -5.4%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **NPB:** an EVP sold 1,827 at $13.38; director Hood bought 1,250 at $13.37 (code P, $16.7k). ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `4` ×2 15 Dec
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1336706/000214069626000006/0002140696-26-000006-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Triggers:** T019 SEER fired; T017 NPB and T020 XPOF expired with nothing found. T016 ULBI: offer expires…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-30](../scans/2026-11-30.md)**: Calendar: NPB: CMG purchase of the retail mortgage channels expected to complete (T017) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `4` 25 Nov
@@ -37,4 +39,4 @@ Every [ledger](../ledger/LEDGER.md) row for NPB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $13.33 | -17.7% | -19.3% | -8.4% |  | 48 | live |
+| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $13.26 | -18.1% | -19.7% | -8.4% |  | 48 | live |

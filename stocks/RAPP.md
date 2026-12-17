@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $23.18 (2026-12-16, ledger)
-- **Since first found:** **-8.5%** (found 2026-10-26 via `insider_cluster` at $25.33). From the next open $25.11: -7.7% vs IWM -6.9% = **-0.8 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $23.70 (2026-12-16, ledger)
+- **Since first found:** **-6.4%** (found 2026-10-26 via `insider_cluster` at $25.33). From the next open $25.11: -5.6% vs IWM -7.0% = **+1.4 pts** vs IWM; direction 0, tracked only (50 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for RAPP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `insider_cluster` | 0 | -5.9% | -2.3% | $27.0M | $25.33 | $25.11 | $23.18 | -8.5% | -7.7% | -6.9% |  | 50 | live |
-| 2026-10-30 | `8k_tender_offer` | 0 | -8.7% | +3.5% | $36.6M | $25.05 | $25.16 | $23.18 | -7.5% | -7.8% | -8.1% |  | 44 | live |
+| 2026-10-26 | `insider_cluster` | 0 | -5.9% | -2.3% | $27.0M | $25.33 | $25.11 | $23.70 | -6.4% | -5.6% | -7.0% |  | 50 | live |
+| 2026-10-30 | `8k_tender_offer` | 0 | -8.7% | +3.5% | $36.6M | $25.05 | $25.16 | $23.70 | -5.4% | -5.8% | -8.2% |  | 44 | live |

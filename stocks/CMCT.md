@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $4.55 (2026-12-16, ledger)
-- **Since first found:** **-14.5%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: -13.3% vs IWM -4.9% = **-8.4 pts** vs IWM; direction -1 → excess +8.4% (29 days)
+- **Latest price:** $4.60 (2026-12-16, ledger)
+- **Since first found:** **-13.5%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: -12.4% vs IWM -5.0% = **-7.4 pts** vs IWM; direction -1 → excess +7.4% (29 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Wed 16 Dec 2026: CMCT: CIM Group 10b5-1 buying (up to 485,000 shares) may start
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md)**: Calendar: CMCT: CIM Group 10b5-1 buying (up to 485,000 shares) may start ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **CMCT** 13D/A plus 10-Q: preferred redemptions payable in shares; about $66M of preferred against about $16M market value (arith). ([triage](../watch/digests/2026-12-09-triage.md)) · Logged as `setup_supply_convertible_preferred` (direction 0): Preferred redemptions payable in shares (~$66M vs ~$16M market value, arith); register only (tiny); source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 9 Dec 2026 (- **Register:** 36 new rows and 16 updates (494 active). The takeable new names are UROY, GLOO, CMCT, INDP…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000092189526003314/0000921895-26-003314-index.htm))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +4.4%, found day -2.8%) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000092189526003268/0000921895-26-003268-index.htm))
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $4.55 | -14.5% | -13.3% | -4.9% | +8.4% | 29 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $4.55 | -21.8% | -22.5% | -5.6% | -16.9% | 15 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $4.55 | -3.2% | -1.7% | -4.1% |  | 6 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $4.60 | -13.5% | -12.4% | -5.0% | +7.4% | 29 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $4.60 | -21.0% | -21.6% | -5.7% | -15.9% | 15 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $4.60 | -2.1% | -0.7% | -4.2% |  | 6 | live |

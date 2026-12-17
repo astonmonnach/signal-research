@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `merger_arb` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $94.76 (2026-12-16, ledger) · 1d -0.3%, 5d -9.9%, 20d -2.2% (market context, 2026-12-16)
-- **Since first found:** **+19.4%** (found 2026-10-13 via `8k_merger_agreement` at $79.34). From the next open $78.65: +20.5% vs IWM -5.3% = **+25.8 pts** vs IWM; direction 0, tracked only (63 days)
+- **Latest price:** $94.29 (2026-12-16, ledger) · 1d -0.8%, 5d -10.4%, 20d -2.6% (market context, 2026-12-16)
+- **Since first found:** **+18.8%** (found 2026-10-13 via `8k_merger_agreement` at $79.34). From the next open $78.65: +19.9% vs IWM -5.4% = **+25.3 pts** vs IWM; direction 0, tracked only (63 days)
   - 8 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -9.9% vs peer median -6.5%). Peer groups: SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -10.4% vs peer median -6.8%). Peer groups: SIC 3714 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **LCII:** CFO RSU vesting and tax withholding (codes M and F). Routine. ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `4` 15 Dec
 - **[2026-11-19](../scans/2026-11-19.md#press-releases)**: Press: Patrick Industries Shareholders and LCI Industries Stockholders Overwhelmingly Approve All-Stock Merger (Business Wire, published Wed 18 Nov) ([release](http://www.businesswire.com/news/home/20261118941780/en/Patrick-Industries-Shareholders-and-LCI-Industries-Stockholders-Overwhelmingly-Approve-All-Stock-Merger/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Filings: `8-K` 18 Nov
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -1.2%, found day +2.6%) ([filing](https://www.sec.gov/Archives/edgar/data/763744/000076374426000131/lcii-20261118.htm)) · Calendar: LCII/PATK: merger votes (LCI 9:00, Patrick 10:00 New York); DOJ second request open ([calendar](../calendar/catalyst-dates.ics)) · Calendar: LCII: vote on the Patrick merger (board rejected Monomoy's revised $104.50) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **MG**, **LCII**, **RXO**: proxy supplement, CFO retention bonus, CFO social post. Nothing new. LCII votes 18 Nov. ([triage](../watch/digests/2026-11-17-triage.md)) · Filings: `425` 13 Nov, `8-K` 13 Nov
@@ -44,12 +45,12 @@ Every [ledger](../ledger/LEDGER.md) row for LCII ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -4.2% | +0.3% | $30.8M | $79.34 | $78.65 | $94.76 | +19.4% | +20.5% | -5.3% |  | 63 | live |
-| 2026-10-14 | `merger_arb` | 0 | -3.5% | -1.5% | $31.1M | $78.16 | $79.07 | $94.76 | +21.2% | +19.8% | -4.7% |  | 62 | live |
-| 2026-10-19 | `merger_vote` | 0 | +7.1% | -2.3% | $30.0M | $81.92 | $81.90 | $94.76 | +15.7% | +15.7% | -4.7% |  | 57 | live |
-| 2026-10-28 | `8k_merger_agreement` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $94.76 | -2.9% | -2.8% | -8.4% |  | 48 | live |
-| 2026-10-28 | `merger_arb` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $94.76 | -2.9% | -2.8% | -8.4% |  | 48 | live |
-| 2026-10-30 | `8k_merger_agreement` | 0 | +14.3% | +0.0% | $53.3M | $98.98 | $98.40 | $94.76 | -4.3% | -3.7% | -8.1% |  | 44 | live |
-| 2026-11-10 | `8k_merger_agreement` | 0 | -1.0% | -3.1% | $66.5M | $97.98 | $97.55 | $94.76 | -3.3% | -2.9% | -8.6% |  | 35 | live |
-| 2026-11-13 | `8k_merger_agreement` | 0 | -5.4% | +1.2% | $65.8M | $98.14 | $98.86 | $94.76 | -3.4% | -4.2% | -6.3% |  | 30 | live |
-| 2026-11-18 | `8k_merger_agreement` | 0 | -1.2% | +2.6% | $65.8M | $99.39 | $98.82 | $94.76 | -4.7% | -4.1% | -4.5% |  | 27 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -4.2% | +0.3% | $30.8M | $79.34 | $78.65 | $94.29 | +18.8% | +19.9% | -5.4% |  | 63 | live |
+| 2026-10-14 | `merger_arb` | 0 | -3.5% | -1.5% | $31.1M | $78.16 | $79.07 | $94.29 | +20.6% | +19.2% | -4.8% |  | 62 | live |
+| 2026-10-19 | `merger_vote` | 0 | +7.1% | -2.3% | $30.0M | $81.92 | $81.90 | $94.29 | +15.1% | +15.1% | -4.8% |  | 57 | live |
+| 2026-10-28 | `8k_merger_agreement` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $94.29 | -3.4% | -3.3% | -8.4% |  | 48 | live |
+| 2026-10-28 | `merger_arb` | 0 | +9.0% | +8.6% | $48.1M | $97.59 | $97.50 | $94.29 | -3.4% | -3.3% | -8.4% |  | 48 | live |
+| 2026-10-30 | `8k_merger_agreement` | 0 | +14.3% | +0.0% | $53.3M | $98.98 | $98.40 | $94.29 | -4.7% | -4.2% | -8.2% |  | 44 | live |
+| 2026-11-10 | `8k_merger_agreement` | 0 | -1.0% | -3.1% | $66.5M | $97.98 | $97.55 | $94.29 | -3.8% | -3.3% | -8.6% |  | 35 | live |
+| 2026-11-13 | `8k_merger_agreement` | 0 | -5.4% | +1.2% | $65.8M | $98.14 | $98.86 | $94.29 | -3.9% | -4.6% | -6.4% |  | 30 | live |
+| 2026-11-18 | `8k_merger_agreement` | 0 | -1.2% | +2.6% | $65.8M | $99.39 | $98.82 | $94.29 | -5.1% | -4.6% | -4.6% |  | 27 | live |

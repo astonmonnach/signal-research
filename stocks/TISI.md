@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $26.85 (2026-12-16, ledger) · 1d -2.7%, 5d +2.0%, 20d +13.5% (market context, 2026-12-16)
-- **Since first found:** **+1.7%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +1.3% vs IWM -4.1% = **+5.4 pts** vs IWM; direction 0, tracked only (6 days)
+- **Latest price:** $26.57 (2026-12-16, ledger) · 1d -4.0%, 5d +0.7%, 20d +12.0% (market context, 2026-12-16)
+- **Since first found:** **+0.7%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +0.3% vs IWM -4.2% = **+4.4 pts** vs IWM; direction 0, tracked only (6 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -11.6% 5d vs TISI +2.0%; peers moved, it didn't. Peer groups: SIC 7600 (1) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** missed_peer_move: peer median -12.1% 5d vs TISI +0.7%; peers moved, it didn't. Peer groups: SIC 7600 (1) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,7 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **TISI (watchlist):** the CFO's fourth buy (3,578 at $26.75 on 11 Dec). Already tracked. ([triage](../watch/digests/2026-12-15-triage.md)) · Filings: `4` 15 Dec
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Team, Inc. Announces Multi-Year Valve Inspection Agreement With Bilfinger for UK Nuclear Project (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3423152/0/en/team-inc-announces-multi-year-valve-inspection-agreement-with-bilfinger-for-uk-nuclear-project.html))
+- **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **TISI (watchlist):** the CFO's fourth buy (3,578 at $26.75 on 11 Dec). Already tracked. ([triage](../watch/digests/2026-12-15-triage.md)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/318833/000214186626000012/0002141866-26-000012-index.htm)) · Filings: `4` 15 Dec
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **TISI** (11 Dec, $275,312): the CFO bought again ("12/09/2026 P 9,438 A $ 25.95" plus 1,147 at $26.50). The cluster is about $1.37M (arith). ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `insider_cluster` (direction 0): CFO bought again on 9 Dec (9,438 at $25.95 plus 1,147 at $26.50); cluster about $1.37M (arith); TF1 passes; no ATM or going concern; tracked, no call (no dated trigger); an UP call is the trader's decision; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `4` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **TISI:** the CFO bought again on 9 Dec (9,438 shares at $25.95 plus 1,147 at $26.50). The cluster is now…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/318833/000214186626000010/0002141866-26-000010-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` 7 Dec; +34 older (Mar – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
@@ -33,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TISI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $26.85 | +1.7% | +1.3% | -4.1% |  | 6 | live |
-| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $26.85 | -2.5% | -1.1% | -2.4% |  | 2 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $26.57 | +0.7% | +0.3% | -4.2% |  | 6 | live |
+| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $26.57 | -3.5% | -2.1% | -2.5% |  | 2 | live |

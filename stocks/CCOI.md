@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $3.09 (2026-12-16, ledger)
-- **Since first found:** **-22.5%** (found 2026-11-06 via `setup_supply_deficiency` at $3.98). From the next open $4.06: -24.0% vs IWM -6.7% = **-17.3 pts** vs IWM; direction 0, tracked only (37 days)
+- **Latest price:** $3.36 (2026-12-16, ledger)
+- **Since first found:** **-15.6%** (found 2026-11-06 via `setup_supply_deficiency` at $3.98). From the next open $4.06: -17.2% vs IWM -6.8% = **-10.4 pts** vs IWM; direction 0, tracked only (37 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 15 Jun 2027: CCOI: $700M of 2027 notes mature (new going concern; AVOID register)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for CCOI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `setup_supply_deficiency` | 0 | -39.6% | -15.1% | $13.9M | $3.98 | $4.06 | $3.09 | -22.5% | -24.0% | -6.7% |  | 37 | live |
+| 2026-11-06 | `setup_supply_deficiency` | 0 | -39.6% | -15.1% | $13.9M | $3.98 | $4.06 | $3.36 | -15.6% | -17.2% | -6.8% |  | 37 | live |

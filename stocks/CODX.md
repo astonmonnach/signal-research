@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_resale` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.580 (2026-12-16, ledger) · 1d -12.7%, 5d -56.6%, 20d -88.0% (market context, 2026-12-16)
-- **Since first found:** **-85.9%** (found 2026-11-19 via `8k_reverse_split` at $4.12). From the next open $3.50: -83.4% vs IWM -1.7% = **-81.7 pts** vs IWM; direction -1 → excess +81.7% (26 days)
+- **Latest price:** $0.588 (2026-12-16, ledger)
+- **Since first found:** **-85.8%** (found 2026-11-19 via `8k_reverse_split` at $4.12). From the next open $3.50: -83.2% vs IWM -1.8% = **-81.4 pts** vs IWM; direction -1 → excess +81.4% (26 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CODX -56.6% 5d vs peer median -0.3%; peers didn't move with it. Peer groups: SIC 3841 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -35,7 +35,7 @@ Every [ledger](../ledger/LEDGER.md) row for CODX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `8k_reverse_split` | -1 | -28.8% | -16.7% | $1.7M | $4.12 | $3.50 | $0.580 | -85.9% | -83.4% | -1.7% | +81.7% | 26 | live |
-| 2026-11-20 | `8k_reverse_split` | -1 | -38.9% | -21.2% | $1.7M | $3.25 | $3.35 | $0.580 | -82.2% | -82.7% | -2.7% | +79.9% | 23 | live |
-| 2026-12-03 | `registration_effective` | -1 | -55.6% | -6.9% | $2.0M | $1.63 | $1.64 | $0.580 | -64.4% | -64.6% | -6.6% | +58.0% | 12 | live |
-| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -44.9% | -2.5% | $1.7M | $1.15 | $2.68 | $0.580 | -49.6% | -78.4% | -4.4% |  | 7 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -28.8% | -16.7% | $1.7M | $4.12 | $3.50 | $0.588 | -85.8% | -83.2% | -1.8% | +81.4% | 26 | live |
+| 2026-11-20 | `8k_reverse_split` | -1 | -38.9% | -21.2% | $1.7M | $3.25 | $3.35 | $0.588 | -81.9% | -82.5% | -2.8% | +79.6% | 23 | live |
+| 2026-12-03 | `registration_effective` | -1 | -55.6% | -6.9% | $2.0M | $1.63 | $1.64 | $0.588 | -63.9% | -64.2% | -6.7% | +57.5% | 12 | live |
+| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -44.9% | -2.5% | $1.7M | $1.15 | $2.68 | $0.588 | -48.9% | -78.1% | -4.4% |  | 7 | live |

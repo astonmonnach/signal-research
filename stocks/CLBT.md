@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $11.00 (2026-12-16, ledger) · 1d -1.7%, 5d -6.8%, 20d +3.4% (market context, 2026-12-16)
-- **Since first found:** **-7.1%** (found 2026-12-04 via `activist_13d` at $11.84). From the next open $11.98: -8.2% vs IWM -5.9% = **-2.3 pts** vs IWM; direction +1 → excess -2.3% (9 days)
+- **Latest price:** $11.01 (2026-12-16, ledger) · 1d -1.8%, 5d -6.8%, 20d +3.4% (market context, 2026-12-16)
+- **Since first found:** **-7.0%** (found 2026-12-04 via `activist_13d` at $11.84). From the next open $11.98: -8.1% vs IWM -6.0% = **-2.1 pts** vs IWM; direction +1 → excess -2.1% (9 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (self 5d -6.8% vs peer median -3.9%). Peer groups: SIC 7372 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,7 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Cellebrite Acquires Leading Web Intelligence Firm Vetric (PR Newswire) ([release](https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html))
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **PED:** Form 144. **BORR, CLBT:** routine 6-Ks. ([triage](../watch/digests/2026-12-16-triage.md)) · Press: Cellebrite Acquires Leading Web Intelligence Firm Vetric (PR Newswire) ([release](https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html)) · Filings: `6-K` 16 Dec
 - **[2026-12-09](../scans/2026-12-09.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 4 Dec; +38 older (Aug – Nov 2026) first picked up
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: LOMA, XRN, CLBT, BRSP, FPI: see research/daily/2026-12-08.md. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `activist_13d` (direction 0): Pertento 5.4% new 13D asks for a sale review; TF1 fail; tracked, no call; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (2. CLBT: a new activist asks Cellebrite to explore a sale) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -1.2%, found day +0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1854587/000091957426008372/0000919574-26-008372-index.htm))
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for CLBT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | `activist_13d` | +1 | -1.2% | +0.6% | $26.0M | $11.84 | $11.98 | $11.00 | -7.1% | -8.2% | -5.9% | -2.3% | 9 | live |
-| 2026-12-08 | `activist_13d` | 0 | -2.9% | +3.7% | $25.5M | $12.01 | $11.95 | $11.00 | -8.4% | -8.0% | -4.4% |  | 7 | live |
+| 2026-12-04 | `activist_13d` | +1 | -1.2% | +0.6% | $26.0M | $11.84 | $11.98 | $11.01 | -7.0% | -8.1% | -6.0% | -2.1% | 9 | live |
+| 2026-12-08 | `activist_13d` | 0 | -2.9% | +3.7% | $25.5M | $12.01 | $11.95 | $11.01 | -8.3% | -7.9% | -4.4% |  | 7 | live |

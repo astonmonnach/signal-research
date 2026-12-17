@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_selling` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `holder_distribution` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $34.85 (2026-12-16, ledger) · 1d +3.9%, 5d -7.2%, 20d +3.4% (market context, 2026-12-16)
-- **Since first found:** **+8.2%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +8.9% vs IWM -1.7% = **+10.6 pts** vs IWM; direction 0, tracked only (26 days)
+- **Latest price:** $34.85 (2026-12-16, ledger) · 1d +3.8%, 5d -7.2%, 20d +3.3% (market context, 2026-12-16)
+- **Since first found:** **+8.2%** (found 2026-11-19 via `holder_selling` at $32.21). From the next open $32.01: +8.9% vs IWM -1.8% = **+10.7 pts** vs IWM; direction 0, tracked only (26 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -7.2% vs peer median -8.4%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -7.2% vs peer median -8.1%). Peer groups: SIC 4412 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 18 Dec 2026: TRMD: Hafnia ex-date on NYSE for the TORM share distribution (19.8% of TORM; record date 18 Dec)
   - Tue 5 Jan 2027: TRMD: about 20.4M TORM shares delivered to Hafnia holders (about 19.8%; who sells?)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TRMD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `holder_selling` | 0 | -8.8% | -0.2% | $50.6M | $32.21 | $32.01 | $34.85 | +8.2% | +8.9% | -1.7% |  | 26 | live |
-| 2026-12-09 | `holder_distribution` | 0 | +6.1% | +0.1% | $29.6M | $37.57 | $37.80 | $34.85 | -7.2% | -7.8% | -4.1% |  | 6 | live |
+| 2026-11-19 | `holder_selling` | 0 | -8.8% | -0.2% | $50.6M | $32.21 | $32.01 | $34.85 | +8.2% | +8.9% | -1.8% |  | 26 | live |
+| 2026-12-09 | `holder_distribution` | 0 | +6.1% | +0.1% | $29.6M | $37.57 | $37.80 | $34.85 | -7.2% | -7.8% | -4.2% |  | 6 | live |

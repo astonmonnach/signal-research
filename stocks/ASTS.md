@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $22.90 (2026-12-16, ledger)
-- **Since first found:** **-48.5%** (found 2026-10-15 via `linked_peer` at $44.46). From the next open $43.22: -47.0% vs IWM -6.1% = **-40.9 pts** vs IWM; direction 0, tracked only (61 days)
+- **Latest price:** $23.02 (2026-12-16, ledger)
+- **Since first found:** **-48.2%** (found 2026-10-15 via `linked_peer` at $44.46). From the next open $43.22: -46.7% vs IWM -6.2% = **-40.6 pts** vs IWM; direction 0, tracked only (61 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: AST SpaceMobile and FirstNet®, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice… (Business Wire) ([release](http://www.businesswire.com/news/home/20261216444151/en/AST-SpaceMobile-and-FirstNet%C2%AE-Built-with-ATT-Advance-Public-Safety-Service-Readiness-with-Seamless-Voice-and-Data-Handoff-Integration/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: AST SpaceMobile and AT&T Advance U.S. Service Readiness with Seamless Voice and Data Handoff Integration (Business Wire, published Fri 11 Dec) ([release](http://www.businesswire.com/news/home/20261211844209/en/AST-SpaceMobile-and-ATT-Advance-U.S.-Service-Readiness-with-Seamless-Voice-and-Data-Handoff-Integration/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1780312/000110465926131559/0001104659-26-131559-index.htm))
 - **[2026-11-18](../scans/2026-11-18.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1780312/000149315226053004/0001493152-26-053004-index.htm))
@@ -36,4 +37,4 @@ Every [ledger](../ledger/LEDGER.md) row for ASTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -30.5% | +5.5% | $913.4M | $44.46 | $43.22 | $22.90 | -48.5% | -47.0% | -6.1% |  | 61 | live |
+| 2026-10-15 | `linked_peer` | 0 | -30.5% | +5.5% | $913.4M | $44.46 | $43.22 | $23.02 | -48.2% | -46.7% | -6.2% |  | 61 | live |

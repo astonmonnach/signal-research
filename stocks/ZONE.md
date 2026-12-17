@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md))
-- **Latest price:** $2.30 (2026-12-16, ledger) · 1d +0.1%, 5d -14.7%, 20d -26.7% (market context, 2026-12-16)
-- **Since first found:** **-59.6%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -53.1% vs IWM -8.2% = **-44.9 pts** vs IWM; direction -1 → excess +44.9% (47 days)
+- **Latest price:** $2.44 (2026-12-16, ledger) · 1d +6.1%, 5d -9.6%, 20d -22.3% (market context, 2026-12-16)
+- **Since first found:** **-57.2%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -50.3% vs IWM -8.3% = **-42.0 pts** vs IWM; direction -1 → excess +42.0% (47 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ZONE -14.7% 5d vs peer median -4.2%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -9.6% vs peer median -4.9%). Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 24 Feb 2027: ZONE: T027 deadline (Jacob Field 9.48%; UP call #20)
   - Fri 2 Apr 2027: ZONE: $100M Texas project contribution due (if unpaid, only its project interest is diluted)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md)**: Research: Research: Wed 16 Dec 2026 (- **Tests:** $1.42, about $1.6M a day: takeable. TF1 fails on every count: under $5, 74% below the high and…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (**Headline:** Two sessions, Friday 27 and Monday 30 Nov. A group led by 683 Capital (11.8%) nominated two…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: ZONE #20 closed wrong (stop on day one). ([triage](../watch/digests/2026-11-27-triage.md)) · Research: Research: Fri 27 Nov 2026 (> **Correction, 1 Dec 2026:** ZONE's settled 27 Nov close was $3.55 (-12.1%), not $3.50 (-13.4%), and TE's…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 24 Nov; +37 older (May – Nov 2026) first picked up
@@ -36,6 +37,6 @@ Every [ledger](../ledger/LEDGER.md) row for ZONE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $2.30 | -59.6% | -53.1% | -8.2% | +44.9% | 47 | live |
-| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $2.30 | -35.9% | -31.9% | -1.7% | -30.2% | 21 | live |
-| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $2.30 | -38.6% | -43.0% | -4.8% |  | 19 | live |
+| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $2.44 | -57.2% | -50.3% | -8.3% | +42.0% | 47 | live |
+| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $2.44 | -32.0% | -27.8% | -1.8% | -26.0% | 21 | live |
+| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $2.44 | -34.9% | -39.6% | -4.9% |  | 19 | live |

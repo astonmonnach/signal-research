@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md)); `merger_arb` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.83 (2026-12-16, ledger) · 1d +1.7%, 5d -3.6%, 20d -15.4% (market context, 2026-12-16)
-- **Since first found:** **-3.6%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: -3.9% vs IWM -6.5% = **+2.6 pts** vs IWM; direction 0, tracked only (56 days)
+- **Latest price:** $3.85 (2026-12-16, ledger) · 1d +2.4%, 5d -3.0%, 20d -14.8% (market context, 2026-12-16)
+- **Since first found:** **-3.0%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: -3.3% vs IWM -6.6% = **+3.4 pts** vs IWM; direction 0, tracked only (56 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -3.6% vs peer median -4.8%). Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** no flag (self 5d -3.0% vs peer median -2.7%). Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 23 Dec 2026: ACB/OGI: shareholder meetings on the Organigram deal (proxy cut-offs 21 Dec; T021)
   - Wed 23 Dec 2026: ACB/OGI: target date for both shareholder meetings on the Organigram arrangement (T021)
@@ -23,7 +23,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Organigram and Aurora Shareholders are Reminded to Vote FOR the Arrangement by December 21; Egan-Jones is… (Business Wire, published Tue 15 Dec) ([release](http://www.businesswire.com/news/home/20261215132657/en/Organigram-and-Aurora-Shareholders-are-Reminded-to-Vote-FOR-the-Arrangement-by-December-21-Egan-Jones-is-Third-Proxy-Advisory-Firm-to-Recommend-in-Favour-of-Organigram-and-Aurora-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Organigram and Aurora Shareholders are Reminded to Vote FOR the Arrangement by December 21; Egan-Jones is… (Business Wire, published Tue 15 Dec) ([release](http://www.businesswire.com/news/home/20261215132657/en/Organigram-and-Aurora-Shareholders-are-Reminded-to-Vote-FOR-the-Arrangement-by-December-21-Egan-Jones-is-Third-Proxy-Advisory-Firm-to-Recommend-in-Favour-of-Organigram-and-Aurora-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Filings: `6-K` 16 Dec · Research: Research: Wed 16 Dec 2026 (- **Watchlist:** KNOP's board letter for the 29 Dec vote; ACB's third proxy adviser for the 21 Dec deadline…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **ACB (T021).** The package is worth 15.9% more than $3.76 (arith). 40% of it is OGI stock, which a cash account can't hedge. Tracked. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `merger_arb` (direction 0): ISS and Glass Lewis back the Organigram deal; all regulatory approvals but the court's in; package about 15.9% above $3.76 (arith) but 40% is unhedgeable OGI stock; tracked (T021, vote 23 Dec); source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `6-K` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **ACB (T021):** ISS and Glass Lewis back the Organigram deal. The package is worth 15.9% more than the…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SC14D9F/A` 7 Dec, `6-K` 7 Dec, `425` 4 Dec · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-07](../scans/2026-12-07.md#press-releases)**: Press: Organigram Global Receives Clearance from German Regulatory Authority for Organigram’s Acquisition of Aurora… (Business Wire) ([release](http://www.businesswire.com/news/home/20261207440742/en/Organigram-Global-Receives-Clearance-from-German-Regulatory-Authority-for-Organigram%E2%80%99s-Acquisition-of-Aurora-Boards-Unanimously-Recommend-Shareholders-Vote-FOR-the-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
@@ -56,6 +56,6 @@ Every [ledger](../ledger/LEDGER.md) row for ACB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $3.83 | -3.6% | -3.9% | -6.5% |  | 56 | live |
-| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $3.83 | -27.0% | -26.4% | -8.8% |  | 41 | live |
-| 2026-12-13 | `merger_arb` | 0 | -12.0% | +0.3% | $3.1M | $3.76 | $3.76 | $3.83 | +1.7% | +1.7% | -2.4% |  | 2 | live |
+| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $3.85 | -3.0% | -3.3% | -6.6% |  | 56 | live |
+| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $3.85 | -26.5% | -26.0% | -8.9% |  | 41 | live |
+| 2026-12-13 | `merger_arb` | 0 | -12.0% | +0.3% | $3.1M | $3.76 | $3.76 | $3.85 | +2.4% | +2.4% | -2.5% |  | 2 | live |

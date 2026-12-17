@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md))
-- **Latest price:** $1.85 (2026-12-16, ledger)
-- **Since first found:** **-39.1%** (found 2026-11-01 via `distress` at $3.04). From the next open $3.07: -39.7% vs IWM -8.1% = **-31.6 pts** vs IWM; direction 0, tracked only (44 days)
+- **Latest price:** $1.87 (2026-12-16, ledger)
+- **Since first found:** **-38.5%** (found 2026-11-01 via `distress` at $3.04). From the next open $3.07: -39.1% vs IWM -8.2% = **-30.9 pts** vs IWM; direction 0, tracked only (44 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1610820/000149315226056857/form10-q.htm))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1610820/000149315226055481/0001493152-26-055481-index.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1610820/000149315226055254/0001493152-26-055254-index.htm))
 - **[2026-11-01](../scans/2026-11-01.md#new-setups)**: Logged as `distress` (direction 0): Going concern repeated from FY2025, now a critical audit matter; AVOID register only; source: daily research 29 Oct, written 1 Nov (research/daily/2026-10-29.md) ([manual_calls.csv](../ledger/manual_calls.csv))
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for BCTX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `distress` | 0 | -2.9% | -8.2% | $208k | $3.04 | $3.07 | $1.85 | -39.1% | -39.7% | -8.1% |  | 44 | live |
+| 2026-11-01 | `distress` | 0 | -2.9% | -8.2% | $208k | $3.04 | $3.07 | $1.87 | -38.5% | -39.1% | -8.2% |  | 44 | live |

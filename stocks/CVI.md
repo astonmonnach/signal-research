@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $23.43 (2026-12-16, ledger)
-- **Since first found:** **-41.2%** (found 2026-11-05 via `8k_lock_up` at $39.84). From the next open $39.12: -40.1% vs IWM -4.9% = **-35.2 pts** vs IWM; direction 0, tracked only (40 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $23.58 (2026-12-16, ledger)
+- **Since first found:** **-40.8%** (found 2026-11-05 via `8k_lock_up` at $39.84). From the next open $39.12: -39.7% vs IWM -4.9% = **-34.8 pts** vs IWM; direction 0, tracked only (40 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 4 Jan 2027: CVI: 60-day lock-up after the 3 Nov offering ends; watch for IEP's next sale (AVOID register)
@@ -18,7 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: CVR Energy Completes Transformative Acquisition of St. Paul Park and Mandan Refineries and Related Marketing… (Business Wire, published Tue 15 Dec) ([release](http://www.businesswire.com/news/home/20261215734008/en/CVR-Energy-Completes-Transformative-Acquisition-of-St.-Paul-Park-and-Mandan-Refineries-and-Related-Marketing-Business-From-Marathon-Petroleum/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: CVR Energy Completes Transformative Acquisition of St. Paul Park and Mandan Refineries and Related Marketing… (Business Wire, published Tue 15 Dec) ([release](http://www.businesswire.com/news/home/20261215734008/en/CVR-Energy-Completes-Transformative-Acquisition-of-St.-Paul-Park-and-Mandan-Refineries-and-Related-Marketing-Business-From-Marathon-Petroleum/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Triage, dismissed: CVI, AIN, LTGO, VMET: trigger words in boilerplate, a deck or an exhibit. ([triage](../watch/digests/2026-12-16-triage.md))
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -13.1%, found day -5.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/exhibit31-certificateofdes.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1376139/000119312526498040/0001193125-26-498040-index.htm))
 - **[2026-11-20](../scans/2026-11-20.md#press-releases)**: Press: CVR Energy Announces Pricing of $1.25 Billion of 9.250% Senior Secured Notes Due 2032 (Business Wire) ([release](http://www.businesswire.com/news/home/20261119951180/en/CVR-Energy-Announces-Pricing-of-1.25-Billion-of-9.250-Senior-Secured-Notes-Due-2032/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-11-18](../scans/2026-11-18.md#press-releases)**: Press: CVR Energy Announces Offering of Senior Secured Notes Due 2032 (Business Wire) ([release](http://www.businesswire.com/news/home/20261117245187/en/CVR-Energy-Announces-Offering-of-Senior-Secured-Notes-Due-2032/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-06](../scans/2026-11-06.md#triage-notes)**: Triage: **CVI:** IEP pulled its $250M secondary. The company's own $47.55 offering closed, and the stock is 20% below it. Controlled by IEP, so register only. ([triage](../watch/digests/2026-11-06-triage.md)) · Logged as `setup_supply_resale` (direction 0): IEP secondary pulled, stock 20% below the $47.55 primary; controlled, so register only; source: daily research 6 Nov (research/daily/2026-11-06.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1376139/000119312526451979/0001193125-26-451979-index.htm)) · Research: Research: Fri 6 Nov 2026 (**Headline:** A correction first. Yesterday we called Saba's 13D on VVR "the first push"; it isn't. Saba ran…) ([note](../research/daily/2026-11-06.md))
@@ -31,5 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for CVI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `8k_lock_up` | 0 | -24.6% | -7.4% | $86.8M | $39.84 | $39.12 | $23.43 | -41.2% | -40.1% | -4.9% |  | 40 | live |
-| 2026-11-06 | `setup_supply_resale` | 0 | -29.9% | -4.3% | $91.0M | $38.13 | $38.40 | $23.43 | -38.5% | -39.0% | -6.7% |  | 37 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | -24.6% | -7.4% | $86.8M | $39.84 | $39.12 | $23.58 | -40.8% | -39.7% | -4.9% |  | 40 | live |
+| 2026-11-06 | `setup_supply_resale` | 0 | -29.9% | -4.3% | $91.0M | $38.13 | $38.40 | $23.58 | -38.2% | -38.6% | -6.8% |  | 37 | live |
+| 2026-12-15 | `8k_reverse_split` | -1 | -13.1% | -5.5% | $54.5M | $24.68 | $25.20 | $23.58 | -4.5% | -6.4% | +0.5% | +6.9% | 0 | live |

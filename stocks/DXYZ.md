@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $24.38 (2026-12-16, ledger) · 1d +1.8%, 5d -0.0%, 20d -7.7% (market context, 2026-12-16)
-- **Since first found:** **+3.3%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: -0.8% vs IWM -2.7% = **+2.0 pts** vs IWM; direction +1 → excess +2.0% (23 days)
+- **Latest price:** $24.57 (2026-12-16, ledger) · 1d +2.4%, 5d +0.6%, 20d -7.2% (market context, 2026-12-16)
+- **Since first found:** **+4.1%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +0.0% vs IWM -2.8% = **+2.9 pts** vs IWM; direction +1 → excess +2.9% (23 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -39,5 +39,5 @@ Every [ledger](../ledger/LEDGER.md) row for DXYZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.38 | +3.3% | -0.8% | -2.7% | +2.0% | 23 | live |
-| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.38 | +3.3% | -0.8% | -2.7% |  | 23 | live |
+| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.57 | +4.1% | +0.0% | -2.8% | +2.9% | 23 | live |
+| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.57 | +4.1% | +0.0% | -2.8% |  | 23 | live |

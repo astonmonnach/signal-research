@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $4.64 (2026-12-16, ledger)
-- **Since first found:** **+19.0%** (found 2026-11-18 via `registration_effective` at $3.90). From the next open $3.92: +18.4% vs IWM -4.5% = **+22.9 pts** vs IWM; direction -1 → excess -22.9% (27 days)
+- **Latest price:** $4.90 (2026-12-16, ledger)
+- **Since first found:** **+25.6%** (found 2026-11-18 via `registration_effective` at $3.90). From the next open $3.92: +25.0% vs IWM -4.6% = **+29.6 pts** vs IWM; direction -1 → excess -29.6% (27 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md)**: Research: Research: Wed 16 Dec 2026 (**Headline:** No new call. The SAMG trigger fired: Equinox (12.9%) published its letter. It asks to…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md)**: Calendar: XGN: JOIN 17:00 UK, investor webcast (inside DOWN call #18's window, which ends 18 Dec) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and wrong so far:** XGN +28.7% ($4.80 against a $4.90 exit line), GCTS +24.5%, TE +3.2%, CV +5.1%.…) ([note](../research/daily/2026-12-01.md))
@@ -41,5 +42,5 @@ Every [ledger](../ledger/LEDGER.md) row for XGN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `registration_effective` | -1 | -28.5% | +3.7% | $4.2M | $3.90 | $3.92 | $4.64 | +19.0% | +18.4% | -4.5% | -22.9% | 27 | live |
-| 2026-11-19 | `setup_supply_atm` | 0 | -22.5% | -2.6% | $4.2M | $3.80 | $3.73 | $4.64 | +22.1% | +24.4% | -1.7% |  | 26 | live |
+| 2026-11-18 | `registration_effective` | -1 | -28.5% | +3.7% | $4.2M | $3.90 | $3.92 | $4.90 | +25.6% | +25.0% | -4.6% | -29.6% | 27 | live |
+| 2026-11-19 | `setup_supply_atm` | 0 | -22.5% | -2.6% | $4.2M | $3.80 | $3.73 | $4.90 | +28.9% | +31.4% | -1.8% |  | 26 | live |

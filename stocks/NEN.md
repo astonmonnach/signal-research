@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `going_private` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $47.92 (2026-12-16, ledger)
-- **Since first found:** **+1.1%** (found 2026-12-15 via `going_private` at $47.40). From the next open $47.20: +1.5% vs IWM +0.6% = **+1.0 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $48.50 (2026-12-16, ledger)
+- **Since first found:** **+2.3%** (found 2026-12-15 via `going_private` at $47.40). From the next open $47.20: +2.8% vs IWM +0.5% = **+2.2 pts** vs IWM; direction 0, tracked only (0 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for NEN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | `going_private` | 0 | +0.1% | +28.0% | $291k | $47.40 | $47.20 | $47.92 | +1.1% | +1.5% | +0.6% |  | 0 | live |
+| 2026-12-15 | `going_private` | 0 | +0.1% | +28.0% | $291k | $47.40 | $47.20 | $48.50 | +2.3% | +2.8% | +0.5% |  | 0 | live |

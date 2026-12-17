@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $28.92 (2026-12-16, ledger) · 1d +0.3%, 5d -2.0%, 20d +0.9% (market context, 2026-12-16)
-- **Since first found:** **+0.9%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +0.7% vs IWM -9.0% = **+9.7 pts** vs IWM; direction 0, tracked only (71 days)
+- **Latest price:** $28.98 (2026-12-16, ledger) · 1d +0.5%, 5d -1.8%, 20d +1.1% (market context, 2026-12-16)
+- **Since first found:** **+1.1%** (found 2026-10-05 via `8k_merger_agreement` at $28.65). From the next open $28.73: +0.9% vs IWM -9.1% = **+10.0 pts** vs IWM; direction 0, tracked only (71 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -8.0% 5d vs RXO -2.0%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** missed_peer_move: peer median -8.8% 5d vs RXO -1.8%; peers moved, it didn't. Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-16)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 12 Jan 2027: RXO: special meeting on the C.H. Robinson merger (record date 7 Dec; mix worth $29.49 against $29.30 on 11 Dec, arith)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **RXO:** MFN exercised pre-funded warrants (code X), and a 13D/A. No new money. ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `4` 16 Dec, `SCHEDULE 13D/A` 16 Dec
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **RXO.** The DEFM14A sets the vote for 12 Jan. The standard mix is worth $29.49 against $29.30 (0.6%, arith). ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `DEFM14A` ×2 10 Dec
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: merger vote (`DEFM14A`) (5d before +0.9%, found day -1.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1929561/000114036126047703/0001140361-26-047703-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#watchlist-filings)**: Filings: `425` 2 Dec
@@ -37,7 +38,7 @@ Every [ledger](../ledger/LEDGER.md) row for RXO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.92 | +0.9% | +0.7% | -9.0% |  | 71 | live |
-| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.92 | +0.9% | +0.7% | -9.0% | +9.7% | 71 | live |
-| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $28.92 | +1.3% | +2.0% | -7.0% |  | 70 | live |
-| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $28.92 | -0.2% | -0.7% | -1.9% |  | 5 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.98 | +1.1% | +0.9% | -9.1% |  | 71 | live |
+| 2026-10-05 | `activist_13d` | +1 | +18.1% | +22.5% | $66.7M | $28.65 | $28.73 | $28.98 | +1.1% | +0.9% | -9.1% | +10.0% | 71 | live |
+| 2026-10-06 | `merger_arb` | 0 | +42.2% | -0.4% | $77.1M | $28.54 | $28.34 | $28.98 | +1.5% | +2.2% | -7.1% |  | 70 | live |
+| 2026-12-10 | `merger_vote` | 0 | +0.9% | -1.8% | $112.8M | $28.99 | $29.11 | $28.98 | -0.0% | -0.5% | -2.0% |  | 5 | live |

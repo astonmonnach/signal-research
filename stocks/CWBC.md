@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $21.57 (2026-12-16, ledger)
-- **Since first found:** **-7.7%** (found 2026-12-03 via `insider_cluster` at $23.37). From the next open $23.64: -8.8% vs IWM -6.6% = **-2.2 pts** vs IWM; direction 0, tracked only (12 days)
+- **Latest price:** $21.60 (2026-12-16, ledger)
+- **Since first found:** **-7.6%** (found 2026-12-03 via `insider_cluster` at $23.37). From the next open $23.64: -8.6% vs IWM -6.7% = **-2.0 pts** vs IWM; direction 0, tracked only (12 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1127371/000162828026079388/0001628280-26-079388-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1127371/000162828026078846/0001628280-26-078846-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **CWBC** (two directors, $733,705) against a director's 40,000-share sale; TF1 fails. **MPB**, **NATR**, **TMC**, **PED**, **CTRN**: TF1 fails. ([triage](../watch/digests/2026-12-09-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1127371/000162828026077908/0001628280-26-077908-index.htm))
@@ -32,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for CWBC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `insider_cluster` | 0 | -2.5% | -2.2% | $5.1M | $23.37 | $23.64 | $21.57 | -7.7% | -8.8% | -6.6% |  | 12 | live |
+| 2026-12-03 | `insider_cluster` | 0 | -2.5% | -2.2% | $5.1M | $23.37 | $23.64 | $21.60 | -7.6% | -8.6% | -6.7% |  | 12 | live |

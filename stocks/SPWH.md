@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $2.62 (2026-12-16, ledger) · 1d -1.9%, 5d +61.3%, 20d +128.6% (market context, 2026-12-16)
-- **Since first found:** **+88.8%** (found 2026-12-14 via `8k_merger_agreement` at $1.39). From the next open $2.82: -6.9% vs IWM -0.9% = **-6.0 pts** vs IWM; direction 0, tracked only (1 days)
+- **Latest price:** $2.62 (2026-12-16, ledger) · 1d -2.2%, 5d +60.7%, 20d +127.8% (market context, 2026-12-16)
+- **Since first found:** **+88.5%** (found 2026-12-14 via `8k_merger_agreement` at $1.39). From the next open $2.82: -7.1% vs IWM -1.0% = **-6.1 pts** vs IWM; direction 0, tracked only (1 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SPWH +61.3% 5d vs peer median -3.6%; peers didn't move with it. Peer groups: SIC 5940 (4) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SPWH +60.7% 5d vs peer median -5.0%; peers didn't move with it | missed_peer_move: peer median -5.0% 5d vs SPWH +60.7%; peers moved, it didn't. Peer groups: SIC 5940 (4) ([market context](../watch/context/latest.json), 2026-12-16)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: SPWH: Bass Pro owner's $3.05 cash tender must start by about this date (10 business days after 14 Dec, arith)
@@ -20,6 +20,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#watchlist-filings)**: Filings: `8-K` 14 Dec, `10-Q` 9 Dec, `8-K` 9 Dec; +29 older (Nov – Nov 2026) first picked up
 - **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **SPWH (new, reader A):** Great American Outdoors (Bass Pro, Cabela's) agreed to buy Sportsman's Warehouse at **$3.05 cash** by tender, with no vote. ([triage](../watch/digests/2026-12-15-triage.md)) · Logged as `merger_arb` (direction 0): Bass Pro owner's $3.05 cash tender (8-K after the 14 Dec close at $1.39); about $2.71 mid-session 15 Dec = 12.5% gap (arith); no HSR condition; $15.0M reverse fee incl. antitrust; tracked T040; source: daily research 15 Dec (research/daily/2026-12-15.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 15 Dec 2026 (1. SPWH: $3.05 cash, and the gap is the antitrust question) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, strategic alternatives, reverse stock split, tender offer" (8k merger agreement) (5d before -15.2%, found day -0.7%) ([filing](https://www.sec.gov/Archives/edgar/data/1132105/000119312526496229/d181705d8k.htm))
 
@@ -29,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for SPWH ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | `8k_merger_agreement` | 0 | -15.2% | -0.7% | $986k | $1.39 | $2.82 | $2.62 | +88.8% | -6.9% | -0.9% |  | 1 | live |
-| 2026-12-15 | `merger_arb` | 0 | -12.6% | +92.8% | $3.5M | $2.68 | $2.66 | $2.62 | -2.0% | -1.3% | +0.6% |  | 0 | live |
+| 2026-12-14 | `8k_merger_agreement` | 0 | -15.2% | -0.7% | $986k | $1.39 | $2.82 | $2.62 | +88.5% | -7.1% | -1.0% |  | 1 | live |
+| 2026-12-15 | `merger_arb` | 0 | -12.6% | +92.8% | $3.5M | $2.68 | $2.66 | $2.62 | -2.2% | -1.5% | +0.5% |  | 0 | live |
