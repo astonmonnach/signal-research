@@ -88,8 +88,8 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.14 (2026-12-17, ledger) · 1d +0.2%, 5d -3.2%, 20d +1.8% (market context, 2026-12-17)
-- **Since first found:** **+16.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +17.2% vs IWM -6.0% = **+23.2 pts** vs IWM; direction +1 → excess +23.2% (79 days)
+- **Latest price:** $8.14 (2026-12-17, ledger) · 1d +0.1%, 5d -3.2%, 20d +1.8% (market context, 2026-12-17)
+- **Since first found:** **+16.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +17.1% vs IWM -6.2% = **+23.3 pts** vs IWM; direction +1 → excess +23.3% (79 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -126,5 +126,5 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.14 | +16.8% | +17.2% | -6.0% | +23.2% | 79 | live |
-| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.14 | -1.6% | -2.4% | +0.9% |  | 2 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.14 | +16.8% | +17.1% | -6.2% | +23.3% | 79 | live |
+| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.14 | -1.7% | -2.4% | +0.7% |  | 2 | live |

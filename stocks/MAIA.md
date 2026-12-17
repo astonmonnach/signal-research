@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $1.03 (2026-12-17, ledger)
-- **Since first found:** **-12.7%** (found 2026-10-07 via `registration_effective` at $1.18). From the next open $1.15: -10.4% vs IWM -4.7% = **-5.7 pts** vs IWM; direction -1 → excess +5.8% (70 days)
+- **Latest price:** $1.04 (2026-12-17, ledger)
+- **Since first found:** **-11.9%** (found 2026-10-07 via `registration_effective` at $1.18). From the next open $1.15: -9.6% vs IWM -4.9% = **-4.7 pts** vs IWM; direction -1 → excess +4.7% (70 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for MAIA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 | `registration_effective` | -1 | +3.5% | -0.8% | $889k | $1.18 | $1.15 | $1.03 | -12.7% | -10.4% | -4.7% | +5.8% | 70 | live |
-| 2026-12-13 | `setup_supply_atm` | 0 | -9.7% | +0.0% | $686k | $1.12 | $1.10 | $1.03 | -8.0% | -6.4% | -0.6% |  | 3 | live |
+| 2026-10-07 | `registration_effective` | -1 | +3.5% | -0.8% | $889k | $1.18 | $1.15 | $1.04 | -11.9% | -9.6% | -4.9% | +4.7% | 70 | live |
+| 2026-12-13 | `setup_supply_atm` | 0 | -9.7% | +0.0% | $686k | $1.12 | $1.10 | $1.04 | -7.1% | -5.5% | -0.8% |  | 3 | live |

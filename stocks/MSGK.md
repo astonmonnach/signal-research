@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $321.27 (2026-12-17, ledger) · 1d +2.1%, 5d -3.0%, 20d +5.0% (market context, 2026-12-17)
-- **Since first found:** **+3.2%** (found 2026-11-06 via `8k_spin_off` at $311.22). From the next open $312.01: +3.0% vs IWM -5.1% = **+8.0 pts** vs IWM; direction 0, tracked only (38 days)
-- **Peers / sympathy:** no flag (self 5d -3.0% vs peer median -3.2%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $320.55 (2026-12-17, ledger) · 1d +1.9%, 5d -3.2%, 20d +4.8% (market context, 2026-12-17)
+- **Since first found:** **+3.0%** (found 2026-11-06 via `8k_spin_off` at $311.22). From the next open $312.01: +2.7% vs IWM -5.2% = **+8.0 pts** vs IWM; direction 0, tracked only (38 days)
+- **Peers / sympathy:** no flag (self 5d -3.2% vs peer median -3.5%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -31,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for MSGK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `8k_spin_off` | 0 | +2.3% | -1.9% | $145.3M | $311.22 | $312.01 | $321.27 | +3.2% | +3.0% | -5.1% |  | 38 | live |
+| 2026-11-06 | `8k_spin_off` | 0 | +2.3% | -1.9% | $145.3M | $311.22 | $312.01 | $320.55 | +3.0% | +2.7% | -5.2% |  | 38 | live |

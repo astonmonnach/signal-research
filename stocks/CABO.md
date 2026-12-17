@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $2.59 (2026-12-17, ledger)
-- **Since first found:** **-52.6%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -51.6% vs IWM -6.5% = **-45.1 pts** vs IWM; direction 0, tracked only (45 days)
+- **Latest price:** $2.36 (2026-12-17, ledger)
+- **Since first found:** **-56.8%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -55.9% vs IWM -6.7% = **-49.2 pts** vs IWM; direction 0, tracked only (45 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -33,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for CABO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `distress` | 0 | -5.2% | +2.6% | $8.5M | $5.46 | $5.35 | $2.59 | -52.6% | -51.6% | -6.5% |  | 45 | live |
+| 2026-11-01 | `distress` | 0 | -5.2% | +2.6% | $8.5M | $5.46 | $5.35 | $2.36 | -56.8% | -55.9% | -6.7% |  | 45 | live |

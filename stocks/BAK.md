@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `holder_buying` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
 - **Latest price:** $0.566 (2026-12-17, ledger)
-- **Since first found:** **-48.1%** (found 2026-11-06 via `activist_13d` at $1.09). From the next open $1.11: -49.0% vs IWM -5.1% = **-44.0 pts** vs IWM; direction +1 → excess -44.0% (38 days)
+- **Since first found:** **-48.1%** (found 2026-11-06 via `activist_13d` at $1.09). From the next open $1.11: -49.0% vs IWM -5.2% = **-43.8 pts** vs IWM; direction +1 → excess -43.8% (38 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for BAK ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -8.6% | +2.8% | $4.5M | $1.09 | $1.11 | $0.566 | -48.1% | -49.0% | -5.1% | -44.0% | 38 | live |
-| 2026-11-10 | `holder_buying` | 0 | -4.3% | -0.9% | $4.2M | $1.11 | $1.08 | $0.566 | -49.0% | -47.6% | -6.9% |  | 36 | live |
+| 2026-11-06 | `activist_13d` | +1 | -8.6% | +2.8% | $4.5M | $1.09 | $1.11 | $0.566 | -48.1% | -49.0% | -5.2% | -43.8% | 38 | live |
+| 2026-11-10 | `holder_buying` | 0 | -4.3% | -0.9% | $4.2M | $1.11 | $1.08 | $0.566 | -49.0% | -47.6% | -7.1% |  | 36 | live |

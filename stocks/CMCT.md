@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $4.90 (2026-12-17, ledger)
-- **Since first found:** **-7.9%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: -6.7% vs IWM -3.2% = **-3.5 pts** vs IWM; direction -1 → excess +3.5% (30 days)
+- **Latest price:** $5.10 (2026-12-17, ledger)
+- **Since first found:** **-4.1%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: -2.9% vs IWM -3.4% = **+0.5 pts** vs IWM; direction -1 → excess -0.5% (30 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $4.90 | -7.9% | -6.7% | -3.2% | +3.5% | 30 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $4.90 | -15.8% | -16.5% | -4.0% | -12.6% | 16 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $4.90 | +4.3% | +5.8% | -2.4% |  | 7 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $5.10 | -4.1% | -2.9% | -3.4% | -0.5% | 30 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $5.10 | -12.4% | -13.1% | -4.1% | -9.0% | 16 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $5.10 | +8.5% | +10.2% | -2.5% |  | 7 | live |

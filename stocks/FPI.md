@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_strategic_review` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.82 (2026-12-17, ledger) · 1d -1.1%, 5d -2.7%, 20d +8.0% (market context, 2026-12-17)
-- **Since first found:** **+6.9%** (found 2026-12-03 via `8k_strategic_review` at $9.19). From the next open $9.60: +2.3% vs IWM -4.9% = **+7.2 pts** vs IWM; direction +1 → excess +7.2% (13 days)
+- **Latest price:** $9.87 (2026-12-17, ledger) · 1d -0.8%, 5d -2.3%, 20d +8.4% (market context, 2026-12-17)
+- **Since first found:** **+7.4%** (found 2026-12-03 via `8k_strategic_review` at $9.19). From the next open $9.60: +2.8% vs IWM -5.1% = **+7.9 pts** vs IWM; direction +1 → excess +7.9% (13 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -2.7% vs peer median +2.5%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d -2.3% vs peer median +2.4%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -27,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for FPI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -4.5% | -1.8% | $8.7M | $9.19 | $9.60 | $9.82 | +6.9% | +2.3% | -4.9% | +7.2% | 13 | live |
-| 2026-12-08 | `8k_strategic_review` | 0 | +3.6% | -6.1% | $9.8M | $9.51 | $9.48 | $9.82 | +3.3% | +3.6% | -2.6% |  | 8 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | -4.5% | -1.8% | $8.7M | $9.19 | $9.60 | $9.87 | +7.4% | +2.8% | -5.1% | +7.9% | 13 | live |
+| 2026-12-08 | `8k_strategic_review` | 0 | +3.6% | -6.1% | $9.8M | $9.51 | $9.48 | $9.87 | +3.8% | +4.1% | -2.8% |  | 8 | live |
