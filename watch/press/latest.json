@@ -1,18 +1,26 @@
 [
  {
-  "published_utc": "2026-12-17T00:41:00Z",
+  "published_utc": "2026-12-17T09:48:00Z",
   "wire": "GlobeNewswire",
-  "ticker": "TE",
-  "title": "T1 Energy Announces Launch of Proposed Public Offering",
-  "link": "https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html",
-  "matched_on": "manual_call"
+  "ticker": "FGC;FGCPP",
+  "title": "FG Communities Holdings Provides Update on Its Common and Preferred Stock Repurchase Programs",
+  "link": "https://www.globenewswire.com/news-release/2026/12/17/3423298/0/en/fg-communities-holdings-provides-update-on-its-common-and-preferred-stock-repurchase-programs.html",
+  "matched_on": "keyword:stock repurchase"
  },
  {
-  "published_utc": "2026-12-17T02:13:00Z",
-  "wire": "Business Wire",
-  "ticker": "EWBC",
-  "title": "East West Bancorp Announces Completion of 2025 Share Repurchase Program and Authorization of New $500 Million Share Repurchase Program",
-  "link": "http://www.businesswire.com/news/home/20261216133968/en/East-West-Bancorp-Announces-Completion-of-2025-Share-Repurchase-Program-and-Authorization-of-New-500-Million-Share-Repurchase-Program/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ",
-  "matched_on": "keyword:share repurchase"
+  "published_utc": "2026-12-17T06:12:00Z",
+  "wire": "PR Newswire",
+  "ticker": "GIB",
+  "title": "Aubay et CGI annoncent un projet de rapprochement des activités d'Aubay avec CGI",
+  "link": "https://www.prnewswire.com/news-releases/aubay-et-cgi-annoncent-un-projet-de-rapprochement-des-activites-daubay-avec-cgi-302970300.html",
+  "matched_on": "keyword:tender offer"
+ },
+ {
+  "published_utc": "2026-12-17T06:05:00Z",
+  "wire": "PR Newswire",
+  "ticker": "GIB",
+  "title": "Aubay and CGI announce a proposal to combine Aubay operations with CGI",
+  "link": "https://www.prnewswire.com/news-releases/aubay-and-cgi-announce-a-proposal-to-combine-aubay-operations-with-cgi-302970287.html",
+  "matched_on": "keyword:tender offer"
  }
 ]
