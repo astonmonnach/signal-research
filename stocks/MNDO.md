@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $1.25 (2026-12-16, ledger)
-- **Since first found:** **-0.8%** (found 2026-12-09 via `8k_merger_agreement` at $1.26). From the next open $1.25: +0.0% vs IWM -4.2% = **+4.2 pts** vs IWM; direction 0, tracked only (6 days)
+- **Latest price:** $1.25 (2026-12-17, ledger)
+- **Since first found:** **-0.8%** (found 2026-12-09 via `8k_merger_agreement` at $1.26). From the next open $1.25: +0.0% vs IWM -3.1% = **+3.1 pts** vs IWM; direction 0, tracked only (7 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 12 Jan 2027: MNDO: EGM on the Enghouse $1.30 cash merger (go-shop ended 10 Dec with no superior proposal filed)
@@ -30,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for MNDO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_merger_agreement` | 0 | +0.8% | +0.8% | $145k ⚠ | $1.26 | $1.25 | $1.25 | -0.8% | +0.0% | -4.2% |  | 6 | live |
+| 2026-12-09 | `8k_merger_agreement` | 0 | +0.8% | +0.8% | $145k ⚠ | $1.26 | $1.25 | $1.25 | -0.8% | +0.0% | -3.1% |  | 7 | live |

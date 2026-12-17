@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $9.48 (2026-12-16, ledger) · 1d -3.0%, 5d +2.3%, 20d -1.9% (market context, 2026-12-16)
-- **Since first found:** **-1.1%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: -0.7% vs IWM -2.0% = **+1.3 pts** vs IWM; direction 0, tracked only (5 days)
-- **Peers / sympathy:** no flag (self 5d +2.3% vs peer median -1.5%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $9.40 (2026-12-17, ledger) · 1d -0.9%, 5d -2.1%, 20d -4.6% (market context, 2026-12-17)
+- **Since first found:** **-2.0%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: -1.6% vs IWM -0.9% = **-0.7 pts** vs IWM; direction 0, tracked only (6 days)
+- **Peers / sympathy:** no flag (self 5d -2.1% vs peer median +1.5%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 8 Jan 2027: DEI: T033 deadline - close above the 50-day (about $9.76) re-runs TF1 for an UP call
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for DEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $9.48 | -1.1% | -0.7% | -2.0% |  | 5 | live |
+| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $9.40 | -2.0% | -1.6% | -0.9% |  | 6 | live |

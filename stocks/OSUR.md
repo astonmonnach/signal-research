@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.58 (2026-12-16, ledger)
-- **Since first found:** **+11.2%** (found 2026-12-13 via `activist_13d` at $3.22). From the next open $3.25: +10.2% vs IWM -2.5% = **+12.6 pts** vs IWM; direction 0, tracked only (2 days)
+- **Latest price:** $3.68 (2026-12-17, ledger)
+- **Since first found:** **+14.4%** (found 2026-12-13 via `activist_13d` at $3.22). From the next open $3.25: +13.4% vs IWM -1.4% = **+14.8 pts** vs IWM; direction 0, tracked only (3 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for OSUR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `activist_13d` | 0 | -9.7% | -0.9% | $1.5M | $3.22 | $3.25 | $3.58 | +11.2% | +10.2% | -2.5% |  | 2 | live |
+| 2026-12-13 | `activist_13d` | 0 | -9.7% | -0.9% | $1.5M | $3.22 | $3.25 | $3.68 | +14.4% | +13.4% | -1.4% |  | 3 | live |

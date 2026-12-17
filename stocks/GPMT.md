@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `below_cash` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
 - **Latest price:** $0.960 (2026-12-16, ledger)
-- **Since first found:** **-79.2%** (found 2026-11-04 via `8k_reverse_split` at $4.61). From the next open $4.21: -77.2% vs IWM -8.9% = **-68.3 pts** vs IWM; direction -1 → excess +68.3% (41 days)
+- **Since first found:** **-79.2%** (found 2026-11-04 via `8k_reverse_split` at $4.61). From the next open $4.21: -77.2% vs IWM -7.9% = **-69.3 pts** vs IWM; direction -1 → excess +69.3% (41 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -26,5 +26,5 @@ Every [ledger](../ledger/LEDGER.md) row for GPMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | -9.9% | +3.8% | $241k | $4.61 | $4.21 | $0.960 | -79.2% | -77.2% | -8.9% | +68.3% | 41 | live |
-| 2026-11-05 | `below_cash` | 0 | +2.7% | -19.1% | $243k | $3.73 | $3.75 | $0.960 | -74.3% | -74.4% | -4.9% |  | 40 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | -9.9% | +3.8% | $241k | $4.61 | $4.21 | $0.960 | -79.2% | -77.2% | -7.9% | +69.3% | 41 | live |
+| 2026-11-05 | `below_cash` | 0 | +2.7% | -19.1% | $243k | $3.73 | $3.75 | $0.960 | -74.3% | -74.4% | -3.9% |  | 40 | live |

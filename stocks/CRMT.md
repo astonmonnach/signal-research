@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `distress_avoid` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
 - **Latest price:** $0.320 (2026-12-11, ledger) · 1d -3.0%, 5d +0.0%, 20d  (market context, 2026-12-11)
-- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +94.9% vs IWM -5.7% = **+100.6 pts** vs IWM; direction +1 → excess +100.6% (10 days)
+- **Since first found:** **** (found 2026-10-08 via `8k_strategic_review`). From the next open $0.164: +94.9% vs IWM -4.7% = **+99.5 pts** vs IWM; direction +1 → excess +99.5% (10 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-11)
   - warning: only 9 daily bars (new listing?)
@@ -51,7 +51,7 @@ Every [ledger](../ledger/LEDGER.md) row for CRMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -5.7% | +100.6% | 10 | live |
-| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -5.7% |  | 10 | live |
-| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -5.7% | +100.6% | 10 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -5.7% | +100.6% | 10 | live |
+| 2026-10-08 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.7% | +99.5% | 10 | live |
+| 2026-10-10 | `distress_avoid` | 0 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.7% |  | 10 | live |
+| 2026-10-15 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.7% | +99.5% | 10 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 |  |  |  |  | $0.164 | $0.320 |  | +94.9% | -4.7% | +99.5% | 10 | live |

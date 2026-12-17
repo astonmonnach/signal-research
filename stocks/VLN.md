@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md))
-- **Latest price:** $1.20 (2026-12-16, ledger)
-- **Since first found:** **-9.8%** (found 2026-11-25 via `holder_13d` at $1.33). From the next open $1.38: -13.0% vs IWM -4.9% = **-8.1 pts** vs IWM; direction 0, tracked only (19 days)
+- **Latest price:** $1.22 (2026-12-17, ledger)
+- **Since first found:** **-8.7%** (found 2026-11-25 via `holder_13d` at $1.33). From the next open $1.38: -12.0% vs IWM -3.8% = **-8.1 pts** vs IWM; direction 0, tracked only (20 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for VLN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-25 | `holder_13d` | 0 | -7.8% | +2.3% | $1.0M | $1.33 | $1.38 | $1.20 | -9.8% | -13.0% | -4.9% |  | 19 | live |
+| 2026-11-25 | `holder_13d` | 0 | -7.8% | +2.3% | $1.0M | $1.33 | $1.38 | $1.22 | -8.7% | -12.0% | -3.8% |  | 20 | live |

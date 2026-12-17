@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $1.34 (2026-12-16, ledger)
-- **Since first found:** **-66.3%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -62.4% vs IWM -5.9% = **-56.4 pts** vs IWM; direction -1 → excess +56.4% (13 days)
+- **Latest price:** $1.37 (2026-12-17, ledger)
+- **Since first found:** **-65.6%** (found 2026-12-02 via `registration_effective` at $3.98). From the next open $3.56: -61.5% vs IWM -4.9% = **-56.6 pts** vs IWM; direction -1 → excess +56.6% (14 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for AKAN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $1.34 | -66.3% | -62.4% | -5.9% | +56.4% | 13 | live |
-| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $1.34 | -56.5% | -39.4% | -6.7% |  | 12 | live |
-| 2026-12-08 | `ipo_priced` | 0 | -54.1% | -3.3% | $80.8M | $2.05 | $1.93 | $1.34 | -34.6% | -30.6% | -4.4% |  | 7 | live |
+| 2026-12-02 | `registration_effective` | -1 | +75.6% | -12.1% | $80.1M | $3.98 | $3.56 | $1.37 | -65.6% | -61.5% | -4.9% | +56.6% | 14 | live |
+| 2026-12-03 | `setup_supply_convertible_preferred` | 0 | -23.5% | -22.6% | $80.4M | $3.08 | $2.21 | $1.37 | -55.5% | -38.0% | -5.6% |  | 13 | live |
+| 2026-12-08 | `ipo_priced` | 0 | -54.1% | -3.3% | $80.8M | $2.05 | $1.93 | $1.37 | -33.2% | -29.0% | -3.4% |  | 8 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $5.32 (2026-12-16, ledger) · 1d +4.3%, 5d -2.6%, 20d -7.8% (market context, 2026-12-16)
-- **Since first found:** **+23.7%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +23.7% vs IWM -6.6% = **+30.3 pts** vs IWM; direction 0, tracked only (56 days)
-- **Peers / sympathy:** no flag (self 5d -2.6% vs peer median -3.3%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $5.21 (2026-12-17, ledger) · 1d -2.1%, 5d -3.0%, 20d -11.1% (market context, 2026-12-17)
+- **Since first found:** **+21.2%** (found 2026-10-20 via `holder_13d` at $4.30). From the next open $4.30: +21.2% vs IWM -5.6% = **+26.8 pts** vs IWM; direction 0, tracked only (57 days)
+- **Peers / sympathy:** no flag (self 5d -3.0% vs peer median +1.2%). Peer groups: SIC 5961 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -35,4 +35,4 @@ Every [ledger](../ledger/LEDGER.md) row for DIBS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `holder_13d` | 0 | +15.8% | +1.2% | $501k | $4.30 | $4.30 | $5.32 | +23.7% | +23.7% | -6.6% |  | 56 | live |
+| 2026-10-20 | `holder_13d` | 0 | +15.8% | +1.2% | $501k | $4.30 | $4.30 | $5.21 | +21.2% | +21.2% | -5.6% |  | 57 | live |

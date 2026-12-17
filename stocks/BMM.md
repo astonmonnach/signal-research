@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `strategic_placement` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.26 (2026-12-16, ledger) · 1d +2.0%, 5d -15.7%, 20d -25.7% (market context, 2026-12-16)
-- **Since first found:** **-47.4%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -47.8% vs IWM -6.6% = **-41.2 pts** vs IWM; direction 0, tracked only (56 days)
-- **Peers / sympathy:** no flag (self 5d -15.7% vs peer median -9.4%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-16)
+- **Latest price:** $2.33 (2026-12-17, ledger) · 1d +2.6%, 5d -1.3%, 20d -20.0% (market context, 2026-12-17)
+- **Since first found:** **-45.9%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -46.3% vs IWM -5.6% = **-40.7 pts** vs IWM; direction 0, tracked only (57 days)
+- **Peers / sympathy:** no flag (self 5d -1.3% vs peer median -3.4%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 22 Dec 2026: BMM: C$30M bought-deal placement at $3.00 expected to close (supply)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -50,4 +50,4 @@ Every [ledger](../ledger/LEDGER.md) row for BMM ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.26 | -47.4% | -47.8% | -6.6% |  | 56 | live |
+| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.33 | -45.9% | -46.3% | -5.6% |  | 57 | live |
