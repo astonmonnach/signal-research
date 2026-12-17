@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $57.00 (2026-12-17, ledger)
-- **Since first found:** **+3.2%** (found 2026-10-15 via `linked_peer` at $55.25). From the next open $54.49: +4.6% vs IWM -5.1% = **+9.7 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $57.05 (2026-12-17, ledger)
+- **Since first found:** **+3.2%** (found 2026-10-15 via `linked_peer` at $55.25). From the next open $54.49: +4.7% vs IWM -4.4% = **+9.1 pts** vs IWM; direction 0, tracked only (62 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for RKLB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -17.7% | -6.6% | $1568.9M | $55.25 | $54.49 | $57.00 | +3.2% | +4.6% | -5.1% |  | 62 | live |
-| 2026-12-15 | `8k_merger_agreement` | 0 | +4.5% | +0.2% | $775.3M | $57.02 | $56.47 | $57.00 | -0.0% | +0.9% | +1.6% |  | 1 | live |
+| 2026-10-15 | `linked_peer` | 0 | -17.7% | -6.6% | $1568.9M | $55.25 | $54.49 | $57.05 | +3.2% | +4.7% | -4.4% |  | 62 | live |
+| 2026-12-15 | `8k_merger_agreement` | 0 | +4.5% | +0.2% | $775.3M | $57.02 | $56.47 | $57.05 | +0.1% | +1.0% | +2.4% |  | 1 | live |

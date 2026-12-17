@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $4.67 (2026-12-17, ledger)
-- **Since first found:** **-25.2%** (found 2026-11-04 via `8k_reverse_split` at $6.24). From the next open $6.09: -23.3% vs IWM -7.9% = **-15.4 pts** vs IWM; direction -1 → excess +15.4% (42 days)
+- **Latest price:** $4.85 (2026-12-17, ledger)
+- **Since first found:** **-22.3%** (found 2026-11-04 via `8k_reverse_split` at $6.24). From the next open $6.09: -20.4% vs IWM -7.2% = **-13.2 pts** vs IWM; direction -1 → excess +13.2% (42 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for ABTC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | -14.7% | -5.6% | $7.1M | $6.24 | $6.09 | $4.67 | -25.2% | -23.3% | -7.9% | +15.4% | 42 | live |
-| 2026-12-07 | `activist_13d` | +1 | +24.1% | +4.0% | $8.7M | $4.92 | $5.20 | $4.67 | -5.1% | -10.2% | -3.9% | -6.3% | 9 | live |
-| 2026-12-08 | `setup_supply_atm` | 0 | +22.1% | +0.4% | $8.7M | $4.94 | $5.25 | $4.67 | -5.5% | -11.1% | -3.4% |  | 8 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | -14.7% | -5.6% | $7.1M | $6.24 | $6.09 | $4.85 | -22.3% | -20.4% | -7.2% | +13.2% | 42 | live |
+| 2026-12-07 | `activist_13d` | +1 | +24.1% | +4.0% | $8.7M | $4.92 | $5.20 | $4.85 | -1.4% | -6.7% | -3.2% | -3.6% | 9 | live |
+| 2026-12-08 | `setup_supply_atm` | 0 | +22.1% | +0.4% | $8.7M | $4.94 | $5.25 | $4.85 | -1.8% | -7.6% | -2.6% |  | 8 | live |

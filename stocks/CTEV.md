@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $18.69 (2026-12-16, ledger)
-- **Since first found:** **-18.7%** (found 2026-10-28 via `holder_buying` at $23.00). From the next open $23.36: -20.0% vs IWM -7.4% = **-12.5 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $19.06 (2026-12-17, ledger)
+- **Since first found:** **-17.1%** (found 2026-10-28 via `holder_buying` at $23.00). From the next open $23.36: -18.4% vs IWM -6.7% = **-11.7 pts** vs IWM; direction 0, tracked only (49 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -32,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for CTEV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `holder_buying` | 0 | +1.2% | +1.5% | $5.2M | $23.00 | $23.36 | $18.69 | -18.7% | -20.0% | -7.4% |  | 48 | live |
+| 2026-10-28 | `holder_buying` | 0 | +1.2% | +1.5% | $5.2M | $23.00 | $23.36 | $19.06 | -17.1% | -18.4% | -6.7% |  | 49 | live |

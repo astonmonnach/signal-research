@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `going_private` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $7.15 (2026-12-17, ledger) · 1d -1.3%, 5d +30.6%, 20d +10.6% (market context, 2026-12-17)
-- **Since first found:** **+10.2%** (found 2026-12-13 via `going_private` at $6.49). From the next open $6.52: +9.7% vs IWM -1.4% = **+11.1 pts** vs IWM; direction 0, tracked only (3 days)
-- **Peers / sympathy:** solo_move: SUJA +30.6% 5d vs peer median -2.2%; peers didn't move with it. Peer groups: SIC 2080 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $7.12 (2026-12-17, ledger) · 1d -3.3%, 5d +28.1%, 20d +8.4% (market context, 2026-12-17)
+- **Since first found:** **+9.7%** (found 2026-12-13 via `going_private` at $6.49). From the next open $6.52: +9.2% vs IWM -0.6% = **+9.8 pts** vs IWM; direction 0, tracked only (3 days)
+- **Peers / sympathy:** solo_move: SUJA +28.1% 5d vs peer median -2.4%; peers didn't move with it. Peer groups: SIC 2080 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for SUJA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `going_private` | 0 | +0.0% | +16.7% | $1.2M | $6.49 | $6.52 | $7.15 | +10.2% | +9.7% | -1.4% |  | 3 | live |
+| 2026-12-13 | `going_private` | 0 | +0.0% | +16.7% | $1.2M | $6.49 | $6.52 | $7.12 | +9.7% | +9.2% | -0.6% |  | 3 | live |

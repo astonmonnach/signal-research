@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-11 (daily research 11 Nov (research/daily/2026-11-11.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $1.54 (2026-12-17, ledger)
-- **Since first found:** **-23.4%** (found 2026-10-08 via `8k_lock_up` at $2.01). From the next open $2.03: -24.1% vs IWM -6.0% = **-18.1 pts** vs IWM; direction 0, tracked only (69 days)
+- **Latest price:** $1.60 (2026-12-17, ledger)
+- **Since first found:** **-20.4%** (found 2026-10-08 via `8k_lock_up` at $2.01). From the next open $2.03: -21.2% vs IWM -5.3% = **-15.8 pts** vs IWM; direction 0, tracked only (69 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -43,8 +43,8 @@ Every [ledger](../ledger/LEDGER.md) row for DTI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `8k_lock_up` | 0 | +1.9% | -14.8% | $508k | $2.01 | $2.03 | $1.54 | -23.4% | -24.1% | -6.0% |  | 69 | live |
-| 2026-11-05 | `8k_lock_up` | 0 | -11.2% | -6.0% | $446k | $1.41 | $1.39 | $1.54 | +9.2% | +10.8% | -3.9% |  | 41 | live |
-| 2026-11-11 | `insider_cluster` | 0 | +0.0% | +8.8% | $374k | $1.61 | $1.62 | $1.54 | -4.3% | -4.9% | -7.1% |  | 35 | live |
-| 2026-11-17 | `insider_cluster` | 0 | +3.2% | -5.5% | $329k | $1.54 | $1.55 | $1.54 | +0.0% | -0.7% | -2.5% |  | 29 | live |
-| 2026-12-02 | `8k_lock_up` | 0 | +12.9% | +0.0% | $364k | $1.84 | $1.79 | $1.54 | -16.3% | -14.0% | -4.9% |  | 14 | live |
+| 2026-10-08 | `8k_lock_up` | 0 | +1.9% | -14.8% | $508k | $2.01 | $2.03 | $1.60 | -20.4% | -21.2% | -5.3% |  | 69 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | -11.2% | -6.0% | $446k | $1.41 | $1.39 | $1.60 | +13.5% | +15.1% | -3.2% |  | 41 | live |
+| 2026-11-11 | `insider_cluster` | 0 | +0.0% | +8.8% | $374k | $1.61 | $1.62 | $1.60 | -0.6% | -1.2% | -6.4% |  | 35 | live |
+| 2026-11-17 | `insider_cluster` | 0 | +3.2% | -5.5% | $329k | $1.54 | $1.55 | $1.60 | +3.9% | +3.2% | -1.8% |  | 29 | live |
+| 2026-12-02 | `8k_lock_up` | 0 | +12.9% | +0.0% | $364k | $1.84 | $1.79 | $1.60 | -13.0% | -10.6% | -4.2% |  | 14 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `holder_buying` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `holder_buying` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
 - **Latest price:** $8.04 (2026-12-17, ledger)
-- **Since first found:** **-8.7%** (found 2026-10-27 via `holder_buying` at $8.81). From the next open $8.64: -6.9% vs IWM -6.8% = **-0.2 pts** vs IWM; direction 0, tracked only (50 days)
+- **Since first found:** **-8.7%** (found 2026-10-27 via `holder_buying` at $8.81). From the next open $8.64: -6.9% vs IWM -6.1% = **-0.9 pts** vs IWM; direction 0, tracked only (50 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for PRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `holder_buying` | 0 | -0.9% | +4.9% | $4.8M | $8.81 | $8.64 | $8.04 | -8.7% | -6.9% | -6.8% |  | 50 | live |
-| 2026-10-29 | `8k_strategic_review` | +1 | +13.3% | -2.4% | $4.8M | $8.88 | $8.79 | $8.04 | -9.5% | -8.5% | -7.3% | -1.2% | 48 | live |
-| 2026-12-13 | `holder_buying` | 0 | -5.9% | +1.8% | $3.8M | $8.30 | $8.36 | $8.04 | -3.1% | -3.8% | -1.4% |  | 3 | live |
+| 2026-10-27 | `holder_buying` | 0 | -0.9% | +4.9% | $4.8M | $8.81 | $8.64 | $8.04 | -8.7% | -6.9% | -6.1% |  | 50 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | +13.3% | -2.4% | $4.8M | $8.88 | $8.79 | $8.04 | -9.5% | -8.5% | -6.6% | -1.9% | 48 | live |
+| 2026-12-13 | `holder_buying` | 0 | -5.9% | +1.8% | $3.8M | $8.30 | $8.36 | $8.04 | -3.1% | -3.8% | -0.6% |  | 3 | live |

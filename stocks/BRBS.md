@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $3.41 (2026-12-16, ledger)
-- **Since first found:** **-14.3%** (found 2026-11-03 via `merger_vote` at $3.98). From the next open $4.06: -16.0% vs IWM -9.0% = **-7.0 pts** vs IWM; direction 0, tracked only (42 days)
+- **Latest price:** $3.45 (2026-12-17, ledger)
+- **Since first found:** **-13.3%** (found 2026-11-03 via `merger_vote` at $3.98). From the next open $4.06: -15.0% vs IWM -7.3% = **-7.7 pts** vs IWM; direction 0, tracked only (43 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -27,6 +27,6 @@ Every [ledger](../ledger/LEDGER.md) row for BRBS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-03 | `merger_vote` | 0 | +0.0% | -0.7% | $3.1M | $3.98 | $4.06 | $3.41 | -14.3% | -16.0% | -9.0% |  | 42 | live |
-| 2026-12-15 | `8k_merger_agreement` | 0 | -9.5% | +1.2% | $1.1M | $3.39 | $3.39 | $3.41 | +0.6% | +0.4% | +0.5% |  | 0 | live |
-| 2026-12-16 | `merger_arb` | 0 | -7.4% | +0.6% | $1.1M | $3.41 |  | $3.41 |  |  |  |  |  | pending |
+| 2026-11-03 | `merger_vote` | 0 | +0.0% | -0.7% | $3.1M | $3.98 | $4.06 | $3.45 | -13.3% | -15.0% | -7.3% |  | 43 | live |
+| 2026-12-15 | `8k_merger_agreement` | 0 | -9.5% | +1.2% | $1.1M | $3.39 | $3.39 | $3.45 | +1.8% | +1.6% | +2.4% |  | 1 | live |
+| 2026-12-16 | `merger_arb` | 0 | -7.4% | +0.6% | $1.1M | $3.41 | $3.43 | $3.45 | +1.2% | +0.6% | +1.1% |  | 0 | live |
