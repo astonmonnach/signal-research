@@ -24,8 +24,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.275 (2026-12-16, ledger)
-- **Since first found:** **-98.1%** (found 2026-10-02 via `8k_reverse_split` at $14.50). From the next open $12.00: -97.7% vs IWM -6.8% = **-90.9 pts** vs IWM; direction -1 → excess +90.9% (72 days)
+- **Latest price:** $0.280 (2026-12-17, ledger)
+- **Since first found:** **-98.1%** (found 2026-10-02 via `8k_reverse_split` at $14.50). From the next open $12.00: -97.7% vs IWM -6.0% = **-91.6 pts** vs IWM; direction -1 → excess +91.6% (73 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -52,6 +52,6 @@ Every [ledger](../ledger/LEDGER.md) row for HCTI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-02 | `8k_reverse_split` | -1 | -3.8% | +3.3% | $3.7M | $14.50 | $12.00 | $0.275 | -98.1% | -97.7% | -6.8% | +90.9% | 72 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -3.8% | +3.3% | $3.7M | $14.50 | $12.00 | $0.275 | -98.1% | -97.7% | -6.8% |  | 72 | live |
-| 2026-10-27 | `8k_reverse_split` | -1 | -6.0% | -0.6% | $1.1M | $6.80 | $6.74 | $0.275 | -96.0% | -95.9% | -6.2% | +89.7% | 49 | live |
+| 2026-10-02 | `8k_reverse_split` | -1 | -3.8% | +3.3% | $3.7M | $14.50 | $12.00 | $0.280 | -98.1% | -97.7% | -6.0% | +91.6% | 73 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -3.8% | +3.3% | $3.7M | $14.50 | $12.00 | $0.280 | -98.1% | -97.7% | -6.0% |  | 73 | live |
+| 2026-10-27 | `8k_reverse_split` | -1 | -6.0% | -0.6% | $1.1M | $6.80 | $6.74 | $0.280 | -95.9% | -95.8% | -5.5% | +90.3% | 50 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `linked_peer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $2.55 (2026-12-17, ledger)
-- **Since first found:** **-64.6%** (found 2026-10-12 via `linked_peer` at $7.19). From the next open $7.06: -64.0% vs IWM -5.4% = **-58.5 pts** vs IWM; direction 0, tracked only (65 days)
+- **Latest price:** $2.63 (2026-12-17, ledger)
+- **Since first found:** **-63.4%** (found 2026-10-12 via `linked_peer` at $7.19). From the next open $7.06: -62.8% vs IWM -4.7% = **-58.0 pts** vs IWM; direction 0, tracked only (65 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Forward Industries Reports Fiscal Fourth Quarter & Full Year 2026 Financial and Operating Results (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3424074/0/en/forward-industries-reports-fiscal-fourth-quarter-full-year-2026-financial-and-operating-results.html))
 - **[2026-11-12](../scans/2026-11-12.md#new-setups)**: Logged as `linked_peer` (direction 0): SKYA counterparty (rejected 0.306-share proposal, 11 Oct); via SKYA tender; source: daily research 12 Nov (research/daily/2026-11-12.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 12 Nov 2026 (- **Linked names:** FWDI (rejected 0.306-share proposal, 11 Oct), SOL Markets, Bastion Trading and…) ([note](../research/daily/2026-11-12.md))
 - **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "at-the-market, sales agreement" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/38264/000168316826008510/forward_8k.htm))
 - **[2026-11-09](../scans/2026-11-09.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/38264/000168316826008408/0001683168-26-008408-index.htm))
@@ -30,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for FWDI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | -10.0% | -2.0% | $18.7M | $7.19 | $7.06 | $2.55 | -64.6% | -64.0% | -5.4% |  | 65 | live |
-| 2026-11-12 | `linked_peer` | 0 | -16.6% | -5.2% | $9.0M | $5.08 | $5.10 | $2.55 | -49.9% | -50.1% | -5.8% |  | 34 | live |
+| 2026-10-12 | `linked_peer` | 0 | -10.0% | -2.0% | $18.7M | $7.19 | $7.06 | $2.63 | -63.4% | -62.8% | -4.7% |  | 65 | live |
+| 2026-11-12 | `linked_peer` | 0 | -16.6% | -5.2% | $9.0M | $5.08 | $5.10 | $2.63 | -48.2% | -48.4% | -5.0% |  | 34 | live |

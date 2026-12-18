@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md)); `merger_arb` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.89 (2026-12-17, ledger) · 1d +0.8%, 5d +3.5%, 20d -11.8% (market context, 2026-12-17)
-- **Since first found:** **-2.0%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: -2.3% vs IWM -5.0% = **+2.8 pts** vs IWM; direction 0, tracked only (57 days)
+- **Latest price:** $4.13 (2026-12-17, ledger) · 1d +7.3%, 5d +10.1%, 20d -6.1% (market context, 2026-12-17)
+- **Since first found:** **+4.0%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +3.8% vs IWM -4.3% = **+8.1 pts** vs IWM; direction 0, tracked only (57 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ACB +3.5% 5d vs peer median +0.8%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** solo_move: ACB +10.1% 5d vs peer median +2.8%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 23 Dec 2026: ACB/OGI: shareholder meetings on the Organigram deal (proxy cut-offs 21 Dec; T021)
   - Wed 23 Dec 2026: ACB/OGI: target date for both shareholder meetings on the Organigram arrangement (T021)
@@ -56,6 +56,6 @@ Every [ledger](../ledger/LEDGER.md) row for ACB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $3.89 | -2.0% | -2.3% | -5.0% |  | 57 | live |
-| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $3.89 | -25.8% | -25.2% | -7.4% |  | 42 | live |
-| 2026-12-13 | `merger_arb` | 0 | -12.0% | +0.3% | $3.1M | $3.76 | $3.76 | $3.89 | +3.5% | +3.5% | -0.8% |  | 3 | live |
+| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $4.13 | +4.0% | +3.8% | -4.3% |  | 57 | live |
+| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $4.13 | -21.2% | -20.6% | -6.6% |  | 42 | live |
+| 2026-12-13 | `merger_arb` | 0 | -12.0% | +0.3% | $3.1M | $3.76 | $3.76 | $4.13 | +9.8% | +9.8% | -0.1% |  | 3 | live |

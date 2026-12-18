@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $2.55 (2026-12-17, ledger)
-- **Since first found:** **+20.3%** (found 2026-10-23 via `registration_effective` at $2.12). From the next open $2.15: +18.6% vs IWM -4.8% = **+23.4 pts** vs IWM; direction -1 → excess -23.4% (52 days)
+- **Latest price:** $2.67 (2026-12-17, ledger)
+- **Since first found:** **+25.9%** (found 2026-10-23 via `registration_effective` at $2.12). From the next open $2.15: +24.2% vs IWM -4.1% = **+28.3 pts** vs IWM; direction -1 → excess -28.3% (52 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for TMCR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -3.5% | -3.6% | $503k | $2.12 | $2.15 | $2.55 | +20.3% | +18.6% | -4.8% | -23.4% | 52 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | +3.9% | -0.9% | $335k | $2.10 | $2.10 | $2.55 | +21.4% | +21.4% | -5.4% |  | 51 | live |
+| 2026-10-23 | `registration_effective` | -1 | -3.5% | -3.6% | $503k | $2.12 | $2.15 | $2.67 | +25.9% | +24.2% | -4.1% | -28.3% | 52 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | +3.9% | -0.9% | $335k | $2.10 | $2.10 | $2.67 | +27.1% | +27.1% | -4.7% |  | 51 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $5.72 (2026-12-17, ledger) · 1d +2.3%, 5d -6.8%, 20d -7.5% (market context, 2026-12-17)
-- **Since first found:** **-11.7%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -11.7% vs IWM -6.1% = **-5.6 pts** vs IWM; direction 0, tracked only (44 days)
+- **Latest price:** $5.84 (2026-12-17, ledger) · 1d +4.1%, 5d -5.2%, 20d -5.8% (market context, 2026-12-17)
+- **Since first found:** **-9.9%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -9.9% vs IWM -5.3% = **-4.6 pts** vs IWM; direction 0, tracked only (44 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for RWAY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $5.72 | -11.7% | -11.7% | -6.1% |  | 44 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $5.72 | -8.1% | -8.0% | -3.4% | -4.6% | 9 | live |
-| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $5.72 | -8.2% | -8.2% | -2.5% |  | 7 | live |
+| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $5.84 | -9.9% | -9.9% | -5.3% |  | 44 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $5.84 | -6.3% | -6.1% | -2.6% | -3.5% | 9 | live |
+| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $5.84 | -6.4% | -6.4% | -1.8% |  | 7 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $55.99 (2026-12-17, ledger)
-- **Since first found:** **+1.3%** (found 2026-10-15 via `linked_peer` at $55.25). From the next open $54.49: +2.8% vs IWM -4.6% = **+7.3 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $56.75 (2026-12-17, ledger)
+- **Since first found:** **+2.7%** (found 2026-10-15 via `linked_peer` at $55.25). From the next open $54.49: +4.2% vs IWM -3.9% = **+8.0 pts** vs IWM; direction 0, tracked only (62 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3423577/0/en/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations.html))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: FCC Approves Rocket Lab’s Acquisition of Iridium Communications (GlobeNewswire, published Tue 15 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html)) · Triage, dismissed: LZ, BSVN, OPCH, IRDM / RKLB, VRNS, DAN: completed, large or boilerplate deal paperwork. ([triage](../watch/digests/2026-12-16-triage.md))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys’ Global Direct-to-Device and Advanced… (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420701/0/en/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation.html)) · Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +4.5%, found day +0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm))
 - **[2026-11-27](../scans/2026-11-27.md#press-releases)**: Press: MISSION SUCCESS: Rocket Lab Launches 101st Electron Mission (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/27/3411054/0/en/mission-success-rocket-lab-launches-101st-electron-mission.html))
@@ -34,5 +35,5 @@ Every [ledger](../ledger/LEDGER.md) row for RKLB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -17.7% | -6.6% | $1568.9M | $55.25 | $54.49 | $55.99 | +1.3% | +2.8% | -4.6% |  | 62 | live |
-| 2026-12-15 | `8k_merger_agreement` | 0 | +4.5% | +0.2% | $775.3M | $57.02 | $56.47 | $55.99 | -1.8% | -0.8% | +2.2% |  | 1 | live |
+| 2026-10-15 | `linked_peer` | 0 | -17.7% | -6.6% | $1568.9M | $55.25 | $54.49 | $56.75 | +2.7% | +4.2% | -3.9% |  | 62 | live |
+| 2026-12-15 | `8k_merger_agreement` | 0 | +4.5% | +0.2% | $775.3M | $57.02 | $56.47 | $56.75 | -0.5% | +0.5% | +3.0% |  | 1 | live |

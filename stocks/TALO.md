@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_selling` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $13.39 (2026-12-17, ledger) · 1d +3.0%, 5d -8.9%, 20d -11.4% (market context, 2026-12-17)
-- **Since first found:** **-21.4%** (found 2026-10-14 via `holder_selling` at $17.03). From the next open $17.15: -21.9% vs IWM -3.1% = **-18.8 pts** vs IWM; direction 0, tracked only (63 days)
-- **Peers / sympathy:** no flag (self 5d -8.9% vs peer median -6.9%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $13.38 (2026-12-17, ledger) · 1d +3.2%, 5d -8.8%, 20d -11.3% (market context, 2026-12-17)
+- **Since first found:** **-21.4%** (found 2026-10-14 via `holder_selling` at $17.03). From the next open $17.15: -22.0% vs IWM -2.4% = **-19.6 pts** vs IWM; direction 0, tracked only (63 days)
+- **Peers / sympathy:** no flag (self 5d -8.8% vs peer median -6.6%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Talos Energy Announces Increase in Credit Facility Borrowing Base and Commitments to $1 Billion (PR Newswire) ([release](https://www.prnewswire.com/news-releases/talos-energy-announces-increase-in-credit-facility-borrowing-base-and-commitments-to-1-billion-302971233.html))
 - **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `4` 14 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` ×2 3 Dec
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `8-K/A` 19 Nov · Triage, dismissed: Large caps and over-$10B names (above), SPACs (FGII, TDAC), reverse-merger paperwork (PASG, HSCS merger S-4 items, BLNE), completed-deal pro formas… ([triage](../watch/digests/2026-11-21-triage.md))
@@ -41,4 +42,4 @@ Every [ledger](../ledger/LEDGER.md) row for TALO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `holder_selling` | 0 | +4.8% | -3.0% | $48.5M | $17.03 | $17.15 | $13.39 | -21.4% | -21.9% | -3.1% |  | 63 | live |
+| 2026-10-14 | `holder_selling` | 0 | +4.8% | -3.0% | $48.5M | $17.03 | $17.15 | $13.38 | -21.4% | -22.0% | -2.4% |  | 63 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md))
-- **Latest price:** $4.95 (2026-12-17, ledger)
-- **Since first found:** **+3.8%** (found 2026-11-13 via `merger_arb` at $4.77). From the next open $4.75: +4.2% vs IWM -4.8% = **+9.0 pts** vs IWM; direction 0, tracked only (31 days)
+- **Latest price:** $4.97 (2026-12-17, ledger)
+- **Since first found:** **+4.2%** (found 2026-11-13 via `merger_arb` at $4.77). From the next open $4.75: +4.6% vs IWM -4.0% = **+8.7 pts** vs IWM; direction 0, tracked only (31 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for SANG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-13 | `merger_arb` | 0 | +6.7% | +0.0% | $256k | $4.77 | $4.75 | $4.95 | +3.8% | +4.2% | -4.8% |  | 31 | live |
+| 2026-11-13 | `merger_arb` | 0 | +6.7% | +0.0% | $256k | $4.77 | $4.75 | $4.97 | +4.2% | +4.6% | -4.0% |  | 31 | live |

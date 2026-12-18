@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $4.82 (2026-12-17, ledger) · 1d +0.3%, 5d +0.5%, 20d -0.3% (market context, 2026-12-17)
-- **Since first found:** **+0.3%** (found 2026-12-09 via `activist_13d` at $4.80). From the next open $4.80: +0.3% vs IWM -2.5% = **+2.9 pts** vs IWM; direction +1 → excess +2.9% (7 days)
+- **Latest price:** $4.80 (2026-12-17, ledger) · 1d -0.0%, 5d +0.2%, 20d -0.6% (market context, 2026-12-17)
+- **Since first found:** **+0.0%** (found 2026-12-09 via `activist_13d` at $4.80). From the next open $4.80: +0.0% vs IWM -1.8% = **+1.8 pts** vs IWM; direction +1 → excess +1.8% (7 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -27,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for EVF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `activist_13d` | +1 | -1.0% | +0.6% | $530k | $4.80 | $4.80 | $4.82 | +0.3% | +0.3% | -2.5% | +2.9% | 7 | live |
-| 2026-12-10 | `13d_activist` | 0 | +0.0% | -0.2% | $541k | $4.79 | $4.77 | $4.82 | +0.5% | +0.9% | -0.4% |  | 6 | live |
+| 2026-12-09 | `activist_13d` | +1 | -1.0% | +0.6% | $530k | $4.80 | $4.80 | $4.80 | +0.0% | +0.0% | -1.8% | +1.8% | 7 | live |
+| 2026-12-10 | `13d_activist` | 0 | +0.0% | -0.2% | $541k | $4.79 | $4.77 | $4.80 | +0.2% | +0.6% | +0.4% |  | 6 | live |

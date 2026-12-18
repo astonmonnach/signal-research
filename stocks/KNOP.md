@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md)); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $9.94 (2026-12-17, ledger) · 1d +3.3%, 5d +3.2%, 20d +22.4% (market context, 2026-12-17)
-- **Since first found:** **+35.8%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +12.3% vs IWM -1.2% = **+13.5 pts** vs IWM; direction 0, tracked only (24 days)
+- **Latest price:** $10.07 (2026-12-17, ledger) · 1d +4.7%, 5d +4.6%, 20d +24.0% (market context, 2026-12-17)
+- **Since first found:** **+37.6%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +13.8% vs IWM -0.4% = **+14.2 pts** vs IWM; direction 0, tracked only (24 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +3.2% vs peer median -4.1%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d +4.6% vs peer median -2.9%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) 14:00 UK annual meeting IN LONDON, Level 30, 20 Fenchurch Street (who may attend not stated; re-check, the 2025 one failed quorum)
   - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) annual meeting, 2pm UK (WATCH T024)
@@ -22,6 +22,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: KNOT Offshore Partners LP Strongly Disagrees with ISS and Urges Unitholders to Vote “FOR” its Highly… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217991602/en/KNOT-Offshore-Partners-LP-Strongly-Disagrees-with-ISS-and-Urges-Unitholders-to-Vote-%E2%80%9CFOR%E2%80%9D-its-Highly-Qualified-Director-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: KNOT Offshore Partners LP Mails Letter to Unitholders Urging Them to Vote “FOR” KNOP’s Highly Qualified… (Business Wire) ([release](http://www.businesswire.com/news/home/20261216725273/en/KNOT-Offshore-Partners-LP-Mails-Letter-to-Unitholders-Urging-Them-to-Vote-%E2%80%9CFOR%E2%80%9D-KNOP%E2%80%99s-Highly-Qualified-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Filings: `6-K` 16 Dec · Research: Research: Wed 16 Dec 2026 (- **Watchlist:** KNOP's board letter for the 29 Dec vote; ACB's third proxy adviser for the 21 Dec deadline…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: KNOT Offshore Partners LP Files Investor Presentation and Urges Unitholders to Vote FOR KNOP’s Highly… (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214683572/en/KNOT-Offshore-Partners-LP-Files-Investor-Presentation-and-Urges-Unitholders-to-Vote-FOR-KNOP%E2%80%99s-Highly-Qualified-and-Experienced-Director-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-12-14](../scans/2026-12-14.md#watchlist-filings)**: Filings: `6-K` 14 Dec · Research: Research: Mon 14 Dec 2026 (- **KNOP:** the company published its case against 683 Capital's two nominees. Vote 29 Dec. It notes the…) ([note](../research/daily/2026-12-14.md))
@@ -49,7 +50,7 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $9.94 | +35.8% | +12.3% | -1.2% |  | 24 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $9.94 | +9.3% | +5.2% | -4.1% | +9.3% | 16 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $9.94 | +3.2% | +2.7% | -4.5% |  | 15 | live |
-| 2026-12-09 | `13d_activist` | 0 | +6.9% | -2.0% | $1.5M | $10.08 | $10.01 | $9.94 | -1.4% | -0.7% | -2.5% |  | 7 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.07 | +37.6% | +13.8% | -0.4% |  | 24 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.07 | +10.8% | +6.6% | -3.4% | +9.9% | 16 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.07 | +4.6% | +4.0% | -3.8% |  | 15 | live |
+| 2026-12-09 | `13d_activist` | 0 | +6.9% | -2.0% | $1.5M | $10.08 | $10.01 | $10.07 | -0.1% | +0.6% | -1.8% |  | 7 | live |

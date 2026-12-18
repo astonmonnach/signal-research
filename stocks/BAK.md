@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $0.566 (2026-12-17, ledger)
-- **Since first found:** **-48.1%** (found 2026-11-06 via `activist_13d` at $1.09). From the next open $1.11: -49.0% vs IWM -5.2% = **-43.8 pts** vs IWM; direction +1 → excess -43.8% (38 days)
+- **Latest price:** $0.578 (2026-12-17, ledger)
+- **Since first found:** **-47.0%** (found 2026-11-06 via `activist_13d` at $1.09). From the next open $1.11: -47.9% vs IWM -4.5% = **-43.4 pts** vs IWM; direction +1 → excess -43.4% (38 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: Braskem baut seine Präsenz auf dem Markt für ungesättigte Polyesterharze mit verbessertem DCPD aus (Business Wire) ([release](http://www.businesswire.com/news/home/20261217644041/de/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Press: Braskem renforce sa présence sur le marché des résines polyester insaturées grâce à une nouvelle qualité de… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217283711/fr/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Press: Resumen: Braskem amplía su oferta para el mercado de las resinas de poliéster insaturado con una nueva… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217466869/es/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Press: Riassunto: Braskem amplia la propria presenza nel mercato delle resine poliestere insature con un DCPD… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217136425/it/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Press: Samenvatting: Braskem breidt zijn aanwezigheid in de markt van onverzadigde polyesterharsen uit met… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217015631/nl/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Braskem Expands Its Presence in the Unsaturated Polyester Resins Market with Enhanced DCPD (Business Wire) ([release](http://www.businesswire.com/news/home/20261217283971/en/Braskem-Expands-Its-Presence-in-the-Unsaturated-Polyester-Resins-Market-with-Enhanced-DCPD/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage, dismissed: AHNRF, SDA, VRAX, FBGL, PLTM, WQEY, LAES, SAIQ, HLP, VZLA, MATH, BAK, LSE, THH, AURE, HNNA, NWPX, MGNC, SSM, VMAR. ([triage](../watch/digests/2026-12-13-triage.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1071438/000129281426005512/bakcvm358oct26_6ka.htm))
 - **[2026-11-12](../scans/2026-11-12.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1071438/000129281426005243/bakcvm358oct26_6k1.htm))
@@ -29,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for BAK ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -8.6% | +2.8% | $4.5M | $1.09 | $1.11 | $0.566 | -48.1% | -49.0% | -5.2% | -43.8% | 38 | live |
-| 2026-11-10 | `holder_buying` | 0 | -4.3% | -0.9% | $4.2M | $1.11 | $1.08 | $0.566 | -49.0% | -47.6% | -7.1% |  | 36 | live |
+| 2026-11-06 | `activist_13d` | +1 | -8.6% | +2.8% | $4.5M | $1.09 | $1.11 | $0.578 | -47.0% | -47.9% | -4.5% | -43.4% | 38 | live |
+| 2026-11-10 | `holder_buying` | 0 | -4.3% | -0.9% | $4.2M | $1.11 | $1.08 | $0.578 | -47.9% | -46.5% | -6.4% |  | 36 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $196.65 (2026-12-17, ledger)
-- **Since first found:** **-8.5%** (found 2026-10-12 via `linked_peer` at $215.00). From the next open $217.00: -9.4% vs IWM -5.4% = **-3.9 pts** vs IWM; direction 0, tracked only (65 days)
+- **Latest price:** $196.74 (2026-12-17, ledger)
+- **Since first found:** **-8.5%** (found 2026-10-12 via `linked_peer` at $215.00). From the next open $217.00: -9.3% vs IWM -4.7% = **-4.6 pts** vs IWM; direction 0, tracked only (65 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Advisory: Chevron to Participate in Keynote Fireside at the Goldman Sachs Energy, CleanTech & Utilities… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217101400/en/Advisory-Chevron-to-Participate-in-Keynote-Fireside-at-the-Goldman-Sachs-Energy-CleanTech-Utilities-Conference-2027/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-11-12](../scans/2026-11-12.md#press-releases)**: Press: Chevron to Restart Ralston Biodiesel Facility in Iowa, Supported by Landus Cooperative Feedstock Supply… (Business Wire) ([release](http://www.businesswire.com/news/home/20261112427787/en/Chevron-to-Restart-Ralston-Biodiesel-Facility-in-Iowa-Supported-by-Landus-Cooperative-Feedstock-Supply-Agreement/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-11-02](../scans/2026-11-02.md#press-releases)**: Press: Siva Barnwell Adams Named Corporate Secretary and Chief Governance Officer (Business Wire) ([release](http://www.businesswire.com/news/home/20261102362062/en/Siva-Barnwell-Adams-Named-Corporate-Secretary-and-Chief-Governance-Officer/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-10-30](../scans/2026-10-30.md#press-releases)**: Press: Chevron Reports Third Quarter 2026 Results (Business Wire) ([release](http://www.businesswire.com/news/home/20261030587778/en/Chevron-Reports-Third-Quarter-2026-Results/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for CVX ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | +2.6% | +1.4% | $1971.6M | $215.00 | $217.00 | $196.65 | -8.5% | -9.4% | -5.4% |  | 65 | live |
+| 2026-10-12 | `linked_peer` | 0 | +2.6% | +1.4% | $1971.6M | $215.00 | $217.00 | $196.74 | -8.5% | -9.3% | -4.7% |  | 65 | live |

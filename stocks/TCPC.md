@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md)); `activist_13d` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md)); `holder_13d` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `activist_13d` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.72 (2026-12-17, ledger) · 1d -4.8%, 5d -4.8%, 20d -8.6% (market context, 2026-12-17)
-- **Since first found:** **-8.8%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -8.8% vs IWM -3.1% = **-5.7 pts** vs IWM; direction +1 → excess -5.7% (63 days)
+- **Latest price:** $3.78 (2026-12-17, ledger) · 1d -3.6%, 5d -3.6%, 20d -7.3% (market context, 2026-12-17)
+- **Since first found:** **-7.3%** (found 2026-10-14 via `activist_13d` at $4.08). From the next open $4.08: -7.3% vs IWM -2.4% = **-5.0 pts** vs IWM; direction +1 → excess -5.0% (63 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-17)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 17 Dec 2026: TCPC: record date for the $0.17 dividend (UK holders withheld)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md)**: Calendar: TCPC: record date for the $0.17 dividend (UK holders withheld) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-15](../scans/2026-12-15.md#watchlist-filings)**: Filings: `4` 14 Dec
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1370755/000151028126000541/0001510281-26-000541-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **TCPC** (10 Dec, $1,364,046, and 11 Dec, $1,463,337): Saba, the activist 13D filer, bought on 9 and 10 Dec. TF1 fails (under $5). Tracked. ([triage](../watch/digests/2026-12-13-triage.md)) · Triage: **TCPC.** Saba's 13D/A No.4: 11.08% after buying 1,228,876 shares on 7-10 Dec. Item 4 is unchanged, and it is a BDC. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `activist_13d` (direction 0): Saba 11.08% after buying 1,228,876 shares on 7-10 Dec; Item 4 unchanged; BDC, probably not UK-buyable; note; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `4` ×2 11 Dec, `SCHEDULE 13D/A` ×2 10 Dec, `4` ×2 10 Dec
@@ -41,9 +41,9 @@ Every [ledger](../ledger/LEDGER.md) row for TCPC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -0.3% | +2.5% | $2.9M | $4.08 | $4.08 | $3.72 | -8.8% | -8.8% | -3.1% | -5.7% | 63 | live |
-| 2026-10-15 | `activist_13d` | 0 | +3.6% | +3.4% | $2.9M | $4.22 | $4.23 | $3.72 | -11.8% | -12.1% | -4.6% |  | 62 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | +5.3% | -2.3% | $3.2M | $4.27 | $4.25 | $3.72 | -12.9% | -12.5% | -3.4% | -9.1% | 41 | live |
-| 2026-11-06 | `activist_13d` | 0 | +1.2% | +0.7% | $3.5M | $4.30 | $4.29 | $3.72 | -13.5% | -13.3% | -5.2% |  | 38 | live |
-| 2026-11-19 | `holder_13d` | 0 | -1.7% | -0.2% | $3.6M | $4.07 | $4.04 | $3.72 | -8.6% | -7.9% | -0.2% |  | 27 | live |
-| 2026-12-13 | `activist_13d` | 0 | -4.6% | +1.5% | $3.2M | $3.98 | $4.02 | $3.72 | -6.5% | -7.5% | -0.8% |  | 3 | live |
+| 2026-10-14 | `activist_13d` | +1 | -0.3% | +2.5% | $2.9M | $4.08 | $4.08 | $3.78 | -7.3% | -7.3% | -2.4% | -5.0% | 63 | live |
+| 2026-10-15 | `activist_13d` | 0 | +3.6% | +3.4% | $2.9M | $4.22 | $4.23 | $3.78 | -10.4% | -10.6% | -3.9% |  | 62 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | +5.3% | -2.3% | $3.2M | $4.27 | $4.25 | $3.78 | -11.5% | -11.1% | -2.6% | -8.5% | 41 | live |
+| 2026-11-06 | `activist_13d` | 0 | +1.2% | +0.7% | $3.5M | $4.30 | $4.29 | $3.78 | -12.1% | -11.9% | -4.5% |  | 38 | live |
+| 2026-11-19 | `holder_13d` | 0 | -1.7% | -0.2% | $3.6M | $4.07 | $4.04 | $3.78 | -7.1% | -6.4% | +0.6% |  | 27 | live |
+| 2026-12-13 | `activist_13d` | 0 | -4.6% | +1.5% | $3.2M | $3.98 | $4.02 | $3.78 | -5.0% | -6.0% | -0.1% |  | 3 | live |

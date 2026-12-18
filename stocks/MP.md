@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $33.51 (2026-12-17, ledger)
-- **Since first found:** **-28.5%** (found 2026-10-05 via `longterm_research` at $46.84). From the next open $47.40: -29.3% vs IWM -7.6% = **-21.7 pts** vs IWM; direction 0, tracked only (72 days)
+- **Latest price:** $33.20 (2026-12-17, ledger)
+- **Since first found:** **-29.1%** (found 2026-10-05 via `longterm_research` at $46.84). From the next open $47.40: -30.0% vs IWM -6.8% = **-23.1 pts** vs IWM; direction 0, tracked only (72 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: MP Materials Elects Joseph W. Gorder to Board (Business Wire) ([release](http://www.businesswire.com/news/home/20261217207894/en/MP-Materials-Elects-Joseph-W.-Gorder-to-Board/?feedref=JjAwJuNHiystnCoBq_hl-WM0HSwaiJOV4ew37VhmA-V_AFChGO3y0nEP3RiLje9i7fxFuNFTHSunhvli30RlBNXya2izy9YOgHlBiZQk2LP6oD-t3eB0qV-nJQ-WeFyC2oJ72yfyvUvvaxllIYV0HQ==))
 - **[2026-12-01](../scans/2026-12-01.md#press-releases)**: Press: MP Materials to Participate in Deutsche Bank Annual Lithium Battery Supply Chain Conference (Business Wire, published Mon 30 Nov) ([release](http://www.businesswire.com/news/home/20261130743225/en/MP-Materials-to-Participate-in-Deutsche-Bank-Annual-Lithium-Battery-Supply-Chain-Conference/?feedref=JjAwJuNHiystnCoBq_hl-WM0HSwaiJOV4ew37VhmA-V_AFChGO3y0nEP3RiLje9i7fxFuNFTHSunhvli30RlBNXya2izy9YOgHlBiZQk2LP6oD-t3eB0qV-nJQ-WeFyC2oJ72yfyvUvvaxllIYV0HQ==))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1801368/000110465926131054/0001104659-26-131054-index.htm))
 - **[2026-11-17](../scans/2026-11-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1801368/000183168626000014/0001831686-26-000014-index.htm))
@@ -35,4 +36,4 @@ Every [ledger](../ledger/LEDGER.md) row for MP ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -3.8% | -0.3% | $256.2M | $46.84 | $47.40 | $33.51 | -28.5% | -29.3% | -7.6% |  | 72 | live |
+| 2026-10-05 | `longterm_research` | 0 | -3.8% | -0.3% | $256.2M | $46.84 | $47.40 | $33.20 | -29.1% | -30.0% | -6.8% |  | 72 | live |

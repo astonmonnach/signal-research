@@ -86,9 +86,9 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-30 (watchlist)
-- **Latest price:** $122.00 (2026-12-17, ledger) · 1d +6.0%, 5d +22.1%, 20d +5.6% (market context, 2026-12-17)
-- **Since first found:** **-36.9%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -36.8% vs IWM -5.2% = **-31.6 pts** vs IWM; direction 0, tracked only (77 days)
-- **Peers / sympathy:** solo_move: TWST +22.1% 5d vs peer median +10.2%; peers didn't move with it. Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $122.30 (2026-12-17, ledger) · 1d +5.5%, 5d +21.5%, 20d +5.1% (market context, 2026-12-17)
+- **Since first found:** **-36.7%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -36.7% vs IWM -4.5% = **-32.2 pts** vs IWM; direction 0, tracked only (77 days)
+- **Peers / sympathy:** solo_move: TWST +21.5% 5d vs peer median +9.9%; peers didn't move with it. Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-17)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -96,6 +96,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference (Business Wire) ([release](http://www.businesswire.com/news/home/20261217382256/en/Twist-Bioscience-to-Present-at-J.P.-Morgan-2027-Healthcare-Conference/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `4` ×4 9 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 7 Dec, `4` 7 Dec, `144` ×4 7 Dec, `144` 3 Dec
 - **[2026-11-26](../scans/2026-11-26.md#watchlist-filings)**: Filings: `4` ×6 25 Nov
@@ -130,4 +131,4 @@ Every [ledger](../ledger/LEDGER.md) row for TWST ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-30 | `idea_overhang` | 0 | +13.1% | +3.8% | $350.5M | $193.24 | $193.10 | $122.00 | -36.9% | -36.8% | -5.2% |  | 77 | live |
+| 2026-09-30 | `idea_overhang` | 0 | +13.1% | +3.8% | $350.5M | $193.24 | $193.10 | $122.30 | -36.7% | -36.7% | -4.5% |  | 77 | live |
