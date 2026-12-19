@@ -261,6 +261,38 @@ def _dated_texts(folder, suffix=""):
     return texts
 
 
+def price_trigger_problems(rows, raw_dir=ROOT / "research" / "runners" / "work" / "raw"):
+    """Rule 2026-12-19 (DEI T033): price triggers were only format-checked, so DEI's close of $9.77 above its 50-day
+    average ($9.76 trigger) on 15 Dec went unseen for four days. Every open price_above / price_below row is now compared
+    with each settled close from its set date to its deadline in the grouped daily bars (research/runners/work/raw,
+    unadjusted: check ledger/corporate_actions.csv for a split before acting on a hit)."""
+    want = {}
+    for r in rows:
+        if r.get("status") == "open" and r.get("kind") in ("price_above", "price_below"):
+            try:
+                want[r["id"]] = (r["ticker"], r["kind"], float(r["value"]), r.get("set_date") or "", r.get("deadline") or "9999")
+            except (KeyError, ValueError):
+                continue
+    if not want or not raw_dir.exists():
+        return []
+    tickers = {v[0] for v in want.values()}
+    closes = {}
+    for f in sorted(raw_dir.glob("*.csv")):
+        d = f.stem
+        if d < min(v[3] for v in want.values()):
+            continue
+        for row in csv.DictReader(open(f, encoding="utf-8")):
+            if row.get("T") in tickers:
+                closes.setdefault(row["T"], []).append((d, float(row["c"])))
+    out = []
+    for tid, (t, kind, val, set_d, dead) in sorted(want.items()):
+        for d, c in closes.get(t, []):
+            if set_d < d <= dead and ((kind == "price_above" and c > val) or (kind == "price_below" and c < val)):
+                out.append(f"{tid} {t}: {kind} {val} met at the {d} close ({c}); mark it fired and re-read the research (rule 2026-12-19)")
+                break
+    return out
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.path.insert(0, str(ROOT / "briefing"))
@@ -289,6 +321,7 @@ def main():
     found += domino_stale((DOMINO / "scanned_to.txt").read_text(encoding="utf-8").strip(), dt.date.today())
     read = lambda *q: list(csv.DictReader(open(ROOT.joinpath(*q), encoding="utf-8")))
     followed = {r["ticker"].upper() for q in ("avoid_register.csv", "ledger.csv", "manual_calls.csv") for r in read("ledger", q)} | {c["ticker"].upper() for c in calls}
+    found += price_trigger_problems(rows)
     found += split_problems(read("research", "domino", "splits_recent.csv"), read("ledger", "corporate_actions.csv"), followed)
     found += triage_coverage_problems(_dated_texts(ROOT / "watch" / "market"), _dated_texts(ROOT / "watch" / "digests", "-triage"))
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")

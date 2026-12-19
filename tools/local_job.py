@@ -4,6 +4,7 @@ minutes left, and the repo stays private). Windows Task Scheduler starts it; see
     python tools/local_job.py press        # collectors/press_wires.py; files are committed by the next checklist run
     python tools/local_job.py fp2-signal   # FP2 frozen paper test, signal step (about 19:40 UK, inside the NY session)
     python tools/local_job.py fp2-fill     # FP2 fill step (after the US open)
+    python tools/local_job.py fp2-check    # lists weekdays since the move to the PC with no FP2 signal run (rule 2026-12-19)
     python tools/local_job.py daily        # the data steps of the old morning/evening jobs, NO Discord posts; then
                                            # privacy check, commit + push those outputs, and publish the public log
 
@@ -43,6 +44,10 @@ def main() -> int:
     job = sys.argv[1] if len(sys.argv) > 1 else ""
     if job == "daily":
         return daily()
+    if job == "fp2-check":
+        missed = fp2_missed()
+        print("FP2 signal runs MISSED: " + ", ".join(missed) if missed else "FP2 signal runs: none missed")
+        return 1 if missed else 0
     if job not in JOBS:
         print(f"usage: local_job.py {'|'.join(JOBS)}")
         return 2
@@ -73,6 +78,32 @@ def main() -> int:
     return r.returncode
 
 
+# Rule 2026-12-19 (FP2): the PC was off at 19:40 UTC on Fri 18 Dec 2026, so that day's signal run never happened and
+# nothing said so. Every weekday from the move to the PC must have an fp2-signal entry in the job log; a missing one is
+# reported by the daily job and by the research checklist. US market holidays have no session.
+FP2_FROM = "2026-12-18"
+US_HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
+               "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"}
+
+
+def fp2_missed() -> list[str]:
+    from datetime import date, timedelta
+    ran = set()
+    log = LOGS / "fp2.log"
+    if log.exists():
+        for line in log.read_text(encoding="utf-8").splitlines():
+            if line.startswith("== ") and " fp2-signal " in line:
+                ran.add(line[3:13])
+    now = datetime.now(timezone.utc)
+    last = now.date() if now.hour * 60 + now.minute >= 20 * 60 else now.date() - timedelta(days=1)
+    d, out = date.fromisoformat(FP2_FROM), []
+    while d <= last:
+        if d.weekday() < 5 and d.isoformat() not in US_HOLIDAYS and d.isoformat() not in ran:
+            out.append(d.isoformat())
+        d += timedelta(days=1)
+    return out
+
+
 def daily() -> int:
     LOGS.mkdir(exist_ok=True)
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
@@ -101,6 +132,8 @@ def daily() -> int:
         pub = subprocess.run([str(py), "tools/publish_public.py"], cwd=ROOT, capture_output=True, text=True,
                              encoding="utf-8", errors="replace", creationflags=NO_WINDOW)
         out.append("public log: " + (pub.stdout.strip() or pub.stderr.strip())[-400:])
+    missed = fp2_missed()
+    out.append("FP2 signal runs MISSED (PC off at 19:40 UTC): " + ", ".join(missed) if missed else "FP2 signal runs: none missed")
     with open(LOGS / "daily.log", "a", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
     return 0
