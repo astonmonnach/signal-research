@@ -32,3 +32,13 @@ APRE,2026-12-08,split,0.125,APRE,market-data splits feed (Massive /stocks/v1/spl
 IVHI,2026-12-08,split,0.001,IVHI,market-data splits feed (Massive /stocks/v1/splits) read 15 Dec 2026: 1-for-1000 effective 8 Dec
 ACH,2026-12-15,split,0.033333,ACH,market-data splits feed (Massive /stocks/v1/splits) read 15 Dec 2026: 1-for-30 effective 15 Dec
 ACCH,2026-12-15,split,0.033333,ACCH,market-data splits feed (Massive /stocks/v1/splits) read 15 Dec 2026: 1-for-30 effective 15 Dec
+CENN,2026-12-14,split,0.040000,CENN,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-25 effective 14 Dec
+IGC,2026-12-15,split,0.100000,IGC,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-10 effective 15 Dec
+DPU,2026-12-17,split,0.020000,DPU,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-50 effective 17 Dec
+MEGL,2026-12-17,split,0.010000,MEGL,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-100 effective 17 Dec
+PMAX,2026-12-17,split,0.250000,PMAX,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-4 effective 17 Dec
+AZI,2026-12-18,split,0.020000,AZI,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-50 effective 18 Dec
+COOT,2026-12-18,split,0.012500,COOT,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-80 effective 18 Dec
+DCX,2026-12-18,split,0.200000,DCX,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-5 effective 18 Dec
+RUBI,2026-12-18,split,0.011779,RUBI,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-84.9 effective 18 Dec
+WFF,2026-12-18,split,0.100000,WFF,market-data splits feed (Massive /stocks/v1/splits) read 19 Dec 2026: 1-for-10 effective 18 Dec

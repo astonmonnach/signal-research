@@ -406,3 +406,15 @@ execution_date,ticker,split_from,split_to,adjustment_type
 2026-12-15,ARCX,4.0,1.0,reverse_split
 2026-12-15,ACH,30.0,1.0,reverse_split
 2026-12-15,ACCH,30.0,1.0,reverse_split
+2026-12-16,BFCH,4000.0,1.0,reverse_split
+2026-12-17,DPU,50.0,1.0,reverse_split
+2026-12-17,MEGL,100.0,1.0,reverse_split
+2026-12-17,PMAX,4.0,1.0,reverse_split
+2026-12-18,AZI,50.0,1.0,reverse_split
+2026-12-18,BFLR,100.0,1.0,reverse_split
+2026-12-18,COOT,80.0,1.0,reverse_split
+2026-12-18,DCX,5.0,1.0,reverse_split
+2026-12-18,RUBI,84.9,1.0,reverse_split
+2026-12-18,WFF,10.0,1.0,reverse_split
+2026-12-18,ZNB,8.0,1.0,reverse_split
+2026-12-18,ZYN,12.0,1.0,reverse_split
