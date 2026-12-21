@@ -88,12 +88,22 @@ US_HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-
 
 def fp2_missed() -> list[str]:
     from datetime import date, timedelta
+    from zoneinfo import ZoneInfo
+    ny = ZoneInfo("America/New_York")
     ran = set()
     log = LOGS / "fp2.log"
     if log.exists():
         for line in log.read_text(encoding="utf-8").splitlines():
-            if line.startswith("== ") and " fp2-signal " in line:
-                ran.add(line[3:13])
+            # Rule 2026-12-21: a run counts only if it exited 0 during that day's New York session (09:30 to 16:00).
+            # A crashed run (21 Dec: Nasdaq 403) or a late Task Scheduler catch-up is a missed day, not a run.
+            if not (line.startswith("== ") and " fp2-signal " in line and line.rstrip().endswith("exit 0")):
+                continue
+            try:
+                t = datetime.strptime(line[3:20], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc).astimezone(ny)
+            except ValueError:
+                continue
+            if t.weekday() < 5 and 9 * 60 + 30 <= t.hour * 60 + t.minute < 16 * 60:
+                ran.add(t.strftime("%Y-%m-%d"))
     now = datetime.now(timezone.utc)
     last = now.date() if now.hour * 60 + now.minute >= 20 * 60 else now.date() - timedelta(days=1)
     d, out = date.fromisoformat(FP2_FROM), []
