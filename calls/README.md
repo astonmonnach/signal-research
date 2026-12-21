@@ -4,7 +4,7 @@ Every stock we commit to publicly. **Append-only:** calls are never edited or de
 
 ## Scoreboard
 
-- Calls: **24** · marked: 24 · open: 4 · closed: 20
+- Calls: **25** · marked: 24 · open: 4 · closed: 20
 - Total P&L on $1,000 per call: **$+4,476.07**
 - Average vs the market: **+15.7%** · beat it: 15/24 · t-stat 2.71 (need about 2 and 20+ calls before it means anything)
 
@@ -36,6 +36,7 @@ Every stock we commit to publicly. **Append-only:** calls are never edited or de
 | 22 | 2026-11-27 | DOWN **CV** | [Going-concern doubt in the Q3 10-Q; $98.2M left on its Cantor ATM, about 31% of the ~$317M market value; cash $21.8M against about $7.2M a quarter burned; 41.1M pre-IPO shares free since January; risk: existing holders bought the September deal](../research/daily/2026-11-27.md) | $5.92 (2026-11-30) | $6.61 | -11.7% | -14.5% (IWM) | -14.8% (IHI) | 18 | open |
 | 23 | 2026-12-01 | DOWN **OPEN** | [A new $300M Virtu at-the-market programme (27 Nov), about 27.7% of the ~$1.08B market value; it bought back 45.3M shares at $3.49 in August; Q3 net loss $218M; risks: $910M of cash, no going-concern doubt, 27.7% of the float short](../research/daily/2026-12-01.md) | $1.18 (2026-12-02) | $1.16 | +1.3% | -1.8% (IWM) | -5.2% (XHB) | 16 | open |
 | 24 | 2026-12-02 | DOWN **MEDS** | [A resale registration effective 30 Nov covers up to 34.46M shares, about 7.6x the 4.52M outstanding, mostly conversion shares from notes and preferred that convert at the lower of $6 and the prior close (floor $1); a $7.0M at-the-market programme; the 10-Q says it lacks the cash to repay its obligations, with going-concern doubt; risks: the co-CEO bought shares at $1.09 and $1.55, PIPE warrants are at $7.50, a non-binding merger letter](../research/daily/2026-12-02.md) | $1.25 (2026-12-03) | $0.91 | +27.6% | +24.7% (IWM) | +24.9% (XLV) | 15 | open |
+| 25 | 2026-12-21 | UP DEI | [The CEO and the President each bought 109,500 shares at $9.13 on 8 Dec (about $2.0M together, no 10b5-1 plan), filed after the close and hidden by our scanner as one joint buy; it closed above its 50-day average on 15 Dec and passes our trend filter; no at-the-market programme, equity line or going-concern text in the Q3 10-Q; risks: an office REIT in a long downtrend, insider buys at large companies carry a small edge, and the trend filter passes by about 2 cents](../research/daily/2026-12-19.md) | | | | | | | pending (enters next open) |
 
 ## Rules
 
