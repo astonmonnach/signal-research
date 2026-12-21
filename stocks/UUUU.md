@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `deal_dispute` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $5.58 (2026-12-17, ledger) · 1d +8.6%, 5d +6.5%, 20d -1.1% (market context, 2026-12-17)
-- **Since first found:** **-39.8%** (found 2026-10-13 via `8k_merger_agreement` at $9.27). From the next open $8.99: -37.9% vs IWM -3.1% = **-34.8 pts** vs IWM; direction 0, tracked only (64 days)
-  - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: UUUU +6.5% 5d vs peer median -1.2%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $5.82 (2026-12-21, ledger) · 1d -1.5%, 5d +6.6%, 20d +17.3% (market context, 2026-12-21)
+- **Since first found:** **-37.2%** (found 2026-10-13 via `8k_merger_agreement` at $9.27). From the next open $8.99: -35.3% vs IWM -2.1% = **-33.1 pts** vs IWM; direction 0, tracked only (68 days)
+  - 2 more ledger rows: see Performance since found
+- **Peers / sympathy:** solo_move: UUUU +6.6% 5d vs peer median -1.2%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `4` 16 Dec, `8-K` 16 Dec
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -7.8%, found day -1.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/exhibit99-1.htm))
 - **[2026-11-19](../scans/2026-11-19.md#watchlist-filings)**: Filings: `4` 17 Nov
 - **[2026-11-17](../scans/2026-11-17.md#watchlist-filings)**: Filings: `8-K` 16 Nov, `4` ×8 13 Nov
 - **[2026-11-10](../scans/2026-11-10.md#triage-notes)**: Triage: **UUUU** 8-K: new director (already in the 4 Nov release). **XPOF** 10-Q: review ongoing, no Fund 1 mention; T020 not fired. ([triage](../watch/digests/2026-11-10-triage.md)) · Filings: `8-K` 9 Nov
@@ -34,5 +36,6 @@ Every [ledger](../ledger/LEDGER.md) row for UUUU ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -10.7% | -4.0% | $86.3M | $9.27 | $8.99 | $5.58 | -39.8% | -37.9% | -3.1% |  | 64 | live |
-| 2026-10-14 | `deal_dispute` | 0 | -17.7% | -10.0% | $88.6M | $8.34 | $8.10 | $5.58 | -33.1% | -31.1% | -2.4% |  | 63 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -10.7% | -4.0% | $86.3M | $9.27 | $8.99 | $5.82 | -37.2% | -35.3% | -2.1% |  | 68 | live |
+| 2026-10-14 | `deal_dispute` | 0 | -17.7% | -10.0% | $88.6M | $8.34 | $8.10 | $5.82 | -30.2% | -28.1% | -1.4% |  | 67 | live |
+| 2026-12-16 | `8k_merger_agreement` | 0 | -7.8% | -1.0% | $53.5M | $5.14 | $5.34 | $5.82 | +13.2% | +9.0% | +2.7% |  | 4 | live |

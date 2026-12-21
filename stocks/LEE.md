@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $7.04 (2026-12-17, ledger)
-- **Since first found:** **+15.0%** (found 2026-10-30 via `activist_13d` at $6.12). From the next open $6.12: +15.0% vs IWM -5.9% = **+21.0 pts** vs IWM; direction +1 → excess +21.0% (45 days)
+- **Latest price:** $6.78 (2026-12-21, ledger)
+- **Since first found:** **+10.9%** (found 2026-10-30 via `activist_13d` at $6.12). From the next open $6.12: +10.9% vs IWM -5.0% = **+15.9 pts** vs IWM; direction +1 → excess +15.8% (49 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/58361/000118301026000085/0001183010-26-000085-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **LEO** (Saba in a municipal fund), **API** and **LEE** (plan boxes ticked): dismissed. ([triage](../watch/digests/2026-12-13-triage.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/58361/000118301026000080/0001183010-26-000080-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/58361/000118301026000079/0001183010-26-000079-index.htm))
@@ -36,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for LEE ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-30 | `activist_13d` | +1 | -3.9% | -1.6% | $233k | $6.12 | $6.12 | $7.04 | +15.0% | +15.0% | -5.9% | +21.0% | 45 | live |
-| 2026-11-01 | `activist_13d` | 0 | -3.9% | -1.6% | $233k | $6.12 | $6.12 | $7.04 | +15.0% | +15.0% | -5.9% |  | 45 | live |
+| 2026-10-30 | `activist_13d` | +1 | -3.9% | -1.6% | $233k | $6.12 | $6.12 | $6.78 | +10.9% | +10.9% | -5.0% | +15.8% | 49 | live |
+| 2026-11-01 | `activist_13d` | 0 | -3.9% | -1.6% | $233k | $6.12 | $6.12 | $6.78 | +10.9% | +10.9% | -5.0% |  | 49 | live |

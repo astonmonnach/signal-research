@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $1.05 (2026-12-17, ledger)
-- **Since first found:** **-11.0%** (found 2026-10-07 via `registration_effective` at $1.18). From the next open $1.15: -8.7% vs IWM -4.1% = **-4.6 pts** vs IWM; direction -1 → excess +4.6% (70 days)
+- **Latest price:** $1.10 (2026-12-21, ledger)
+- **Since first found:** **-6.8%** (found 2026-10-07 via `registration_effective` at $1.18). From the next open $1.15: -4.3% vs IWM -3.2% = **-1.2 pts** vs IWM; direction -1 → excess +1.2% (74 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: MAIA Biotechnology Announces Continued Insider Investment with Additional Open Market Stock Purchases by… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/18/3424454/0/en/maia-biotechnology-announces-continued-insider-investment-with-additional-open-market-stock-purchases-by-independent-director.html))
+- **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1878313/000187831326000109/0001878313-26-000109-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **MAIA:** a new $50M Roth ATM (8-K at 17:25, untraded), 72% of value. $1.12, $474k a day. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `setup_supply_atm` (direction 0): New $50M Roth ATM, 72% of value; $1.12; going-concern doubt alleviated; register only; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (- **PMVP, MAIA:** new ATMs worth 63% and 72% of their value. Register only: both are just above $1, and…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1878313/000149315226056477/0001493152-26-056477-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md#press-releases)**: Press: MAIA Biotechnology Begins Dosing Patients in Spain for Pivotal Phase 3 THIO-104 Clinical Trial in Non-Small… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/24/3409277/0/en/maia-biotechnology-begins-dosing-patients-in-spain-for-pivotal-phase-3-thio-104-clinical-trial-in-non-small-cell-lung-cancer.html))
@@ -31,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for MAIA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 | `registration_effective` | -1 | +3.5% | -0.8% | $889k | $1.18 | $1.15 | $1.05 | -11.0% | -8.7% | -4.1% | +4.6% | 70 | live |
-| 2026-12-13 | `setup_supply_atm` | 0 | -9.7% | +0.0% | $686k | $1.12 | $1.10 | $1.05 | -6.2% | -4.5% | -0.1% |  | 3 | live |
+| 2026-10-07 | `registration_effective` | -1 | +3.5% | -0.8% | $889k | $1.18 | $1.15 | $1.10 | -6.8% | -4.3% | -3.2% | +1.2% | 74 | live |
+| 2026-12-13 | `setup_supply_atm` | 0 | -9.7% | +0.0% | $686k | $1.12 | $1.10 | $1.10 | -1.8% | +0.0% | +0.9% |  | 7 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_peer` logged 2026-10-13 (nth run 13 Oct (research/BMBL-2026-10-13.html))
-- **Latest price:** $17.22 (2026-12-17, ledger)
-- **Since first found:** **+11.3%** (found 2026-10-13 via `deal_peer` at $15.47). From the next open $15.39: +11.9% vs IWM -3.1% = **+15.0 pts** vs IWM; direction 0, tracked only (64 days)
+- **Latest price:** $18.68 (2026-12-21, ledger)
+- **Since first found:** **+20.8%** (found 2026-10-13 via `deal_peer` at $15.47). From the next open $15.39: +21.4% vs IWM -2.1% = **+23.5 pts** vs IWM; direction 0, tracked only (68 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for GRND ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `deal_peer` | 0 | +11.6% | +2.4% | $28.4M | $15.47 | $15.39 | $17.22 | +11.3% | +11.9% | -3.1% |  | 64 | live |
+| 2026-10-13 | `deal_peer` | 0 | +11.6% | +2.4% | $28.4M | $15.47 | $15.39 | $18.68 | +20.8% | +21.4% | -2.1% |  | 68 | live |

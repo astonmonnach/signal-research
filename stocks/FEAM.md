@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d_not_activism` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `insider_cluster` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $3.08 (2026-12-17, ledger) · 1d +27.8%, 5d +45.3%, 20d +82.2% (market context, 2026-12-17)
-- **Since first found:** **-7.0%** (found 2026-10-08 via `activist_13d` at $3.31). From the next open $3.26: -5.5% vs IWM -4.8% = **-0.7 pts** vs IWM; direction +1 → excess -0.7% (69 days)
+- **Latest price:** $3.69 (2026-12-21, ledger) · 1d -5.1%, 5d +48.2%, 20d +149.3% (market context, 2026-12-21)
+- **Since first found:** **+11.5%** (found 2026-10-08 via `activist_13d` at $3.31). From the next open $3.26: +13.2% vs IWM -3.8% = **+17.0 pts** vs IWM; direction +1 → excess +17.0% (73 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: FEAM +45.3% 5d vs peer median -1.2%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** solo_move: FEAM +48.2% 5d vs peer median -1.2%; peers didn't move with it. Peer groups: SIC 1400 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `8-K/A` 17 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `8-K` 7 Dec
 - **[2026-12-07](../scans/2026-12-07.md)**: Calendar: FEAM: annual meeting (equity plan share increase) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-21](../scans/2026-11-21.md#watchlist-filings)**: Filings: `4` 20 Nov · Research: Research: Sat 21 Nov 2026 (- FEAM: CEO, 514 shares.) ([note](../research/daily/2026-11-21.md))
@@ -38,6 +39,6 @@ Every [ledger](../ledger/LEDGER.md) row for FEAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-08 | `activist_13d` | +1 | -7.7% | +6.4% | $3.4M | $3.31 | $3.26 | $3.08 | -7.0% | -5.5% | -4.8% | -0.7% | 69 | live |
-| 2026-10-12 | `holder_13d_not_activism` | 0 | -6.2% | -8.2% | $3.9M | $3.34 | $3.32 | $3.08 | -7.8% | -7.2% | -4.7% |  | 65 | live |
-| 2026-10-14 | `insider_cluster` | 0 | -12.8% | -6.7% | $3.8M | $3.06 | $3.00 | $3.08 | +0.7% | +2.7% | -2.4% |  | 63 | live |
+| 2026-10-08 | `activist_13d` | +1 | -7.7% | +6.4% | $3.4M | $3.31 | $3.26 | $3.69 | +11.5% | +13.2% | -3.8% | +17.0% | 73 | live |
+| 2026-10-12 | `holder_13d_not_activism` | 0 | -6.2% | -8.2% | $3.9M | $3.34 | $3.32 | $3.69 | +10.5% | +11.1% | -3.7% |  | 69 | live |
+| 2026-10-14 | `insider_cluster` | 0 | -12.8% | -6.7% | $3.8M | $3.06 | $3.00 | $3.69 | +20.6% | +23.0% | -1.4% |  | 67 | live |

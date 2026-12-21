@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer_buyback` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $9.67 (2026-12-17, ledger) · 1d +1.5%, 5d +0.2%, 20d -2.5% (market context, 2026-12-17)
-- **Since first found:** **+4.7%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: -2.3% vs IWM -5.3% = **+3.0 pts** vs IWM; direction 0, tracked only (37 days)
+- **Latest price:** $9.92 (2026-12-21, ledger) · 1d +0.8%, 5d +1.0%, 20d +1.2% (market context, 2026-12-21)
+- **Since first found:** **+7.4%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: +0.2% vs IWM -4.4% = **+4.6 pts** vs IWM; direction 0, tracked only (41 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sun 31 Jan 2027: CCAP: T023 deadline, check the buyback and Sun Life buying in the filings
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `8-K` 17 Dec
 - **[2026-12-03](../scans/2026-12-03.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 3 Dec · Research: Research: Thu 3 Dec 2026 (- **CCAP (T023):** Sun Life's 13G/A (12.88%) repeats the Form 3; still no Form 4 with purchase prices.) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **CCAP** (WATCH T023): Sun Life Form 3 shows a 10% owner at 20 Nov (4,746,469 shares, 2,520,161 of them at Sun Life Hong Kong) against about 2.23M on… ([triage](../watch/digests/2026-12-02-triage.md)) · Research: Research: Wed 2 Dec 2026 (- **CCAP (WATCH T023):** a Sun Life Form 3 makes it a 10% owner at 20 Nov (4,746,469 shares) against about…) ([note](../research/daily/2026-12-02.md))
 - **[2026-11-30](../scans/2026-11-30.md)**: Calendar: CCAP: record date for the final $0.03 special dividend (WATCH T023) ([calendar](../calendar/catalyst-dates.ics))
@@ -37,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for CCAP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $9.67 | +4.7% | -2.3% | -5.3% |  | 37 | live |
-| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $9.67 | -6.8% | -5.7% | -6.4% |  | 36 | live |
+| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $9.92 | +7.4% | +0.2% | -4.4% |  | 41 | live |
+| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $9.92 | -4.4% | -3.2% | -5.4% |  | 40 | live |

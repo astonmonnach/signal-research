@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $1.65 (2026-12-17, ledger)
-- **Since first found:** **-1.2%** (found 2026-12-16 via `insider_cluster` at $1.67). From the next open $1.74: -5.2% vs IWM +1.7% = **-6.9 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $2.03 (2026-12-21, ledger)
+- **Since first found:** **+21.6%** (found 2026-12-16 via `insider_cluster` at $1.67). From the next open $1.74: +16.7% vs IWM +2.7% = **+14.0 pts** vs IWM; direction 0, tracked only (4 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,7 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **LFMD (reader B):** six insiders including the CEO bought about $300k at $1.42-1.58 on 11-15 Dec after a 50% fall since 1 Oct. ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `insider_cluster` (direction 0): 6 insiders incl. CEO bought about $300k at $1.42-1.58 on 11-15 Dec after a 50% fall; but $44.6M ATM left at 30 Sep (about 65% of the company) and warrant price resets on any raise; TF1 fails; tracked, no call; research/evidence/2026-12-16-LFMD.csv; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 16 Dec 2026 (2. LFMD: six insiders buy, but the ATM is bigger than their buying) ([note](../research/daily/2026-12-16.md))
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **LFMD (reader B):** six insiders including the CEO bought about $300k at $1.42-1.58 on 11-15 Dec after a 50% fall since 1 Oct. ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `insider_cluster` (direction 0): 6 insiders incl. CEO bought about $300k at $1.42-1.58 on 11-15 Dec after a 50% fall; but $44.6M ATM left at 30 Sep (about 65% of the company) and warrant price resets on any raise; TF1 fails; tracked, no call; research/evidence/2026-12-16-LFMD.csv; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/948320/000091228226001676/0000912282-26-001676-index.htm)) · Research: Research: Wed 16 Dec 2026 (2. LFMD: six insiders buy, but the ATM is bigger than their buying) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/948320/000091228226001674/0000912282-26-001674-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/948320/000091228226001658/0000912282-26-001658-index.htm))
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Research: Tue 10 Nov 2026 (- TNXP, NRXS, LFMD, DRVN, THRY, CRVO: holders not checked.) ([note](../research/daily/2026-11-10.md))
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for LFMD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 | `insider_cluster` | 0 | -4.1% | +17.6% | $1.9M | $1.67 | $1.74 | $1.65 | -1.2% | -5.2% | +1.7% |  | 0 | live |
+| 2026-12-16 | `insider_cluster` | 0 | -4.1% | +17.6% | $1.9M | $1.67 | $1.74 | $2.03 | +21.6% | +16.7% | +2.7% |  | 4 | live |

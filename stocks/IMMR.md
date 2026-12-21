@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $8.59 (2026-12-17, ledger) · 1d +6.7%, 5d +23.9%, 20d +25.8% (market context, 2026-12-17)
-- **Since first found:** **+16.9%** (found 2026-10-12 via `insider_buy` at $7.35). From the next open $7.33: +17.2% vs IWM -4.7% = **+21.9 pts** vs IWM; direction 0, tracked only (65 days)
-- **Peers / sympathy:** solo_move: IMMR +23.9% 5d vs peer median +3.3%; peers didn't move with it. Peer groups: SIC 3577 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $9.43 (2026-12-21, ledger) · 1d -0.0%, 5d +33.0%, 20d +44.2% (market context, 2026-12-21)
+- **Since first found:** **+28.3%** (found 2026-10-12 via `insider_buy` at $7.35). From the next open $7.33: +28.6% vs IWM -3.7% = **+32.4 pts** vs IWM; direction 0, tracked only (69 days)
+- **Peers / sympathy:** solo_move: IMMR +33.0% 5d vs peer median +8.9%; peers didn't move with it. Peer groups: SIC 3577 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` 16 Dec · Research: Research: Sat 19 Dec 2026 (- **IMMR:** the 13D holder (the Larson trust) sold 2.4M shares (about 7.2%) on 14-16 Dec and is out; the…) ([note](../research/daily/2026-12-19.md))
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1058811/000119312526500196/0001193125-26-500196-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage: **IMMR:** quarterly results, dividend raised to $0.10, buyback extended to Dec 2028 with $39.3M left. ([triage](../watch/digests/2026-12-14-triage.md)) · Filings: `10-Q` 14 Dec, `8-K` 14 Dec
 - **[2026-11-04](../scans/2026-11-04.md#watchlist-filings)**: Filings: `4` 2 Nov
 - **[2026-10-19](../scans/2026-10-19.md#watchlist-filings)**: Filings: +35 older (Mar – Oct 2026) first picked up
@@ -28,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for IMMR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_buy` | 0 | +0.5% | -1.1% | $3.1M | $7.35 | $7.33 | $8.59 | +16.9% | +17.2% | -4.7% |  | 65 | live |
+| 2026-10-12 | `insider_buy` | 0 | +0.5% | -1.1% | $3.1M | $7.35 | $7.33 | $9.43 | +28.3% | +28.6% | -3.7% |  | 69 | live |

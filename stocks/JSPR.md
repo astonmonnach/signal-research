@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $11.65 (2026-12-17, ledger)
-- **Since first found:** **-34.5%** (found 2026-10-05 via `8k_merger_agreement` at $17.79). From the next open $18.00: -35.3% vs IWM -6.8% = **-28.4 pts** vs IWM; direction 0, tracked only (72 days)
-  - 9 more ledger rows: see Performance since found
+- **Latest price:** $12.36 (2026-12-21, ledger)
+- **Since first found:** **-30.5%** (found 2026-10-05 via `8k_merger_agreement` at $17.79). From the next open $18.00: -31.3% vs IWM -5.9% = **-25.4 pts** vs IWM; direction 0, tracked only (76 days)
+  - 11 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,7 +17,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Jasper Therapeutics Announces Nasdaq Approval of Initial Listing Application and Effectiveness of… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422481/0/en/jasper-therapeutics-announces-nasdaq-approval-of-initial-listing-application-and-effectiveness-of-registration-statement-on-form-s-3.html))
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage, dismissed: GPUS, JSPR, KDK tender amendments. ([triage](../watch/digests/2026-12-19-triage.md))
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before -1.2%, found day -1.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1788028/000121390026130906/0001213900-26-130906-index.htm))
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Jasper Therapeutics Announces Nasdaq Approval of Initial Listing Application and Effectiveness of… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422481/0/en/jasper-therapeutics-announces-nasdaq-approval-of-initial-listing-application-and-effectiveness-of-registration-statement-on-form-s-3.html)) · Market scan: registration declared effective (`EFFECT`) (5d before -13.4%, found day -0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1788028/999999999526003831/9999999995-26-003831-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **JSPR:** a resale S-3/A for 9,466,920 shares, at a cost about $13.94 a share to those holders (arith). ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `setup_supply_resale` (direction 0): Resale S-3/A for 9,466,920 shares; preferred converts to about 20.5M shares after a slipped vote; going-concern text; float about 5% today; register only; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (- **ATRA, JSPR, PROK, CODX, FISN:** register updates; see the triage.) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before -8.6%, found day -10.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1788028/000121390026128142/ea0314925-8k_jasper.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -18.9%, found day -14.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1788028/000121390026120141/ea031213401ex99-1.htm)) · Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1788028/000121390026120161/ea0310332-10q_jasper.htm))
@@ -37,13 +39,15 @@ Every [ledger](../ledger/LEDGER.md) row for JSPR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $11.65 | -34.5% | -35.3% | -6.8% |  | 72 | live |
-| 2026-10-05 | `8k_reverse_split` | -1 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $11.65 | -34.5% | -35.3% | -6.8% | +28.4% | 72 | live |
-| 2026-10-07 | `8k_tender_offer` | 0 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $11.65 | -31.9% | -31.0% | -4.1% |  | 70 | live |
-| 2026-10-07 | `tender_issuer_buyback` | +1 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $11.65 | -31.9% | -31.0% | -4.1% | -26.9% | 70 | live |
-| 2026-10-23 | `tender_issuer_buyback` | +1 | -6.8% | +2.8% | $205k | $15.30 | $15.30 | $11.65 | -23.9% | -23.9% | -4.1% | -19.8% | 52 | live |
-| 2026-11-04 | `8k_reverse_split` | -1 | -7.5% | +6.5% | $220k | $15.33 | $14.91 | $11.65 | -24.0% | -21.9% | -6.6% | +15.2% | 42 | live |
-| 2026-11-09 | `8k_tender_offer` | 0 | +8.1% | -2.9% | $303k | $16.37 | $15.24 | $11.65 | -28.8% | -23.6% | -5.3% |  | 37 | live |
-| 2026-11-16 | `8k_reverse_split` | -1 | -18.9% | -14.0% | $384k | $11.77 | $11.96 | $11.65 | -1.0% | -2.6% | -2.6% | -0.0% | 30 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | -8.6% | -10.4% | $460k | $11.79 | $12.18 | $11.65 | -1.2% | -4.3% | +0.4% |  | 6 | live |
-| 2026-12-13 | `setup_supply_resale` | 0 | -27.0% | -0.8% | $465k | $11.69 | $11.69 | $11.65 | -0.3% | -0.3% | -0.1% |  | 3 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $12.36 | -30.5% | -31.3% | -5.9% |  | 76 | live |
+| 2026-10-05 | `8k_reverse_split` | -1 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $12.36 | -30.5% | -31.3% | -5.9% | +25.4% | 76 | live |
+| 2026-10-07 | `8k_tender_offer` | 0 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $12.36 | -27.7% | -26.8% | -3.2% |  | 74 | live |
+| 2026-10-07 | `tender_issuer_buyback` | +1 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $12.36 | -27.7% | -26.8% | -3.2% | -23.7% | 74 | live |
+| 2026-10-23 | `tender_issuer_buyback` | +1 | -6.8% | +2.8% | $205k | $15.30 | $15.30 | $12.36 | -19.2% | -19.2% | -3.1% | -16.1% | 56 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | -7.5% | +6.5% | $220k | $15.33 | $14.91 | $12.36 | -19.4% | -17.1% | -5.7% | +11.4% | 46 | live |
+| 2026-11-09 | `8k_tender_offer` | 0 | +8.1% | -2.9% | $303k | $16.37 | $15.24 | $12.36 | -24.5% | -18.9% | -4.4% |  | 41 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | -18.9% | -14.0% | $384k | $11.77 | $11.96 | $12.36 | +5.0% | +3.3% | -1.6% | -5.0% | 34 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | -8.6% | -10.4% | $460k | $11.79 | $12.18 | $12.36 | +4.8% | +1.5% | +1.4% |  | 10 | live |
+| 2026-12-13 | `setup_supply_resale` | 0 | -27.0% | -0.8% | $465k | $11.69 | $11.69 | $12.36 | +5.7% | +5.7% | +0.9% |  | 7 | live |
+| 2026-12-16 | `registration_effective` | -1 | -13.4% | -0.6% | $453k | $11.49 | $11.89 | $12.36 | +7.6% | +4.0% | +2.7% | -1.2% | 4 | live |
+| 2026-12-18 | `tender_issuer_buyback` | +1 | -1.2% | -1.5% | $473k | $11.47 | $11.90 | $12.36 | +7.8% | +3.9% | +0.1% | +3.8% | 0 | live |

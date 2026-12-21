@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d_not_activism` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $4.08 (2026-12-17, ledger)
-- **Since first found:** **+0.7%** (found 2026-10-26 via `activist_13d` at $4.05). From the next open $4.25: -4.0% vs IWM -4.7% = **+0.7 pts** vs IWM; direction +1 → excess +0.7% (51 days)
+- **Latest price:** $4.05 (2026-12-21, ledger)
+- **Since first found:** **+0.0%** (found 2026-10-26 via `activist_13d` at $4.05). From the next open $4.25: -4.7% vs IWM -3.7% = **-1.0 pts** vs IWM; direction +1 → excess -1.0% (55 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1432364/000090514826005360/0000905148-26-005360-index.htm))
 - **[2026-10-27](../scans/2026-10-27.md#new-setups)**: Logged as `holder_13d_not_activism` (direction 0): American Airlines 7.9% via $100M warrant exercise; resale prospectus (since 14 Sep) for up to 372.4M shares; -32.6% Mon; tracked, no call; source: daily research 27 Oct (research/daily/2026-10-27.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 27 Oct 2026 (- CPSH to fund:Global Value Investment Corp, LEO to fund:Saba Capital, AZUL to AAL (holder_13d).) ([note](../research/daily/2026-10-27.md))
 - **[2026-10-26](../scans/2026-10-26.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -8.2%, found day -32.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1432364/000119312526431999/0001193125-26-431999-index.htm))
 
@@ -26,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for AZUL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `activist_13d` | +1 | -8.2% | -32.6% | $1.1M | $4.05 | $4.25 | $4.08 | +0.7% | -4.0% | -4.7% | +0.7% | 51 | live |
-| 2026-10-27 | `holder_13d_not_activism` | 0 | -37.5% | -14.6% | $1.3M | $3.46 | $3.47 | $4.08 | +17.9% | +17.6% | -5.5% |  | 50 | live |
+| 2026-10-26 | `activist_13d` | +1 | -8.2% | -32.6% | $1.1M | $4.05 | $4.25 | $4.05 | +0.0% | -4.7% | -3.7% | -1.0% | 55 | live |
+| 2026-10-27 | `holder_13d_not_activism` | 0 | -37.5% | -14.6% | $1.3M | $3.46 | $3.47 | $4.05 | +17.1% | +16.7% | -4.5% |  | 54 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $10.65 (2026-12-17, ledger) · 1d -6.7%, 5d +11.3%, 20d +9.2% (market context, 2026-12-17)
-- **Since first found:** **-16.9%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -18.3% vs IWM -2.4% = **-15.9 pts** vs IWM; direction 0, tracked only (63 days)
+- **Latest price:** $10.45 (2026-12-21, ledger) · 1d -2.8%, 5d -12.8%, 20d +9.3% (market context, 2026-12-21)
+- **Since first found:** **-18.4%** (found 2026-10-14 via `insider_buy` at $12.81). From the next open $13.04: -19.9% vs IWM -1.4% = **-18.4 pts** vs IWM; direction 0, tracked only (67 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -6.6% 5d vs PED +11.3%; peers moved, it didn't. Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** solo_move: PED -12.8% 5d vs peer median +3.7%; peers didn't move with it. Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `144` 16 Dec
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **PED:** Form 144. **BORR, CLBT:** routine 6-Ks. ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `144` 15 Dec
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **CWBC** (two directors, $733,705) against a director's 40,000-share sale; TF1 fails. **MPB**, **NATR**, **TMC**, **PED**, **CTRN**: TF1 fails. ([triage](../watch/digests/2026-12-09-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` 7 Dec, `8-K` 7 Dec, `4` 3 Dec
@@ -46,6 +47,6 @@ Every [ledger](../ledger/LEDGER.md) row for PED ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $10.65 | -16.9% | -18.3% | -2.4% |  | 63 | live |
-| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $10.65 | -9.1% | -8.0% | -4.0% | +4.0% | 31 | live |
-| 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $10.65 | +12.3% | +12.1% | -1.2% |  | 29 | live |
+| 2026-10-14 | `insider_buy` | 0 | +0.1% | -3.3% | $417k | $12.81 | $13.04 | $10.45 | -18.4% | -19.9% | -1.4% |  | 67 | live |
+| 2026-11-13 | `8k_reverse_split` | -1 | -9.8% | -10.3% | $238k | $11.71 | $11.58 | $10.45 | -10.8% | -9.8% | -3.1% | +6.7% | 35 | live |
+| 2026-11-17 | `insider_cluster` | 0 | -25.8% | -11.9% | $229k | $9.48 | $9.50 | $10.45 | +10.2% | +10.0% | -0.2% |  | 33 | live |

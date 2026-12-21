@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $2.39 (2026-12-17, ledger)
-- **Since first found:** **-23.1%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: -13.1% vs IWM -6.8% = **-6.3 pts** vs IWM; direction -1 → excess +6.3% (43 days)
-  - 4 more ledger rows: see Performance since found
+- **Latest price:** $2.51 (2026-12-21, ledger)
+- **Since first found:** **-19.3%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: -8.7% vs IWM -5.8% = **-2.9 pts** vs IWM; direction -1 → excess +2.9% (47 days)
+  - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 31 Dec 2026: RWT: 1-for-5 reverse split at 5pm
@@ -18,7 +18,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Redwood Trust, Inc. Announces the Waiver of Conditions to and Extension of Its Exchange Offer (Business Wire) ([release](http://www.businesswire.com/news/home/20261216378007/en/Redwood-Trust-Inc.-Announces-the-Waiver-of-Conditions-to-and-Extension-of-Its-Exchange-Offer/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ))
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage, dismissed: RWT exchange offer (conditions waived; expired 18 Dec; 1-for-5 split on 31 Dec). ([triage](../watch/digests/2026-12-19-triage.md))
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -15.2%, found day +2.1%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926139124/tm2632214d1_8k.htm))
+- **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Redwood Trust, Inc. Announces the Waiver of Conditions to and Extension of Its Exchange Offer (Business Wire) ([release](http://www.businesswire.com/news/home/20261216378007/en/Redwood-Trust-Inc.-Announces-the-Waiver-of-Conditions-to-and-Extension-of-Its-Exchange-Offer/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ)) · Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before -7.8%, found day -1.7%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926137561/0001104659-26-137561-index.htm))
 - **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **RWT (reader A):** the exchange offer, which expires tonight, has a condition that RWT never closes more than 10% below its 16 Nov close of $2.88. ([triage](../watch/digests/2026-12-15-triage.md)) · Calendar: RWT: exchange offer (7.58 common for 1 new 12% Junior Series B preferred, up to 14.9%) expires midnight New York ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 15 Dec 2026 (- **RWT:** the exchange offer's price condition was breached on four closes; it expires tonight.) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage: **RWT:** the exchange offer still expires at midnight New York on 15 Dec. Amendment No. 2 (11 Dec) only adds a presentation. ([triage](../watch/digests/2026-12-14-triage.md)) · Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before +3.8%, found day -9.5%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926136623/0001104659-26-136623-index.htm)) · Research: Research: Mon 14 Dec 2026 (- **RWT:** exchange offer expires at midnight New York on 15 Dec, terms unchanged.) ([note](../research/daily/2026-12-14.md))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: **Deals:** RSSS 3.5% (illiquid), MG 0.74%, AYTU, RPID, TRMK/HWC (needs a short), RWT exchange to 15 Dec, CSTA 9 Dec. All tracked or dismissed. ([triage](../watch/digests/2026-11-27-triage.md))
@@ -34,8 +36,10 @@ Every [ledger](../ledger/LEDGER.md) row for RWT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.39 | -23.1% | -13.1% | -6.8% | +6.3% | 43 | live |
-| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.39 | -12.1% | -12.8% | -1.2% | -11.6% | 29 | live |
-| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.39 | -10.8% | -11.2% | +0.6% |  | 27 | live |
-| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.39 | -12.8% | -12.4% | +0.3% | -12.8% | 23 | live |
-| 2026-12-14 | `tender_issuer_buyback` | +1 | +3.8% | -9.5% | $11.9M | $2.49 | $2.53 | $2.39 | -4.0% | -5.5% | +1.5% | -7.0% | 2 | live |
+| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.51 | -19.3% | -8.7% | -5.8% | +2.9% | 47 | live |
+| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.51 | -7.7% | -8.4% | -0.2% | -8.2% | 33 | live |
+| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.51 | -6.3% | -6.7% | +1.6% |  | 31 | live |
+| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.51 | -8.4% | -8.1% | +1.4% | -9.4% | 27 | live |
+| 2026-12-14 | `tender_issuer_buyback` | +1 | +3.8% | -9.5% | $11.9M | $2.49 | $2.53 | $2.51 | +0.8% | -0.8% | +2.5% | -3.3% | 6 | live |
+| 2026-12-16 | `tender_issuer_buyback` | +1 | -7.8% | -1.7% | $11.7M | $2.33 | $2.33 | $2.51 | +7.7% | +7.7% | +2.7% | +5.0% | 4 | live |
+| 2026-12-18 | `8k_reverse_split` | -1 | -15.2% | +2.1% | $11.4M | $2.44 | $2.45 | $2.51 | +2.9% | +2.5% | +0.1% | -2.4% | 0 | live |

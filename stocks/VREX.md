@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $18.35 (2026-12-17, ledger)
-- **Since first found:** **-0.3%** (found 2026-10-22 via `8k_merger_agreement` at $18.41). From the next open $18.41: -0.3% vs IWM -3.6% = **+3.3 pts** vs IWM; direction 0, tracked only (55 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $18.29 (2026-12-21, ledger)
+- **Since first found:** **-0.7%** (found 2026-10-22 via `8k_merger_agreement` at $18.41). From the next open $18.41: -0.7% vs IWM -2.6% = **+2.0 pts** vs IWM; direction 0, tracked only (59 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 10 May 2027: VREX: outside date for Teledyne's $18.90 cash deal (extendable to 10 Aug 2027; DOJ Second Request 19 Nov)
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage, dismissed: VREX, BY, OPHC, CLRO, LVO, DJT, SWBI, SUNE, ENRT, MKLY, BCBP, NMTC deal paperwork. ([triage](../watch/digests/2026-12-19-triage.md))
+- **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +0.1%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1681622/000168162226000090/vrex-20261215.htm))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **VREX:** 7.8% gap; DOJ Second Request; no reverse termination fee. Tracked. ([triage](../watch/digests/2026-11-25-triage.md)) · Research: Research: Wed 25 Nov 2026 (- VREX: gap now 7.8%, nothing new. ULBI: 2.9%, expiry 3 Dec. PSNL: vote 30 Nov, closing 1-3 Dec.) ([note](../research/daily/2026-11-25.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **VREX**: Teledyne's $18.90 cash deal hit a DOJ Second Request on 19 Nov. The gap is 8.5%, and the price implies about 77% completion (arith)… ([triage](../watch/digests/2026-11-24-triage.md)) · Press: Varex Announces Financial Results for Fourth Quarter and Fiscal Year 2026 (Business Wire, published Mon 23 Nov) ([release](http://www.businesswire.com/news/home/20261123106803/en/Varex-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==)) · Research: Research: Tue 24 Nov 2026 (2. VREX: a DOJ Second Request opens an 8.5% gap) ([note](../research/daily/2026-11-24.md))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +0.0%, found day +0.3%) ([filing](https://www.sec.gov/Archives/edgar/data/1681622/000168162226000085/exhibit991-q426earningsrel.htm))
@@ -34,7 +36,8 @@ Every [ledger](../ledger/LEDGER.md) row for VREX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $9.6M | $18.41 | $18.41 | $18.35 | -0.3% | -0.3% | -3.6% |  | 55 | live |
-| 2026-10-23 | `merger_arb` | 0 | -0.3% | +0.1% | $9.4M | $18.42 | $18.41 | $18.35 | -0.4% | -0.3% | -4.1% |  | 52 | live |
-| 2026-10-29 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $10.4M | $18.44 | $18.44 | $18.35 | -0.5% | -0.5% | -6.0% |  | 48 | live |
-| 2026-11-23 | `8k_merger_agreement` | 0 | +0.0% | +0.3% | $12.4M | $18.15 | $17.66 | $18.35 | +1.1% | +3.9% | +0.3% |  | 23 | live |
+| 2026-10-22 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $9.6M | $18.41 | $18.41 | $18.29 | -0.7% | -0.7% | -2.6% |  | 59 | live |
+| 2026-10-23 | `merger_arb` | 0 | -0.3% | +0.1% | $9.4M | $18.42 | $18.41 | $18.29 | -0.7% | -0.7% | -3.1% |  | 56 | live |
+| 2026-10-29 | `8k_merger_agreement` | 0 | +0.2% | -0.1% | $10.4M | $18.44 | $18.44 | $18.29 | -0.8% | -0.8% | -5.1% |  | 52 | live |
+| 2026-11-23 | `8k_merger_agreement` | 0 | +0.0% | +0.3% | $12.4M | $18.15 | $17.66 | $18.29 | +0.8% | +3.6% | +1.4% |  | 27 | live |
+| 2026-12-17 | `8k_merger_agreement` | 0 | +0.1% | +0.0% | $22.6M | $18.35 | $18.33 | $18.29 | -0.3% | -0.2% | +1.2% |  | 3 | live |

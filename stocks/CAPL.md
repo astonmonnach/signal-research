@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $16.10 (2026-12-17, ledger)
-- **Since first found:** **-4.1%** (found 2026-12-16 via `insider_cluster` at $16.79). From the next open $16.71: -3.6% vs IWM +1.7% = **-5.3 pts** vs IWM; direction 0, tracked only (0 days)
+- **Latest price:** $15.94 (2026-12-21, ledger)
+- **Since first found:** **-5.1%** (found 2026-12-16 via `insider_cluster` at $16.79). From the next open $16.71: -4.6% vs IWM +2.7% = **-7.3 pts** vs IWM; direction 0, tracked only (4 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,7 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **CAPL (reader B):** five insiders about $693k after the distribution cut to $0.40 from $0.525. ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `insider_cluster` (direction 0): 5 insiders about $693k after the distribution cut to $0.40 from $0.525; partnership units (1446(f) 10% withholding on sale proceeds for non-US holders); TF1 fails; tracked, no call; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 16 Dec 2026 (**Headline:** No new call. The SAMG trigger fired: Equinox (12.9%) published its letter. It asks to…) ([note](../research/daily/2026-12-16.md))
+- **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **CAPL (reader B):** five insiders about $693k after the distribution cut to $0.40 from $0.525. ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `insider_cluster` (direction 0): 5 insiders about $693k after the distribution cut to $0.40 from $0.525; partnership units (1446(f) 10% withholding on sale proceeds for non-US holders); TF1 fails; tracked, no call; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1538849/000155658726000004/0001556587-26-000004-index.htm)) · Research: Research: Wed 16 Dec 2026 (**Headline:** No new call. The SAMG trigger fired: Equinox (12.9%) published its letter. It asks to…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1538849/000155658726000002/0001556587-26-000002-index.htm))
 
 ## Performance since found
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for CAPL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 | `insider_cluster` | 0 | -20.1% | +4.7% | $1.2M | $16.79 | $16.71 | $16.10 | -4.1% | -3.6% | +1.7% |  | 0 | live |
+| 2026-12-16 | `insider_cluster` | 0 | -20.1% | +4.7% | $1.2M | $16.79 | $16.71 | $15.94 | -5.1% | -4.6% | +2.7% |  | 4 | live |

@@ -21,9 +21,9 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.200 (2026-12-17, ledger)
-- **Since first found:** **-63.0%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -62.6% vs IWM -5.4% = **-57.2 pts** vs IWM; direction -1 → excess +57.2% (78 days)
-  - 4 more ledger rows: see Performance since found
+- **Latest price:** $0.173 (2026-12-21, ledger)
+- **Since first found:** **-67.9%** (found 2026-09-29 via `registration_effective` at $0.540). From the next open $0.535: -67.6% vs IWM -4.5% = **-63.1 pts** vs IWM; direction -1 → excess +63.1% (82 days)
+  - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -32,6 +32,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -15.6%, found day -25.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503187/fld-ex99_1.htm))
 - **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -14.1%, found day -21.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490244/fld-20261204.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000091957426007780/0000919574-26-007780-index.htm))
 - **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -16.2%, found day -4.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526455432/fld-ex99_1.htm))
@@ -48,8 +49,9 @@ Every [ledger](../ledger/LEDGER.md) row for FLD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.200 | -63.0% | -62.6% | -5.4% | +57.2% | 78 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.200 | -63.0% | -62.3% | -6.0% |  | 73 | live |
-| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.200 | -60.8% | -61.0% | -4.7% | +56.3% | 51 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.200 | -54.5% | -50.1% | -6.4% | +43.7% | 36 | live |
-| 2026-12-08 | `8k_reverse_split` | -1 | -14.1% | -21.2% | $89k ⚠ | $0.260 | $0.251 | $0.200 | -23.1% | -20.3% | -2.1% | +18.2% | 8 | live |
+| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $0.540 | $0.535 | $0.173 | -67.9% | -67.6% | -4.5% | +63.1% | 82 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $0.541 | $0.530 | $0.173 | -68.0% | -67.3% | -5.1% |  | 77 | live |
+| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $0.510 | $0.513 | $0.173 | -66.0% | -66.2% | -3.7% | +62.5% | 55 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $0.440 | $0.401 | $0.173 | -60.6% | -56.8% | -5.4% | +51.3% | 40 | live |
+| 2026-12-08 | `8k_reverse_split` | -1 | -14.1% | -21.2% | $89k ⚠ | $0.260 | $0.251 | $0.173 | -33.4% | -31.0% | -1.1% | +29.9% | 12 | live |
+| 2026-12-18 | `8k_reverse_split` | -1 | -15.6% | -25.0% | $78k ⚠ | $0.150 | $0.200 | $0.173 | +15.5% | -13.3% | +0.1% | +13.4% | 0 | live |

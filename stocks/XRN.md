@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md)); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `8k_merger_agreement` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $39.22 (2026-12-17, ledger) · 1d +4.1%, 5d +21.9%, 20d +49.5% (market context, 2026-12-17)
-- **Since first found:** **+24.0%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +25.5% vs IWM -6.6% = **+32.1 pts** vs IWM; direction -1 → excess -32.1% (42 days)
+- **Latest price:** $37.88 (2026-12-21, ledger) · 1d -1.7%, 5d +1.5%, 20d +48.7% (market context, 2026-12-21)
+- **Since first found:** **+19.8%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +21.2% vs IWM -5.7% = **+26.9 pts** vs IWM; direction -1 → excess -26.9% (46 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: XRN +21.9% 5d vs peer median +2.9%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d +1.5% vs peer median +3.2%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 29 Jan 2027: XRN: Phase 1 ($1,080,750,000) of the medical office sale to a TPG affiliate expected to close; new dividend rate due (T036)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `4` 16 Dec
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1533615/000162828026079783/0001628280-26-079783-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **XRN (watchlist, T030 then T036).** A $1.2B sale of 179 medical office buildings to a TPG affiliate. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `8k_merger_agreement` (direction 0): $1.2B sale of 179 medical office buildings to a TPG affiliate; Phase 1 closing 29 Jan 2027; NAV at least $45 claimed; +9.1%; tracked (T036); source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `8-K` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **XRN:** a $1.2B sale of 179 medical office buildings to a TPG affiliate. Phase 1 is expected to close on…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-09](../scans/2026-12-09.md#new-setups)**: Logged as `insider_cluster` (direction 0): T030 fired: the $365M deal closed 7 Dec on cash, the revolver and a $130M term loan due 4 Mar 2027; no stock sold; tracked, no call; source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `8-K` 8 Dec, `4` 7 Dec, `4` ×3 4 Dec; +33 older (Jul – Dec 2026) first picked up · Research: Research: Wed 9 Dec 2026 (**Headline:** This run covers the Monday 7 Dec and Tuesday 8 Dec filings. EDGAR's daily index for both days…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: LOMA, XRN, CLBT, BRSP, FPI: see research/daily/2026-12-08.md. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `insider_cluster` (direction 0): Three insiders about $1.43M 2-4 Dec after +21.6% on the $365M deal; $288.0M ATM left; tracked T030; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (- **XRN: insiders bought after the jump.** Three insiders bought about $1.43M on 2-4 Dec, after the stock…) ([note](../research/daily/2026-12-08.md))
@@ -32,8 +34,8 @@ Every [ledger](../ledger/LEDGER.md) row for XRN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $39.22 | +24.0% | +25.5% | -6.6% | -32.1% | 42 | live |
-| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $39.22 | +47.5% | +46.5% | -5.0% | -51.5% | 34 | live |
-| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.3M | $33.25 | $32.82 | $39.22 | +17.9% | +19.5% | -2.1% |  | 8 | live |
-| 2026-12-09 | `insider_cluster` | 0 | +6.0% | -2.8% | $7.1M | $32.32 | $32.13 | $39.22 | +21.4% | +22.1% | -1.8% |  | 7 | live |
-| 2026-12-13 | `8k_merger_agreement` | 0 | -3.7% | +9.1% | $7.7M | $35.09 | $35.00 | $39.22 | +11.8% | +12.1% | -0.1% |  | 3 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $37.88 | +19.8% | +21.2% | -5.7% | -26.9% | 46 | live |
+| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $37.88 | +42.5% | +41.5% | -4.1% | -45.6% | 38 | live |
+| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.3M | $33.25 | $32.82 | $37.88 | +13.9% | +15.4% | -1.1% |  | 12 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +6.0% | -2.8% | $7.1M | $32.32 | $32.13 | $37.88 | +17.2% | +17.9% | -0.8% |  | 11 | live |
+| 2026-12-13 | `8k_merger_agreement` | 0 | -3.7% | +9.1% | $7.7M | $35.09 | $35.00 | $37.88 | +8.0% | +8.2% | +0.9% |  | 7 | live |

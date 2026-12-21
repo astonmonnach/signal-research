@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `holder_buying` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $7.91 (2026-12-17, ledger)
-- **Since first found:** **-10.2%** (found 2026-10-27 via `holder_buying` at $8.81). From the next open $8.64: -8.4% vs IWM -5.5% = **-2.9 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $7.90 (2026-12-21, ledger)
+- **Since first found:** **-10.3%** (found 2026-10-27 via `holder_buying` at $8.81). From the next open $8.64: -8.6% vs IWM -4.5% = **-4.0 pts** vs IWM; direction 0, tracked only (54 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000031/0001045463-26-000031-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000029/0001045463-26-000029-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **PRTA** (10 Dec, $732,033): the 10% holder Scully has bought at least $4.47M since 14 Oct, and the price is flat at $8.1-8.5. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `holder_buying` (direction 0): 10% holder Scully bought 90,000 at $8.13 on 8 Dec; at least $4.47M since 14 Oct (arith); flat at $8.1-8.5; TF1 fails only on the 50-day; tracked; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (- **PRTA:** the 10% holder keeps buying (at least $4.47M since 14 Oct) and the price stays flat. TF1 fails…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1559053/000104546326000028/0001045463-26-000028-index.htm))
@@ -34,6 +35,6 @@ Every [ledger](../ledger/LEDGER.md) row for PRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `holder_buying` | 0 | -0.9% | +4.9% | $4.8M | $8.81 | $8.64 | $7.91 | -10.2% | -8.4% | -5.5% |  | 50 | live |
-| 2026-10-29 | `8k_strategic_review` | +1 | +13.3% | -2.4% | $4.8M | $8.88 | $8.79 | $7.91 | -10.9% | -10.0% | -6.0% | -4.0% | 48 | live |
-| 2026-12-13 | `holder_buying` | 0 | -5.9% | +1.8% | $3.8M | $8.30 | $8.36 | $7.91 | -4.7% | -5.4% | -0.1% |  | 3 | live |
+| 2026-10-27 | `holder_buying` | 0 | -0.9% | +4.9% | $4.8M | $8.81 | $8.64 | $7.90 | -10.3% | -8.6% | -4.5% |  | 54 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | +13.3% | -2.4% | $4.8M | $8.88 | $8.79 | $7.90 | -11.0% | -10.1% | -5.1% | -5.0% | 52 | live |
+| 2026-12-13 | `holder_buying` | 0 | -5.9% | +1.8% | $3.8M | $8.30 | $8.36 | $7.90 | -4.8% | -5.5% | +0.9% |  | 7 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md)); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $10.07 (2026-12-17, ledger) · 1d +4.7%, 5d +4.6%, 20d +24.0% (market context, 2026-12-17)
-- **Since first found:** **+37.6%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +13.8% vs IWM -0.4% = **+14.2 pts** vs IWM; direction 0, tracked only (24 days)
+- **Latest price:** $11.86 (2026-12-21, ledger) · 1d +18.6%, 5d +29.1%, 20d +62.0% (market context, 2026-12-21)
+- **Since first found:** **+62.0%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +34.0% vs IWM +0.6% = **+33.4 pts** vs IWM; direction 0, tracked only (28 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +4.6% vs peer median -2.9%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** solo_move: KNOP +29.1% 5d vs peer median +4.5%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) 14:00 UK annual meeting IN LONDON, Level 30, 20 Fenchurch Street (who may attend not stated; re-check, the 2025 one failed quorum)
   - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) annual meeting, 2pm UK (WATCH T024)
@@ -22,6 +22,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: 683 Capital Investor Group Agrees to Withdraw Director Nominations for KNOP Annual Meeting and to Sell Common… (Business Wire) ([release](http://www.businesswire.com/news/home/20261220772093/en/683-Capital-Investor-Group-Agrees-to-Withdraw-Director-Nominations-for-KNOP-Annual-Meeting-and-to-Sell-Common-Units-to-Knutsen-NYK-Knutsen-NYK-Makes-Buyout-Offer-to-KNOP/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Press: KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offshore Tankers AS for $12.50 Per Unit (Business Wire) ([release](http://www.businesswire.com/news/home/20261221332938/en/KNOT-Offshore-Partners-LP-Receives-Buyout-Offer-from-Knutsen-NYK-Offshore-Tankers-AS-for-12.50-Per-Unit/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `6-K` 17 Dec · Research: Research: Sat 19 Dec 2026 (- **KNOP (T024):** ISS backs both 683 Capital nominees. Meeting 29 Dec.) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: KNOT Offshore Partners LP Strongly Disagrees with ISS and Urges Unitholders to Vote “FOR” its Highly… (Business Wire) ([release](http://www.businesswire.com/news/home/20261217991602/en/KNOT-Offshore-Partners-LP-Strongly-Disagrees-with-ISS-and-Urges-Unitholders-to-Vote-%E2%80%9CFOR%E2%80%9D-its-Highly-Qualified-Director-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: KNOT Offshore Partners LP Mails Letter to Unitholders Urging Them to Vote “FOR” KNOP’s Highly Qualified… (Business Wire) ([release](http://www.businesswire.com/news/home/20261216725273/en/KNOT-Offshore-Partners-LP-Mails-Letter-to-Unitholders-Urging-Them-to-Vote-%E2%80%9CFOR%E2%80%9D-KNOP%E2%80%99s-Highly-Qualified-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Filings: `6-K` 16 Dec · Research: Research: Wed 16 Dec 2026 (- **Watchlist:** KNOP's board letter for the 29 Dec vote; ACB's third proxy adviser for the 21 Dec deadline…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: KNOT Offshore Partners LP Files Investor Presentation and Urges Unitholders to Vote FOR KNOP’s Highly… (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214683572/en/KNOT-Offshore-Partners-LP-Files-Investor-Presentation-and-Urges-Unitholders-to-Vote-FOR-KNOP%E2%80%99s-Highly-Qualified-and-Experienced-Director-Nominees/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
@@ -50,7 +52,7 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $10.07 | +37.6% | +13.8% | -0.4% |  | 24 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $10.07 | +10.8% | +6.6% | -3.4% | +9.9% | 16 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $10.07 | +4.6% | +4.0% | -3.8% |  | 15 | live |
-| 2026-12-09 | `13d_activist` | 0 | +6.9% | -2.0% | $1.5M | $10.08 | $10.01 | $10.07 | -0.1% | +0.6% | -1.8% |  | 7 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $11.86 | +62.0% | +34.0% | +0.6% |  | 28 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $11.86 | +30.5% | +25.5% | -2.4% | +27.9% | 20 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $11.86 | +23.2% | +22.5% | -2.8% |  | 19 | live |
+| 2026-12-09 | `13d_activist` | 0 | +6.9% | -2.0% | $1.5M | $10.08 | $10.01 | $11.86 | +17.7% | +18.5% | -0.8% |  | 11 | live |

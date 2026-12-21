@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $5.60 (2026-12-17, ledger)
-- **Since first found:** **-5.4%** (found 2026-10-27 via `holder_buying` at $5.92). From the next open $5.92: -5.4% vs IWM -5.5% = **+0.1 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $5.58 (2026-12-21, ledger)
+- **Since first found:** **-5.7%** (found 2026-10-27 via `holder_buying` at $5.92). From the next open $5.92: -5.7% vs IWM -4.5% = **-1.2 pts** vs IWM; direction 0, tracked only (54 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000557/0001510281-26-000557-index.htm))
+- **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000552/0001510281-26-000552-index.htm))
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000547/0001510281-26-000547-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000540/0001510281-26-000540-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **LEO** (Saba in a municipal fund), **API** and **LEE** (plan boxes ticked): dismissed. ([triage](../watch/digests/2026-12-13-triage.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000536/0001510281-26-000536-index.htm))
@@ -44,4 +47,4 @@ Every [ledger](../ledger/LEDGER.md) row for LEO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `holder_buying` | 0 | +3.0% | +1.4% | $1.8M | $5.92 | $5.92 | $5.60 | -5.4% | -5.4% | -5.5% |  | 50 | live |
+| 2026-10-27 | `holder_buying` | 0 | +3.0% | +1.4% | $1.8M | $5.92 | $5.92 | $5.58 | -5.7% | -5.7% | -4.5% |  | 54 | live |

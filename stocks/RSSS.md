@@ -6,17 +6,20 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md))
-- **Latest price:** $3.15 (2026-12-17, ledger)
-- **Since first found:** **+0.6%** (found 2026-11-23 via `8k_merger_agreement` at $3.13). From the next open $3.15: +0.0% vs IWM +0.3% = **-0.3 pts** vs IWM; direction 0, tracked only (23 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $3.17 (2026-12-21, ledger)
+- **Since first found:** **+1.3%** (found 2026-11-23 via `8k_merger_agreement` at $3.13). From the next open $3.15: +0.6% vs IWM +1.4% = **-0.7 pts** vs IWM; direction 0, tracked only (27 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
+- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Sun 28 Feb 2027: RSSS: end date of the $3.25 cash merger with KnowledgeWorks (can extend 30 days)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage: **RSSS** PREM14A: $3.25 cash from KnowledgeWorks (CJK) against $3.15 (3.2%, under the 3.5% bar); needs a majority of all shares, no voting… ([triage](../watch/digests/2026-12-19-triage.md)) · Research: Research: Sat 19 Dec 2026 (- **RSSS:** $3.25 cash against $3.15, a 3.2% gap (arith). Under the 3.5% bar; tracked, end date on the…) ([note](../research/daily/2026-12-19.md))
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: merger vote (`PREM14A`) (5d before +0.0%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1386301/000114036126048888/0001140361-26-048888-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#press-releases)**: Press: $HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Research Solutions, Inc. (NASDAQ… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-research-solutions-inc-nasdaq-rsss-302959100.html))
 - **[2026-11-27](../scans/2026-11-27.md#triage-notes)**: Triage: **Deals:** RSSS 3.5% (illiquid), MG 0.74%, AYTU, RPID, TRMK/HWC (needs a short), RWT exchange to 15 Dec, CSTA 9 Dec. All tracked or dismissed. ([triage](../watch/digests/2026-11-27-triage.md))
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: **RSSS:** $3.25 cash, 3.7% gap, outside date 28 Feb 2027; 20-day median $63k a day, which fails the bar. Tracked. ([triage](../watch/digests/2026-11-25-triage.md)) · Logged as `merger_arb` (direction 0): KnowledgeWorks $3.25 cash, 3.7% gap, outside date 28 Feb 2027; fails the $150k a day bar on its 20-day median; tracked; source: daily research 25 Nov (research/daily/2026-11-25.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 25 Nov 2026 (- RSSS: $3.25 cash from KnowledgeWorks, a 3.7% gap with an outside date of 28 Feb 2027; it fails the…) ([note](../research/daily/2026-11-25.md))
@@ -29,6 +32,7 @@ Every [ledger](../ledger/LEDGER.md) row for RSSS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `8k_merger_agreement` | 0 | +7.0% | +45.6% | $1.7M | $3.13 | $3.15 | $3.15 | +0.6% | +0.0% | +0.3% |  | 23 | live |
-| 2026-11-24 | `8k_reverse_split` | -1 | +65.6% | +0.3% | $1.9M | $3.14 | $3.14 | $3.15 | +0.3% | +0.3% | +0.6% | +0.3% | 22 | live |
-| 2026-11-25 | `merger_arb` | 0 | +48.1% | +0.0% | $2.2M | $3.14 | $3.15 | $3.15 | +0.3% | +0.0% | -2.5% |  | 20 | live |
+| 2026-11-23 | `8k_merger_agreement` | 0 | +7.0% | +45.6% | $1.7M | $3.13 | $3.15 | $3.17 | +1.3% | +0.6% | +1.4% |  | 27 | live |
+| 2026-11-24 | `8k_reverse_split` | -1 | +65.6% | +0.3% | $1.9M | $3.14 | $3.14 | $3.17 | +1.0% | +1.0% | +1.7% | +0.7% | 26 | live |
+| 2026-11-25 | `merger_arb` | 0 | +48.1% | +0.0% | $2.2M | $3.14 | $3.15 | $3.17 | +1.0% | +0.6% | -1.6% |  | 24 | live |
+| 2026-12-18 | `merger_vote` | 0 | +0.0% | +0.0% | $3.4M | $3.15 | $3.15 | $3.17 | +0.6% | +0.6% | +0.1% |  | 0 | live |

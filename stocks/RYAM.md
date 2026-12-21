@@ -101,10 +101,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $4.87 (2026-12-17, ledger) · 1d +6.8%, 5d -1.0%, 20d -4.7% (market context, 2026-12-17)
-- **Since first found:** **-40.2%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -40.2% vs IWM -5.5% = **-34.8 pts** vs IWM; direction +1 → excess -34.8% (79 days)
+- **Latest price:** $5.02 (2026-12-21, ledger) · 1d +4.4%, 5d +5.0%, 20d +8.9% (market context, 2026-12-21)
+- **Since first found:** **-38.4%** (found 2026-09-28 via `idea_catalyst` at $8.15). From the next open $8.15: -38.4% vs IWM -4.5% = **-33.9 pts** vs IWM; direction +1 → excess -33.9% (83 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
   - Wed 31 Mar 2027: RYAM: company targets the end of its strategic review in Q1 2027 (was a Q4 2026 'clear path forward')
@@ -134,7 +134,7 @@ Every [ledger](../ledger/LEDGER.md) row for RYAM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $4.87 | -40.2% | -40.2% | -5.5% | -34.8% | 79 | live |
-| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $4.87 | -29.5% | -22.2% | -6.8% | -15.4% | 43 | live |
-| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $4.87 | -6.3% | -6.3% | -3.8% | -2.5% | 15 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.8% | -2.0% | $6.8M | $5.26 | $5.28 | $4.87 | -7.4% | -7.8% | -2.6% | -5.2% | 9 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | +2.8% | -4.9% | $6.4M | $8.15 | $8.15 | $5.02 | -38.4% | -38.4% | -4.5% | -33.9% | 83 | live |
+| 2026-11-03 | `8k_strategic_review` | +1 | +2.9% | +3.6% | $8.0M | $6.91 | $6.26 | $5.02 | -27.4% | -19.8% | -5.8% | -14.0% | 47 | live |
+| 2026-12-01 | `8k_strategic_review` | +1 | +19.7% | -5.8% | $8.1M | $5.20 | $5.20 | $5.02 | -3.5% | -3.5% | -2.8% | -0.6% | 19 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.8% | -2.0% | $6.8M | $5.26 | $5.28 | $5.02 | -4.6% | -4.9% | -1.6% | -3.3% | 13 | live |

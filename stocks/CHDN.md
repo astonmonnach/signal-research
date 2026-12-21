@@ -79,10 +79,10 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $91.29 (2026-12-17, ledger) · 1d +2.0%, 5d -3.1%, 20d -4.9% (market context, 2026-12-17)
-- **Since first found:** **+20.6%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +20.1% vs IWM -5.5% = **+25.6 pts** vs IWM; direction +1 → excess +25.6% (79 days)
+- **Latest price:** $93.29 (2026-12-21, ledger) · 1d +0.1%, 5d +2.8%, 20d +1.1% (market context, 2026-12-21)
+- **Since first found:** **+23.2%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +22.8% vs IWM -4.5% = **+27.3 pts** vs IWM; direction +1 → excess +27.3% (83 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -3.1% vs peer median -2.6%). Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d +2.8% vs peer median -3.4%). Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -106,6 +106,6 @@ Every [ledger](../ledger/LEDGER.md) row for CHDN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $91.29 | +20.6% | +20.1% | -5.5% | +25.6% | 79 | live |
-| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $91.29 | +20.6% | +20.1% | -5.5% | +25.6% | 79 | live |
-| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $91.29 | +11.4% | +5.4% | -6.2% | +11.6% | 49 | live |
+| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $93.29 | +23.2% | +22.8% | -4.5% | +27.3% | 83 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $93.29 | +23.2% | +22.8% | -4.5% | +27.3% | 83 | live |
+| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $93.29 | +13.8% | +7.7% | -5.2% | +12.9% | 53 | live |

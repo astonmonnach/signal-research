@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `idea_catalyst` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $37.41 (2026-12-17, ledger)
-- **Since first found:** **+0.9%** (found 2026-12-10 via `8k_special_dividend` at $38.56). From the next open $38.51: +1.0% vs IWM +0.4% = **+0.6 pts** vs IWM; direction 0, tracked only (6 days). Includes +$1.5 cash (special_dividend)
+- **Latest price:** $37.92 (2026-12-21, ledger)
+- **Since first found:** **+2.2%** (found 2026-12-10 via `8k_special_dividend` at $38.56). From the next open $38.51: +2.4% vs IWM +1.4% = **+0.9 pts** vs IWM; direction 0, tracked only (10 days). Includes +$1.5 cash (special_dividend)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -27,7 +27,7 @@ Every [ledger](../ledger/LEDGER.md) row for ORI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `8k_special_dividend` | 0 | -2.1% | -2.2% | $48.9M | $38.56 | $38.51 | $37.41 | +0.9% | +1.0% | +0.4% |  | 6 | live |
-| 2026-12-13 | `idea_catalyst` | 0 | -2.8% | -1.8% | $50.6M | $37.86 | $38.32 | $37.41 | +2.8% | +1.5% | -0.1% |  | 3 | live |
+| 2026-12-10 | `8k_special_dividend` | 0 | -2.1% | -2.2% | $48.9M | $38.56 | $38.51 | $37.92 | +2.2% | +2.4% | +1.4% |  | 10 | live |
+| 2026-12-13 | `idea_catalyst` | 0 | -2.8% | -1.8% | $50.6M | $37.86 | $38.32 | $37.92 | +4.1% | +2.9% | +0.9% |  | 7 | live |
 
 _Corporate-action adjustment: +$1.5 cash (special_dividend)._

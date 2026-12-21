@@ -6,18 +6,19 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $4.99 (2026-12-17, ledger)
-- **Since first found:** **+27.9%** (found 2026-11-18 via `registration_effective` at $3.90). From the next open $3.92: +27.3% vs IWM -2.3% = **+29.6 pts** vs IWM; direction -1 → excess -29.6% (28 days)
+- **Latest price:** $5.55 (2026-12-21, ledger)
+- **Since first found:** **+42.3%** (found 2026-11-18 via `registration_effective` at $3.90). From the next open $3.92: +41.6% vs IWM -1.3% = **+42.9 pts** vs IWM; direction -1 → excess -42.9% (32 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Fri 18 Dec 2026: CALLS: public DOWN call #18 XGN ends (20 trading days)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md)**: Research: Research: Sat 19 Dec 2026 (- **Record:** closed DOWN calls posted on X: 10 right, 3 wrong (TE right, XGN wrong this week). Image…) ([note](../research/daily/2026-12-19.md))
+- **[2026-12-18](../scans/2026-12-18.md)**: Calendar: CALLS: public DOWN call #18 XGN ends (20 trading days) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-16](../scans/2026-12-16.md)**: Research: Research: Wed 16 Dec 2026 (**Headline:** No new call. The SAMG trigger fired: Equinox (12.9%) published its letter. It asks to…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md)**: Calendar: XGN: JOIN 17:00 UK, investor webcast (inside DOWN call #18's window, which ends 18 Dec) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
@@ -42,5 +43,5 @@ Every [ledger](../ledger/LEDGER.md) row for XGN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `registration_effective` | -1 | -28.5% | +3.7% | $4.2M | $3.90 | $3.92 | $4.99 | +27.9% | +27.3% | -2.3% | -29.6% | 28 | live |
-| 2026-11-19 | `setup_supply_atm` | 0 | -22.5% | -2.6% | $4.2M | $3.80 | $3.73 | $4.99 | +31.3% | +33.8% | +0.6% |  | 27 | live |
+| 2026-11-18 | `registration_effective` | -1 | -28.5% | +3.7% | $4.2M | $3.90 | $3.92 | $5.55 | +42.3% | +41.6% | -1.3% | -42.9% | 32 | live |
+| 2026-11-19 | `setup_supply_atm` | 0 | -22.5% | -2.6% | $4.2M | $3.80 | $3.73 | $5.55 | +46.0% | +48.8% | +1.6% |  | 31 | live |

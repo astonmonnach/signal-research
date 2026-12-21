@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-13 (nth run 13 Oct (research/BMBL-2026-10-13.html))
-- **Latest price:** $6.01 (2026-12-17, ledger) · 1d -0.0%, 5d -0.0%, 20d +0.3% (market context, 2026-12-17)
-- **Since first found:** **+1.0%** (found 2026-10-13 via `8k_merger_agreement` at $5.95). From the next open $5.95: +1.0% vs IWM -3.1% = **+4.1 pts** vs IWM; direction 0, tracked only (64 days)
+- **Latest price:** $6.03 (2026-12-21, ledger) · 1d -0.0%, 5d +0.5%, 20d +1.0% (market context, 2026-12-21)
+- **Since first found:** **+1.3%** (found 2026-10-13 via `8k_merger_agreement` at $5.95). From the next open $5.95: +1.3% vs IWM -2.1% = **+3.5 pts** vs IWM; direction 0, tracked only (68 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.0% vs peer median +2.8%). Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** missed_peer_move: peer median +9.2% 5d vs BMBL +0.5%; peers moved, it didn't. Peer groups: SIC 7370 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 12 Jul 2027: BMBL: last date for the $6.05 Ithaca deal to close
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `SC 13E3/A` 18 Dec
 - **[2026-12-14](../scans/2026-12-14.md#triage-notes)**: Triage: **BMBL:** 13E-3 amendment for the signed take-private. Not read in depth. ([triage](../watch/digests/2026-12-14-triage.md)) · Filings: `SC 13E3/A` 14 Dec
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `4` ×2 11 Dec
 - **[2026-11-25](../scans/2026-11-25.md#triage-notes)**: Triage: GPRO deadline (no filing yet). TRMD moved to 9 Dec (same entry, corrected). BMBL HSR (no filing). WORX and NIVF calls end at the close. ([triage](../watch/digests/2026-11-25-triage.md)) · Calendar: BMBL: HSR waiting period on the $6.05 cash take-private expires 11:59pm ET (written consent already delivered, no vote) ([calendar](../calendar/catalyst-dates.ics))
@@ -45,5 +46,5 @@ Every [ledger](../ledger/LEDGER.md) row for BMBL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.01 | +1.0% | +1.0% | -3.1% |  | 64 | live |
-| 2026-10-13 | `merger_arb` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.01 | +1.0% | +1.0% | -3.1% |  | 64 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.03 | +1.3% | +1.3% | -2.1% |  | 68 | live |
+| 2026-10-13 | `merger_arb` | 0 | +49.0% | +56.6% | $48.0M | $5.95 | $5.95 | $6.03 | +1.3% | +1.3% | -2.1% |  | 68 | live |

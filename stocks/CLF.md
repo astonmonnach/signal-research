@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $10.94 (2026-12-17, ledger)
-- **Since first found:** **-10.3%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: -15.1% vs IWM -6.8% = **-8.2 pts** vs IWM; direction 0, tracked only (72 days)
+- **Latest price:** $12.50 (2026-12-21, ledger)
+- **Since first found:** **+2.5%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: -3.0% vs IWM -5.9% = **+3.0 pts** vs IWM; direction 0, tracked only (76 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -18,6 +18,7 @@ _Deep dive pending._
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
 - **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: Cleveland-Cliffs Announces Amendment and Extension of Asset-Based Lending Credit Facility (Business Wire) ([release](http://www.businesswire.com/news/home/20261217929198/en/Cleveland-Cliffs-Announces-Amendment-and-Extension-of-Asset-Based-Lending-Credit-Facility/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/764065/000076406526000127/0000764065-26-000127-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **CLF** (10 Dec, $1,112,870 and $1,104,040): the Chair/CEO, President/CFO and an EVP bought $2.32M together on 10 Dec. Over $2B. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `insider_cluster` (direction 0): Chair/CEO, President/CFO and an EVP bought $2.32M on 10 Dec (arith); over $2B; TF1 fails; note; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/764065/000091957426008454/0000919574-26-008454-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/764065/000076406526000123/0000764065-26-000123-index.htm))
@@ -36,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for CLF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $10.94 | -10.3% | -15.1% | -6.8% |  | 72 | live |
-| 2026-12-13 | `insider_cluster` | 0 | -5.3% | -3.9% | $183.4M | $10.42 | $10.38 | $10.94 | +5.0% | +5.4% | -0.1% |  | 3 | live |
+| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $12.50 | +2.5% | -3.0% | -5.9% |  | 76 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -5.3% | -3.9% | $183.4M | $10.42 | $10.38 | $12.50 | +20.0% | +20.4% | +0.9% |  | 7 | live |

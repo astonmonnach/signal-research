@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $11.21 (2026-12-17, ledger)
-- **Since first found:** **-3.4%** (found 2026-12-10 via `8k_merger_agreement` at $11.60). From the next open $11.83: -5.2% vs IWM +0.4% = **-5.6 pts** vs IWM; direction 0, tracked only (6 days)
+- **Latest price:** $11.69 (2026-12-21, ledger)
+- **Since first found:** **+0.8%** (found 2026-12-10 via `8k_merger_agreement` at $11.60). From the next open $11.83: -1.2% vs IWM +1.4% = **-2.6 pts** vs IWM; direction 0, tracked only (10 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2065812/000110465926139202/0001104659-26-139202-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#press-releases)**: Press: $HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of FS Specialty Lending Fund (NYSE… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420391/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-fs-specialty-lending-fund-nyse-fssl.html))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **FSSL/FSCO:** a NAV-for-NAV fund merger at a 2.54 ratio. FSSL trades 3.5% below 2.54 x FSCO (8.1% before the deal, arith). ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `merger_arb` (direction 0): NAV-for-NAV merger with FSCO, ratio 2.54; FSSL 3.5% below 2.54 x FSCO (arith); no fee found; can't short FSCO; tracked, no call; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (- **FSSL/FSCO:** a NAV-for-NAV fund merger; FSSL is 3.5% below the ratio. No fee was found, and FSCO can't be…) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split, tender offer" (8k merger agreement) (5d before -2.4%, found day -1.3%) ([filing](https://www.sec.gov/Archives/edgar/data/2065812/000110465926136262/tm2631633d2_8k.htm))
@@ -27,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for FSSL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `8k_merger_agreement` | 0 | -2.4% | -1.3% | $3.2M | $11.60 | $11.83 | $11.21 | -3.4% | -5.2% | +0.4% |  | 6 | live |
-| 2026-12-13 | `merger_arb` | 0 | -1.7% | -2.2% | $3.4M | $11.34 | $11.26 | $11.21 | -1.1% | -0.4% | -0.1% |  | 3 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | -2.4% | -1.3% | $3.2M | $11.60 | $11.83 | $11.69 | +0.8% | -1.2% | +1.4% |  | 10 | live |
+| 2026-12-13 | `merger_arb` | 0 | -1.7% | -2.2% | $3.4M | $11.34 | $11.26 | $11.69 | +3.1% | +3.8% | +0.9% |  | 7 | live |

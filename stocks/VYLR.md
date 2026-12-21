@@ -101,10 +101,10 @@ BlackRock has no current 13G (the last was Feb 2024).
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_spinoff` logged 2026-10-01 (first trading day); `linked_peer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $67.33 (2026-12-17, ledger) · 1d +1.1%, 5d -2.3%, 20d -3.6% (market context, 2026-12-17)
-- **Since first found:** **-1.4%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: -2.0% vs IWM -6.2% = **+4.2 pts** vs IWM; direction 0, tracked only (76 days)
+- **Latest price:** $68.18 (2026-12-21, ledger) · 1d +1.9%, 5d +0.1%, 20d +0.1% (market context, 2026-12-21)
+- **Since first found:** **-0.1%** (found 2026-10-01 via `idea_spinoff` at $68.26). From the next open $68.71: -0.8% vs IWM -5.2% = **+4.4 pts** vs IWM; direction 0, tracked only (80 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -2.3% vs peer median +1.0%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d +0.1% vs peer median -0.1%). Peer groups: seeds / ag (5), SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/VYLR.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -112,6 +112,7 @@ BlackRock has no current 13G (the last was Feb 2024).
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `8-K` 18 Dec
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **VYLR:** 8-K sets the first annual meeting for 23 Apr 2027; Rule 14a-8 proposals due 29 Dec 2026. ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `8-K` 16 Dec
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **VYLR** (11 Dec, $502,343): a director bought 7,242 at $69.37 (S&P 500 spin-off). TF1 fails (below the 50-day). Note. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2128626/000122520826009592/0001225208-26-009592-index.htm))
@@ -143,8 +144,8 @@ Every [ledger](../ledger/LEDGER.md) row for VYLR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-01 | `idea_spinoff` | 0 |  |  | $1025.0M | $68.26 | $68.71 | $67.33 | -1.4% | -2.0% | -6.2% |  | 76 | live |
-| 2026-10-05 | `8k_spin_off` | 0 |  | +9.0% | $1063.4M | $73.33 | $71.91 | $67.33 | -8.2% | -6.4% | -6.8% |  | 72 | live |
-| 2026-10-07 | `8k_spin_off` | 0 |  | +0.1% | $871.1M | $72.99 | $73.86 | $67.33 | -7.8% | -8.8% | -4.1% |  | 70 | live |
-| 2026-11-12 | `8k_spin_off` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $67.33 | -6.6% | -6.8% | -5.0% |  | 34 | live |
-| 2026-11-12 | `linked_peer` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $67.33 | -6.6% | -6.8% | -5.0% |  | 34 | live |
+| 2026-10-01 | `idea_spinoff` | 0 |  |  | $1025.0M | $68.26 | $68.71 | $68.18 | -0.1% | -0.8% | -5.2% |  | 80 | live |
+| 2026-10-05 | `8k_spin_off` | 0 |  | +9.0% | $1063.4M | $73.33 | $71.91 | $68.18 | -7.0% | -5.2% | -5.9% |  | 76 | live |
+| 2026-10-07 | `8k_spin_off` | 0 |  | +0.1% | $871.1M | $72.99 | $73.86 | $68.18 | -6.6% | -7.7% | -3.2% |  | 74 | live |
+| 2026-11-12 | `8k_spin_off` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $68.18 | -5.4% | -5.6% | -4.1% |  | 38 | live |
+| 2026-11-12 | `linked_peer` | 0 | +1.2% | -0.1% | $248.1M | $72.06 | $72.24 | $68.18 | -5.4% | -5.6% | -4.1% |  | 38 | live |

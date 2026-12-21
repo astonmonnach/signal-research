@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_pipe` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.910 (2026-12-17, ledger)
-- **Since first found:** **-25.4%** (found 2026-10-27 via `share_registration` at $1.22). From the next open $1.23: -26.0% vs IWM -5.5% = **-20.5 pts** vs IWM; direction -1 → excess +20.5% (50 days)
+- **Latest price:** $0.930 (2026-12-21, ledger)
+- **Since first found:** **-23.8%** (found 2026-10-27 via `share_registration` at $1.22). From the next open $1.23: -24.4% vs IWM -4.5% = **-19.8 pts** vs IWM; direction -1 → excess +19.8% (54 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -19,6 +19,7 @@ _Deep dive pending._
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
 - **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Bionano Highlights 19 Presentations Featuring Optical Genome Mapping at the American Society of Hematology… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3424046/0/en/bionano-highlights-19-presentations-featuring-optical-genome-mapping-at-the-american-society-of-hematology-meeting-a-280-year-over-year-increase.html))
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000067/0001411690-26-000067-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`D`) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000064/0001411690-26-000064-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000093041326003637/0000930413-26-003637-index.htm))
@@ -35,8 +36,8 @@ Every [ledger](../ledger/LEDGER.md) row for BNGO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `share_registration` | -1 | -4.9% | +5.2% | $345k | $1.22 | $1.23 | $0.910 | -25.4% | -26.0% | -5.5% | +20.5% | 50 | live |
-| 2026-11-06 | `registration_effective` | -1 | -8.3% | +4.5% | $233k | $1.15 | $1.14 | $0.910 | -20.9% | -20.2% | -4.5% | +15.7% | 38 | live |
-| 2026-11-10 | `8k_strategic_review` | +1 | +0.0% | +6.0% | $230k | $1.23 | $1.17 | $0.910 | -26.0% | -22.2% | -6.4% | -15.8% | 36 | live |
-| 2026-12-03 | `8k_strategic_review` | +1 | +35.8% | -8.2% | $395k | $1.01 | $1.02 | $0.910 | -9.9% | -10.8% | -4.4% | -6.4% | 13 | live |
-| 2026-12-08 | `setup_supply_pipe` | 0 | +14.8% | -1.0% | $386k | $1.00 | $1.02 | $0.910 | -9.0% | -10.8% | -2.1% |  | 8 | live |
+| 2026-10-27 | `share_registration` | -1 | -4.9% | +5.2% | $345k | $1.22 | $1.23 | $0.930 | -23.8% | -24.4% | -4.5% | +19.8% | 54 | live |
+| 2026-11-06 | `registration_effective` | -1 | -8.3% | +4.5% | $233k | $1.15 | $1.14 | $0.930 | -19.1% | -18.4% | -3.5% | +14.9% | 42 | live |
+| 2026-11-10 | `8k_strategic_review` | +1 | +0.0% | +6.0% | $230k | $1.23 | $1.17 | $0.930 | -24.4% | -20.5% | -5.4% | -15.1% | 40 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | +35.8% | -8.2% | $395k | $1.01 | $1.02 | $0.930 | -7.9% | -8.8% | -3.4% | -5.4% | 17 | live |
+| 2026-12-08 | `setup_supply_pipe` | 0 | +14.8% | -1.0% | $386k | $1.00 | $1.02 | $0.930 | -7.0% | -8.8% | -1.1% |  | 12 | live |

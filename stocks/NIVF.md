@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.017 (2026-12-17, ledger)
-- **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -100.0% vs IWM -5.4% = **-94.6 pts** vs IWM; direction -1 → excess +94.5% (78 days)
+- **Latest price:** $0.014 (2026-12-21, ledger)
+- **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -100.0% vs IWM -4.5% = **-95.5 pts** vs IWM; direction -1 → excess +95.5% (82 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,7 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: NewGen Reports 35.4% Reduction in Liabilities Since June 30, 2026; and Outstanding Class A Shares Increase to… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3423467/0/en/newgen-reports-35-4-reduction-in-liabilities-since-june-30-2026-and-outstanding-class-a-shares-increase-to-43-9-million.html))
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: NewGen Reports 35.4% Reduction in Liabilities Since June 30, 2026; and Outstanding Class A Shares Increase to… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3423467/0/en/newgen-reports-35-4-reduction-in-liabilities-since-june-30-2026-and-outstanding-class-a-shares-increase-to-43-9-million.html)) · Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000107997326001631/0001079973-26-001631-index.htm)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026130281/ea031585201ex99-1.htm))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: NewGen Global Limited Announces Closing of $1.5 Million Registered Direct Offering (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420888/0/en/newgen-global-limited-announces-closing-of-1-5-million-registered-direct-offering.html))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026129124/0001213900-26-129124-index.htm)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026129192/ea031535601ex99-2.htm))
 - **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: NewGen Global Limited Announces $1.5 Million Registered Direct Offering (GlobeNewswire, published Fri 11 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/11/3419874/0/en/newgen-global-limited-announces-1-5-million-registered-direct-offering.html))
@@ -48,6 +48,6 @@ Every [ledger](../ledger/LEDGER.md) row for NIVF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.017 | -100.0% | -100.0% | -5.4% | +94.5% | 78 | live |
-| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.017 | -100.0% | -100.0% | -6.2% |  | 49 | live |
-| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.017 | -99.9% | -99.9% | -4.0% | +95.9% | 31 | live |
+| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.014 | -100.0% | -100.0% | -4.5% | +95.5% | 82 | live |
+| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.014 | -100.0% | -100.0% | -5.2% |  | 53 | live |
+| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.014 | -99.9% | -99.9% | -3.1% | +96.8% | 35 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $77.30 (2026-12-17, ledger)
-- **Since first found:** **+20.1%** (found 2026-10-13 via `8k_merger_agreement` at $64.34). From the next open $63.10: +22.5% vs IWM -3.1% = **+25.6 pts** vs IWM; direction 0, tracked only (64 days)
+- **Latest price:** $78.31 (2026-12-21, ledger)
+- **Since first found:** **+21.7%** (found 2026-10-13 via `8k_merger_agreement` at $64.34). From the next open $63.10: +24.1% vs IWM -2.1% = **+26.2 pts** vs IWM; direction 0, tracked only (68 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -37,6 +37,6 @@ Every [ledger](../ledger/LEDGER.md) row for PATK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_merger_agreement` | 0 | -3.6% | +0.2% | $40.4M | $64.34 | $63.10 | $77.30 | +20.1% | +22.5% | -3.1% |  | 64 | live |
-| 2026-10-14 | `linked_peer` | 0 | -3.5% | -1.6% | $42.5M | $63.31 | $64.28 | $77.30 | +22.1% | +20.3% | -2.4% |  | 63 | live |
-| 2026-11-18 | `8k_merger_agreement` | 0 | +0.6% | +2.6% | $62.6M | $82.31 | $81.12 | $77.30 | -6.1% | -4.7% | -2.3% |  | 28 | live |
+| 2026-10-13 | `8k_merger_agreement` | 0 | -3.6% | +0.2% | $40.4M | $64.34 | $63.10 | $78.31 | +21.7% | +24.1% | -2.1% |  | 68 | live |
+| 2026-10-14 | `linked_peer` | 0 | -3.5% | -1.6% | $42.5M | $63.31 | $64.28 | $78.31 | +23.7% | +21.8% | -1.4% |  | 67 | live |
+| 2026-11-18 | `8k_merger_agreement` | 0 | +0.6% | +2.6% | $62.6M | $82.31 | $81.12 | $78.31 | -4.9% | -3.5% | -1.3% |  | 32 | live |

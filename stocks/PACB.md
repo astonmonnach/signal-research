@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.47 (2026-12-17, ledger)
-- **Since first found:** **-8.1%** (found 2026-12-01 via `setup_supply_atm` at $1.60). From the next open $1.58: -7.0% vs IWM -3.8% = **-3.2 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $1.54 (2026-12-21, ledger)
+- **Since first found:** **-3.8%** (found 2026-12-01 via `setup_supply_atm` at $1.60). From the next open $1.58: -2.5% vs IWM -2.8% = **+0.3 pts** vs IWM; direction 0, tracked only (19 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: PacBio Appoints Ana Schrank as Chief Financial Officer (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/21/3425008/16261/en/pacbio-appoints-ana-schrank-as-chief-financial-officer.html))
 - **[2026-12-02](../scans/2026-12-02.md)**: Calendar: PACB: JOIN 14:30 UK, Piper Sandler fireside chat (webcast on investor.pacificbiosciences.com; from republished releases) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **PACB**: $100M at-the-market programme. Register, no call (reason on the row). ([triage](../watch/digests/2026-12-01-triage.md)) · Logged as `setup_supply_atm` (direction 0): $100M ATM read in depth; register only; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (- **The seven names left unread on Friday** (PACB, CADL, FLNT, FTFT, PTN, MGTX, CLPT) are now read; none…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- Not yet read in depth: PACB, CADL, FLNT, FTFT, PTN, MGTX, CLPT.) ([note](../research/daily/2026-11-27.md))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for PACB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `setup_supply_atm` | 0 | +1.2% | -3.0% | $23.1M | $1.60 | $1.58 | $1.47 | -8.1% | -7.0% | -3.8% |  | 15 | live |
+| 2026-12-01 | `setup_supply_atm` | 0 | +1.2% | -3.0% | $23.1M | $1.60 | $1.58 | $1.54 | -3.8% | -2.5% | -2.8% |  | 19 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $1.47 (2026-12-17, ledger)
-- **Since first found:** **-35.8%** (found 2026-09-28 via `registration_effective` at $2.28). From the next open $2.29: -36.0% vs IWM -5.5% = **-30.6 pts** vs IWM; direction -1 → excess +30.6% (79 days)
+- **Latest price:** $1.38 (2026-12-21, ledger)
+- **Since first found:** **-39.5%** (found 2026-09-28 via `registration_effective` at $2.28). From the next open $2.29: -39.7% vs IWM -4.5% = **-35.2 pts** vs IWM; direction -1 → excess +35.2% (83 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: NeoVolta Signs 9 GWh Battery Pack Supply Agreement with SK On (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/18/3424352/0/en/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on.html))
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **NEOV (reader C):** $15.0M registered direct at $1.69 plus warrants at $1.94; Needham ATM can restart about 15 Jan. ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `setup_supply_atm` (direction -1): $15M registered direct at $1.69 plus warrants at $1.94; Needham ATM can restart about 15 Jan; closed $1.52 below the deal price; register only; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 16 Dec 2026 (**Headline:** No new call. The SAMG trigger fired: Equinox (12.9%) published its letter. It asks to…) ([note](../research/daily/2026-12-16.md)) · Triage, dismissed: FFR, FFAI, ERAS, NEOV (deal leg), LZM, BTQ, SXTC, PASW: priced offerings and placements, or under $1. ([triage](../watch/digests/2026-12-16-triage.md))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up" (lock-up) (5d before -13.3%, found day -10.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_ex0101.htm)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009522/0001683168-26-009522-index.htm))
 - **[2026-10-16](../scans/2026-10-16.md#triage-notes)**: Triage, dismissed: NEOV: one director buy (25,000 at $2.61 on 30 Sep), filed late; the stock is $2.22. Single buyer, watch only. ([triage](../watch/digests/2026-10-16-triage.md))
@@ -32,8 +33,8 @@ Every [ledger](../ledger/LEDGER.md) row for NEOV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `registration_effective` | -1 | -35.8% | +4.1% | $7.1M | $2.28 | $2.29 | $1.47 | -35.8% | -36.0% | -5.5% | +30.6% | 79 | live |
-| 2026-10-02 | `registration_effective` | -1 | +5.2% | +21.0% | $4.8M | $3.05 | $3.07 | $1.47 | -52.0% | -52.3% | -6.0% | +46.2% | 73 | live |
-| 2026-10-13 | `registration_effective` | -1 | -14.9% | -2.4% | $4.4M | $2.46 | $2.50 | $1.47 | -40.5% | -41.4% | -3.1% | +38.3% | 64 | live |
-| 2026-12-15 | `8k_lock_up` | 0 | -13.3% | -10.1% | $1.4M | $1.52 | $1.52 | $1.47 | -3.6% | -3.6% | +3.0% |  | 1 | live |
-| 2026-12-16 | `setup_supply_atm` | -1 | -18.7% | +0.0% | $1.4M | $1.52 | $1.54 | $1.47 | -3.6% | -4.9% | +1.7% | +6.6% | 0 | live |
+| 2026-09-28 | `registration_effective` | -1 | -35.8% | +4.1% | $7.1M | $2.28 | $2.29 | $1.38 | -39.5% | -39.7% | -4.5% | +35.2% | 83 | live |
+| 2026-10-02 | `registration_effective` | -1 | +5.2% | +21.0% | $4.8M | $3.05 | $3.07 | $1.38 | -54.8% | -55.0% | -5.1% | +50.0% | 77 | live |
+| 2026-10-13 | `registration_effective` | -1 | -14.9% | -2.4% | $4.4M | $2.46 | $2.50 | $1.38 | -43.9% | -44.8% | -2.1% | +42.7% | 68 | live |
+| 2026-12-15 | `8k_lock_up` | 0 | -13.3% | -10.1% | $1.4M | $1.52 | $1.52 | $1.38 | -9.2% | -9.2% | +4.0% |  | 5 | live |
+| 2026-12-16 | `setup_supply_atm` | -1 | -18.7% | +0.0% | $1.4M | $1.52 | $1.54 | $1.38 | -9.2% | -10.4% | +2.7% | +13.1% | 4 | live |

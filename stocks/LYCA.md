@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $46.03 (2026-12-17, ledger)
-- **Since first found:** **+53.4%** (found 2026-10-23 via `ipo_priced` at $30.00). From the next open $23.73: +94.0% vs IWM -4.1% = **+98.0 pts** vs IWM; direction 0, tracked only (52 days)
+- **Latest price:** $45.11 (2026-12-21, ledger)
+- **Since first found:** **+50.4%** (found 2026-10-23 via `ipo_priced` at $30.00). From the next open $23.73: +90.1% vs IWM -3.1% = **+93.2 pts** vs IWM; direction 0, tracked only (56 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1806540/000187256426000016/0001872564-26-000016-index.htm))
 - **[2026-11-12](../scans/2026-11-12.md#triage-notes)**: Triage, dismissed: RXO 425 (podcast excerpt), VWAV non-binding LOI, ESLT contract (over $10B), NNDM AGM notice, LEU board seat, RLYB reverse split for a known merger… ([triage](../watch/digests/2026-11-12-triage.md))
 - **[2026-11-11](../scans/2026-11-11.md#press-releases)**: Press: Lycia Therapeutics to Present at the 2026 Jefferies Global Healthcare Conference (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/11/3400618/0/en/lycia-therapeutics-to-present-at-the-2026-jefferies-global-healthcare-conference.html))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1806540/000123191926001536/0001231919-26-001536-index.htm))
@@ -32,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for LYCA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `ipo_priced` | 0 |  |  | $68.5M | $30.00 | $23.73 | $46.03 | +53.4% | +94.0% | -4.1% |  | 52 | live |
-| 2026-10-23 | `registration_effective` | -1 |  |  | $68.5M | $30.00 | $23.73 | $46.03 | +53.4% | +94.0% | -4.1% | -98.0% | 52 | live |
-| 2026-10-28 | `linked_peer` | 0 |  | -4.1% | $29.6M | $25.05 | $25.25 | $46.03 | +83.8% | +82.3% | -6.2% |  | 49 | live |
+| 2026-10-23 | `ipo_priced` | 0 |  |  | $68.5M | $30.00 | $23.73 | $45.11 | +50.4% | +90.1% | -3.1% |  | 56 | live |
+| 2026-10-23 | `registration_effective` | -1 |  |  | $68.5M | $30.00 | $23.73 | $45.11 | +50.4% | +90.1% | -3.1% | -93.2% | 56 | live |
+| 2026-10-28 | `linked_peer` | 0 |  | -4.1% | $29.6M | $25.05 | $25.25 | $45.11 | +80.1% | +78.7% | -5.2% |  | 53 | live |

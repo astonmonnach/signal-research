@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $1.84 (2026-12-17, market context) · 1d +33.3%, 5d +55.9%, 20d -2.1% (market context, 2026-12-17)
+- **Latest price:** $1.68 (2026-12-21, market context) · 1d -4.0%, 5d +16.7%, 20d -16.4% (market context, 2026-12-21)
 - **Since first found:** not in the ledger
-- **Peers / sympathy:** solo_move: NKLR +55.9% 5d vs peer median +1.4%; peers didn't move with it. Peer groups: SIC 3443 (5) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d +16.7% vs peer median +11.8%). Peer groups: SIC 3443 (4) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `4` ×3 16 Dec
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2067627/000121390026130211/0001213900-26-130211-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **NKLR** (11 Dec, $740,583): the CEO and CTO through one company, so one buyer. TF1 fails. Dismissed. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2067627/000121390026129023/0001213900-26-129023-index.htm))
 - **[2026-11-23](../scans/2026-11-23.md#press-releases)**: Press: Terra Innovatum and ALSYMEX Sign Engineering Contract to Advance SOLO™ Medical Radioisotope Production… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/23/3408327/0/en/terra-innovatum-and-alsymex-sign-engineering-contract-to-advance-solo-medical-radioisotope-production-capabilities.html))

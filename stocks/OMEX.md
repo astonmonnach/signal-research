@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $6.94 (2026-12-17, ledger)
-- **Since first found:** **+984.4%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +994.6% vs IWM -2.5% = **+997.2 pts** vs IWM; direction 0, tracked only (59 days)
+- **Latest price:** $6.51 (2026-12-18, ledger)
+- **Since first found:** **+917.2%** (found 2026-10-16 via `8k_merger_agreement` at $0.640). From the next open $0.634: +926.8% vs IWM -1.6% = **+928.4 pts** vs IWM; direction 0, tracked only (60 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526499643/0001193125-26-499643-index.htm))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526497439/0001193125-26-497439-index.htm))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split, lock-up, tender offer" (8k merger agreement) (5d before +22.9%, found day -11.3%) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000119312526493784/d191698d8k.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/798528/000090266426004833/0000902664-26-004833-index.htm))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: OMEX: the 7 Dec ex-date was withdrawn ("Nasdaq is not setting an ex-dividend date"); trust record date 8 Dec; closing on or around 9 Dec, then AOMC. ([triage](../watch/digests/2026-12-08-triage.md)) · Calendar: OMEX: (moved) trust record date for the ORM liquidating trust units; Nasdaq set no ex-date (4 Dec 8-K/A); AOM merger closing on or around 9 Dec, then trades as AOMC ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 8 Dec 2026 (- **Dates added to the calendar:** NVDA 10-Q by about 9 Dec (late filing), ALTG vote and CPAC Form 25 on 14…) ([note](../research/daily/2026-12-08.md))
@@ -34,9 +35,9 @@ Every [ledger](../ledger/LEDGER.md) row for OMEX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $6.94 | +984.4% | +994.6% | -2.5% |  | 59 | live |
-| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $6.94 | -21.4% | -19.1% | +0.6% |  | 22 | live |
-| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $6.94 | -34.5% | -35.3% | -3.6% |  | 14 | live |
-| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $6.94 | -31.2% | -32.9% | -4.4% |  | 13 | live |
-| 2026-12-04 | `8k_merger_agreement` | 0 | +9.1% | +3.9% | $255k | $10.48 | $11.03 | $6.94 | -33.8% | -37.1% | -3.6% |  | 10 | live |
-| 2026-12-11 | `8k_merger_agreement` | 0 | +22.9% | -11.3% | $318k | $11.00 | $10.93 | $6.94 | -36.9% | -36.5% | -0.1% |  | 3 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | -2.4% | +0.0% | $196k ⚠ | $0.640 | $0.634 | $6.51 | +917.2% | +926.8% | -1.6% |  | 60 | live |
+| 2026-11-24 | `8k_merger_agreement` | 0 | -13.5% | +14.4% | $255k | $8.83 | $8.58 | $6.51 | -26.3% | -24.1% | +1.7% |  | 23 | live |
+| 2026-12-02 | `8k_merger_agreement` | 0 | +23.7% | +11.0% | $202k | $10.60 | $10.73 | $6.51 | -38.6% | -39.3% | -2.6% |  | 15 | live |
+| 2026-12-03 | `8k_merger_agreement` | 0 | +20.0% | -4.8% | $213k | $10.09 | $10.34 | $6.51 | -35.5% | -37.0% | -3.4% |  | 14 | live |
+| 2026-12-04 | `8k_merger_agreement` | 0 | +9.1% | +3.9% | $255k | $10.48 | $11.03 | $6.51 | -37.9% | -41.0% | -2.7% |  | 11 | live |
+| 2026-12-11 | `8k_merger_agreement` | 0 | +22.9% | -11.3% | $318k | $11.00 | $10.93 | $6.51 | -40.8% | -40.4% | +0.9% |  | 4 | live |

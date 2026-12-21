@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $29.24 (2026-12-17, ledger)
-- **Since first found:** **+34.8%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +39.2% vs IWM -2.6% = **+41.9 pts** vs IWM; direction 0, tracked only (30 days)
+- **Latest price:** $28.05 (2026-12-18, ledger)
+- **Since first found:** **+29.3%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +33.6% vs IWM -1.6% = **+35.2 pts** vs IWM; direction 0, tracked only (31 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/999999999526003838/9999999995-26-003838-index.htm))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000094787126001102/0000947871-26-001102-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **LAB** (10 Dec, $829,753): Casdin received merger shares and bought 35,000 in the market. TF1 fails. Note. ([triage](../watch/digests/2026-12-13-triage.md)) · Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, reverse stock split" (8k merger agreement) (5d before +47.5%, found day -10.4%) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm)) · Market scan: 8-K trigger phrase "auditor change (Item 4.01)" (uncategorised) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008421/0000919574-26-008421-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1162194/000091957426008423/0000919574-26-008423-index.htm))
@@ -44,9 +45,9 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $29.24 | +34.8% | +39.2% | -2.6% |  | 30 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $29.24 | +37.0% | +32.6% | +0.6% | -32.0% | 27 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $29.24 | +32.6% | +32.6% | -2.5% |  | 20 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $29.24 | +32.2% | +33.1% | -3.8% |  | 15 | live |
-| 2026-12-08 | `8k_merger_agreement` | 0 | -12.5% | +7.2% | $1.5M | $21.68 | $22.76 | $29.24 | +34.9% | +28.5% | -2.1% |  | 8 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | +47.5% | -10.4% | $1.9M | $26.52 | $26.01 | $29.24 | +10.3% | +12.4% | +0.4% |  | 6 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $28.05 | +29.3% | +33.6% | -1.6% |  | 31 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $28.05 | +31.4% | +27.2% | +1.6% | -25.6% | 28 | live |
+| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $28.05 | +27.2% | +27.2% | -1.6% |  | 21 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $28.05 | +26.9% | +27.7% | -2.8% |  | 16 | live |
+| 2026-12-08 | `8k_merger_agreement` | 0 | -12.5% | +7.2% | $1.5M | $21.68 | $22.76 | $28.05 | +29.4% | +23.2% | -1.1% |  | 9 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | +47.5% | -10.4% | $1.9M | $26.52 | $26.01 | $28.05 | +5.8% | +7.8% | +1.4% |  | 7 | live |

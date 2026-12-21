@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md)); `13d_activist` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $11.07 (2026-12-17, ledger) · 1d -0.8%, 5d +11.1%, 20d +3.0% (market context, 2026-12-17)
-- **Since first found:** **+6.1%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: +6.7% vs IWM -4.7% = **+11.3 pts** vs IWM; direction 0, tracked only (51 days)
+- **Latest price:** $10.35 (2026-12-21, ledger) · 1d -6.3%, 5d +6.6%, 20d +3.5% (market context, 2026-12-21)
+- **Since first found:** **-0.8%** (found 2026-10-26 via `holder_buying` at $10.43). From the next open $10.38: -0.3% vs IWM -3.7% = **+3.4 pts** vs IWM; direction 0, tracked only (55 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: SAMG +11.1% 5d vs peer median -1.3%; peers didn't move with it. Peer groups: SIC 6282 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `8-K` 18 Dec · Research: Research: Sat 19 Dec 2026 (- **SAMG (T041, not fired):** the board's first filing after Equinox's letter gives the CEO a contract to…) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **SAMG (reader B, watchlist):** Equinox (12.9%) asks the CEO to declassify the board, phase out the dual-class shares, give Class B votes… ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `13d_activist` (direction 0): Equinox 12.9% 13D/A (after the 15 Dec close) with 11 Dec letter: declassify board, phase out dual class, pay and profitability; friendly tone, no sale, buyback or nomination; TF1 fails (36% below high, just under 50-day); T034 fired, T041; research/evidence/2026-12-16-SAMG.csv; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `SCHEDULE 13D/A` 15 Dec · Research: Research: Wed 16 Dec 2026 (1. SAMG: Equinox's letter is out, and it is about governance only) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1549966/000101359426001272/0001013594-26-001272-index.htm)) · Filings: `4` 14 Dec
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1549966/000101359426001271/0001013594-26-001271-index.htm))
@@ -38,6 +39,6 @@ Every [ledger](../ledger/LEDGER.md) row for SAMG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `holder_buying` | 0 | -4.7% | +3.1% | $908k | $10.43 | $10.38 | $11.07 | +6.1% | +6.7% | -4.7% |  | 51 | live |
-| 2026-12-10 | `13d_activist` | 0 | -3.1% | -2.0% | $476k | $9.96 | $9.77 | $11.07 | +11.1% | +13.3% | +0.4% |  | 6 | live |
-| 2026-12-16 | `13d_activist` | 0 | +4.4% | +7.4% | $1.2M | $11.16 | $11.10 | $11.07 | -0.8% | -0.3% | +1.7% |  | 0 | live |
+| 2026-10-26 | `holder_buying` | 0 | -4.7% | +3.1% | $908k | $10.43 | $10.38 | $10.35 | -0.8% | -0.3% | -3.7% |  | 55 | live |
+| 2026-12-10 | `13d_activist` | 0 | -3.1% | -2.0% | $476k | $9.96 | $9.77 | $10.35 | +3.9% | +5.9% | +1.4% |  | 10 | live |
+| 2026-12-16 | `13d_activist` | 0 | +4.4% | +7.4% | $1.2M | $11.16 | $11.10 | $10.35 | -7.3% | -6.8% | +2.7% |  | 4 | live |

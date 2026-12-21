@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $1.63 (2026-12-17, ledger) · 1d +15.6%, 5d +5.2%, 20d -16.8% (market context, 2026-12-17)
-- **Since first found:** **-20.5%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: -16.8% vs IWM +0.3% = **-17.2 pts** vs IWM; direction +1 → excess -17.2% (23 days)
+- **Latest price:** $1.76 (2026-12-21, ledger) · 1d +5.4%, 5d +16.6%, 20d -9.7% (market context, 2026-12-21)
+- **Since first found:** **-14.2%** (found 2026-11-23 via `activist_13d` at $2.05). From the next open $1.96: -10.2% vs IWM +1.4% = **-11.5 pts** vs IWM; direction +1 → excess -11.6% (27 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** missed_peer_move: peer median -5.6% 5d vs MNTS +5.2%; peers moved, it didn't. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Peers / sympathy:** no flag (self 5d +16.6% vs peer median +11.8%). Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 23 Feb 2027: MNTS: T026 deadline (Burkle OA3 10.6%; wrong on a close below $1.86)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for MNTS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $1.63 | -20.5% | -16.8% | +0.3% | -17.2% | 23 | live |
-| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $1.63 | -20.1% | -20.1% | +0.6% |  | 22 | live |
+| 2026-11-23 | `activist_13d` | +1 | +8.3% | +5.1% | $1.9M | $2.05 | $1.96 | $1.76 | -14.2% | -10.2% | +1.4% | -11.6% | 27 | live |
+| 2026-11-24 | `holder_13d` | 0 | +5.1% | -0.5% | $1.9M | $2.04 | $2.04 | $1.76 | -13.7% | -13.7% | +1.7% |  | 26 | live |

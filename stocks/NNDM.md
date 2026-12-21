@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `below_cash` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $1.11 (2026-12-17, ledger)
-- **Since first found:** **-15.9%** (found 2026-11-06 via `below_cash` at $1.32). From the next open $1.32: -15.9% vs IWM -4.5% = **-11.4 pts** vs IWM; direction 0, tracked only (38 days)
+- **Latest price:** $1.11 (2026-12-21, ledger)
+- **Since first found:** **-15.9%** (found 2026-11-06 via `below_cash` at $1.32). From the next open $1.32: -15.9% vs IWM -3.5% = **-12.4 pts** vs IWM; direction 0, tracked only (42 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: Nano Dimension Highlights Markforged’s Growth Opportunity in U.S. Defense Manufacturing as New NDAA… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/18/3424386/0/en/nano-dimension-highlights-markforged-s-growth-opportunity-in-u-s-defense-manufacturing-as-new-ndaa-procurement-restrictions-take-effect.html))
 - **[2026-11-12](../scans/2026-11-12.md#triage-notes)**: Triage, dismissed: RXO 425 (podcast excerpt), VWAV non-binding LOI, ESLT contract (over $10B), NNDM AGM notice, LEU board seat, RLYB reverse split for a known merger… ([triage](../watch/digests/2026-11-12-triage.md))
 - **[2026-11-11](../scans/2026-11-11.md#press-releases)**: Press: Nano Dimension Announces 2026 Annual General Meeting (AGM) of Shareholders (GlobeNewswire, published Tue 10 Nov) ([release](https://www.globenewswire.com/news-release/2026/11/10/3400319/0/en/nano-dimension-announces-2026-annual-general-meeting-agm-of-shareholders.html))
 - **[2026-11-06](../scans/2026-11-06.md#new-setups)**: Logged as `below_cash` (direction 0): 0.81x net cash incl. the Markforged sale; well known, ~$25M a quarter burn; tracked; source: daily research 6 Nov (research/daily/2026-11-06.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 6 Nov 2026 (- **NNDM:** 0.81x net cash including the Markforged sale, but well known and burning about $25M a quarter.…) ([note](../research/daily/2026-11-06.md))
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for NNDM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `below_cash` | 0 | -9.7% | +5.2% | $1.8M | $1.32 | $1.32 | $1.11 | -15.9% | -15.9% | -4.5% |  | 38 | live |
+| 2026-11-06 | `below_cash` | 0 | -9.7% | +5.2% | $1.8M | $1.32 | $1.32 | $1.11 | -15.9% | -15.9% | -3.5% |  | 42 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $0.778 (2026-12-17, ledger)
-- **Since first found:** **-47.8%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: -47.8% vs IWM -2.6% = **-45.2 pts** vs IWM; direction 0, tracked only (30 days)
+- **Latest price:** $0.622 (2026-12-21, ledger)
+- **Since first found:** **-58.2%** (found 2026-11-16 via `8k_merger_agreement` at $1.49). From the next open $1.49: -58.2% vs IWM -1.6% = **-56.6 pts** vs IWM; direction 0, tracked only (34 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,7 +17,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: T1 Energy Announces Launch of Proposed Public Offering (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html))
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage: **TE** 424B5 + 8-K (17-18 Dec): 52.6M shares plus 21.7M pre-funded at $1.08 with 148.6M warrants at $1.08, after public call #17 closed (16 Dec… ([triage](../watch/digests/2026-12-19-triage.md)) · Research: Research: Sat 19 Dec 2026 (- **TE:** after call #17 closed right on 16 Dec, it sold 74.3M shares and pre-funded warrants at $1.08 with…) ([note](../research/daily/2026-12-19.md))
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1992243/000121390026130682/0001213900-26-130682-index.htm))
+- **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: T1 Energy Announces Launch of Proposed Public Offering (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3423210/0/en/t1-energy-announces-launch-of-proposed-public-offering.html)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1992243/000121390026130244/0001213900-26-130244-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md)**: Calendar: CALLS: public DOWN call #17 TE ends (20 trading days) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-03](../scans/2026-12-03.md)**: Research: Research: Thu 3 Dec 2026 (**Headline:** No new public call today. The strongest find is a six-person insider buy at Green Plains (GPRE)…) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Open and wrong so far:** XGN +28.7% ($4.80 against a $4.90 exit line), GCTS +24.5%, TE +3.2%, CV +5.1%.…) ([note](../research/daily/2026-12-01.md))
@@ -38,5 +40,5 @@ Every [ledger](../ledger/LEDGER.md) row for TE ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | -19.1% | -22.0% | $57.2M | $1.49 | $1.49 | $0.778 | -47.8% | -47.8% | -2.6% |  | 30 | live |
-| 2026-11-17 | `setup_supply_atm` | 0 | -34.9% | -10.7% | $58.0M | $1.33 | $1.30 | $0.778 | -41.5% | -40.1% | -1.2% |  | 29 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | -19.1% | -22.0% | $57.2M | $1.49 | $1.49 | $0.622 | -58.2% | -58.2% | -1.6% |  | 34 | live |
+| 2026-11-17 | `setup_supply_atm` | 0 | -34.9% | -10.7% | $58.0M | $1.33 | $1.30 | $0.622 | -53.2% | -52.1% | -0.2% |  | 33 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_overhang` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $16.53 (2026-12-17, ledger)
-- **Since first found:** **+9.5%** (found 2026-10-21 via `8k_merger_agreement` at $15.10). From the next open $15.09: +9.5% vs IWM -3.6% = **+13.1 pts** vs IWM; direction 0, tracked only (56 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $16.14 (2026-12-21, ledger)
+- **Since first found:** **+6.9%** (found 2026-10-21 via `8k_merger_agreement` at $15.10). From the next open $15.09: +7.0% vs IWM -2.6% = **+9.6 pts** vs IWM; direction 0, tracked only (60 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 19 Jan 2027: SWBI: first third of JDH Capital's 8,993,968 Savage-deal shares leaves lock-up (90 days after 21 Oct)
@@ -18,6 +18,9 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage, dismissed: VREX, BY, OPHC, CLRO, LVO, DJT, SWBI, SUNE, ENRT, MKLY, BCBP, NMTC deal paperwork. ([triage](../watch/digests/2026-12-19-triage.md))
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`S-3ASR`) ([filing](https://www.sec.gov/Archives/edgar/data/1092796/000119312526503330/0001193125-26-503330-index.htm))
+- **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +4.3%, found day +0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1092796/000119312526501352/swbi-20261021.htm))
 - **[2026-10-29](../scans/2026-10-29.md)**: Research: Research: Thu 29 Oct 2026 (- **Shares from a merger:** SWBI (JDH Capital's 8,993,968 shares leave lock-up in thirds from about 19 Jan…) ([note](../research/daily/2026-10-29.md))
 - **[2026-10-28](../scans/2026-10-28.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -6.1%, found day +0.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1092796/000149315226049116/0001493152-26-049116-index.htm))
 - **[2026-10-26](../scans/2026-10-26.md)**: Research: Research: Mon 26 Oct 2026 (- **AVOIDs must use labels TF1 excludes:** GTBP, SWBI, AEHL and TNON were logged as supply_* labels outside…) ([note](../research/daily/2026-10-26.md))
@@ -30,6 +33,7 @@ Every [ledger](../ledger/LEDGER.md) row for SWBI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `8k_merger_agreement` | 0 | +3.9% | +2.2% | $6.6M | $15.10 | $15.09 | $16.53 | +9.5% | +9.5% | -3.6% |  | 56 | live |
-| 2026-10-22 | `setup_supply_overhang` | 0 | +6.5% | -5.0% | $6.7M | $14.35 | $14.30 | $16.53 | +15.2% | +15.6% | -3.6% |  | 55 | live |
-| 2026-10-28 | `activist_13d` | +1 | -6.1% | +0.1% | $7.0M | $13.89 | $14.02 | $16.53 | +19.0% | +17.9% | -6.2% | +24.1% | 49 | live |
+| 2026-10-21 | `8k_merger_agreement` | 0 | +3.9% | +2.2% | $6.6M | $15.10 | $15.09 | $16.14 | +6.9% | +7.0% | -2.6% |  | 60 | live |
+| 2026-10-22 | `setup_supply_overhang` | 0 | +6.5% | -5.0% | $6.7M | $14.35 | $14.30 | $16.14 | +12.5% | +12.9% | -2.6% |  | 59 | live |
+| 2026-10-28 | `activist_13d` | +1 | -6.1% | +0.1% | $7.0M | $13.89 | $14.02 | $16.14 | +16.2% | +15.1% | -5.2% | +20.4% | 53 | live |
+| 2026-12-17 | `8k_merger_agreement` | 0 | +4.3% | +0.2% | $17.1M | $16.53 | $16.56 | $16.14 | -2.4% | -2.5% | +1.2% |  | 3 | live |

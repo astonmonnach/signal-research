@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md)); `merger_cvr` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $6.53 (2026-12-17, ledger)
-- **Since first found:** **+0.1%** (found 2026-09-28 via `8k_reverse_split` at $6.52). From the next open $6.53: +0.0% vs IWM -5.5% = **+5.5 pts** vs IWM; direction -1 → excess -5.5% (79 days)
-  - 7 more ledger rows: see Performance since found
+- **Latest price:** $6.56 (2026-12-21, ledger)
+- **Since first found:** **+0.6%** (found 2026-09-28 via `8k_reverse_split` at $6.52). From the next open $6.53: +0.5% vs IWM -4.5% = **+5.0 pts** vs IWM; direction -1 → excess -5.0% (83 days)
+  - 8 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 23 Dec 2026: LFCR: vote on $6.28 cash plus CVR up to $3.39 (10am CT); HSR cleared 4 Nov
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage: **LFCR**: 14 holder demand letters; vote 23 Dec; $6.52 against $6.28 cash plus CVR. Tracked. ([triage](../watch/digests/2026-12-19-triage.md))
+- **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger, strategic alternatives" (8k merger agreement) (5d before -0.3%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/ef20087781_8k.htm))
 - **[2026-11-24](../scans/2026-11-24.md#press-releases)**: Press: Lifecore Biomedical Signs Two New Customer Agreements (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/24/3409136/23089/en/lifecore-biomedical-signs-two-new-customer-agreements.html))
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **LFCR**: $6.28 cash plus a CVR worth up to $9.67 in total; HSR cleared early, the go-shop ended with no bid, vote 23 Dec. ([triage](../watch/digests/2026-11-17-triage.md)) · Logged as `merger_cvr` (direction 0): $6.28 cash plus CVR up to $9.67 in total; at $6.395 the CVR is priced at about $0.12; HSR cleared, go-shop ended with no bid; vote 23 Dec; tracked; source: daily research 17 Nov (research/daily/2026-11-17.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 17 Nov 2026 (2. LFCR: a cash deal where the CVR is nearly free) ([note](../research/daily/2026-11-17.md))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: merger vote (`DEFM14A`) (5d before +0.0%, found day +0.3%) ([filing](https://www.sec.gov/Archives/edgar/data/1005286/000114036126043742/0001140361-26-043742-index.htm))
@@ -36,11 +38,12 @@ Every [ledger](../ledger/LEDGER.md) row for LFCR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `8k_reverse_split` | -1 | -5.8% | +55.2% | $1.9M | $6.52 | $6.53 | $6.53 | +0.1% | +0.0% | -5.5% | -5.5% | 79 | live |
-| 2026-10-20 | `8k_merger_agreement` | 0 | -0.8% | -0.3% | $5.0M | $6.37 | $6.40 | $6.53 | +2.5% | +2.0% | -4.3% |  | 57 | live |
-| 2026-10-30 | `merger_vote` | 0 | +2.4% | -1.8% | $3.7M | $6.40 | $6.40 | $6.53 | +2.0% | +2.0% | -5.9% |  | 45 | live |
-| 2026-11-04 | `8k_merger_agreement` | 0 | -0.3% | +0.3% | $2.9M | $6.44 | $6.45 | $6.53 | +1.4% | +1.2% | -6.6% |  | 42 | live |
-| 2026-11-05 | `8k_merger_agreement` | 0 | -1.1% | -0.6% | $3.0M | $6.40 | $6.38 | $6.53 | +2.0% | +2.4% | -2.6% |  | 41 | live |
-| 2026-11-05 | `merger_arb` | 0 | -1.1% | -0.6% | $3.0M | $6.40 | $6.38 | $6.53 | +2.0% | +2.4% | -2.6% |  | 41 | live |
-| 2026-11-13 | `merger_vote` | 0 | +0.0% | +0.3% | $2.5M | $6.42 | $6.41 | $6.53 | +1.7% | +1.9% | -4.0% |  | 31 | live |
-| 2026-11-17 | `merger_cvr` | 0 | +0.8% | -0.5% | $2.3M | $6.39 | $6.40 | $6.53 | +2.2% | +2.0% | -1.2% |  | 29 | live |
+| 2026-09-28 | `8k_reverse_split` | -1 | -5.8% | +55.2% | $1.9M | $6.52 | $6.53 | $6.56 | +0.6% | +0.5% | -4.5% | -5.0% | 83 | live |
+| 2026-10-20 | `8k_merger_agreement` | 0 | -0.8% | -0.3% | $5.0M | $6.37 | $6.40 | $6.56 | +3.0% | +2.5% | -3.4% |  | 61 | live |
+| 2026-10-30 | `merger_vote` | 0 | +2.4% | -1.8% | $3.7M | $6.40 | $6.40 | $6.56 | +2.5% | +2.5% | -5.0% |  | 49 | live |
+| 2026-11-04 | `8k_merger_agreement` | 0 | -0.3% | +0.3% | $2.9M | $6.44 | $6.45 | $6.56 | +1.9% | +1.7% | -5.7% |  | 46 | live |
+| 2026-11-05 | `8k_merger_agreement` | 0 | -1.1% | -0.6% | $3.0M | $6.40 | $6.38 | $6.56 | +2.5% | +2.8% | -1.6% |  | 45 | live |
+| 2026-11-05 | `merger_arb` | 0 | -1.1% | -0.6% | $3.0M | $6.40 | $6.38 | $6.56 | +2.5% | +2.8% | -1.6% |  | 45 | live |
+| 2026-11-13 | `merger_vote` | 0 | +0.0% | +0.3% | $2.5M | $6.42 | $6.41 | $6.56 | +2.2% | +2.3% | -3.1% |  | 35 | live |
+| 2026-11-17 | `merger_cvr` | 0 | +0.8% | -0.5% | $2.3M | $6.39 | $6.40 | $6.56 | +2.7% | +2.5% | -0.2% |  | 33 | live |
+| 2026-12-16 | `8k_merger_agreement` | 0 | -0.3% | +0.0% | $1.4M | $6.45 | $6.44 | $6.56 | +1.7% | +1.9% | +2.7% |  | 4 | live |

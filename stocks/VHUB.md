@@ -25,8 +25,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.160 (2026-12-17, ledger)
-- **Since first found:** **-66.7%** (found 2026-10-04 via `setup_supply_deficiency` at $0.480). From the next open $0.440: -63.6% vs IWM -6.0% = **-57.6 pts** vs IWM; direction 0, tracked only (73 days)
+- **Latest price:** $0.123 (2026-12-21, ledger)
+- **Since first found:** **-74.4%** (found 2026-10-04 via `setup_supply_deficiency` at $0.480). From the next open $0.440: -72.1% vs IWM -5.1% = **-67.0 pts** vs IWM; direction 0, tracked only (77 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -47,6 +47,6 @@ Every [ledger](../ledger/LEDGER.md) row for VHUB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -9.6% | +2.1% | $243k ⚠ | $0.480 | $0.440 | $0.160 | -66.7% | -63.6% | -6.0% |  | 73 | live |
-| 2026-11-13 | `registration_effective` | -1 | -8.7% | +9.5% | $33k ⚠ | $0.230 | $0.240 | $0.160 | -30.4% | -33.3% | -4.0% | +29.3% | 31 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.3% | -10.0% | $66k ⚠ | $0.180 | $0.180 | $0.160 | -11.1% | -11.1% | -3.8% | +7.3% | 15 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -9.6% | +2.1% | $243k ⚠ | $0.480 | $0.440 | $0.123 | -74.4% | -72.1% | -5.1% |  | 77 | live |
+| 2026-11-13 | `registration_effective` | -1 | -8.7% | +9.5% | $33k ⚠ | $0.230 | $0.240 | $0.123 | -46.6% | -48.9% | -3.1% | +45.8% | 35 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.3% | -10.0% | $66k ⚠ | $0.180 | $0.180 | $0.123 | -31.8% | -31.8% | -2.8% | +29.0% | 19 | live |

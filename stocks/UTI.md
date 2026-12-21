@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $25.24 (2026-12-17, ledger) · 1d +3.8%, 5d +19.6%, 20d +14.5% (market context, 2026-12-17)
-- **Since first found:** **+15.0%** (found 2026-12-13 via `holder_buying` at $21.94). From the next open $22.10: +14.2% vs IWM -0.1% = **+14.3 pts** vs IWM; direction 0, tracked only (3 days)
-- **Peers / sympathy:** solo_move: UTI +19.6% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: SIC 8200 (8) ([market context](../watch/context/latest.json), 2026-12-17)
+- **Latest price:** $26.13 (2026-12-21, ledger) · 1d -2.2%, 5d +5.1%, 20d +52.2% (market context, 2026-12-21)
+- **Since first found:** **+19.1%** (found 2026-12-13 via `holder_buying` at $21.94). From the next open $22.10: +18.2% vs IWM +0.9% = **+17.3 pts** vs IWM; direction 0, tracked only (7 days)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-21)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `144` 18 Dec, `4` ×5 17 Dec
 - **[2026-12-14](../scans/2026-12-14.md#watchlist-filings)**: Filings: `4` ×9 11 Dec, `4` ×7 10 Dec, `144` 9 Dec; +22 older (Jun – Nov 2026) first picked up · Research: Research: Mon 14 Dec 2026 (- **UTI:** Friday's nine insider forms are stock awards and one small sale.) ([note](../research/daily/2026-12-14.md)) · Triage, dismissed: UTI awards; WHF fidelity-bond 40-17G; NXTC listing certificate. ([triage](../watch/digests/2026-12-14-triage.md))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **UTI** (10 Dec, $32,518,082): Coliseum, a director by deputization, bought 1,547,546 shares at $20.80-21.28 on 8-10 Dec, with no plan. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `holder_buying` (direction 0): Coliseum (director by deputization) bought $32.5M on 8-10 Dec, about 4.6% (arith); TF1 fails only on the 52-week high; tracked (T037); source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (3. UTI: Coliseum bought $32.5M in three days) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1261654/000119312526493596/0001193125-26-493596-index.htm))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for UTI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `holder_buying` | 0 | +3.5% | +3.9% | $30.6M | $21.94 | $22.10 | $25.24 | +15.0% | +14.2% | -0.1% |  | 3 | live |
+| 2026-12-13 | `holder_buying` | 0 | +3.5% | +3.9% | $30.6M | $21.94 | $22.10 | $26.13 | +19.1% | +18.2% | +0.9% |  | 7 | live |
