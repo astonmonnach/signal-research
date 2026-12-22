@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_resale` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.25 (2026-12-21, ledger) · 1d -3.6%, 5d -1.8%, 20d +2.9% (market context, 2026-12-21)
-- **Since first found:** **-29.8%** (found 2026-10-20 via `registration_effective` at $4.63). From the next open $4.55: -28.6% vs IWM -3.4% = **-25.2 pts** vs IWM; direction -1 → excess +25.2% (61 days)
+- **Latest price:** $3.28 (2026-12-22, ledger) · 1d +0.9%, 5d +2.2%, 20d -18.1% (market context, 2026-12-22)
+- **Since first found:** **-29.2%** (found 2026-10-20 via `registration_effective` at $4.63). From the next open $4.55: -27.9% vs IWM -4.0% = **-23.9 pts** vs IWM; direction -1 → excess +23.9% (62 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Peers / sympathy:** no flag (self 5d +2.2% vs peer median +2.1%). Peer groups: SIC 4931 (8) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 19 Jan 2027: GRDX: annual meeting; the share exchange then gives the Sellers about 55.3% and Sigma9 35.2% fully diluted (AVOID register)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -38,9 +38,9 @@ Every [ledger](../ledger/LEDGER.md) row for GRDX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `registration_effective` | -1 | -5.8% | +5.5% | $411k | $4.63 | $4.55 | $3.25 | -29.8% | -28.6% | -3.4% | +25.2% | 61 | live |
-| 2026-11-17 | `8k_reverse_split` | -1 | -38.3% | +0.0% | $696k | $3.30 | $3.07 | $3.25 | -1.5% | +5.9% | -0.2% | -6.1% | 33 | live |
-| 2026-11-24 | `8k_reverse_split` | -1 | +21.4% | -11.4% | $666k | $3.55 | $3.65 | $3.25 | -8.4% | -11.0% | +1.7% | +12.6% | 26 | live |
-| 2026-12-02 | `8k_lock_up` | 0 | -6.6% | -2.1% | $618k | $3.66 | $3.62 | $3.25 | -11.2% | -10.2% | -2.6% |  | 18 | live |
-| 2026-12-03 | `activist_13d` | +1 | +3.1% | -3.6% | $610k | $3.53 | $3.52 | $3.25 | -7.9% | -7.5% | -3.4% | -4.1% | 17 | live |
-| 2026-12-13 | `setup_supply_resale` | 0 | -7.6% | +3.1% | $530k | $3.36 | $3.20 | $3.25 | -3.3% | +1.6% | +0.9% |  | 7 | live |
+| 2026-10-20 | `registration_effective` | -1 | -5.8% | +5.5% | $411k | $4.63 | $4.55 | $3.28 | -29.2% | -27.9% | -4.0% | +23.9% | 62 | live |
+| 2026-11-17 | `8k_reverse_split` | -1 | -38.3% | +0.0% | $696k | $3.30 | $3.07 | $3.28 | -0.6% | +6.8% | -0.9% | -7.7% | 34 | live |
+| 2026-11-24 | `8k_reverse_split` | -1 | +21.4% | -11.4% | $666k | $3.55 | $3.65 | $3.28 | -7.6% | -10.1% | +0.9% | +11.1% | 27 | live |
+| 2026-12-02 | `8k_lock_up` | 0 | -6.6% | -2.1% | $618k | $3.66 | $3.62 | $3.28 | -10.4% | -9.4% | -3.3% |  | 19 | live |
+| 2026-12-03 | `activist_13d` | +1 | +3.1% | -3.6% | $610k | $3.53 | $3.52 | $3.28 | -7.1% | -6.7% | -4.1% | -2.6% | 18 | live |
+| 2026-12-13 | `setup_supply_resale` | 0 | -7.6% | +3.1% | $530k | $3.36 | $3.20 | $3.28 | -2.4% | +2.5% | +0.3% |  | 8 | live |

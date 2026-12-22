@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $10.69 (2026-12-21, ledger)
-- **Since first found:** **-6.2%** (found 2026-12-13 via `insider_cluster` at $11.39). From the next open $11.38: -6.1% vs IWM +0.9% = **-7.0 pts** vs IWM; direction 0, tracked only (7 days)
+- **Latest price:** $10.93 (2026-12-22, ledger)
+- **Since first found:** **-4.0%** (found 2026-12-13 via `insider_cluster` at $11.39). From the next open $11.38: -4.0% vs IWM +0.3% = **-4.2 pts** vs IWM; direction 0, tracked only (8 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -29,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for BKV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `insider_cluster` | 0 | -40.3% | +3.6% | $37.6M | $11.39 | $11.38 | $10.69 | -6.2% | -6.1% | +0.9% |  | 7 | live |
-| 2026-12-16 | `8k_lock_up` | 0 | -8.2% | -12.0% | $41.9M | $9.49 | $9.65 | $10.69 | +12.6% | +10.8% | +2.7% |  | 4 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -40.3% | +3.6% | $37.6M | $11.39 | $11.38 | $10.93 | -4.0% | -4.0% | +0.3% |  | 8 | live |
+| 2026-12-16 | `8k_lock_up` | 0 | -8.2% | -12.0% | $41.9M | $9.49 | $9.65 | $10.93 | +15.2% | +13.3% | +2.0% |  | 5 | live |

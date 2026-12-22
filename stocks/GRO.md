@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $1.27 (2026-12-21, ledger)
-- **Since first found:** **-21.1%** (found 2026-11-05 via `setup_supply_eloc` at $1.61). From the next open $1.61: -21.1% vs IWM -1.6% = **-19.5 pts** vs IWM; direction 0, tracked only (45 days)
+- **Latest price:** $1.24 (2026-12-22, ledger)
+- **Since first found:** **-23.3%** (found 2026-11-05 via `setup_supply_eloc` at $1.61). From the next open $1.61: -23.3% vs IWM -2.3% = **-21.0 pts** vs IWM; direction 0, tracked only (46 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for GRO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `setup_supply_eloc` | 0 | -6.1% | -4.2% | $489k | $1.61 | $1.61 | $1.27 | -21.1% | -21.1% | -1.6% |  | 45 | live |
+| 2026-11-05 | `setup_supply_eloc` | 0 | -6.1% | -4.2% | $489k | $1.61 | $1.61 | $1.24 | -23.3% | -23.3% | -2.3% |  | 46 | live |

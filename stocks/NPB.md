@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $13.45 (2026-12-21, ledger) · 1d -0.2%, 5d +0.5%, 20d -7.2% (market context, 2026-12-21)
-- **Since first found:** **-16.9%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -18.6% vs IWM -5.2% = **-13.3 pts** vs IWM; direction 0, tracked only (53 days)
-- **Peers / sympathy:** no flag (self 5d +0.5% vs peer median +2.2%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Latest price:** $13.56 (2026-12-22, ledger) · 1d +0.7%, 5d +2.6%, 20d -8.3% (market context, 2026-12-22)
+- **Since first found:** **-16.2%** (found 2026-10-28 via `insider_cluster` at $16.19). From the next open $16.52: -17.9% vs IWM -5.9% = **-12.0 pts** vs IWM; direction 0, tracked only (54 days)
+- **Peers / sympathy:** no flag (self 5d +2.6% vs peer median +4.8%). Peer groups: SIC 6022 (8) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -39,4 +39,4 @@ Every [ledger](../ledger/LEDGER.md) row for NPB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $13.45 | -16.9% | -18.6% | -5.2% |  | 53 | live |
+| 2026-10-28 | `insider_cluster` | 0 | -0.1% | +2.7% | $4.9M | $16.19 | $16.52 | $13.56 | -16.2% | -17.9% | -5.9% |  | 54 | live |

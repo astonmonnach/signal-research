@@ -121,11 +121,10 @@ Log control: **IIIN at $29.56** (2 Oct) against MTUS at $19.89. IIIN on 5 Oct: $
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $16.48 (2026-12-21, ledger) · 1d +2.2%, 5d +4.2%, 20d +6.1% (market context, 2026-12-21)
-- **Since first found:** **-12.5%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -15.5% vs IWM -4.5% = **-10.9 pts** vs IWM; direction +1 → excess -10.9% (84 days)
+- **Latest price:** $16.36 (2026-12-22, ledger) · 1d -0.7%, 5d +5.2%, 20d +1.2% (market context, 2026-12-22)
+- **Since first found:** **-13.2%** (found 2026-09-25 via `s1_dod_contract` at $18.84). From the next open $19.50: -16.1% vs IWM -5.2% = **-10.9 pts** vs IWM; direction +1 → excess -10.9% (85 days)
   - 1 more ledger row: see Performance since found
-- **Position:** trade #1 (S1_CONTRACT_MCAP) closed 2026-11-05: LONG @ $19.368 → $16.970 (Sold intraday below the $17.00 line the morning after the Q4-guide sell-off (limit 16.90 day, filled 16.97 on IBKRATS))
-- **Peers / sympathy:** missed_peer_move: steel median +8.5% 5d vs MTUS +4.2%; peers moved, it didn't. Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Peers / sympathy:** no flag (self 5d +5.2% vs peer median +7.7%). Peer groups: steel (7), defence metals (3), SIC 3312 (7) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [thesis](../ideas/MTUS.md) · [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -139,7 +138,7 @@ Every dated mention, newest first: S1 signals, the market-wide scan, watchlist f
 - **[2026-11-16](../scans/2026-11-16.md)**: Calendar: Q3 13F deadline (who bought MTUS/VYLR/ELMT) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Every event, at its actual time (MTUS (OWN 05/10): peak +4.2% on 02 Nov (session 20), low -26.5% on 05 Nov, now -17.3%) ([note](../research/review/2026-11-10/EVENTS.md)) · Research: Two-month review, part 2: peaks and what happened at actual times (05/10 MTUS $21.13 +4.2% 2 Nov (20) -7.6% -26.5% 5 Nov -17.3% -20.6%) ([note](../research/review/2026-11-10/TIMES.md)) · Research: Two-month review: what we flagged, why, and what it did (5. **Nearly every big move came on a scheduled news day.** MOD, HMH, RYAM and MTUS lost most of their fall in…) ([note](../research/review/2026-11-10/REPORT.md))
 - **[2026-11-06](../scans/2026-11-06.md#watchlist-filings)**: Filings: `4` 5 Nov · Research: Research: Fri 6 Nov 2026 (- **MTUS:** a director bought 10,000 at $16.61 on 5 Nov, the day we sold at $16.97. A single insider, not a…) ([note](../research/daily/2026-11-06.md))
-- **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Trade #1 closed @ $16.970 (Sold intraday below the $17.00 line the morning after the Q4-guide sell-off (limit 16.90 day, filled 16.97 on IBKRATS)) ([journal](../journal/trades.csv)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1598428/000119312526450443/0001193125-26-450443-index.htm)) · Filings: `4` ×3 4 Nov · Research: Research: Thu 5 Nov 2026 (2. MTUS closed: the contract came through, the company didn't) ([note](../research/daily/2026-11-05.md))
+- **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1598428/000119312526450443/0001193125-26-450443-index.htm)) · Filings: `4` ×3 4 Nov · Research: Research: Thu 5 Nov 2026 (2. MTUS closed: the contract came through, the company didn't) ([note](../research/daily/2026-11-05.md))
 - **[2026-11-04](../scans/2026-11-04.md#watchlist-filings)**: Filings: `10-Q` 3 Nov, `144` ×2 2 Nov, `8-K` 2 Nov · Research: Research: Wed 4 Nov 2026 (2. MTUS (open position): the Q4 guide is what the market sold) ([note](../research/daily/2026-11-04.md))
 - **[2026-11-03](../scans/2026-11-03.md#press-releases)**: Press: Metallus Announces Third-Quarter 2026 Results (Company IR, published Mon 2 Nov) ([release](https://investors.metallus.com/news/news-details/2026/Metallus-Announces-Third-Quarter-2026-Results/default.aspx)) · Calendar: MTUS Q3 earnings call 14:00 UK: thesis check for trade #1 (results Mon 2 Nov after the close) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: MTUS: Q3 call 9am New York = 14:00 UK ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 3 Nov 2026 (- **MTUS results (open position):**) ([note](../research/daily/2026-11-03.md))
 - **[2026-11-02](../scans/2026-11-02.md)**: Calendar: MTUS: Q3 results after the close (open position, trade #1) ([calendar](../calendar/catalyst-dates.ics))
@@ -159,7 +158,6 @@ Every dated mention, newest first: S1 signals, the market-wide scan, watchlist f
 - **[2026-10-05](../scans/2026-10-05.md#new-setups)**: Logged as `longterm_research` (direction 0): watch 7/10 (EV/sales at top of own range; Q3 6 Nov); source: long-term nth research (research/longterm-2026-10-05) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Long-term nth-order research, 5 Oct 2026 (6–36 month horizon) (- **SEC XBRL, MTUS:** cash $108.6M and H1 2026 revenue of $649.3M.) ([note](../research/longterm-2026-10-05/REPORT.md))
 - **[2026-10-04](../scans/2026-10-04.md#press-releases)**: Press: Metallus Awarded $995 million Contract for Critical Defense Applications from U.S. Defense Logistics Agency… (Company IR, published Tue 29 Sep) ([release](https://investors.metallus.com/news/news-details/2026/Metallus-Awarded-995-million-Contract-for-Critical-Defense-Applications-from-U-S--Defense-Logistics-Agency-Receives-Initial-125-Million-Delivery-Order/default.aspx)) · Research: Watchlist filings, deep read: VYLR/CTVA, THRM/MOD, TWST, MTUS (4. MTUS (Metallus): confirmation) ([note](../research/filings-2026-10-04/watchlist-deep.md))
 - **[2026-10-03](../scans/2026-10-03.md#triage-notes)**: Triage: **MTUS** (position): Form 4: CEO Michael S. Williams **sold 12,570 sh @ $20.0066** on 2 Oct (code S, **10b5-1 plan adopted 18 May 2026**), leaving… ([triage](../watch/digests/2026-10-03-triage.md)) · Triage: **MTUS**: Form 4 for director Ken Garcia: 1,448 **phantom shares** (deferred director fees) at $18.99. A routine grant, not a buy. ([triage](../watch/digests/2026-10-03-triage.md)) · Filings: `4` 2 Oct, `144` 2 Oct, `4` 1 Oct; +35 older (Feb – Aug 2026) first picked up
-- **[2026-10-01](../scans/2026-10-01.md)**: Trade #1 opened: LONG @ $19.368 (S1_CONTRACT_MCAP) ([journal](../journal/trades.csv))
 - **[2026-09-25](../scans/2026-09-25.md#s1-contract-signals)**: S1 signal: DoD `IDIQ_ceiling` $995.0M, 127% of market cap (upper bound), decision TRADE ([war.gov](https://www.war.gov/News/Contracts/Contract/Article/4612013/contracts-for-sept-25-2026/))
 
 ## Performance since found
@@ -168,9 +166,5 @@ Every [ledger](../ledger/LEDGER.md) row for MTUS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-25 | `s1_dod_contract` | +1 | -2.3% | -0.5% | $6.5M | $18.84 | $19.50 | $16.48 | -12.5% | -15.5% | -4.5% | -10.9% | 84 | live |
-| 2026-10-05 | `longterm_research` | 0 | +5.6% | +5.8% | $6.7M | $21.04 | $21.13 | $16.48 | -21.7% | -22.0% | -5.9% |  | 76 | live |
-
-**Trades** ([journal](../journal/trades.csv))
-
-- trade #1 (S1_CONTRACT_MCAP) closed 2026-11-05: LONG @ $19.368 → $16.970 (Sold intraday below the $17.00 line the morning after the Q4-guide sell-off (limit 16.90 day, filled 16.97 on IBKRATS))
+| 2026-09-25 | `s1_dod_contract` | +1 | -2.3% | -0.5% | $6.5M | $18.84 | $19.50 | $16.36 | -13.2% | -16.1% | -5.2% | -10.9% | 85 | live |
+| 2026-10-05 | `longterm_research` | 0 | +5.6% | +5.8% | $6.7M | $21.04 | $21.13 | $16.36 | -22.2% | -22.6% | -6.6% |  | 77 | live |

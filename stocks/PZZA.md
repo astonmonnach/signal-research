@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13g` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md))
-- **Latest price:** $16.29 (2026-12-21, ledger)
-- **Since first found:** **-10.7%** (found 2026-10-21 via `holder_13g` at $18.24). From the next open $18.43: -11.6% vs IWM -2.6% = **-9.0 pts** vs IWM; direction 0, tracked only (60 days)
+- **Latest price:** $16.34 (2026-12-22, ledger)
+- **Since first found:** **-10.4%** (found 2026-10-21 via `holder_13g` at $18.24). From the next open $18.43: -11.3% vs IWM -3.3% = **-8.0 pts** vs IWM; direction 0, tracked only (61 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for PZZA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `holder_13g` | 0 | -3.0% | -2.6% | $27.1M | $18.24 | $18.43 | $16.29 | -10.7% | -11.6% | -2.6% |  | 60 | live |
+| 2026-10-21 | `holder_13g` | 0 | -3.0% | -2.6% | $27.1M | $18.24 | $18.43 | $16.34 | -10.4% | -11.3% | -3.3% |  | 61 | live |

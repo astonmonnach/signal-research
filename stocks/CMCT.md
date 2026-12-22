@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.10 (2026-12-21, ledger)
-- **Since first found:** **+14.7%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +16.2% vs IWM -1.6% = **+17.8 pts** vs IWM; direction -1 → excess -17.8% (34 days)
+- **Latest price:** $5.81 (2026-12-22, ledger)
+- **Since first found:** **+9.2%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +10.7% vs IWM -2.3% = **+13.0 pts** vs IWM; direction -1 → excess -13.0% (35 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $6.10 | +14.7% | +16.2% | -1.6% | -17.8% | 34 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $6.10 | +4.8% | +3.9% | -2.4% | +6.3% | 20 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $6.10 | +29.8% | +31.8% | -0.8% |  | 11 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $5.81 | +9.2% | +10.7% | -2.3% | -13.0% | 35 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $5.81 | -0.2% | -1.0% | -3.1% | +2.1% | 21 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $5.81 | +23.6% | +25.5% | -1.5% |  | 12 | live |

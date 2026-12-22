@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $1.10 (2026-12-21, ledger)
-- **Since first found:** **-61.9%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -61.0% vs IWM -2.1% = **-58.9 pts** vs IWM; direction -1 → excess +58.9% (68 days)
+- **Latest price:** $1.07 (2026-12-22, ledger)
+- **Since first found:** **-63.1%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -62.2% vs IWM -2.8% = **-59.4 pts** vs IWM; direction -1 → excess +59.4% (69 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for TNON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.10 | -61.9% | -61.0% | -2.1% | +58.9% | 68 | live |
-| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.10 | -50.0% | -50.0% | -3.1% |  | 56 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.10 | -38.5% | -37.1% | -4.1% | +33.1% | 38 | live |
+| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.07 | -63.1% | -62.2% | -2.8% | +59.4% | 69 | live |
+| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.07 | -51.5% | -51.5% | -3.8% |  | 57 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.07 | -40.4% | -39.0% | -4.7% | +34.3% | 39 | live |

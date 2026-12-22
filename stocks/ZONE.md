@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md)); `13d_activist` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $2.87 (2026-12-21, ledger) · 1d +4.4%, 5d +17.6%, 20d -4.3% (market context, 2026-12-21)
-- **Since first found:** **-49.6%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -41.5% vs IWM -5.1% = **-36.4 pts** vs IWM; direction -1 → excess +36.5% (52 days)
+- **Latest price:** $2.66 (2026-12-22, ledger) · 1d -7.7%, 5d +15.2%, 20d -23.2% (market context, 2026-12-22)
+- **Since first found:** **-53.2%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -45.7% vs IWM -5.8% = **-40.0 pts** vs IWM; direction -1 → excess +40.0% (53 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ZONE +17.6% 5d vs peer median -6.0%; peers didn't move with it | missed_peer_move: peer median -6.0% 5d vs ZONE +17.6%; peers moved, it didn't. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Peers / sympathy:** solo_move: ZONE +15.2% 5d vs peer median -3.7%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 25 Dec 2026: ZONE: Jacob Field (9.94%) asked the board for a written reply by today (board seat; bridge loan, preferred or take-private offered)
   - Wed 24 Feb 2027: ZONE: T027 deadline (Jacob Field 9.48%; UP call #20)
@@ -39,7 +39,7 @@ Every [ledger](../ledger/LEDGER.md) row for ZONE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $2.87 | -49.6% | -41.5% | -5.1% | +36.5% | 52 | live |
-| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $2.87 | -20.1% | -15.1% | +1.7% | -16.8% | 26 | live |
-| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $2.87 | -23.5% | -29.0% | -1.6% |  | 24 | live |
-| 2026-12-19 | `13d_activist` | 0 | +12.7% | +3.4% | $409k | $2.75 | $2.88 | $2.87 | +4.4% | -0.3% | +0.1% |  | 0 | live |
+| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $2.66 | -53.2% | -45.7% | -5.8% | +40.0% | 53 | live |
+| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $2.66 | -25.8% | -21.1% | +0.9% | -22.1% | 27 | live |
+| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $2.66 | -28.9% | -34.0% | -2.2% |  | 25 | live |
+| 2026-12-19 | `13d_activist` | 0 | +12.7% | +3.4% | $409k | $2.75 | $2.88 | $2.66 | -3.1% | -7.5% | -0.7% |  | 1 | live |

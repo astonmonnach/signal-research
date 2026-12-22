@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_overhang` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $16.14 (2026-12-21, ledger)
-- **Since first found:** **+6.9%** (found 2026-10-21 via `8k_merger_agreement` at $15.10). From the next open $15.09: +7.0% vs IWM -2.6% = **+9.6 pts** vs IWM; direction 0, tracked only (60 days)
+- **Latest price:** $16.58 (2026-12-22, ledger)
+- **Since first found:** **+9.8%** (found 2026-10-21 via `8k_merger_agreement` at $15.10). From the next open $15.09: +9.9% vs IWM -3.3% = **+13.2 pts** vs IWM; direction 0, tracked only (61 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -33,7 +33,7 @@ Every [ledger](../ledger/LEDGER.md) row for SWBI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `8k_merger_agreement` | 0 | +3.9% | +2.2% | $6.6M | $15.10 | $15.09 | $16.14 | +6.9% | +7.0% | -2.6% |  | 60 | live |
-| 2026-10-22 | `setup_supply_overhang` | 0 | +6.5% | -5.0% | $6.7M | $14.35 | $14.30 | $16.14 | +12.5% | +12.9% | -2.6% |  | 59 | live |
-| 2026-10-28 | `activist_13d` | +1 | -6.1% | +0.1% | $7.0M | $13.89 | $14.02 | $16.14 | +16.2% | +15.1% | -5.2% | +20.4% | 53 | live |
-| 2026-12-17 | `8k_merger_agreement` | 0 | +4.3% | +0.2% | $17.1M | $16.53 | $16.56 | $16.14 | -2.4% | -2.5% | +1.2% |  | 3 | live |
+| 2026-10-21 | `8k_merger_agreement` | 0 | +3.9% | +2.2% | $6.6M | $15.10 | $15.09 | $16.58 | +9.8% | +9.9% | -3.3% |  | 61 | live |
+| 2026-10-22 | `setup_supply_overhang` | 0 | +6.5% | -5.0% | $6.7M | $14.35 | $14.30 | $16.58 | +15.5% | +15.9% | -3.3% |  | 60 | live |
+| 2026-10-28 | `activist_13d` | +1 | -6.1% | +0.1% | $7.0M | $13.89 | $14.02 | $16.58 | +19.4% | +18.3% | -5.9% | +24.2% | 54 | live |
+| 2026-12-17 | `8k_merger_agreement` | 0 | +4.3% | +0.2% | $17.1M | $16.53 | $16.56 | $16.58 | +0.3% | +0.1% | +0.5% |  | 4 | live |

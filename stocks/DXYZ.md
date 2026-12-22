@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $25.65 (2026-12-21, ledger) · 1d -3.4%, 5d +6.1%, 20d +8.7% (market context, 2026-12-21)
-- **Since first found:** **+8.7%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +4.4% vs IWM +0.6% = **+3.9 pts** vs IWM; direction +1 → excess +3.9% (28 days)
+- **Latest price:** $24.76 (2026-12-22, ledger) · 1d -3.5%, 5d +3.1%, 20d +1.1% (market context, 2026-12-22)
+- **Since first found:** **+4.9%** (found 2026-11-20 via `activist_13d` at $23.60). From the next open $24.56: +0.8% vs IWM -0.1% = **+0.9 pts** vs IWM; direction +1 → excess +0.9% (29 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 26 May 2027: DXYZ: 2027 director nomination window opens (WATCH T025, Saba 7.58%)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -39,5 +39,5 @@ Every [ledger](../ledger/LEDGER.md) row for DXYZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.65 | +8.7% | +4.4% | +0.6% | +3.9% | 28 | live |
-| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $25.65 | +8.7% | +4.4% | +0.6% |  | 28 | live |
+| 2026-11-20 | `activist_13d` | +1 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.76 | +4.9% | +0.8% | -0.1% | +0.9% | 29 | live |
+| 2026-11-21 | `holder_13d` | 0 | -2.0% | -4.8% | $37.0M | $23.60 | $24.56 | $24.76 | +4.9% | +0.8% | -0.1% |  | 29 | live |

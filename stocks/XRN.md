@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md)); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `8k_merger_agreement` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $37.88 (2026-12-21, ledger) · 1d -1.7%, 5d +1.5%, 20d +48.7% (market context, 2026-12-21)
-- **Since first found:** **+19.8%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +21.2% vs IWM -5.7% = **+26.9 pts** vs IWM; direction -1 → excess -26.9% (46 days)
+- **Latest price:** $37.83 (2026-12-22, ledger) · 1d -0.2%, 5d -1.1%, 20d +47.0% (market context, 2026-12-22)
+- **Since first found:** **+19.6%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +21.0% vs IWM -6.3% = **+27.4 pts** vs IWM; direction -1 → excess -27.4% (47 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.5% vs peer median +3.2%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Peers / sympathy:** no flag (self 5d -1.1% vs peer median +2.4%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 29 Jan 2027: XRN: Phase 1 ($1,080,750,000) of the medical office sale to a TPG affiliate expected to close; new dividend rate due (T036)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -34,8 +34,8 @@ Every [ledger](../ledger/LEDGER.md) row for XRN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $37.88 | +19.8% | +21.2% | -5.7% | -26.9% | 46 | live |
-| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $37.88 | +42.5% | +41.5% | -4.1% | -45.6% | 38 | live |
-| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.3M | $33.25 | $32.82 | $37.88 | +13.9% | +15.4% | -1.1% |  | 12 | live |
-| 2026-12-09 | `insider_cluster` | 0 | +6.0% | -2.8% | $7.1M | $32.32 | $32.13 | $37.88 | +17.2% | +17.9% | -0.8% |  | 11 | live |
-| 2026-12-13 | `8k_merger_agreement` | 0 | -3.7% | +9.1% | $7.7M | $35.09 | $35.00 | $37.88 | +8.0% | +8.2% | +0.9% |  | 7 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $37.83 | +19.6% | +21.0% | -6.3% | -27.4% | 47 | live |
+| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $37.83 | +42.3% | +41.3% | -4.7% | -46.0% | 39 | live |
+| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.3M | $33.25 | $32.82 | $37.83 | +13.8% | +15.2% | -1.8% |  | 13 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +6.0% | -2.8% | $7.1M | $32.32 | $32.13 | $37.83 | +17.0% | +17.7% | -1.5% |  | 12 | live |
+| 2026-12-13 | `8k_merger_agreement` | 0 | -3.7% | +9.1% | $7.7M | $35.09 | $35.00 | $37.83 | +7.8% | +8.1% | +0.3% |  | 8 | live |

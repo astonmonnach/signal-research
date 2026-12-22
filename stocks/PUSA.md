@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_contract_press` logged 2026-10-05 (press release (Business Wire)); `holder_13g_supply` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $2.17 (2026-12-21, ledger) · 1d -7.8%, 5d +12.1%, 20d +93.3% (market context, 2026-12-21)
-- **Since first found:** **-24.9%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -27.7% vs IWM -5.9% = **-21.8 pts** vs IWM; direction +1 → excess -21.8% (76 days)
+- **Latest price:** $2.04 (2026-12-22, ledger) · 1d -6.3%, 5d -3.4%, 20d +55.6% (market context, 2026-12-22)
+- **Since first found:** **-29.6%** (found 2026-10-05 via `idea_contract_press` at $2.89). From the next open $3.01: -32.3% vs IWM -6.6% = **-25.7 pts** vs IWM; direction +1 → excess -25.7% (77 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: PUSA +12.1% 5d vs peer median -2.2%; peers didn't move with it. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Peers / sympathy:** solo_move: PUSA -3.4% 5d vs peer median +0.7%; peers didn't move with it. Peer groups: SIC 7997 (3) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 30 Dec 2026: PUSA: second third of merger lock-up shares released (90 days after the 1 Oct close; date is our arithmetic)
   - Tue 30 Mar 2027: PUSA: last third of merger lock-up shares released (180 days after the 1 Oct close; date is our arithmetic)
@@ -19,6 +19,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-22](../scans/2026-12-22.md#press-releases)**: Press: Powerus (Nasdaq: PUSA) Delivers 1,600 Unmanned Aerial Systems to Asia-Pacific Defense Customer (Business Wire) ([release](http://www.businesswire.com/news/home/20261222938145/en/Powerus-Nasdaq-PUSA-Delivers-1600-Unmanned-Aerial-Systems-to-Asia-Pacific-Defense-Customer/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `8-K` 18 Dec
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Powerus (Nasdaq: PUSA) Joins Russell 3000® Index (Business Wire, published Mon 14 Dec) ([release](http://www.businesswire.com/news/home/20261214944631/en/Powerus-Nasdaq-PUSA-Joins-Russell-3000%C2%AE-Index/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-10](../scans/2026-12-10.md#press-releases)**: Press: Powerus Approved to Post Products on Department of War’s C-UAS Marketplace, Streamlining Procurement for U.S.… (Business Wire, published Wed 9 Dec) ([release](http://www.businesswire.com/news/home/20261209080483/en/Powerus-Approved-to-Post-Products-on-Department-of-War%E2%80%99s-C-UAS-Marketplace-Streamlining-Procurement-for-U.S.-and-Allied-Government-Buyers/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
@@ -58,10 +59,10 @@ Every [ledger](../ledger/LEDGER.md) row for PUSA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `idea_contract_press` | +1 | -15.1% | -8.4% | $3.0M | $2.89 | $3.01 | $2.17 | -24.9% | -27.7% | -5.9% | -21.8% | 76 | live |
-| 2026-10-08 | `activist_13d` | +1 | -34.7% | +0.6% | $3.5M | $2.55 | $2.58 | $2.17 | -14.7% | -15.7% | -3.8% | -11.9% | 73 | live |
-| 2026-10-12 | `holder_13g_supply` | 0 | -18.2% | -11.0% | $3.6M | $2.30 | $2.30 | $2.17 | -5.4% | -5.4% | -3.7% |  | 69 | live |
-| 2026-10-13 | `activist_13d` | +1 | -20.6% | -1.3% | $3.7M | $2.27 | $2.21 | $2.17 | -4.2% | -1.6% | -2.1% | +0.5% | 68 | live |
-| 2026-10-16 | `8k_merger_agreement` | 0 | -12.9% | -7.2% | $3.7M | $2.06 | $2.04 | $2.17 | +5.6% | +6.6% | -1.6% |  | 63 | live |
-| 2026-10-29 | `registration_effective` | -1 | -11.3% | +0.6% | $2.9M | $1.81 | $1.77 | $2.17 | +20.2% | +22.9% | -5.1% | -28.0% | 52 | live |
-| 2026-11-16 | `8k_merger_agreement` | 0 | -12.4% | +11.9% | $1.3M | $1.50 | $1.52 | $2.17 | +45.0% | +43.1% | -1.6% |  | 34 | live |
+| 2026-10-05 | `idea_contract_press` | +1 | -15.1% | -8.4% | $3.0M | $2.89 | $3.01 | $2.04 | -29.6% | -32.3% | -6.6% | -25.7% | 77 | live |
+| 2026-10-08 | `activist_13d` | +1 | -34.7% | +0.6% | $3.5M | $2.55 | $2.58 | $2.04 | -20.1% | -21.0% | -4.5% | -16.5% | 74 | live |
+| 2026-10-12 | `holder_13g_supply` | 0 | -18.2% | -11.0% | $3.6M | $2.30 | $2.30 | $2.04 | -11.4% | -11.4% | -4.4% |  | 70 | live |
+| 2026-10-13 | `activist_13d` | +1 | -20.6% | -1.3% | $3.7M | $2.27 | $2.21 | $2.04 | -10.2% | -7.8% | -2.8% | -5.0% | 69 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | -12.9% | -7.2% | $3.7M | $2.06 | $2.04 | $2.04 | -1.1% | -0.1% | -2.2% |  | 64 | live |
+| 2026-10-29 | `registration_effective` | -1 | -11.3% | +0.6% | $2.9M | $1.81 | $1.77 | $2.04 | +12.6% | +15.1% | -5.8% | -20.9% | 53 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | -12.4% | +11.9% | $1.3M | $1.50 | $1.52 | $2.04 | +35.9% | +34.1% | -2.3% |  | 35 | live |

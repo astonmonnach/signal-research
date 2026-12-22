@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `merger_cvr` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md))
 - **Latest price:** $8.24 (2026-11-17, ledger)
-- **Since first found:** **** (found 2026-09-29 via `8k_reverse_split`). From the next open $8.27: -0.4% vs IWM -1.6% = **+1.3 pts** vs IWM; direction -1 → excess -1.3% (0 days)
+- **Since first found:** **** (found 2026-09-29 via `8k_reverse_split`). From the next open $8.27: -0.4% vs IWM -2.3% = **+2.0 pts** vs IWM; direction -1 → excess -1.9% (0 days)
   - 9 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -43,12 +43,12 @@ Every [ledger](../ledger/LEDGER.md) row for SSTI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `8k_reverse_split` | -1 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -1.6% | -1.3% | 0 | live |
-| 2026-10-02 | `activist_13d` | +1 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -1.6% | +1.3% | 0 | live |
-| 2026-10-20 | `tender_third_party` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -1.6% |  | 0 | live |
-| 2026-10-21 | `merger_cvr` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -1.6% |  | 0 | live |
-| 2026-11-09 | `tender_third_party` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -1.6% |  | 0 | live |
-| 2026-11-12 | `8k_tender_offer` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -1.6% |  | 0 | live |
+| 2026-09-29 | `8k_reverse_split` | -1 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -2.3% | -1.9% | 0 | live |
+| 2026-10-02 | `activist_13d` | +1 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -2.3% | +1.9% | 0 | live |
+| 2026-10-20 | `tender_third_party` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -2.3% |  | 0 | live |
+| 2026-10-21 | `merger_cvr` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -2.3% |  | 0 | live |
+| 2026-11-09 | `tender_third_party` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -2.3% |  | 0 | live |
+| 2026-11-12 | `8k_tender_offer` | 0 |  |  |  |  | $8.27 | $8.24 |  | -0.4% | -2.3% |  | 0 | live |
 | 2026-11-18 | `8k_merger_agreement` | 0 |  |  | $7.0M | $8.24 |  | $8.24 |  |  |  |  |  | pending |
 | 2026-11-18 | `delisting` | 0 |  |  | $7.0M | $8.24 |  | $8.24 |  |  |  |  |  | pending |
 | 2026-11-18 | `tender_third_party` | 0 |  |  | $7.0M | $8.24 |  | $8.24 |  |  |  |  |  | pending |

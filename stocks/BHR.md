@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $1.70 (2026-12-21, ledger)
-- **Since first found:** **+22.3%** (found 2026-10-26 via `8k_spin_off` at $1.39). From the next open $1.40: +21.4% vs IWM -3.7% = **+25.2 pts** vs IWM; direction 0, tracked only (55 days)
+- **Latest price:** $1.77 (2026-12-22, ledger)
+- **Since first found:** **+27.3%** (found 2026-10-26 via `8k_spin_off` at $1.39). From the next open $1.40: +26.4% vs IWM -4.4% = **+30.8 pts** vs IWM; direction 0, tracked only (56 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 21 Dec 2026: BHR: annual meeting, proxy fight (Brancous slate of five); three executives bought shares 1 Dec
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md)**: Calendar: BHR: annual meeting, proxy fight (Brancous slate of five); three executives bought shares 1 Dec ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1574085/000110465926137336/0001104659-26-137336-index.htm))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic review, spin-off" (strategic review / alternatives) (5d before -9.9%, found day -7.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/tm2631833d1_ex99-2.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1574085/000110465926134466/0001104659-26-134466-index.htm))
@@ -34,8 +34,8 @@ Every [ledger](../ledger/LEDGER.md) row for BHR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `8k_spin_off` | 0 | -1.4% | -1.4% | $1.1M | $1.39 | $1.40 | $1.70 | +22.3% | +21.4% | -3.7% |  | 55 | live |
-| 2026-11-05 | `8k_lock_up` | 0 | +21.1% | -4.3% | $1.1M | $1.54 | $1.55 | $1.70 | +10.4% | +9.7% | -1.6% |  | 45 | live |
-| 2026-11-10 | `8k_strategic_review` | +1 | +12.6% | +1.2% | $974k | $1.63 | $1.65 | $1.70 | +4.3% | +3.0% | -5.4% | +8.5% | 40 | live |
-| 2026-12-02 | `insider_cluster` | 0 | +21.1% | +12.2% | $979k | $1.93 | $1.91 | $1.70 | -11.9% | -11.0% | -2.6% |  | 18 | live |
-| 2026-12-14 | `8k_strategic_review` | +1 | -9.9% | -7.5% | $1.9M | $1.60 | $1.67 | $1.70 | +6.2% | +1.8% | +2.5% | -0.7% | 6 | live |
+| 2026-10-26 | `8k_spin_off` | 0 | -1.4% | -1.4% | $1.1M | $1.39 | $1.40 | $1.77 | +27.3% | +26.4% | -4.4% |  | 56 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | +21.1% | -4.3% | $1.1M | $1.54 | $1.55 | $1.77 | +14.9% | +14.2% | -2.3% |  | 46 | live |
+| 2026-11-10 | `8k_strategic_review` | +1 | +12.6% | +1.2% | $974k | $1.63 | $1.65 | $1.77 | +8.6% | +7.3% | -6.1% | +13.4% | 41 | live |
+| 2026-12-02 | `insider_cluster` | 0 | +21.1% | +12.2% | $979k | $1.93 | $1.91 | $1.77 | -8.3% | -7.3% | -3.3% |  | 19 | live |
+| 2026-12-14 | `8k_strategic_review` | +1 | -9.9% | -7.5% | $1.9M | $1.60 | $1.67 | $1.77 | +10.6% | +6.0% | +1.8% | +4.2% | 7 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_registered_direct` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $7.70 (2026-12-21, ledger)
-- **Since first found:** **+420.6%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +397.1% vs IWM -3.7% = **+400.8 pts** vs IWM; direction 0, tracked only (55 days)
+- **Latest price:** $7.41 (2026-12-22, ledger)
+- **Since first found:** **+400.7%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +378.1% vs IWM -4.4% = **+382.5 pts** vs IWM; direction 0, tracked only (56 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: NCT: EGM on a share consolidation
@@ -39,4 +39,4 @@ Every [ledger](../ledger/LEDGER.md) row for NCT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $7.70 | +420.6% | +397.1% | -3.7% |  | 55 | live |
+| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $7.41 | +400.7% | +378.1% | -4.4% |  | 56 | live |
