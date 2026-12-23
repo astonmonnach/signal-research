@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $2.91 (2026-12-22, ledger) · 1d -4.1%, 5d +5.2%, 20d +4.5% (market context, 2026-12-22)
-- **Since first found:** **-1.5%** (found 2026-12-19 via `13d_activist` at $2.96). From the next open $2.95: -1.2% vs IWM -0.7% = **-0.5 pts** vs IWM; direction 0, tracked only (1 days)
-- **Peers / sympathy:** no flag (self 5d +5.2% vs peer median -3.8%). Peer groups: SIC 2670 (4) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Latest price:** $2.97 (2026-12-23, ledger) · 1d -0.7%, 5d +9.0%, 20d +8.2% (market context, 2026-12-23)
+- **Since first found:** **+0.3%** (found 2026-12-19 via `13d_activist` at $2.96). From the next open $2.95: +0.7% vs IWM -0.5% = **+1.1 pts** vs IWM; direction 0, tracked only (2 days)
+- **Peers / sympathy:** solo_move: PACK +9.0% 5d vs peer median -4.4%; peers didn't move with it. Peer groups: SIC 2670 (4) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 31 Mar 2027: PACK: T042 deadline - JS Capital (41.0%) proposal or more buying, else close
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `4` 17 Dec, `SCHEDULE 13D/A` 17 Dec; +36 older (Mar – Nov 2026) first picked up
 - **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage: **PACK** 13D/A (17 Dec): JS Capital (Jonathan Soros) bought 4,630,292 shares at $3.75 from a private institutional holder on 15 Dec, 35% over the… ([triage](../watch/digests/2026-12-19-triage.md)) · Logged as `13d_activist` (direction 0): JS Capital (Soros) bought 4,630,292 shares at $3.75 privately on 15 Dec (35% over the $2.78 close, arith), now 41.0%; observer seat only; no plan in Item 4; tracked T042; source: daily research 19 Dec (research/daily/2026-12-19.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sat 19 Dec 2026 (3. PACK: Soros paid 35% over the market for a block, and the market shrugged) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1712463/000215286626000001/0002152866-26-000001-index.htm))
 
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for PACK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-19 | `13d_activist` | 0 | +3.2% | +2.8% | $1.6M | $2.96 | $2.95 | $2.91 | -1.5% | -1.2% | -0.7% |  | 1 | live |
+| 2026-12-19 | `13d_activist` | 0 | +3.2% | +2.8% | $1.6M | $2.96 | $2.95 | $2.97 | +0.3% | +0.7% | -0.5% |  | 2 | live |

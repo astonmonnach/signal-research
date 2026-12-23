@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_atm` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $3.06 (2026-12-22, ledger) · 1d -4.9%, 5d -13.5%, 20d +4.4% (market context, 2026-12-22)
-- **Since first found:** **-9.1%** (found 2026-12-10 via `registration_effective` at $3.36). From the next open $3.32: -8.0% vs IWM +0.7% = **-8.7 pts** vs IWM; direction -1 → excess +8.7% (11 days)
+- **Latest price:** $3.09 (2026-12-23, ledger) · 1d -4.6%, 5d -13.2%, 20d +4.8% (market context, 2026-12-23)
+- **Since first found:** **-8.0%** (found 2026-12-10 via `registration_effective` at $3.36). From the next open $3.32: -6.9% vs IWM +0.9% = **-7.8 pts** vs IWM; direction -1 → excess +7.8% (12 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: FISN -13.5% 5d vs peer median +4.6%; peers didn't move with it. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: FISN -13.2% 5d vs peer median +5.1%; peers didn't move with it | missed_peer_move: peer median +5.1% 5d vs FISN -13.2%; peers moved, it didn't. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-23)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `424B3` ×2 18 Dec, `424B5` 18 Dec, `8-K` 18 Dec; +32 older (Jun – Dec 2026) first picked up
 - **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage: **FISN** 424B5 (18 Dec): $100M R.F. Lafferty ATM on top of going-concern doubt and a live resale of up to 51.5M shares. Note section 2. ([triage](../watch/digests/2026-12-19-triage.md)) · Logged as `setup_supply_atm` (direction -1): $100M R.F. Lafferty ATM (424B5 18 Dec, about 42% more shares at $3.94, arith) plus going-concern doubt and a live resale of up to 51.5M; passes every public-AVOID test; public DOWN call asked; source: daily research 19 Dec (research/daily/2026-12-19.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sat 19 Dec 2026 (2. FISN: a $100M share-sale programme on top of going-concern doubt) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1918102/000110465926138893/0001104659-26-138893-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **FISN:** the $300M shelf went effective with no ATM yet, and the stock rose 52% on 11 Dec with no filing to explain it. Re-read on any 424B5. ([triage](../watch/digests/2026-12-13-triage.md)) · Research: Research: Sun 13 Dec 2026 (- **ATRA, JSPR, PROK, CODX, FISN:** register updates; see the triage.) ([note](../research/daily/2026-12-13.md))
@@ -35,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for FISN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `registration_effective` | -1 | +1.0% | -14.1% | $2.3M | $3.36 | $3.32 | $3.06 | -9.1% | -8.0% | +0.7% | +8.7% | 11 | live |
-| 2026-12-19 | `setup_supply_atm` | -1 | +14.6% | -1.3% | $4.0M | $3.80 | $3.73 | $3.06 | -19.6% | -18.1% | -0.7% | +17.4% | 1 | live |
+| 2026-12-10 | `registration_effective` | -1 | +1.0% | -14.1% | $2.3M | $3.36 | $3.32 | $3.09 | -8.0% | -6.9% | +0.9% | +7.8% | 12 | live |
+| 2026-12-19 | `setup_supply_atm` | -1 | +14.6% | -1.3% | $4.0M | $3.80 | $3.73 | $3.09 | -18.7% | -17.2% | -0.5% | +16.7% | 2 | live |

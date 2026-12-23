@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $26.70 (2026-12-22, ledger)
-- **Since first found:** **-21.8%** (found 2026-11-05 via `8k_merger_agreement` at $34.14). From the next open $26.75: -0.2% vs IWM -2.3% = **+2.1 pts** vs IWM; direction 0, tracked only (46 days)
+- **Latest price:** $27.77 (2026-12-23, ledger)
+- **Since first found:** **-18.7%** (found 2026-11-05 via `8k_merger_agreement` at $34.14). From the next open $26.75: +3.8% vs IWM -2.1% = **+5.9 pts** vs IWM; direction 0, tracked only (47 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for FIVN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `8k_merger_agreement` | 0 | -3.4% | -6.1% | $54.3M | $34.14 | $26.75 | $26.70 | -21.8% | -0.2% | -2.3% |  | 46 | live |
-| 2026-12-08 | `insider_buy` | 0 | +13.9% | +5.8% | $46.3M | $27.59 | $27.35 | $26.70 | -3.2% | -2.4% | -1.8% |  | 13 | live |
+| 2026-11-05 | `8k_merger_agreement` | 0 | -3.4% | -6.1% | $54.3M | $34.14 | $26.75 | $27.77 | -18.7% | +3.8% | -2.1% |  | 47 | live |
+| 2026-12-08 | `insider_buy` | 0 | +13.9% | +5.8% | $46.3M | $27.59 | $27.35 | $27.77 | +0.7% | +1.5% | -1.6% |  | 14 | live |

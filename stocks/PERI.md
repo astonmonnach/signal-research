@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md)); `merger_arb` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $11.13 (2026-12-22, ledger)
-- **Since first found:** **-1.1%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: -0.7% vs IWM -2.2% = **+1.5 pts** vs IWM; direction 0, tracked only (25 days)
+- **Latest price:** $11.14 (2026-12-23, ledger)
+- **Since first found:** **-1.1%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: -0.6% vs IWM -2.0% = **+1.4 pts** vs IWM; direction 0, tracked only (26 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -20,6 +20,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm))
 - **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **PERI (reader A):** the go-shop produced a non-binding rival cash bid. The board named it an Excluded Party. ([triage](../watch/digests/2026-12-15-triage.md)) · Logged as `merger_arb` (direction 0): Go-shop produced a non-binding rival cash bid (Excluded Party) over Affle's $11.70; $11.68; vote 31 Dec; note; source: daily research 15 Dec (research/daily/2026-12-15.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 15 Dec 2026 (- **PERI:** a rival bidder emerged in the go-shop; Affle's $11.70 is the floor. Vote 31 Dec.) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1338940/000117891326005668/exhibit_99-1.htm))
 - **[2026-12-11](../scans/2026-12-11.md)**: Calendar: PERI: go-shop ends (40 days from 1 Nov; arith); Affle $11.70 cash, tracked ([calendar](../calendar/catalyst-dates.ics))
@@ -35,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for PERI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.13 | -1.1% | -0.7% | -2.2% |  | 25 | live |
-| 2026-12-15 | `merger_arb` | 0 | +3.3% | -0.1% | $11.0M | $11.67 | $11.67 | $11.13 | -4.6% | -4.6% | +3.3% |  | 6 | live |
+| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.14 | -1.1% | -0.6% | -2.0% |  | 26 | live |
+| 2026-12-15 | `merger_arb` | 0 | +3.3% | -0.1% | $11.0M | $11.67 | $11.67 | $11.14 | -4.5% | -4.5% | +3.5% |  | 7 | live |

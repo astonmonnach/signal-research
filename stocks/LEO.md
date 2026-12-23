@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $5.59 (2026-12-22, ledger)
-- **Since first found:** **-5.7%** (found 2026-10-27 via `holder_buying` at $5.92). From the next open $5.92: -5.7% vs IWM -5.2% = **-0.5 pts** vs IWM; direction 0, tracked only (55 days)
+- **Latest price:** $5.53 (2026-12-23, ledger)
+- **Since first found:** **-6.5%** (found 2026-10-27 via `holder_buying` at $5.92). From the next open $5.92: -6.5% vs IWM -5.0% = **-1.5 pts** vs IWM; direction 0, tracked only (56 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000568/0001510281-26-000568-index.htm))
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000562/0001510281-26-000562-index.htm))
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000557/0001510281-26-000557-index.htm))
 - **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000552/0001510281-26-000552-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/818972/000151028126000547/0001510281-26-000547-index.htm))
@@ -47,4 +49,4 @@ Every [ledger](../ledger/LEDGER.md) row for LEO ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `holder_buying` | 0 | +3.0% | +1.4% | $1.8M | $5.92 | $5.92 | $5.59 | -5.7% | -5.7% | -5.2% |  | 55 | live |
+| 2026-10-27 | `holder_buying` | 0 | +3.0% | +1.4% | $1.8M | $5.92 | $5.92 | $5.53 | -6.5% | -6.5% | -5.0% |  | 56 | live |

@@ -7,7 +7,7 @@ _Deep dive pending._
 
 - **Tracked because:** `8k_merger_agreement` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
 - **Latest price:** $26.47 (2026-12-21, ledger)
-- **Since first found:** **+22.0%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +26.1% vs IWM -2.3% = **+28.4 pts** vs IWM; direction 0, tracked only (34 days)
+- **Since first found:** **+22.0%** (found 2026-11-16 via `8k_merger_agreement` at $21.70). From the next open $21.00: +26.1% vs IWM -2.1% = **+28.2 pts** vs IWM; direction 0, tracked only (34 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -45,9 +45,9 @@ Every [ledger](../ledger/LEDGER.md) row for LAB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $26.47 | +22.0% | +26.1% | -2.3% |  | 34 | live |
-| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $26.47 | +24.0% | +20.1% | +0.9% | -19.1% | 31 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $26.47 | +20.1% | +20.1% | -2.2% |  | 24 | live |
-| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $26.47 | +19.7% | +20.5% | -3.5% |  | 19 | live |
-| 2026-12-08 | `8k_merger_agreement` | 0 | -12.5% | +7.2% | $1.5M | $21.68 | $22.76 | $26.47 | +22.1% | +16.3% | -1.8% |  | 12 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | +47.5% | -10.4% | $1.9M | $26.52 | $26.01 | $26.47 | -0.2% | +1.8% | +0.7% |  | 10 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.9% | -12.7% | $532k | $21.70 | $21.00 | $26.47 | +22.0% | +26.1% | -2.1% |  | 34 | live |
+| 2026-11-19 | `8k_reverse_split` | -1 | -10.9% | +7.0% | $628k | $21.35 | $22.05 | $26.47 | +24.0% | +20.1% | +1.1% | -18.9% | 31 | live |
+| 2026-11-25 | `8k_merger_agreement` | 0 | +18.5% | -1.6% | $826k | $22.05 | $22.05 | $26.47 | +20.1% | +20.1% | -2.0% |  | 24 | live |
+| 2026-12-01 | `8k_merger_agreement` | 0 | +4.9% | -4.4% | $936k | $22.11 | $21.97 | $26.47 | +19.7% | +20.5% | -3.3% |  | 19 | live |
+| 2026-12-08 | `8k_merger_agreement` | 0 | -12.5% | +7.2% | $1.5M | $21.68 | $22.76 | $26.47 | +22.1% | +16.3% | -1.6% |  | 12 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | +47.5% | -10.4% | $1.9M | $26.52 | $26.01 | $26.47 | -0.2% | +1.8% | +0.9% |  | 10 | live |

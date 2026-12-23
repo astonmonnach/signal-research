@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $1.87 (2026-12-22, ledger)
-- **Since first found:** **-8.1%** (found 2026-11-26 via `insider_cluster` at $2.03). From the next open $2.11: -11.6% vs IWM -2.2% = **-9.4 pts** vs IWM; direction 0, tracked only (25 days)
+- **Latest price:** $1.84 (2026-12-23, ledger)
+- **Since first found:** **-9.6%** (found 2026-11-26 via `insider_cluster` at $2.03). From the next open $2.11: -13.0% vs IWM -2.0% = **-11.0 pts** vs IWM; direction 0, tracked only (26 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1530804/000114036126048942/0001140361-26-048942-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#new-setups)**: Logged as `insider_cluster` (direction 0): 5 insiders about $299k around creditor restructuring reports; net debt about $3.1B vs about $330M market value; tracked (distress); source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (- **TROX:** five insiders, about $299k, around reports that creditors hired restructuring lawyers; net debt…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1530804/000114036126045598/0001140361-26-045598-index.htm))
 - **[2026-11-23](../scans/2026-11-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1530804/000114036126045172/0001140361-26-045172-index.htm))
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for TROX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `insider_cluster` | 0 | -1.6% | +7.4% | $12.5M | $2.03 | $2.11 | $1.87 | -8.1% | -11.6% | -2.2% |  | 25 | live |
+| 2026-11-26 | `insider_cluster` | 0 | -1.6% | +7.4% | $12.5M | $2.03 | $2.11 | $1.84 | -9.6% | -13.0% | -2.0% |  | 26 | live |

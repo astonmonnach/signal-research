@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $5.52 (2026-12-22, ledger)
-- **Since first found:** **+7.0%** (found 2026-12-13 via `insider_cluster` at $5.16). From the next open $5.27: +4.7% vs IWM +0.3% = **+4.5 pts** vs IWM; direction 0, tracked only (8 days)
+- **Latest price:** $5.82 (2026-12-23, ledger)
+- **Since first found:** **+12.7%** (found 2026-12-13 via `insider_cluster` at $5.16). From the next open $5.27: +10.3% vs IWM +0.5% = **+9.9 pts** vs IWM; direction 0, tracked only (9 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1334933/000143774926040376/0001437749-26-040376-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#press-releases)**: Press: Uranium Energy Corp Reports First Quarter Fiscal 2027 Results (PR Newswire, published Thu 10 Dec) ([release](https://www.prnewswire.com/news-releases/uranium-energy-corp-reports-first-quarter-fiscal-2027-results-302962662.html)) · Logged as `insider_cluster` (direction 0): Three officers bought $252k on 11 Dec (arith); TF1 fails (74.4% below the high); 10-Q has an ATM; note (linked to UROY T032); source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (- **UEC:** three officers bought after the 10-Q, but there is an ATM. Linked to UROY.) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1334933/000143774926039456/0001437749-26-039456-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md)**: Research: Research: Wed 9 Dec 2026 (- **Linked names:** UROY -> UEC (Uranium Energy, 13D holder).) ([note](../research/daily/2026-12-09.md))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for UEC ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `insider_cluster` | 0 | -21.6% | +2.2% | $71.2M | $5.16 | $5.27 | $5.52 | +7.0% | +4.7% | +0.3% |  | 8 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -21.6% | +2.2% | $71.2M | $5.16 | $5.27 | $5.82 | +12.7% | +10.3% | +0.5% |  | 9 | live |

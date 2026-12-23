@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $3.19 (2026-12-22, ledger) · 1d -1.1%, 5d +5.8%, 20d -1.4% (market context, 2026-12-22)
-- **Since first found:** **-20.7%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -18.3% vs IWM -5.2% = **-13.2 pts** vs IWM; direction +1 → excess -13.2% (83 days)
+- **Latest price:** $3.14 (2026-12-23, ledger) · 1d -2.5%, 5d +4.3%, 20d -2.8% (market context, 2026-12-23)
+- **Since first found:** **-22.1%** (found 2026-09-29 via `activist_13d` at $4.03). From the next open $3.91: -19.7% vs IWM -5.0% = **-14.7 pts** vs IWM; direction +1 → excess -14.7% (84 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: BRSP +5.8% 5d vs peer median +2.4%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** no flag (self 5d +4.3% vs peer median +3.2%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` 21 Dec
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1717547/000092189526003355/0000921895-26-003355-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` 3 Dec, `DEFA14A` 3 Dec; +35 older (Mar – Nov 2026) first picked up
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: LOMA, XRN, CLBT, BRSP, FPI: see research/daily/2026-12-08.md. ([triage](../watch/digests/2026-12-08-triage.md)) · Logged as `activist_13d` (direction 0): Cottonwood 9.0% nominates five directors; dividend cut 37.5%; TF1 fail (under $5); tracked, no call; source: daily research 8 Dec (research/daily/2026-12-08.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 8 Dec 2026 (3. BRSP: a proxy fight for the whole board after a dividend cut) ([note](../research/daily/2026-12-08.md))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1717547/000092189526003299/0000921895-26-003299-index.htm))
@@ -30,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for BRSP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.19 | -20.7% | -18.3% | -5.2% | -13.2% | 83 | live |
-| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.5% | $7.0M | $3.30 | $3.31 | $3.19 | -3.2% | -3.5% | -1.8% |  | 13 | live |
+| 2026-09-29 | `activist_13d` | +1 | -2.9% | -0.7% | $7.5M | $4.03 | $3.91 | $3.14 | -22.1% | -19.7% | -5.0% | -14.7% | 84 | live |
+| 2026-12-08 | `activist_13d` | 0 | -2.7% | +2.5% | $7.0M | $3.30 | $3.31 | $3.14 | -4.8% | -5.1% | -1.6% |  | 14 | live |

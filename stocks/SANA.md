@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $2.71 (2026-12-22, ledger)
-- **Since first found:** **+2.9%** (found 2026-10-28 via `linked_peer` at $2.63). From the next open $2.65: +1.9% vs IWM -5.9% = **+7.8 pts** vs IWM; direction 0, tracked only (54 days)
+- **Latest price:** $2.54 (2026-12-23, ledger)
+- **Since first found:** **-3.3%** (found 2026-10-28 via `linked_peer` at $2.63). From the next open $2.65: -4.2% vs IWM -5.7% = **+1.5 pts** vs IWM; direction 0, tracked only (55 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,7 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/21/3425119/0/en/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation.html))
+- **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: Sana Biotechnology Announces FDA Clearance of Investigational New Drug Application for SC451, a Hypoimmune… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/21/3425119/0/en/sana-biotechnology-announces-fda-clearance-of-investigational-new-drug-application-for-sc451-a-hypoimmune-pancreatic-islet-cell-therapy-activation-of-first-clinical-site-initiation.html)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1770121/000119312526505312/0001193125-26-505312-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **Linked names:** ARTV -> RA Capital, holder and PIPE lead. ARTV -> Pinnacle Medicines (unlisted). ARTV ->…) ([note](../research/daily/2026-12-13.md))
 - **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1770121/000119312526449836/sana-20260930.htm))
 - **[2026-10-28](../scans/2026-10-28.md#new-setups)**: Logged as `linked_peer` (direction 0): ARTV named competitor (10-K) -- ARTV stopped AlloNK on 27 Oct; fludarabine read-across (inference); source: daily research 28 Oct (research/daily/2026-10-28.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 28 Oct 2026 (- **Linked names:** ALLO, CABA, FATE, IBRX, KYTX, NKTX, SANA (named competitors in the 10-K) and LYCA (ARTV…) ([note](../research/daily/2026-10-28.md))
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for SANA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | +4.7% | +6.5% | $8.4M | $2.63 | $2.65 | $2.71 | +2.9% | +1.9% | -5.9% |  | 54 | live |
+| 2026-10-28 | `linked_peer` | 0 | +4.7% | +6.5% | $8.4M | $2.63 | $2.65 | $2.54 | -3.3% | -4.2% | -5.7% |  | 55 | live |

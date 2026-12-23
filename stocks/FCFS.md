@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $174.81 (2026-12-22, ledger) · 1d -1.7%, 5d -0.1%, 20d +2.1% (market context, 2026-12-22)
-- **Since first found:** **-0.9%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: -0.8% vs IWM -1.8% = **+1.0 pts** vs IWM; direction 0, tracked only (13 days)
-- **Peers / sympathy:** no flag (self 5d -0.1% vs peer median +1.2%). Peer groups: SIC 5900 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Latest price:** $176.30 (2026-12-23, ledger) · 1d -0.9%, 5d +0.6%, 20d +2.8% (market context, 2026-12-23)
+- **Since first found:** **-0.0%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: +0.1% vs IWM -1.6% = **+1.7 pts** vs IWM; direction 0, tracked only (14 days)
+- **Peers / sympathy:** no flag (self 5d +0.6% vs peer median +3.4%). Peer groups: SIC 5900 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `4` 22 Dec
 - **[2026-12-14](../scans/2026-12-14.md)**: Research: Research: Mon 14 Dec 2026 (- **Linked names:** RFX -> FCFS (buyer).) ([note](../research/daily/2026-12-14.md))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `8-K` 8 Dec; +38 older (Apr – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **FCFS / Ramsdens (RFX)**: long-stop moved to 31 May 2027, completion now "Spring 2027", CMA Phase 1 deadline 22 Dec. See the note. ([triage](../watch/digests/2026-12-09-triage.md)) · Research: Research: Wed 9 Dec 2026 (- **Verdict:** **tracked merger arb, no call. Trigger T031:** the CMA's Phase 1 decision by 22 Dec, read from…) ([note](../research/daily/2026-12-09.md))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for FCFS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $174.81 | -0.9% | -0.8% | -1.8% |  | 13 | live |
+| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $176.30 | -0.0% | +0.1% | -1.6% |  | 14 | live |

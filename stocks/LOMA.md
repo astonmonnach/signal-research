@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_buy` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $9.75 (2026-12-22, ledger) · 1d -2.0%, 5d +3.5%, 20d +17.3% (market context, 2026-12-22)
-- **Since first found:** **+3.2%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: +3.1% vs IWM -1.8% = **+4.8 pts** vs IWM; direction 0, tracked only (13 days)
-- **Peers / sympathy:** no flag (self 5d +3.5% vs peer median +2.4%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Latest price:** $9.77 (2026-12-23, ledger) · 1d -2.4%, 5d +3.1%, 20d +16.8% (market context, 2026-12-23)
+- **Since first found:** **+3.4%** (found 2026-12-08 via `insider_buy` at $9.45). From the next open $9.46: +3.3% vs IWM -1.6% = **+4.8 pts** vs IWM; direction 0, tracked only (14 days)
+- **Peers / sympathy:** no flag (self 5d +3.1% vs peer median +2.8%). Peer groups: SIC 3241 (5) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `6-K` 21 Dec
 - **[2026-12-14](../scans/2026-12-14.md#watchlist-filings)**: Filings: `6-K` 14 Dec · Research: Research: Mon 14 Dec 2026 (- **LOMA:** the company bought 142,968 of its ADRs last week. T029 not fired.) ([note](../research/daily/2026-12-14.md))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `6-K` 9 Dec
 - **[2026-12-09](../scans/2026-12-09.md#watchlist-filings)**: Filings: `6-K` 7 Dec, `4` 4 Dec; +24 older (Mar – Nov 2026) first picked up
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for LOMA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_buy` | 0 | +7.9% | -0.9% | $4.1M | $9.45 | $9.46 | $9.75 | +3.2% | +3.1% | -1.8% |  | 13 | live |
+| 2026-12-08 | `insider_buy` | 0 | +7.9% | -0.9% | $4.1M | $9.45 | $9.46 | $9.77 | +3.4% | +3.3% | -1.6% |  | 14 | live |

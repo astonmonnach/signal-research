@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `takeover_proposal` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $4.80 (2026-12-22, ledger) · 1d +1.5%, 5d +1.3%, 20d +8.3% (market context, 2026-12-22)
-- **Since first found:** **-0.4%** (found 2026-10-13 via `8k_strategic_review` at $4.82). From the next open $4.79: +0.2% vs IWM -2.8% = **+3.0 pts** vs IWM; direction +1 → excess +3.0% (69 days)
+- **Latest price:** $4.79 (2026-12-23, ledger) · 1d +1.2%, 5d +0.9%, 20d +8.0% (market context, 2026-12-23)
+- **Since first found:** **-0.6%** (found 2026-10-13 via `8k_strategic_review` at $4.82). From the next open $4.79: +0.0% vs IWM -2.6% = **+2.6 pts** vs IWM; direction +1 → excess +2.6% (70 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +1.3% vs peer median +2.0%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** no flag (self 5d +0.9% vs peer median +2.9%). Peer groups: SIC 7990 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` 22 Dec
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1802156/000092189526003367/0000921895-26-003367-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Triggers:** T019 SEER fired; T017 NPB and T020 XPOF expired with nothing found. T016 ULBI: offer expires…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-21](../scans/2026-11-21.md)**: Research: Research: Sat 21 Nov 2026 (- T017 NPB, T019 SEER and T020 XPOF: deadlines 30 Nov.) ([note](../research/daily/2026-11-21.md))
 - **[2026-11-17](../scans/2026-11-17.md#watchlist-filings)**: Filings: `4` 16 Nov, `SCHEDULE 13G` 13 Nov
@@ -40,7 +42,7 @@ Every [ledger](../ledger/LEDGER.md) row for XPOF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `8k_strategic_review` | +1 | +3.7% | +0.2% | $4.0M | $4.82 | $4.79 | $4.80 | -0.4% | +0.2% | -2.8% | +3.0% | 69 | live |
-| 2026-10-21 | `activist_13d` | 0 | -8.9% | -2.3% | $4.1M | $4.29 | $4.29 | $4.80 | +11.9% | +11.9% | -3.3% |  | 61 | live |
-| 2026-11-01 | `takeover_proposal` | 0 | -11.0% | +19.3% | $3.8M | $4.46 | $4.70 | $4.80 | +7.6% | +2.1% | -5.7% |  | 50 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | +13.0% | -2.4% | $3.5M | $4.42 | $4.09 | $4.80 | +8.6% | +17.4% | -2.3% | +19.6% | 46 | live |
+| 2026-10-13 | `8k_strategic_review` | +1 | +3.7% | +0.2% | $4.0M | $4.82 | $4.79 | $4.79 | -0.6% | +0.0% | -2.6% | +2.6% | 70 | live |
+| 2026-10-21 | `activist_13d` | 0 | -8.9% | -2.3% | $4.1M | $4.29 | $4.29 | $4.79 | +11.7% | +11.7% | -3.1% |  | 62 | live |
+| 2026-11-01 | `takeover_proposal` | 0 | -11.0% | +19.3% | $3.8M | $4.46 | $4.70 | $4.79 | +7.4% | +1.9% | -5.5% |  | 51 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | +13.0% | -2.4% | $3.5M | $4.42 | $4.09 | $4.79 | +8.4% | +17.1% | -2.1% | +19.2% | 47 | live |

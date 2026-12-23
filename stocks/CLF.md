@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $12.52 (2026-12-22, ledger)
-- **Since first found:** **+2.7%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: -2.8% vs IWM -6.6% = **+3.8 pts** vs IWM; direction 0, tracked only (77 days)
+- **Latest price:** $13.56 (2026-12-23, ledger)
+- **Since first found:** **+11.1%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: +5.2% vs IWM -6.4% = **+11.6 pts** vs IWM; direction 0, tracked only (78 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-22](../scans/2026-12-22.md#press-releases)**: Press: Cleveland-Cliffs Announces Full Ratification of New United Steelworkers Labor Agreements (Business Wire) ([release](http://www.businesswire.com/news/home/20261222097595/en/Cleveland-Cliffs-Announces-Full-Ratification-of-New-United-Steelworkers-Labor-Agreements/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: Cleveland-Cliffs Announces Amendment and Extension of Asset-Based Lending Credit Facility (Business Wire) ([release](http://www.businesswire.com/news/home/20261217929198/en/Cleveland-Cliffs-Announces-Amendment-and-Extension-of-Asset-Based-Lending-Credit-Facility/?feedref=JjAwJuNHiystnCoBq_hl-eAh7yh3ccNzLJZaxyWkP0mljpP0CpzuEOW8PSMzp0v37dI9_69nqXXndEkzoNy31peBvhKXN8xoKDPrCnMXhC58cMd5Jhr97vTYoLZQbGkSHGnYFEfW-VLubTIB9HxyrA==))
 - **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/764065/000076406526000127/0000764065-26-000127-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **CLF** (10 Dec, $1,112,870 and $1,104,040): the Chair/CEO, President/CFO and an EVP bought $2.32M together on 10 Dec. Over $2B. ([triage](../watch/digests/2026-12-13-triage.md)) · Logged as `insider_cluster` (direction 0): Chair/CEO, President/CFO and an EVP bought $2.32M on 10 Dec (arith); over $2B; TF1 fails; note; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv))
@@ -37,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for CLF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $12.52 | +2.7% | -2.8% | -6.6% |  | 77 | live |
-| 2026-12-13 | `insider_cluster` | 0 | -5.3% | -3.9% | $183.4M | $10.42 | $10.38 | $12.52 | +20.2% | +20.7% | +0.3% |  | 8 | live |
+| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $13.56 | +11.1% | +5.2% | -6.4% |  | 78 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -5.3% | -3.9% | $183.4M | $10.42 | $10.38 | $13.56 | +30.1% | +30.6% | +0.5% |  | 9 | live |

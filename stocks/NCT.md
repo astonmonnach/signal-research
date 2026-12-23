@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_registered_direct` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $7.41 (2026-12-22, ledger)
-- **Since first found:** **+400.7%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +378.1% vs IWM -4.4% = **+382.5 pts** vs IWM; direction 0, tracked only (56 days)
+- **Latest price:** $8.47 (2026-12-23, ledger)
+- **Since first found:** **+472.3%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +446.4% vs IWM -4.2% = **+450.7 pts** vs IWM; direction 0, tracked only (57 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 29 Dec 2026: NCT: EGM on a share consolidation
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (`UPLOAD`) ([filing](https://www.sec.gov/Archives/edgar/data/2018529/000000000026005339/0000000000-26-005339-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md)**: Research: Daily gainers, second read at 42 sessions: what happened next (checked 13 Dec 2026) (- **409 clean rows.** 11 left out: no Yahoo bar on the day or before it (CRMT twice, KPTI, ADIL, MERC, TGHL…) ([note](../research/movers/outcomes-2026-12-13.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/2018529/000121390026124938/ea031346601ex99-2.htm))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/2018529/000121390026124459/ea031347201ex99-1.htm)) · Research: Research: Fri 27 Nov 2026 (- **Closed this week, all DOWN calls and all right (X timing):** DFNS -66%, NCT -56%, TMCR -25%, OSTX -27%…) ([note](../research/daily/2026-11-27.md))
@@ -39,4 +40,4 @@ Every [ledger](../ledger/LEDGER.md) row for NCT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $7.41 | +400.7% | +378.1% | -4.4% |  | 56 | live |
+| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $8.47 | +472.3% | +446.4% | -4.2% |  | 57 | live |

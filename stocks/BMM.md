@@ -6,17 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `strategic_placement` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $2.23 (2026-12-22, ledger) · 1d +1.6%, 5d +1.4%, 20d -17.8% (market context, 2026-12-22)
-- **Since first found:** **-48.1%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -48.5% vs IWM -4.0% = **-44.5 pts** vs IWM; direction 0, tracked only (62 days)
-- **Peers / sympathy:** missed_peer_move: peer median +6.2% 5d vs BMM +1.4%; peers moved, it didn't. Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-22)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 22 Dec 2026: BMM: C$30M bought-deal placement at $3.00 expected to close (supply)
+- **Latest price:** $2.35 (2026-12-23, ledger) · 1d +5.0%, 5d +4.7%, 20d -15.0% (market context, 2026-12-23)
+- **Since first found:** **-45.4%** (found 2026-10-20 via `strategic_placement` at $4.30). From the next open $4.33: -45.7% vs IWM -3.8% = **-41.9 pts** vs IWM; direction 0, tracked only (63 days)
+- **Peers / sympathy:** no flag (self 5d +4.7% vs peer median +7.1%). Peer groups: SIC 1000 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `6-K` 22 Dec
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1732379/000155485526002527/ex991_1.htm)) · Calendar: BMM: C$30M bought-deal placement at $3.00 expected to close (supply) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **BMM (reader A, watchlist):** C$30M bought deal at $3.00 closes about 22 Dec. One-off supply. New register row. ([triage](../watch/digests/2026-12-16-triage.md)) · Research: Research: Wed 16 Dec 2026 (- **Watchlist:** KNOP's board letter for the 29 Dec vote; ACB's third proxy adviser for the 21 Dec deadline…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **BMM (watchlist):** C$30M bought deal at $3.00, closing about 22 Dec. Supply. ([triage](../watch/digests/2026-12-15-triage.md)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1732379/000155485526002493/ex991_1.htm)) · Filings: `6-K` 15 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `6-K` 3 Dec
@@ -50,4 +51,4 @@ Every [ledger](../ledger/LEDGER.md) row for BMM ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.23 | -48.1% | -48.5% | -4.0% |  | 62 | live |
+| 2026-10-20 | `strategic_placement` | 0 | -10.8% | +0.2% | $1.2M | $4.30 | $4.33 | $2.35 | -45.4% | -45.7% | -3.8% |  | 63 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md))
-- **Latest price:** $3.16 (2026-12-22, ledger)
-- **Since first found:** **+1.1%** (found 2026-11-23 via `8k_merger_agreement` at $3.13). From the next open $3.15: +0.5% vs IWM +0.7% = **-0.2 pts** vs IWM; direction 0, tracked only (28 days)
+- **Latest price:** $3.15 (2026-12-23, ledger)
+- **Since first found:** **+0.8%** (found 2026-11-23 via `8k_merger_agreement` at $3.13). From the next open $3.15: +0.2% vs IWM +0.8% = **-0.7 pts** vs IWM; direction 0, tracked only (29 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -32,7 +32,7 @@ Every [ledger](../ledger/LEDGER.md) row for RSSS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `8k_merger_agreement` | 0 | +7.0% | +45.6% | $1.7M | $3.13 | $3.15 | $3.16 | +1.1% | +0.5% | +0.7% |  | 28 | live |
-| 2026-11-24 | `8k_reverse_split` | -1 | +65.6% | +0.3% | $1.9M | $3.14 | $3.14 | $3.16 | +0.8% | +0.8% | +0.9% | +0.2% | 27 | live |
-| 2026-11-25 | `merger_arb` | 0 | +48.1% | +0.0% | $2.2M | $3.14 | $3.15 | $3.16 | +0.8% | +0.5% | -2.2% |  | 25 | live |
-| 2026-12-18 | `merger_vote` | 0 | +0.0% | +0.0% | $3.4M | $3.15 | $3.15 | $3.16 | +0.5% | +0.5% | -0.7% |  | 1 | live |
+| 2026-11-23 | `8k_merger_agreement` | 0 | +7.0% | +45.6% | $1.7M | $3.13 | $3.15 | $3.15 | +0.8% | +0.2% | +0.8% |  | 29 | live |
+| 2026-11-24 | `8k_reverse_split` | -1 | +65.6% | +0.3% | $1.9M | $3.14 | $3.14 | $3.15 | +0.5% | +0.5% | +1.1% | +0.7% | 28 | live |
+| 2026-11-25 | `merger_arb` | 0 | +48.1% | +0.0% | $2.2M | $3.14 | $3.15 | $3.15 | +0.5% | +0.2% | -2.0% |  | 26 | live |
+| 2026-12-18 | `merger_vote` | 0 | +0.0% | +0.0% | $3.4M | $3.15 | $3.15 | $3.15 | +0.2% | +0.2% | -0.5% |  | 2 | live |

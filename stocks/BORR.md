@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `event_incident` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `insider_cluster` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $4.99 (2026-12-22, ledger) · 1d -0.1%, 5d +13.8%, 20d +30.8% (market context, 2026-12-22)
-- **Since first found:** **+1.3%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: +0.3% vs IWM -4.4% = **+4.7 pts** vs IWM; direction 0, tracked only (70 days)
+- **Latest price:** $4.88 (2026-12-23, ledger) · 1d -2.0%, 5d +11.6%, 20d +28.4% (market context, 2026-12-23)
+- **Since first found:** **-1.0%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -2.0% vs IWM -4.2% = **+2.2 pts** vs IWM; direction 0, tracked only (71 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +13.8% vs peer median +12.9%). Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** no flag (self 5d +11.6% vs peer median +10.4%). Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `4` 22 Dec
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1715497/000162828026080780/0001628280-26-080780-index.htm))
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `4` ×2 18 Dec
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **PED:** Form 144. **BORR, CLBT:** routine 6-Ks. ([triage](../watch/digests/2026-12-16-triage.md)) · Press: Borr Drilling Limited - Appoints Rafael Andrade Chief Financial Officer (PR Newswire, published Tue 15 Dec) ([release](https://www.prnewswire.com/news-releases/borr-drilling-limited---appoints-rafael-andrade-chief-financial-officer-302968473.html)) · Filings: `6-K` 16 Dec
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **BORR** (11 Dec, $913,000): **a cashless option exercise** (M 550,000 at $1.66, S 379,525, P 550,000 at $1.66), not a buy. ([triage](../watch/digests/2026-12-13-triage.md)) · Filings: `4` ×2 11 Dec · Research: Research: Sun 13 Dec 2026 (- **Rule 2026-12-13, insider rows (OIG, BORR, GAME):**) ([note](../research/daily/2026-12-13.md))
@@ -52,7 +54,7 @@ Every [ledger](../ledger/LEDGER.md) row for BORR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.99 | +1.3% | +0.3% | -4.4% |  | 70 | live |
-| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.99 | +4.1% | -0.1% | -2.8% | +2.7% | 69 | live |
-| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.99 | +26.1% | +26.1% | -4.4% |  | 56 | live |
-| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.99 | +26.1% | +27.1% | +0.9% |  | 27 | live |
+| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.88 | -1.0% | -2.0% | -4.2% |  | 71 | live |
+| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.88 | +1.7% | -2.4% | -2.6% | +0.2% | 70 | live |
+| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.88 | +23.2% | +23.2% | -4.2% |  | 57 | live |
+| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.88 | +23.2% | +24.2% | +1.1% |  | 28 | live |

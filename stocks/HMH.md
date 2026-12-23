@@ -89,10 +89,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-29 (watchlist thread (X 29 Sep)); `supply_effective` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md)); `insider_buy` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $13.57 (2026-12-22, ledger) · 1d +4.1%, 5d +19.2%, 20d +21.5% (market context, 2026-12-22)
-- **Since first found:** **-29.6%** (found 2026-09-28 via `share_registration` at $19.28). From the next open $18.87: -28.1% vs IWM -5.2% = **-22.9 pts** vs IWM; direction -1 → excess +22.9% (84 days)
+- **Latest price:** $13.44 (2026-12-23, ledger) · 1d +2.1%, 5d +17.0%, 20d +19.2% (market context, 2026-12-23)
+- **Since first found:** **-30.3%** (found 2026-09-28 via `share_registration` at $19.28). From the next open $18.87: -28.8% vs IWM -5.0% = **-23.8 pts** vs IWM; direction -1 → excess +23.8% (85 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: HMH +19.2% 5d vs peer median +8.0%; peers didn't move with it. Peer groups: oilfield equipment (5), SIC 3533 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** solo_move: HMH +17.0% 5d vs peer median +7.8%; peers didn't move with it. Peer groups: oilfield equipment (5), SIC 3533 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -129,8 +129,8 @@ Every [ledger](../ledger/LEDGER.md) row for HMH ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `share_registration` | -1 | +1.6% | +0.6% | $3.7M | $19.28 | $18.87 | $13.57 | -29.6% | -28.1% | -5.2% | +22.9% | 84 | live |
-| 2026-09-29 | `idea_overhang` | -1 | +3.6% | -7.8% | $3.9M | $17.77 | $17.77 | $13.57 | -23.6% | -23.6% | -5.2% | +18.5% | 83 | live |
-| 2026-10-21 | `registration_effective` | -1 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $13.57 | -24.4% | -24.5% | -3.3% | +21.2% | 61 | live |
-| 2026-10-21 | `supply_effective` | 0 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $13.57 | -24.4% | -24.5% | -3.3% |  | 61 | live |
-| 2026-11-19 | `insider_buy` | 0 | -5.8% | +1.4% | $4.2M | $11.20 | $10.96 | $13.57 | +21.2% | +23.8% | +0.9% |  | 32 | live |
+| 2026-09-28 | `share_registration` | -1 | +1.6% | +0.6% | $3.7M | $19.28 | $18.87 | $13.44 | -30.3% | -28.8% | -5.0% | +23.8% | 85 | live |
+| 2026-09-29 | `idea_overhang` | -1 | +3.6% | -7.8% | $3.9M | $17.77 | $17.77 | $13.44 | -24.4% | -24.4% | -5.0% | +19.4% | 84 | live |
+| 2026-10-21 | `registration_effective` | -1 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $13.44 | -25.1% | -25.2% | -3.1% | +22.1% | 62 | live |
+| 2026-10-21 | `supply_effective` | 0 | -7.1% | +1.8% | $3.4M | $17.94 | $17.98 | $13.44 | -25.1% | -25.2% | -3.1% |  | 62 | live |
+| 2026-11-19 | `insider_buy` | 0 | -5.8% | +1.4% | $4.2M | $11.20 | $10.96 | $13.44 | +20.0% | +22.6% | +1.1% |  | 33 | live |

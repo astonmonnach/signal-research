@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $13.26 (2026-12-22, ledger)
-- **Since first found:** **-26.5%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -25.3% vs IWM -6.1% = **-19.2 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $13.41 (2026-12-23, ledger)
+- **Since first found:** **-25.6%** (found 2026-11-10 via `activist_13d` at $18.03). From the next open $17.76: -24.5% vs IWM -5.9% = **-18.6 pts** vs IWM; direction 0, tracked only (42 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000121390026131956/0001213900-26-131956-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Ethan Allen Continues Execution of 100-Day Plan Under New Leadership (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/16/3422692/31475/en/ethan-allen-continues-execution-of-100-day-plan-under-new-leadership.html))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039531/0001437749-26-039531-index.htm))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/896156/000143774926039265/0001437749-26-039265-index.htm))
@@ -30,4 +31,4 @@ Every [ledger](../ledger/LEDGER.md) row for ETD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $13.26 | -26.5% | -25.3% | -6.1% |  | 41 | live |
+| 2026-11-10 | `activist_13d` | 0 | -3.6% | -11.4% | $11.1M | $18.03 | $17.76 | $13.41 | -25.6% | -24.5% | -5.9% |  | 42 | live |

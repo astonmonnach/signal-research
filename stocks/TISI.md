@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $26.48 (2026-12-22, ledger) · 1d -0.1%, 5d -4.4%, 20d +4.9% (market context, 2026-12-22)
-- **Since first found:** **+0.3%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: -0.1% vs IWM -1.5% = **+1.4 pts** vs IWM; direction 0, tracked only (12 days)
+- **Latest price:** $26.57 (2026-12-23, ledger) · 1d +0.3%, 5d -4.0%, 20d +5.2% (market context, 2026-12-22)
+- **Since first found:** **+0.7%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +0.3% vs IWM -1.3% = **+1.5 pts** vs IWM; direction 0, tracked only (13 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-22)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TISI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $26.48 | +0.3% | -0.1% | -1.5% |  | 12 | live |
-| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $26.48 | -3.8% | -2.5% | +0.3% |  | 8 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $26.57 | +0.7% | +0.3% | -1.3% |  | 13 | live |
+| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $26.57 | -3.5% | -2.1% | +0.5% |  | 9 | live |

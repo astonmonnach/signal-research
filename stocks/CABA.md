@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.386 (2026-12-22, ledger)
-- **Since first found:** **-74.6%** (found 2026-10-28 via `linked_peer` at $1.52). From the next open $1.54: -74.9% vs IWM -5.9% = **-69.0 pts** vs IWM; direction 0, tracked only (54 days)
+- **Latest price:** $0.385 (2026-12-23, ledger)
+- **Since first found:** **-74.7%** (found 2026-10-28 via `linked_peer` at $1.52). From the next open $1.54: -75.0% vs IWM -5.7% = **-69.3 pts** vs IWM; direction 0, tracked only (55 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1759138/000121465926015721/0001214659-26-015721-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md)**: Research: Research: Sun 13 Dec 2026 (- **Linked names:** ARTV -> RA Capital, holder and PIPE lead. ARTV -> Pinnacle Medicines (unlisted). ARTV ->…) ([note](../research/daily/2026-12-13.md))
 - **[2026-11-08](../scans/2026-11-08.md#press-releases)**: Press: Cabaletta Bio Presents New Rese-cel Phase 1/2 Clinical Data at ACR Convergence 2026 Featuring… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/11/08/3398000/0/en/cabaletta-bio-presents-new-rese-cel-phase-1-2-clinical-data-at-acr-convergence-2026-featuring-immunomodulator-free-durability-and-favorable-benefit-risk-profile-across-autoimmune-d.html))
 - **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1759138/000175913826000047/caba-20260930.htm))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for CABA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `linked_peer` | 0 | -9.6% | +4.5% | $8.7M | $1.52 | $1.54 | $0.386 | -74.6% | -74.9% | -5.9% |  | 54 | live |
+| 2026-10-28 | `linked_peer` | 0 | -9.6% | +4.5% | $8.7M | $1.52 | $1.54 | $0.385 | -74.7% | -75.0% | -5.7% |  | 55 | live |

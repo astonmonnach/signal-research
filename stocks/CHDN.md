@@ -79,10 +79,10 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $92.57 (2026-12-22, ledger) · 1d -0.7%, 5d +2.4%, 20d -0.9% (market context, 2026-12-22)
-- **Since first found:** **+22.2%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +21.8% vs IWM -5.2% = **+27.0 pts** vs IWM; direction +1 → excess +27.0% (84 days)
+- **Latest price:** $95.02 (2026-12-23, ledger) · 1d +2.2%, 5d +5.4%, 20d +2.0% (market context, 2026-12-23)
+- **Since first found:** **+25.5%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +25.0% vs IWM -5.0% = **+30.0 pts** vs IWM; direction +1 → excess +30.0% (85 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.4% vs peer median -2.6%). Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** solo_move: CHDN +5.4% 5d vs peer median -2.6%; peers didn't move with it. Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -91,6 +91,7 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `8-K` 21 Dec
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Two-month review: what we flagged, why, and what it did (- **Kills:** CHDN, killed on 5 Oct as a false positive, is +26.8% since. TWST, marked AVOID the same day, is…) ([note](../research/review/2026-11-10/REPORT.md))
 - **[2026-11-05](../scans/2026-11-05.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 5 Nov
 - **[2026-11-02](../scans/2026-11-02.md)**: Research: Research: Mon 2 Nov 2026 (- **CHDN, a dropped idea that rose:** the 5 Oct kill (at $77.57) said the "strategic alternatives" 8-K was a…) ([note](../research/daily/2026-11-02.md))
@@ -106,6 +107,6 @@ Every [ledger](../ledger/LEDGER.md) row for CHDN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $92.57 | +22.2% | +21.8% | -5.2% | +27.0% | 84 | live |
-| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $92.57 | +22.2% | +21.8% | -5.2% | +27.0% | 84 | live |
-| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $92.57 | +13.0% | +6.9% | -5.9% | +12.8% | 54 | live |
+| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.02 | +25.5% | +25.0% | -5.0% | +30.0% | 85 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.02 | +25.5% | +25.0% | -5.0% | +30.0% | 85 | live |
+| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $95.02 | +15.9% | +9.7% | -5.7% | +15.4% | 55 | live |

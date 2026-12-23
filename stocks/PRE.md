@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $8.59 (2026-12-22, ledger)
-- **Since first found:** **-14.4%** (found 2026-11-26 via `insider_cluster` at $10.03). From the next open $10.54: -18.5% vs IWM -2.2% = **-16.3 pts** vs IWM; direction 0, tracked only (25 days)
+- **Latest price:** $8.35 (2026-12-23, ledger)
+- **Since first found:** **-16.7%** (found 2026-11-26 via `insider_cluster` at $10.03). From the next open $10.54: -20.7% vs IWM -2.0% = **-18.7 pts** vs IWM; direction 0, tracked only (26 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1876431/000162828026080711/exhibit992-2026q2.htm))
 - **[2026-11-26](../scans/2026-11-26.md#new-setups)**: Logged as `insider_cluster` (direction 0): 3 executives bought $1.265M at about $9.92 on 20-24 Nov after a -36% guidance day; leadership has bought since Nov 2025 while the stock fell from about $26; tracked; source: daily research 26 Nov (research/daily/2026-11-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 26 Nov 2026 (- **PRE:** three executives bought $1.265M at about $9.92 after the 18 Nov guidance raise (-36% that day).…) ([note](../research/daily/2026-11-26.md))
 - **[2026-11-25](../scans/2026-11-25.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1876431/000162828026075886/0001628280-26-075886-index.htm))
 - **[2026-11-24](../scans/2026-11-24.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1876431/000162828026075614/0001628280-26-075614-index.htm))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for PRE ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `insider_cluster` | 0 | -37.8% | -1.2% | $4.2M | $10.03 | $10.54 | $8.59 | -14.4% | -18.5% | -2.2% |  | 25 | live |
+| 2026-11-26 | `insider_cluster` | 0 | -37.8% | -1.2% | $4.2M | $10.03 | $10.54 | $8.35 | -16.7% | -20.7% | -2.0% |  | 26 | live |

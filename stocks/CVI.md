@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $25.15 (2026-12-22, ledger)
-- **Since first found:** **-36.9%** (found 2026-11-05 via `8k_lock_up` at $39.84). From the next open $39.12: -35.7% vs IWM -2.3% = **-33.4 pts** vs IWM; direction 0, tracked only (46 days)
+- **Latest price:** $25.39 (2026-12-23, ledger)
+- **Since first found:** **-36.3%** (found 2026-11-05 via `8k_lock_up` at $39.84). From the next open $39.12: -35.1% vs IWM -2.1% = **-33.0 pts** vs IWM; direction 0, tracked only (47 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) ([filing](https://www.sec.gov/Archives/edgar/data/1376139/000119312526507184/0001193125-26-507184-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: CVR Energy Completes Transformative Acquisition of St. Paul Park and Mandan Refineries and Related Marketing… (Business Wire, published Tue 15 Dec) ([release](http://www.businesswire.com/news/home/20261215734008/en/CVR-Energy-Completes-Transformative-Acquisition-of-St.-Paul-Park-and-Mandan-Refineries-and-Related-Marketing-Business-From-Marathon-Petroleum/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Triage, dismissed: CVI, AIN, LTGO, VMET: trigger words in boilerplate, a deck or an exhibit. ([triage](../watch/digests/2026-12-16-triage.md))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -13.1%, found day -5.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1376139/000137613926000054/exhibit31-certificateofdes.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1376139/000119312526498040/0001193125-26-498040-index.htm))
 - **[2026-11-20](../scans/2026-11-20.md#press-releases)**: Press: CVR Energy Announces Pricing of $1.25 Billion of 9.250% Senior Secured Notes Due 2032 (Business Wire) ([release](http://www.businesswire.com/news/home/20261119951180/en/CVR-Energy-Announces-Pricing-of-1.25-Billion-of-9.250-Senior-Secured-Notes-Due-2032/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s))
@@ -32,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for CVI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-05 | `8k_lock_up` | 0 | -24.6% | -7.4% | $86.8M | $39.84 | $39.12 | $25.15 | -36.9% | -35.7% | -2.3% |  | 46 | live |
-| 2026-11-06 | `setup_supply_resale` | 0 | -29.9% | -4.3% | $91.0M | $38.13 | $38.40 | $25.15 | -34.0% | -34.5% | -4.2% |  | 43 | live |
-| 2026-12-15 | `8k_reverse_split` | -1 | -13.1% | -5.5% | $54.5M | $24.68 | $25.20 | $25.15 | +1.9% | -0.2% | +3.3% | +3.5% | 6 | live |
+| 2026-11-05 | `8k_lock_up` | 0 | -24.6% | -7.4% | $86.8M | $39.84 | $39.12 | $25.39 | -36.3% | -35.1% | -2.1% |  | 47 | live |
+| 2026-11-06 | `setup_supply_resale` | 0 | -29.9% | -4.3% | $91.0M | $38.13 | $38.40 | $25.39 | -33.4% | -33.9% | -4.0% |  | 44 | live |
+| 2026-12-15 | `8k_reverse_split` | -1 | -13.1% | -5.5% | $54.5M | $24.68 | $25.20 | $25.39 | +2.9% | +0.8% | +3.5% | +2.8% | 7 | live |

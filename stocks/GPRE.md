@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-03 (daily research 3 Dec (research/daily/2026-12-03.md))
-- **Latest price:** $12.62 (2026-12-22, ledger) · 1d -0.7%, 5d +2.4%, 20d +13.5% (market context, 2026-12-22)
-- **Since first found:** **+13.6%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +12.8% vs IWM -3.1% = **+15.9 pts** vs IWM; direction +1 → excess +15.9% (21 days)
+- **Latest price:** $12.62 (2026-12-23, ledger) · 1d -0.7%, 5d +2.4%, 20d +13.5% (market context, 2026-12-23)
+- **Since first found:** **+13.6%** (found 2026-11-30 via `8k_strategic_review` at $11.11). From the next open $11.19: +12.8% vs IWM -2.9% = **+15.7 pts** vs IWM; direction +1 → excess +15.7% (22 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.4% vs peer median -0.4%). Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** no flag (self 5d +2.4% vs peer median -0.6%). Peer groups: SIC 2860 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `4` ×3 21 Dec
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `4` ×5 3 Dec, `4` 2 Dec; +29 older (Apr – Nov 2026) first picked up
 - **[2026-12-03](../scans/2026-12-03.md#triage-notes)**: Triage: **GPRE**: six insiders (CEO, CFO, four others) bought 2 Dec, $452,612; fails TF1. Tracked, T028. ([triage](../watch/digests/2026-12-03-triage.md)) · Logged as `insider_cluster` (direction 0): six insiders incl. CEO and CFO bought 2 Dec ($452,612); fails TF1; TRACKED T028 (re-read at a close of $13.65); source: daily research 3 Dec (research/daily/2026-12-03.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1309402/000162828026076934/0001628280-26-076934-index.htm)) · Research: Research: Thu 3 Dec 2026 (1. GPRE: six insiders bought on the same day) ([note](../research/daily/2026-12-03.md))
 - **[2026-12-02](../scans/2026-12-02.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1309402/000206664326000004/0002066643-26-000004-index.htm))
@@ -28,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for GPRE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | `8k_strategic_review` | +1 | -6.9% | +2.4% | $17.4M | $11.11 | $11.19 | $12.62 | +13.6% | +12.8% | -3.1% | +15.9% | 21 | live |
-| 2026-12-03 | `insider_cluster` | 0 | +9.6% | +2.5% | $17.9M | $12.06 | $12.17 | $12.62 | +4.7% | +3.7% | -4.1% |  | 18 | live |
+| 2026-11-30 | `8k_strategic_review` | +1 | -6.9% | +2.4% | $17.4M | $11.11 | $11.19 | $12.62 | +13.6% | +12.8% | -2.9% | +15.7% | 22 | live |
+| 2026-12-03 | `insider_cluster` | 0 | +9.6% | +2.5% | $17.9M | $12.06 | $12.17 | $12.62 | +4.6% | +3.7% | -3.9% |  | 19 | live |

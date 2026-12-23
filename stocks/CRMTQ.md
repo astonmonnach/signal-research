@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $0.290 (2026-12-22, ledger) · 1d -6.2%, 5d -11.8%, 20d -58.9% (market context, 2026-12-21)
-- **Since first found:** **+20.8%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: -3.3% vs IWM -4.1% = **+0.7 pts** vs IWM; direction +1 → excess +0.7% (18 days)
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: CRMTQ -11.8% 5d vs peer median +3.1%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-21)
+- **Latest price:** $0.300 (2026-12-21, ledger) · 1d -6.2%, 5d -11.8%, 20d -58.9% (market context, 2026-12-21)
+- **Since first found:** **+25.0%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: +0.0% vs IWM -3.9% = **+3.9 pts** vs IWM; direction +1 → excess +3.9% (17 days)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: CRMTQ -11.8% 5d vs peer median +3.2%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-21)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: +35 older (Aug – Dec 2026) first picked up
 - **[2026-12-19](../scans/2026-12-19.md)**: Research: Research: Sat 19 Dec 2026 (- **CRMT** is in Chapter 11 and trades as CRMTQ (OTC).) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000162828026078555/0001628280-26-078555-index.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before -36.4%, found day +14.3%) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000117184326007890/exh_991.htm))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for CRMTQ ([rules](../ledger/RULES.md)):
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.290 | +20.8% | -3.3% | -4.1% | +0.7% | 18 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.300 | +25.0% | +0.0% | -3.9% | +3.9% | 17 | live |

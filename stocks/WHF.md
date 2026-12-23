@@ -88,10 +88,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.15 (2026-12-22, ledger) · 1d +0.8%, 5d -1.6%, 20d +1.8% (market context, 2026-12-22)
-- **Since first found:** **+16.9%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +17.2% vs IWM -5.2% = **+22.4 pts** vs IWM; direction +1 → excess +22.4% (84 days)
+- **Latest price:** $8.05 (2026-12-23, ledger) · 1d -0.4%, 5d -2.8%, 20d +0.6% (market context, 2026-12-23)
+- **Since first found:** **+15.5%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +15.8% vs IWM -5.0% = **+20.8 pts** vs IWM; direction +1 → excess +20.8% (85 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-22)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
   - Mon 1 Mar 2027: WHF: Macquarie bridge facility matures (T003 expired 15 Dec)
@@ -126,5 +126,5 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.15 | +16.9% | +17.2% | -5.2% | +22.4% | 84 | live |
-| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.15 | -1.6% | -2.3% | +1.8% |  | 7 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.05 | +15.5% | +15.8% | -5.0% | +20.8% | 85 | live |
+| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.05 | -2.8% | -3.5% | +2.0% |  | 8 | live |

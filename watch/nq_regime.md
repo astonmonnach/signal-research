@@ -1,6 +1,6 @@
-# NQ regime: 2026-12-22 16:09 UTC
+# NQ regime: 2026-12-23 14:40 UTC
 
-Last session **2026-12-21**: range **1.35%** of prior close, 27th percentile of the past year. Big day: **no**.
+Last session **2026-12-22**: range **2.49%** of prior close, 73th percentile of the past year. Big day: **no**.
 
 **Next session: NORMAL.** P(big day) = **6%** vs a 10% base rate (0.6x).
 
