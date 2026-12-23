@@ -39,6 +39,30 @@ def settled(b, ny):
     return b
 
 
+HOLES = {}   # ticker -> session open times Yahoo returned with no prices and no Massive file could fill
+
+
+def raw_bar(t, d):
+    """Rule 2026-12-23 (DEI): Yahoo returned the 22 Dec 2026 bar with empty prices for every ticker, the empty bar was
+    dropped, and #25 DEI (posted 21 Dec) was about to enter at the 23 Dec open instead of the 22 Dec open.
+    An empty Yahoo bar is filled from the Massive unadjusted daily file for that date, if one is on disk and its close
+    and the ticker has no split in ledger/corporate_actions.csv within 30 days (the file is unadjusted, so a split
+    could slip in); otherwise it stays a hole. A price test can't do this job: MEDS really fell 37% that day."""
+    p = ROOT / f"research/runners/work/raw/{d}.csv"
+    if not p.exists():
+        return None, None
+    ca = ROOT / "ledger/corporate_actions.csv"
+    if ca.exists() and any(r["ticker"] == t and r["kind"] == "split" and abs((dt.date.fromisoformat(r["ex_date"]) - d).days) <= 30
+                           for r in csv.DictReader(open(ca, encoding="utf-8"))):
+        return None, None
+    for r in csv.DictReader(open(p, encoding="utf-8")):
+        if r["T"] == t:
+            o, c = float(r["o"]), float(r["c"])
+            print(f"{t}: Yahoo bar for {d} was empty, filled from the Massive daily file (o {o}, c {c})", file=sys.stderr)
+            return o, c
+    return None, None
+
+
 def bars(t):
     if t in _cache: return _cache[t]
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{t}?range=1y&interval=1d"
@@ -46,8 +70,15 @@ def bars(t):
         r = json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20))["chart"]["result"][0]
         q = r["indicators"]["quote"][0]
         # Yahoo stamps each daily bar at that session's open (09:30 New York, in UTC), kept as `opened`.
-        b = [(dt.datetime.fromtimestamp(ts, dt.UTC).date(), o, c, dt.datetime.fromtimestamp(ts, dt.UTC))
-             for ts, o, c in zip(r["timestamp"], q["open"], q["close"]) if o and c]
+        b = []
+        for ts, o, c in zip(r["timestamp"], q["open"], q["close"]):
+            opened = dt.datetime.fromtimestamp(ts, dt.UTC)
+            if not (o and c):
+                o, c = raw_bar(t, opened.date())
+            if o and c:
+                b.append((opened.date(), o, c, opened))
+            else:
+                HOLES.setdefault(t, []).append(opened)
     except Exception:
         b = []
     from zoneinfo import ZoneInfo
@@ -110,6 +141,12 @@ def mark(call):
     bench = call.get("benchmark") or "IWM"
     mkt = {d: (o, c) for d, o, c, _ in bars(bench)}
     after = b
+    # Rule 2026-12-23: never enter at a later open because the real entry session came back empty.
+    holes = [h for h in HOLES.get(call["ticker"], []) if h >= posted and (not after or h < bars(call["ticker"])[-len(after)][3])]
+    if holes:
+        print(f"WARNING #{call['id']} {call['ticker']}: entry session {holes[0].date()} has no prices from Yahoo or Massive; "
+              "left pending. Add research/runners/work/raw/<date>.csv (Massive grouped daily) and rerun.", file=sys.stderr)
+        return dict(call, status=f"pending (entry session {holes[0].date()} missing)")
     if not after:
         return dict(call, status="pending (enters next open)")
     ed, eo, _ = after[0]

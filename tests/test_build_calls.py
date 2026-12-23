@@ -46,3 +46,18 @@ def test_an_earlier_session_and_an_empty_list_are_left_alone():
     prev = dt.date(2026, 11, 25)
     assert build_calls.settled(_bars_for(prev), dt.datetime(2026, 11, 27, 9, 0)) == _bars_for(prev)
     assert build_calls.settled([], dt.datetime(2026, 11, 27, 9, 0)) == []
+
+
+def test_empty_yahoo_bar_is_filled_from_massive_unless_a_split_is_near(tmp_path, monkeypatch):
+    import datetime as _dt
+    import build_calls as _bc
+    raw = tmp_path / "research/runners/work/raw"; raw.mkdir(parents=True)
+    (raw / "2026-12-22.csv").write_text("T,v,vw,o,c,h,l,t,n\nDEI,1,1,9.9,9.77,10,9.7,0,1\n", encoding="utf-8")
+    (tmp_path / "ledger").mkdir()
+    ca = tmp_path / "ledger/corporate_actions.csv"
+    ca.write_text("ticker,ex_date,kind,ratio,receive_ticker,source\n", encoding="utf-8")
+    monkeypatch.setattr(_bc, "ROOT", tmp_path)
+    assert _bc.raw_bar("DEI", _dt.date(2026, 12, 22)) == (9.9, 9.77)
+    assert _bc.raw_bar("DEI", _dt.date(2026, 12, 21)) == (None, None)
+    ca.write_text("ticker,ex_date,kind,ratio,receive_ticker,source\nDEI,2027-01-05,split,0.1,DEI,x\n", encoding="utf-8")
+    assert _bc.raw_bar("DEI", _dt.date(2026, 12, 22)) == (None, None)

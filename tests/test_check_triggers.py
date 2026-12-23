@@ -174,3 +174,15 @@ def test_split_on_a_followed_name_must_be_logged():
     assert len(ct.split_problems(feed, [], {"OPTT"})) == 1                                       # not the unfollowed or the old one
     assert ct.split_problems(feed, [dict(ticker="OPTT", ex_date="2026-12-15", kind="split")], {"OPTT"}) == []
     assert len(ct.split_problems(feed, [dict(ticker="OPTT", ex_date="2026-12-15", kind="spin_off")], {"OPTT"})) == 1
+
+
+def test_filing_trigger_matches_a_later_scan_line():
+    from check_triggers import filing_trigger_problems
+    scan = "- **KNOP** KNOT Offshore Partners LP, filed by Knutsen NYK `SCHEDULE 13D/A` [filing index](x)\n"
+    r = row(id="T024", ticker="KNOP", kind="filing", value="SCHEDULE-13D/A@KNOP", set_date="2026-11-21",
+            status_date="2026-12-15", deadline="2027-02-18")
+    assert filing_trigger_problems([r], {date(2026, 12, 21): scan})
+    # a 'not fired' note dated on or after the scan clears it; other forms and tickers don't match
+    assert not filing_trigger_problems([dict(r, status_date="2026-12-21")], {date(2026, 12, 21): scan})
+    assert not filing_trigger_problems([dict(r, value="8-K@KNOP")], {date(2026, 12, 21): scan})
+    assert not filing_trigger_problems([dict(r, value="SCHEDULE-13D/A@KNO")], {date(2026, 12, 21): scan})

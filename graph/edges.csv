@@ -328,3 +328,7 @@ date,a,b,type,detail,source
 2026-12-18,LAES,WQEY,subsidiary,WQEY is the parent of LAES,watch/market/2026-12-18.md
 2026-10-29,PACK,AMZN,customer,Amazon and Walmart customer warrants reduce reported sales,https://www.sec.gov/Archives/edgar/data/1712463/000162828026068052/pack-20260930.htm
 2026-10-29,PACK,WMT,customer,Amazon and Walmart customer warrants reduce reported sales,https://www.sec.gov/Archives/edgar/data/1712463/000162828026068052/pack-20260930.htm
+2026-12-21,KNOP,fund:KNOT,holder_13d,"Sponsor now 54.9%; bought 683 Capital's 4,036,424 units at $12.50; non-binding $12.50 cash proposal for all units",https://www.sec.gov/Archives/edgar/data/1564180/000110465926139629/0001104659-26-139629-index.htm
+2026-12-21,KNOP,fund:683 Capital,counterparty,Sold its block to the sponsor at $12.50 and withdrew its nominees,https://www.sec.gov/Archives/edgar/data/1564180/000108514626000970/0001085146-26-000970-index.htm
+2026-12-22,CSV,fund:Engine Capital,holder_13d,"First 13D, 7.3%; about $30.04 a share in all; reserves a push for strategic alternatives",https://www.sec.gov/Archives/edgar/data/1016281/000092189526003369/0000921895-26-003369-index.htm
+2026-12-22,EVGO,fund:Soros Fund Management,holder_13d,5.8% plus swaps on 6.5%; evaluating LS Power's unsolicited $2.00 proposal of 2 Nov,https://www.sec.gov/Archives/edgar/data/1821159/000090266426004953/0000902664-26-004953-index.htm

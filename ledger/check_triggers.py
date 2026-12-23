@@ -293,6 +293,34 @@ def price_trigger_problems(rows, raw_dir=ROOT / "research" / "runners" / "work" 
     return out
 
 
+SCAN_LINE = re.compile(r"^- \*\*([A-Z0-9./]+)\*\* .*?`([^`]+)`", re.M)
+
+
+def filing_trigger_problems(rows, scans):
+    """Rule 2026-12-23 (KNOP T024): filing triggers were only format-checked. KNOT's $12.50 cash proposal for all KNOP
+    units (13D/A, 21 Dec 2026) met T024 on a day nobody ran the checklist, and nothing flagged it; the units rose 18.6%
+    that day. Every open filing row (value FORM|FORM@TICKER) is now matched against the market scans
+    (watch/market/<date>.md) dated after its status_date (or set_date) and up to its deadline: a matching filing
+    must be read and the row marked fired, or given a dated 'not fired' note (which moves status_date past it)."""
+    out = []
+    for r in rows:
+        if r.get("status") != "open" or r.get("kind") != "filing" or "@" not in (r.get("value") or ""):
+            continue
+        forms, tick = r["value"].rsplit("@", 1)
+        forms = {f.replace("-", " ").upper() for f in forms.split("|")}
+        since = _date(r.get("status_date") or "") or _date(r.get("set_date") or "")
+        dead = _date(r.get("deadline") or "") or dt.date(9999, 1, 1)
+        for day, text in sorted(scans.items()):
+            if since and day <= since or day > dead:
+                continue
+            hits = [f for sym, f in SCAN_LINE.findall(text) if tick.upper() in sym.split("/") and f.upper() in forms]
+            if hits:
+                out.append(f"{r['id']} {tick}: {hits[0]} in the {day} scan matches this filing trigger; read it, then mark the row "
+                           f"fired or add a dated 'not fired' note (rule 2026-12-23, KNOP)")
+                break
+    return out
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.path.insert(0, str(ROOT / "briefing"))
@@ -322,6 +350,7 @@ def main():
     read = lambda *q: list(csv.DictReader(open(ROOT.joinpath(*q), encoding="utf-8")))
     followed = {r["ticker"].upper() for q in ("avoid_register.csv", "ledger.csv", "manual_calls.csv") for r in read("ledger", q)} | {c["ticker"].upper() for c in calls}
     found += price_trigger_problems(rows)
+    found += filing_trigger_problems(rows, _dated_texts(ROOT / "watch" / "market"))
     found += split_problems(read("research", "domino", "splits_recent.csv"), read("ledger", "corporate_actions.csv"), followed)
     found += triage_coverage_problems(_dated_texts(ROOT / "watch" / "market"), _dated_texts(ROOT / "watch" / "digests", "-triage"))
     print("\n".join(found) if found else f"triggers: {len(rows)} rows, no problems")
