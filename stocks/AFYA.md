@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $11.91 (2026-12-23, ledger)
-- **Since first found:** **+17.2%** (found 2026-11-26 via `merger_arb` at $10.16). From the next open $11.71: +1.7% vs IWM -2.0% = **+3.8 pts** vs IWM; direction 0, tracked only (26 days)
+- **Latest price:** $12.12 (2026-12-23, ledger)
+- **Since first found:** **+19.3%** (found 2026-11-26 via `merger_arb` at $10.16). From the next open $11.71: +3.5% vs IWM -1.9% = **+5.4 pts** vs IWM; direction 0, tracked only (26 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for AFYA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `merger_arb` | 0 | -5.4% | +4.3% | $3.4M | $10.16 | $11.71 | $11.91 | +17.2% | +1.7% | -2.0% |  | 26 | live |
+| 2026-11-26 | `merger_arb` | 0 | -5.4% | +4.3% | $3.4M | $10.16 | $11.71 | $12.12 | +19.3% | +3.5% | -1.9% |  | 26 | live |

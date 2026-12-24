@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_selling` logged 2026-10-14 (daily research 14 Oct (research/daily/2026-10-14.md))
-- **Latest price:** $13.71 (2026-12-23, ledger) · 1d -0.4%, 5d +6.4%, 20d -5.9% (market context, 2026-12-23)
-- **Since first found:** **-19.5%** (found 2026-10-14 via `holder_selling` at $17.03). From the next open $17.15: -20.1% vs IWM -1.9% = **-18.2 pts** vs IWM; direction 0, tracked only (69 days)
-- **Peers / sympathy:** no flag (self 5d +6.4% vs peer median +7.9%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Latest price:** $13.86 (2026-12-23, ledger) · 1d +0.8%, 5d +6.9%, 20d -6.5% (market context, 2026-12-23)
+- **Since first found:** **-18.6%** (found 2026-10-14 via `holder_selling` at $17.03). From the next open $17.15: -19.2% vs IWM -1.7% = **-17.5 pts** vs IWM; direction 0, tracked only (69 days)
+- **Peers / sympathy:** no flag (self 5d +6.9% vs peer median +7.7%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -43,4 +43,4 @@ Every [ledger](../ledger/LEDGER.md) row for TALO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `holder_selling` | 0 | +4.8% | -3.0% | $48.5M | $17.03 | $17.15 | $13.71 | -19.5% | -20.1% | -1.9% |  | 69 | live |
+| 2026-10-14 | `holder_selling` | 0 | +4.8% | -3.0% | $48.5M | $17.03 | $17.15 | $13.86 | -18.6% | -19.2% | -1.7% |  | 69 | live |

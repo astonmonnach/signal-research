@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $5.04 (2026-12-23, ledger)
-- **Since first found:** **-48.6%** (found 2026-10-21 via `8k_merger_agreement` at $9.81). From the next open $11.55: -56.4% vs IWM -3.1% = **-53.2 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $5.24 (2026-12-23, ledger)
+- **Since first found:** **-46.6%** (found 2026-10-21 via `8k_merger_agreement` at $9.81). From the next open $11.55: -54.6% vs IWM -2.9% = **-51.7 pts** vs IWM; direction 0, tracked only (62 days)
   - 6 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -39,10 +39,10 @@ Every [ledger](../ledger/LEDGER.md) row for NANO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `8k_merger_agreement` | 0 | -33.1% | +36.8% | $4.2M | $9.81 | $11.55 | $5.04 | -48.6% | -56.4% | -3.1% |  | 62 | live |
-| 2026-10-27 | `8k_merger_agreement` | 0 | -41.5% | -6.6% | $3.3M | $4.67 | $4.66 | $5.04 | +7.9% | +8.2% | -5.0% |  | 56 | live |
-| 2026-10-29 | `activist_13d` | +1 | -57.0% | -1.4% | $3.0M | $4.16 | $3.90 | $5.04 | +21.1% | +29.2% | -5.6% | +34.8% | 54 | live |
-| 2026-11-09 | `8k_merger_agreement` | 0 | +2.9% | +0.2% | $2.0M | $4.25 | $4.18 | $5.04 | +18.6% | +20.6% | -4.8% |  | 43 | live |
-| 2026-11-20 | `share_registration` | -1 | -32.2% | -2.6% | $1.0M | $3.04 | $2.96 | $5.04 | +65.8% | +70.3% | +0.1% | -70.2% | 30 | live |
-| 2026-12-14 | `registration_effective` | -1 | +9.1% | +11.5% | $1.1M | $4.66 | $4.60 | $5.04 | +8.2% | +9.6% | +2.0% | -7.6% | 8 | live |
-| 2026-12-15 | `setup_supply_resale` | -1 | +39.1% | +5.4% | $1.2M | $4.91 | $4.89 | $5.04 | +2.6% | +3.1% | +3.5% | +0.5% | 7 | live |
+| 2026-10-21 | `8k_merger_agreement` | 0 | -33.1% | +36.8% | $4.2M | $9.81 | $11.55 | $5.24 | -46.6% | -54.6% | -2.9% |  | 62 | live |
+| 2026-10-27 | `8k_merger_agreement` | 0 | -41.5% | -6.6% | $3.3M | $4.67 | $4.66 | $5.24 | +12.2% | +12.4% | -4.8% |  | 56 | live |
+| 2026-10-29 | `activist_13d` | +1 | -57.0% | -1.4% | $3.0M | $4.16 | $3.90 | $5.24 | +26.0% | +34.4% | -5.4% | +39.8% | 54 | live |
+| 2026-11-09 | `8k_merger_agreement` | 0 | +2.9% | +0.2% | $2.0M | $4.25 | $4.18 | $5.24 | +23.3% | +25.4% | -4.7% |  | 43 | live |
+| 2026-11-20 | `share_registration` | -1 | -32.2% | -2.6% | $1.0M | $3.04 | $2.96 | $5.24 | +72.4% | +77.0% | +0.3% | -76.8% | 30 | live |
+| 2026-12-14 | `registration_effective` | -1 | +9.1% | +11.5% | $1.1M | $4.66 | $4.60 | $5.24 | +12.4% | +13.9% | +2.2% | -11.7% | 8 | live |
+| 2026-12-15 | `setup_supply_resale` | -1 | +39.1% | +5.4% | $1.2M | $4.91 | $4.89 | $5.24 | +6.7% | +7.2% | +3.7% | -3.5% | 7 | live |

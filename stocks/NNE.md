@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $7.31 (2026-12-23, ledger)
-- **Since first found:** **-53.2%** (found 2026-10-02 via `8k_tender_offer` at $15.62). From the next open $15.70: -53.4% vs IWM -5.6% = **-47.9 pts** vs IWM; direction 0, tracked only (79 days)
+- **Latest price:** $7.72 (2026-12-23, ledger)
+- **Since first found:** **-50.6%** (found 2026-10-02 via `8k_tender_offer` at $15.62). From the next open $15.70: -50.8% vs IWM -5.4% = **-45.4 pts** vs IWM; direction 0, tracked only (79 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426829/0/en/u-s-nuclear-regulatory-commission-accelerates-safety-review-schedule-for-university-of-illinois-urbana-champaign-s-construction-permit-application-for-nano-nuclear-s-kronos-mmr.html))
 - **[2026-11-11](../scans/2026-11-11.md)**: Research: Research: Wed 11 Nov 2026 (- **Reaction:** $2.725 on 10 Nov (-9.2%) against OKLO -6.5%, SMR -4.0%, NNE -7.2% and IWM -0.7%. On 11 Nov…) ([note](../research/daily/2026-11-11.md))
 - **[2026-10-15](../scans/2026-10-15.md#new-setups)**: Logged as `linked_peer` (direction 0): IMSR peer (nuclear developer): -15.2% from 8 to 16 Oct vs IMSR -10.0%; source: daily research 15 Oct (research/daily/2026-10-15.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Market scan: uncategorised (`UPLOAD`) ([filing](https://www.sec.gov/Archives/edgar/data/1923891/000000000025008959/0000000000-25-008959-index.htm)) · Research: Research: Thu 15 Oct 2026 (Nano Nuclear (NNE) $15.26 $12.95 -15.2%) ([note](../research/daily/2026-10-15.md))
 - **[2026-10-05](../scans/2026-10-05.md#triage-notes)**: Triage, dismissed: **NNE**: the "tender/lock-up" hit is an asset purchase agreement (HALEU fluorine assets from RadNostix / International Isotopes). Not a tender offer. ([triage](../watch/digests/2026-10-05-triage.md))
@@ -28,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for NNE ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-02 | `8k_tender_offer` | 0 | -7.6% | -0.7% | $32.3M | $15.62 | $15.70 | $7.31 | -53.2% | -53.4% | -5.6% |  | 79 | live |
-| 2026-10-15 | `linked_peer` | 0 | -18.7% | +4.5% | $34.2M | $13.59 | $13.57 | $7.31 | -46.2% | -46.1% | -3.4% |  | 68 | live |
+| 2026-10-02 | `8k_tender_offer` | 0 | -7.6% | -0.7% | $32.3M | $15.62 | $15.70 | $7.72 | -50.6% | -50.8% | -5.4% |  | 79 | live |
+| 2026-10-15 | `linked_peer` | 0 | -18.7% | +4.5% | $34.2M | $13.59 | $13.57 | $7.72 | -43.2% | -43.1% | -3.2% |  | 68 | live |

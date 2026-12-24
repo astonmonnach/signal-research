@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `below_cash` logged 2026-11-05 (daily research 5 Nov (research/daily/2026-11-05.md))
-- **Latest price:** $0.800 (2026-12-21, ledger)
-- **Since first found:** **-82.7%** (found 2026-11-04 via `8k_reverse_split` at $4.61). From the next open $4.21: -81.0% vs IWM -6.2% = **-74.8 pts** vs IWM; direction -1 → excess +74.8% (46 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $0.619 (2026-12-23, ledger)
+- **Since first found:** **-86.6%** (found 2026-11-04 via `8k_reverse_split` at $4.61). From the next open $4.21: -85.3% vs IWM -6.0% = **-79.3 pts** vs IWM; direction -1 → excess +79.3% (48 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,7 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) ([filing](https://www.sec.gov/Archives/edgar/data/1703644/000087666126001029/0000876661-26-001029-index.htm))
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before -30.6%, found day -4.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1703644/000087666126001029/0000876661-26-001029-index.htm))
 - **[2026-11-05](../scans/2026-11-05.md#triage-notes)**: Triage: **MNRO, LFCR, GPMT**: tracked, no call (research note, Also found). ([triage](../watch/digests/2026-11-05-triage.md)) · Logged as `below_cash` (direction 0): Price 0.084x book ($3.73 vs $44.54) with an open review and no timetable; tracked, no call; source: daily research 5 Nov (research/daily/2026-11-05.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Thu 5 Nov 2026 (- **GPMT:** "Book value per common share was $44.54" against a $3.73 price (0.084x), with an open review and…) ([note](../research/daily/2026-11-05.md))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -9.9%, found day +3.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1703644/000170364426000043/q32026earningsrelease.htm))
 
@@ -27,5 +27,6 @@ Every [ledger](../ledger/LEDGER.md) row for GPMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | -9.9% | +3.8% | $241k | $4.61 | $4.21 | $0.800 | -82.7% | -81.0% | -6.2% | +74.8% | 46 | live |
-| 2026-11-05 | `below_cash` | 0 | +2.7% | -19.1% | $243k | $3.73 | $3.75 | $0.800 | -78.5% | -78.7% | -2.1% |  | 45 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | -9.9% | +3.8% | $241k | $4.61 | $4.21 | $0.619 | -86.6% | -85.3% | -6.0% | +79.3% | 48 | live |
+| 2026-11-05 | `below_cash` | 0 | +2.7% | -19.1% | $243k | $3.73 | $3.75 | $0.619 | -83.4% | -83.5% | -1.9% |  | 47 | live |
+| 2026-12-21 | `delisting` | 0 | -30.6% | -4.8% | $129k ⚠ | $0.800 | $0.780 | $0.619 | -22.6% | -20.6% | -0.1% |  | 1 | live |

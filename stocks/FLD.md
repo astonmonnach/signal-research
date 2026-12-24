@@ -21,8 +21,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $6.19 (2026-12-23, ledger)
-- **Since first found:** **** (found 2026-09-29 via `registration_effective`). From the next open $6.57: -5.7% vs IWM +0.2% = **-5.9 pts** vs IWM; direction -1 → excess +5.9% (0 days)
+- **Latest price:** $7.65 (2026-12-23, ledger)
+- **Since first found:** **-43.3%** (found 2026-09-29 via `registration_effective` at $13.50). From the next open $13.38: -42.8% vs IWM -4.8% = **-38.0 pts** vs IWM; direction -1 → excess +38.0% (84 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,16 +32,16 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503187/fld-ex99_1.htm))
-- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490244/fld-20261204.htm))
+- **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -15.6%, found day -25.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503187/fld-ex99_1.htm))
+- **[2026-12-08](../scans/2026-12-08.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -14.1%, found day -21.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490244/fld-20261204.htm))
 - **[2026-11-13](../scans/2026-11-13.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000091957426007780/0000919574-26-007780-index.htm))
-- **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526455432/fld-ex99_1.htm))
+- **[2026-11-10](../scans/2026-11-10.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -16.2%, found day -4.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526455432/fld-ex99_1.htm))
 - **[2026-10-27](../scans/2026-10-27.md#triage-notes)**: Triage: **AVOID, not called:** MEDS (non-binding dilution LOI). SNTI and FLD AVOIDs stand. ([triage](../watch/digests/2026-10-27-triage.md))
-- **[2026-10-26](../scans/2026-10-26.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526432128/fld-20261022.htm))
+- **[2026-10-26](../scans/2026-10-26.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +0.8%, found day -0.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526432128/fld-20261022.htm))
 - **[2026-10-22](../scans/2026-10-22.md)**: Calendar: FLD reverse-split vote ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-10-04](../scans/2026-10-04.md#new-setups)**: Logged as `setup_supply_deficiency` (direction 0): EFFECT 29 Sep + deficiency Jul; $0.54; source: KNRX-like screen ([manual_calls.csv](../ledger/manual_calls.csv))
 - **[2026-09-30](../scans/2026-09-30.md#triage-notes)**: Triage, dismissed: **EFFECT** notices (KRKR, CLNK, XRP, FEMY, FFBC, FLD, GWAV, MBAI, MLSS, NIVF, RZAI): I didn't open the underlying registrations; they're crypto ETFs… ([triage](../watch/digests/2026-09-30-triage.md))
-- **[2026-09-29](../scans/2026-09-29.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/999999999526003083/9999999995-26-003083-index.htm))
+- **[2026-09-29](../scans/2026-09-29.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -13.6%, found day +5.9%) ([filing](https://www.sec.gov/Archives/edgar/data/1889123/999999999526003083/9999999995-26-003083-index.htm))
 
 ## Performance since found
 
@@ -49,9 +49,9 @@ Every [ledger](../ledger/LEDGER.md) row for FLD ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 |  |  |  |  | $6.57 | $6.19 |  | -5.7% | +0.2% | +5.9% | 0 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 |  |  |  |  | $6.57 | $6.19 |  | -5.7% | +0.2% |  | 0 | live |
-| 2026-10-26 | `8k_reverse_split` | -1 |  |  |  |  | $6.57 | $6.19 |  | -5.7% | +0.2% | +5.9% | 0 | live |
-| 2026-11-10 | `8k_reverse_split` | -1 |  |  |  |  | $6.57 | $6.19 |  | -5.7% | +0.2% | +5.9% | 0 | live |
-| 2026-12-08 | `8k_reverse_split` | -1 |  |  |  |  | $6.57 | $6.19 |  | -5.7% | +0.2% | +5.9% | 0 | live |
-| 2026-12-18 | `8k_reverse_split` | -1 |  |  |  |  | $6.57 | $6.19 |  | -5.7% | +0.2% | +5.9% | 0 | live |
+| 2026-09-29 | `registration_effective` | -1 | -13.6% | +5.9% | $200k ⚠ | $13.50 | $13.38 | $7.65 | -43.3% | -42.8% | -4.8% | +38.0% | 84 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -4.6% | +4.6% | $79k ⚠ | $13.52 | $13.25 | $7.65 | -43.4% | -42.3% | -5.4% |  | 79 | live |
+| 2026-10-26 | `8k_reverse_split` | -1 | +0.8% | -0.8% | $49k ⚠ | $12.75 | $12.82 | $7.65 | -40.0% | -40.4% | -4.0% | +36.3% | 57 | live |
+| 2026-11-10 | `8k_reverse_split` | -1 | -16.2% | -4.6% | $41k ⚠ | $11.00 | $10.02 | $7.65 | -30.4% | -23.7% | -5.7% | +18.0% | 42 | live |
+| 2026-12-08 | `8k_reverse_split` | -1 | -14.1% | -21.2% | $89k ⚠ | $6.50 | $6.28 | $7.65 | +17.7% | +21.9% | -1.4% | -23.3% | 14 | live |
+| 2026-12-18 | `8k_reverse_split` | -1 | -15.6% | -25.0% | $79k ⚠ | $3.75 | $5.07 | $7.65 | +104.0% | +50.7% | -0.3% | -51.0% | 2 | live |

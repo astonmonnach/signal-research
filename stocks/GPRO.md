@@ -6,10 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md)); `merger_arb` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-13 (daily research 13 Nov (research/daily/2026-11-13.md)); `merger_arb` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md)); `8k_merger_agreement` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.483 (2026-12-23, ledger) · 1d -0.0%, 5d +5.0%, 20d +0.8% (market context, 2026-12-23)
-- **Since first found:** **-54.0%** (found 2026-10-16 via `8k_merger_agreement` at $1.05). From the next open $1.12: -57.1% vs IWM -2.0% = **-55.1 pts** vs IWM; direction 0, tracked only (65 days)
+- **Latest price:** $0.730 (2026-12-23, ledger) · 1d +56.0%, 5d +50.8%, 20d +43.4% (market context, 2026-12-23)
+- **Since first found:** **-30.5%** (found 2026-10-16 via `8k_merger_agreement` at $1.05). From the next open $1.12: -35.1% vs IWM -1.9% = **-33.2 pts** vs IWM; direction 0, tracked only (65 days)
   - 9 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +5.0% vs peer median +6.2%). Peer groups: SIC 3861 (3) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: GPRO +50.8% 5d vs peer median +1.6%; peers didn't move with it. Peer groups: SIC 3861 (3) ([market context](../watch/context/latest.json), 2026-12-23)
+  - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 4 Jan 2027: GPRO: special meeting on the takeover; cash part now expected about $0.99 after the working-capital adjustment (was $1.14) plus 0.1 share; commitment letter lapses 31 Dec unless extended
   - Wed 31 Mar 2027: GPRO: outside date for the $1.14 cash plus stock takeover, moved from 31 Dec 2026 by Amendment No. 1 (6 Nov; buyer still needs its commitment letter extended)
@@ -48,13 +49,13 @@ Every [ledger](../ledger/LEDGER.md) row for GPRO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | -2.5% | -8.7% | $12.0M | $1.05 | $1.12 | $0.483 | -54.0% | -57.1% | -2.0% |  | 65 | live |
-| 2026-10-18 | `merger_arb` | 0 | -2.5% | -8.7% | $12.0M | $1.05 | $1.12 | $0.483 | -54.0% | -57.1% | -2.0% |  | 65 | live |
-| 2026-10-19 | `merger_vote` | 0 | -11.8% | -1.0% | $11.6M | $1.04 | $1.03 | $0.483 | -53.6% | -53.4% | -1.9% |  | 64 | live |
-| 2026-10-20 | `merger_arb` | 0 | -12.6% | +5.8% | $11.5M | $1.10 | $1.11 | $0.483 | -56.1% | -56.3% | -3.8% |  | 63 | live |
-| 2026-11-03 | `registration_effective` | -1 | -7.3% | +0.9% | $7.6M | $0.964 | $0.970 | $0.483 | -49.9% | -50.2% | -6.3% | +43.9% | 49 | live |
-| 2026-11-12 | `8k_merger_agreement` | 0 | -27.2% | -2.6% | $6.4M | $0.670 | $0.680 | $0.483 | -27.9% | -29.0% | -4.5% |  | 40 | live |
-| 2026-11-13 | `merger_arb` | 0 | -22.1% | -5.5% | $6.0M | $0.633 | $0.631 | $0.483 | -23.7% | -23.5% | -3.6% |  | 37 | live |
-| 2026-11-17 | `merger_arb` | 0 | -30.5% | -0.2% | $5.4M | $0.611 | $0.614 | $0.483 | -21.0% | -21.4% | -0.7% |  | 35 | live |
-| 2026-12-03 | `merger_vote` | 0 | +2.2% | -1.9% | $4.6M | $0.510 | $0.565 | $0.483 | -5.3% | -14.6% | -3.9% |  | 19 | live |
-| 2026-12-08 | `8k_merger_agreement` | 0 | -5.8% | +0.8% | $5.4M | $0.504 | $0.500 | $0.483 | -4.2% | -3.5% | -1.6% |  | 14 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | -2.5% | -8.7% | $12.0M | $1.05 | $1.12 | $0.730 | -30.5% | -35.1% | -1.9% |  | 65 | live |
+| 2026-10-18 | `merger_arb` | 0 | -2.5% | -8.7% | $12.0M | $1.05 | $1.12 | $0.730 | -30.5% | -35.1% | -1.9% |  | 65 | live |
+| 2026-10-19 | `merger_vote` | 0 | -11.8% | -1.0% | $11.6M | $1.04 | $1.03 | $0.730 | -29.8% | -29.5% | -1.8% |  | 64 | live |
+| 2026-10-20 | `merger_arb` | 0 | -12.6% | +5.8% | $11.5M | $1.10 | $1.11 | $0.730 | -33.6% | -33.9% | -3.6% |  | 63 | live |
+| 2026-11-03 | `registration_effective` | -1 | -7.3% | +0.9% | $7.6M | $0.964 | $0.970 | $0.730 | -24.3% | -24.7% | -6.1% | +18.6% | 49 | live |
+| 2026-11-12 | `8k_merger_agreement` | 0 | -27.2% | -2.6% | $6.4M | $0.670 | $0.680 | $0.730 | +9.0% | +7.3% | -4.4% |  | 40 | live |
+| 2026-11-13 | `merger_arb` | 0 | -22.1% | -5.5% | $6.0M | $0.633 | $0.631 | $0.730 | +15.3% | +15.7% | -3.4% |  | 37 | live |
+| 2026-11-17 | `merger_arb` | 0 | -30.5% | -0.2% | $5.4M | $0.611 | $0.614 | $0.730 | +19.5% | +18.9% | -0.5% |  | 35 | live |
+| 2026-12-03 | `merger_vote` | 0 | +2.2% | -1.9% | $4.6M | $0.510 | $0.565 | $0.730 | +43.1% | +29.2% | -3.7% |  | 19 | live |
+| 2026-12-08 | `8k_merger_agreement` | 0 | -5.8% | +0.8% | $5.4M | $0.504 | $0.500 | $0.730 | +44.8% | +46.0% | -1.4% |  | 14 | live |

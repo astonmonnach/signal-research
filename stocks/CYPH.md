@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $10.38 (2026-12-23, ledger)
-- **Since first found:** **-25.9%** (found 2026-12-09 via `8k_reverse_split` at $14.00). From the next open $14.00: -25.9% vs IWM -1.3% = **-24.6 pts** vs IWM; direction -1 → excess +24.6% (13 days)
+- **Latest price:** $12.08 (2026-12-23, ledger)
+- **Since first found:** **-13.7%** (found 2026-12-09 via `8k_reverse_split` at $14.00). From the next open $14.00: -13.7% vs IWM -1.1% = **-12.6 pts** vs IWM; direction -1 → excess +12.6% (13 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for CYPH ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_reverse_split` | -1 | -23.2% | +0.7% | $22.5M | $14.00 | $14.00 | $10.38 | -25.9% | -25.9% | -1.3% | +24.6% | 13 | live |
-| 2026-12-10 | `setup_supply_atm` | 0 | -20.9% | -15.7% | $21.3M | $11.80 | $11.67 | $10.38 | -12.1% | -11.1% | +0.9% |  | 12 | live |
+| 2026-12-09 | `8k_reverse_split` | -1 | -23.2% | +0.7% | $22.5M | $14.00 | $14.00 | $12.08 | -13.7% | -13.7% | -1.1% | +12.6% | 13 | live |
+| 2026-12-10 | `setup_supply_atm` | 0 | -20.9% | -15.7% | $21.3M | $11.80 | $11.67 | $12.08 | +2.4% | +3.5% | +1.1% |  | 12 | live |

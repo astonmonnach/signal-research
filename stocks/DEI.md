@@ -6,18 +6,20 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md)); `insider_cluster` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $9.73 (2026-12-23, ledger) · 1d -2.2%, 5d -0.5%, 20d +4.9% (market context, 2026-12-23)
-- **Since first found:** **+1.5%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: +1.9% vs IWM +0.9% = **+1.0 pts** vs IWM; direction 0, tracked only (12 days)
+- **Latest price:** $9.88 (2026-12-23, ledger) · 1d +1.1%, 5d +4.2%, 20d +4.5% (market context, 2026-12-23)
+- **Since first found:** **+3.0%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: +3.5% vs IWM +1.1% = **+2.4 pts** vs IWM; direction 0, tracked only (12 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.5% vs peer median +3.2%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Peers / sympathy:** no flag (self 5d +4.2% vs peer median +2.8%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 8 Jan 2027: DEI: T033 deadline - close above the 50-day (about $9.76) re-runs TF1 for an UP call
+  - Thu 21 Jan 2027: DEI: public UP call #25 ends (20 trading days, rule UP1; exits earlier on a close 10% below entry)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md)**: Research: Research: Wed 23 Dec 2026 (- Two misses were fixed in code. Yahoo's empty 22 Dec bar had frozen the marks and would have entered DEI a…) ([note](../research/daily/2026-12-23.md))
 - **[2026-12-19](../scans/2026-12-19.md#new-setups)**: Logged as `insider_cluster` (direction 0): T033 fired at the 15 Dec close ($9.77 vs 50-day $9.762, arith), seen 19 Dec; TF1 passes by about a cent on the 18 Dec close; public UP call is the trader's decision; source: daily research 19 Dec (research/daily/2026-12-19.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `4` ×8 16 Dec · Research: Research: Sat 19 Dec 2026 (1. DEI: the insiders' trigger fired four days ago) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **DEI:** three director LTIP grants. Routine. ([triage](../watch/digests/2026-12-16-triage.md)) · Filings: `4` ×3 16 Dec
 - **[2026-12-13](../scans/2026-12-13.md#watchlist-filings)**: Filings: `4` ×4 9 Dec, `8-K` ×2 9 Dec; +64 older (Nov – Nov 2026) first picked up
@@ -30,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for DEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $9.73 | +1.5% | +1.9% | +0.9% |  | 12 | live |
-| 2026-12-19 | `insider_cluster` | 0 | +1.9% | +0.0% | $27.1M | $9.77 | $9.78 | $9.73 | -0.4% | -0.5% | -0.5% |  | 2 | live |
+| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $9.88 | +3.0% | +3.5% | +1.1% |  | 12 | live |
+| 2026-12-19 | `insider_cluster` | 0 | +1.9% | +0.0% | $27.1M | $9.77 | $9.78 | $9.88 | +1.1% | +1.0% | -0.3% |  | 2 | live |

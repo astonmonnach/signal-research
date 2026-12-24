@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.52 (2026-12-23, ledger)
-- **Since first found:** **+5.2%** (found 2026-11-06 via `insider_buy` at $6.20). From the next open $6.21: +5.0% vs IWM -4.0% = **+9.0 pts** vs IWM; direction 0, tracked only (44 days)
+- **Latest price:** $6.49 (2026-12-23, ledger)
+- **Since first found:** **+4.7%** (found 2026-11-06 via `insider_buy` at $6.20). From the next open $6.21: +4.5% vs IWM -3.9% = **+8.4 pts** vs IWM; direction 0, tracked only (44 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 31 Dec 2026: FBRT: $50M buyback authorisation ends (CEO bought ~$1.0M on 3 Nov; tracked)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for FBRT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `insider_buy` | 0 | +1.9% | -1.3% | $7.5M | $6.20 | $6.21 | $6.52 | +5.2% | +5.0% | -4.0% |  | 44 | live |
+| 2026-11-06 | `insider_buy` | 0 | +1.9% | -1.3% | $7.5M | $6.20 | $6.21 | $6.49 | +4.7% | +4.5% | -3.9% |  | 44 | live |

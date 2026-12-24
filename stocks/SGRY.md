@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $27.50 (2026-12-23, ledger)
-- **Since first found:** **+18.3%** (found 2026-10-26 via `8k_merger_agreement` at $23.25). From the next open $23.20: +18.5% vs IWM -4.2% = **+22.7 pts** vs IWM; direction 0, tracked only (57 days)
+- **Latest price:** $27.84 (2026-12-23, ledger)
+- **Since first found:** **+19.7%** (found 2026-10-26 via `8k_merger_agreement` at $23.25). From the next open $23.20: +20.0% vs IWM -4.0% = **+24.0 pts** vs IWM; direction 0, tracked only (57 days)
   - 7 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: Surgery Partners Announces Filing of Definitive Proxy Statement and Date for Special Meeting of Stockholders (Business Wire) ([release](http://www.businesswire.com/news/home/20261222512609/en/Surgery-Partners-Announces-Filing-of-Definitive-Proxy-Statement-and-Date-for-Special-Meeting-of-Stockholders/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: SGRY: Bain at $25.00 cash but trades at $26.15 (above the deal). Dismissed. ([triage](../watch/digests/2026-12-08-triage.md))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: going private (13E-3) (`SC 13E3`) ([filing](https://www.sec.gov/Archives/edgar/data/1638833/000110465926134396/0001104659-26-134396-index.htm)) · Market scan: merger vote (`PREM14A`) (5d before -1.5%, found day +0.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1638833/000110465926134329/0001104659-26-134329-index.htm))
 - **[2026-11-26](../scans/2026-11-26.md#triage-notes)**: Triage: **Dismissed:** NIMU, IRT, SYBX, SGRY, VTGN, JACS. ([triage](../watch/digests/2026-11-26-triage.md))
@@ -40,11 +41,11 @@ Every [ledger](../ledger/LEDGER.md) row for SGRY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `8k_merger_agreement` | 0 | +7.8% | +47.6% | $93.4M | $23.25 | $23.20 | $27.50 | +18.3% | +18.5% | -4.2% |  | 57 | live |
-| 2026-10-27 | `merger_arb` | 0 | +58.1% | +0.5% | $105.4M | $23.36 | $23.26 | $27.50 | +17.7% | +18.2% | -5.0% |  | 56 | live |
-| 2026-11-09 | `8k_merger_agreement` | 0 | -0.0% | +14.0% | $161.2M | $26.45 | $26.71 | $27.50 | +4.0% | +3.0% | -4.8% |  | 43 | live |
-| 2026-11-16 | `8k_merger_agreement` | 0 | +16.2% | -0.6% | $180.1M | $26.79 | $26.68 | $27.50 | +2.6% | +3.1% | -2.1% |  | 36 | live |
-| 2026-11-18 | `8k_merger_agreement` | 0 | +0.4% | +0.4% | $182.0M | $26.96 | $26.97 | $27.50 | +2.0% | +2.0% | -1.8% |  | 34 | live |
-| 2026-11-23 | `8k_merger_agreement` | 0 | -0.6% | -0.8% | $115.5M | $26.56 | $26.59 | $27.50 | +3.5% | +3.4% | +0.8% |  | 29 | live |
-| 2026-11-25 | `8k_merger_agreement` | 0 | -0.1% | -1.0% | $103.4M | $26.55 | $26.55 | $27.50 | +3.6% | +3.6% | -2.0% |  | 26 | live |
-| 2026-12-03 | `merger_vote` | 0 | -1.5% | +0.1% | $83.6M | $26.45 | $26.10 | $27.50 | +4.0% | +5.4% | -3.9% |  | 19 | live |
+| 2026-10-26 | `8k_merger_agreement` | 0 | +7.8% | +47.6% | $93.4M | $23.25 | $23.20 | $27.84 | +19.7% | +20.0% | -4.0% |  | 57 | live |
+| 2026-10-27 | `merger_arb` | 0 | +58.1% | +0.5% | $105.4M | $23.36 | $23.26 | $27.84 | +19.2% | +19.7% | -4.8% |  | 56 | live |
+| 2026-11-09 | `8k_merger_agreement` | 0 | -0.0% | +14.0% | $161.2M | $26.45 | $26.71 | $27.84 | +5.3% | +4.2% | -4.7% |  | 43 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +16.2% | -0.6% | $180.1M | $26.79 | $26.68 | $27.84 | +3.9% | +4.3% | -1.9% |  | 36 | live |
+| 2026-11-18 | `8k_merger_agreement` | 0 | +0.4% | +0.4% | $182.0M | $26.96 | $26.97 | $27.84 | +3.3% | +3.2% | -1.6% |  | 34 | live |
+| 2026-11-23 | `8k_merger_agreement` | 0 | -0.6% | -0.8% | $115.5M | $26.56 | $26.59 | $27.84 | +4.8% | +4.7% | +1.0% |  | 29 | live |
+| 2026-11-25 | `8k_merger_agreement` | 0 | -0.1% | -1.0% | $103.4M | $26.55 | $26.55 | $27.84 | +4.9% | +4.9% | -1.9% |  | 26 | live |
+| 2026-12-03 | `merger_vote` | 0 | -1.5% | +0.1% | $83.6M | $26.45 | $26.10 | $27.84 | +5.3% | +6.7% | -3.7% |  | 19 | live |

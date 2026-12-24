@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `13d_activist` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $6.19 (2026-12-23, ledger)
-- **Since first found:** **+1.3%** (found 2026-12-10 via `13d_activist` at $6.11). From the next open $6.14: +0.8% vs IWM +0.9% = **-0.1 pts** vs IWM; direction 0, tracked only (12 days)
+- **Latest price:** $6.10 (2026-12-23, ledger)
+- **Since first found:** **-0.2%** (found 2026-12-10 via `13d_activist` at $6.11). From the next open $6.14: -0.7% vs IWM +1.1% = **-1.8 pts** vs IWM; direction 0, tracked only (12 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for RVSB ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `13d_activist` | 0 | -5.1% | -1.5% | $360k | $6.11 | $6.14 | $6.19 | +1.3% | +0.8% | +0.9% |  | 12 | live |
+| 2026-12-10 | `13d_activist` | 0 | -5.1% | -1.5% | $360k | $6.11 | $6.14 | $6.10 | -0.2% | -0.7% | +1.1% |  | 12 | live |

@@ -6,19 +6,20 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.32 (2026-12-23, ledger) · 1d -0.3%, 5d +8.3%, 20d +6.1% (market context, 2026-12-23)
-- **Since first found:** **-2.5%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -2.5% vs IWM -4.8% = **+2.4 pts** vs IWM; direction 0, tracked only (50 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $6.28 (2026-12-23, ledger) · 1d -0.3%, 5d +11.9%, 20d +3.0% (market context, 2026-12-23)
+- **Since first found:** **-3.1%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -3.1% vs IWM -4.7% = **+1.6 pts** vs IWM; direction 0, tracked only (50 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-23)
-- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
+- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Thu 11 Mar 2027: RWAY: adviser group tender at $7.00 expires (up to 1,975,000 shares)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `SC 14D9` 21 Dec, `SC TO-T` 21 Dec
-- **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: Runway Growth Capital, BC Partners Credit, Mount Logan and Affiliated Purchasers Commence Tender Offer for… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html)) · Market scan: tender offer (third party) (`SC TO-T`) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000175093226000008/0001750932-26-000008-index.htm))
+- **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `SC 14D9` 21 Dec, `SC TO-T` 21 Dec · Research: Research: Wed 23 Dec 2026 (- **RWAY (watchlist):** the adviser group tenders for 4.8% at $7.00 until 11 Mar 2027, 41% below NAV. That is…) ([note](../research/daily/2026-12-23.md)) · Triage, dismissed: RWAY (watchlist): adviser group tenders for 1,975,000 shares (4.8%) at $7.00 to 11 Mar 2027, 41% below NAV; about +0.8% to a holding after proration… ([triage](../watch/digests/2026-12-23-triage.md))
+- **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: Runway Growth Capital, BC Partners Credit, Mount Logan and Affiliated Purchasers Commence Tender Offer for… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html)) · Market scan: tender offer (third party) (`SC TO-T`) (5d before -4.8%, found day +7.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000175093226000008/0001750932-26-000008-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 7 Dec, `SCHEDULE 13D/A` 3 Dec; +20 older (May – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **RWAY** 13D (Frischer, first 13D at RWAY; full EDGAR history checked): over 5% "as a result of stock repurchases by the Issuer"; reserves "seeking… ([triage](../watch/digests/2026-12-09-triage.md)) · Logged as `13d_activist` (direction 0): Frischer's first 13D (over 5% via buybacks), reserves board representation and strategic transactions; 52% of NAV; TF1 fails; tracked; source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 9 Dec 2026 (- **RWAY:** Frischer's first 13D (over 5% through the company's buybacks), keeping open board seats and…) ([note](../research/daily/2026-12-09.md))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before -1.3%, found day -0.2%) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000140225826000004/0001402258-26-000004-index.htm))
@@ -33,6 +34,7 @@ Every [ledger](../ledger/LEDGER.md) row for RWAY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.32 | -2.5% | -2.5% | -4.8% |  | 50 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.32 | +1.4% | +1.6% | -2.1% | +3.7% | 15 | live |
-| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.32 | +1.3% | +1.3% | -1.3% |  | 13 | live |
+| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.28 | -3.1% | -3.1% | -4.7% |  | 50 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.28 | +0.8% | +1.0% | -1.9% | +2.9% | 15 | live |
+| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.28 | +0.6% | +0.6% | -1.1% |  | 13 | live |
+| 2026-12-21 | `tender_third_party` | 0 | -4.8% | +7.8% | $2.8M | $6.35 | $6.35 | $6.28 | -1.1% | -1.1% | -0.1% |  | 1 | live |

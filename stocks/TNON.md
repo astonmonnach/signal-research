@@ -7,8 +7,8 @@ _Deep dive pending._
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
 - **Latest price:** $1.06 (2026-12-23, ledger)
-- **Since first found:** **-63.3%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -62.4% vs IWM -2.6% = **-59.8 pts** vs IWM; direction -1 → excess +59.8% (70 days)
-  - 2 more ledger rows: see Performance since found
+- **Since first found:** **-63.4%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -62.5% vs IWM -2.4% = **-60.1 pts** vs IWM; direction -1 → excess +60.1% (70 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,7 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/999999999526003900/9999999995-26-003900-index.htm))
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +1.0%, found day +3.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/999999999526003900/9999999995-26-003900-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **RUBI**, **ALZN**, **WFF**, **CTOR**, **TNON**, **CYAB**: not takeable (new rows or updates). ([triage](../watch/digests/2026-12-10-triage.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/000121390026128065/0001213900-26-128065-index.htm))
 - **[2026-11-16](../scans/2026-11-16.md#market-wide-scan)**: Market scan: uncategorised (`10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/1560293/000121390026120768/ea0311420-10q_tenon.htm))
@@ -34,6 +34,7 @@ Every [ledger](../ledger/LEDGER.md) row for TNON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.06 | -63.3% | -62.4% | -2.6% | +59.8% | 70 | live |
-| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.06 | -51.8% | -51.8% | -3.6% |  | 58 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.06 | -40.8% | -39.4% | -4.5% | +34.9% | 40 | live |
+| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.06 | -63.4% | -62.5% | -2.4% | +60.1% | 70 | live |
+| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.06 | -52.0% | -52.0% | -3.4% |  | 58 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.06 | -41.0% | -39.6% | -4.4% | +35.2% | 40 | live |
+| 2026-12-21 | `registration_effective` | -1 | +1.0% | +3.8% | $78k ⚠ | $1.10 | $1.08 | $1.06 | -3.9% | -2.1% | -0.1% | +2.1% | 1 | live |

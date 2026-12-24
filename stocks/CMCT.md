@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $5.91 (2026-12-23, ledger)
-- **Since first found:** **+11.2%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +12.7% vs IWM -2.1% = **+14.8 pts** vs IWM; direction -1 → excess -14.8% (36 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $6.83 (2026-12-23, ledger)
+- **Since first found:** **+28.4%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +30.1% vs IWM -1.9% = **+32.0 pts** vs IWM; direction -1 → excess -32.0% (36 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,7 +18,7 @@ _Deep dive pending._
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000009/0001601806-26-000009-index.htm))
-- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up" (lock-up) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000090831126000120/cmct-20261218.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000007/0001601806-26-000007-index.htm))
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up" (lock-up) (5d before +13.1%, found day +19.6%) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000090831126000120/cmct-20261218.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000007/0001601806-26-000007-index.htm))
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000005/0001601806-26-000005-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md)**: Calendar: CMCT: CIM Group 10b5-1 buying (up to 485,000 shares) may start ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-09](../scans/2026-12-09.md#triage-notes)**: Triage: **CMCT** 13D/A plus 10-Q: preferred redemptions payable in shares; about $66M of preferred against about $16M market value (arith). ([triage](../watch/digests/2026-12-09-triage.md)) · Logged as `setup_supply_convertible_preferred` (direction 0): Preferred redemptions payable in shares (~$66M vs ~$16M market value, arith); register only (tiny); source: daily research 9 Dec (research/daily/2026-12-09.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 9 Dec 2026 (- **Register:** 36 new rows and 16 updates (494 active). The takeable new names are UROY, GLOO, CMCT, INDP…) ([note](../research/daily/2026-12-09.md))
@@ -32,6 +32,7 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $5.91 | +11.2% | +12.7% | -2.1% | -14.8% | 36 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $5.91 | +1.6% | +0.8% | -2.9% | +3.7% | 22 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $5.91 | +25.9% | +27.8% | -1.3% |  | 13 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $6.83 | +28.4% | +30.1% | -1.9% | -32.0% | 36 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $6.83 | +17.4% | +16.4% | -2.7% | +19.1% | 22 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $6.83 | +45.3% | +47.5% | -1.1% |  | 13 | live |
+| 2026-12-21 | `8k_lock_up` | 0 | +13.1% | +19.6% | $165k | $6.10 | $6.09 | $6.83 | +12.0% | +12.2% | -0.1% |  | 1 | live |

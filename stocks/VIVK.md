@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_resale` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.686 (2026-12-23, ledger)
-- **Since first found:** **-49.9%** (found 2026-12-01 via `8k_reverse_split` at $1.37). From the next open $1.34: -48.8% vs IWM -3.3% = **-45.5 pts** vs IWM; direction -1 → excess +45.5% (21 days)
+- **Latest price:** $0.722 (2026-12-23, ledger)
+- **Since first found:** **-47.3%** (found 2026-12-01 via `8k_reverse_split` at $1.37). From the next open $1.34: -46.1% vs IWM -3.1% = **-43.0 pts** vs IWM; direction -1 → excess +43.0% (21 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for VIVK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `8k_reverse_split` | -1 | -55.6% | -8.6% | $9.6M | $1.37 | $1.34 | $0.686 | -49.9% | -48.8% | -3.3% | +45.5% | 21 | live |
-| 2026-12-04 | `8k_reverse_split` | -1 | -36.7% | -4.6% | $9.4M | $1.24 | $1.14 | $0.686 | -44.7% | -39.8% | -3.1% | +36.7% | 16 | live |
-| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -27.9% | -12.0% | $3.1M | $0.951 | $0.964 | $0.686 | -27.8% | -28.8% | -1.6% |  | 14 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | -55.6% | -8.6% | $9.6M | $1.37 | $1.34 | $0.722 | -47.3% | -46.1% | -3.1% | +43.0% | 21 | live |
+| 2026-12-04 | `8k_reverse_split` | -1 | -36.7% | -4.6% | $9.4M | $1.24 | $1.14 | $0.722 | -41.8% | -36.7% | -3.0% | +33.7% | 16 | live |
+| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -27.9% | -12.0% | $3.1M | $0.951 | $0.964 | $0.722 | -24.1% | -25.1% | -1.4% |  | 14 | live |

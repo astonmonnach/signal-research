@@ -6,10 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $0.300 (2026-12-21, ledger) · 1d -6.2%, 5d -11.8%, 20d -58.9% (market context, 2026-12-21)
-- **Since first found:** **+25.0%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: +0.0% vs IWM -3.9% = **+3.9 pts** vs IWM; direction +1 → excess +3.9% (17 days)
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: CRMTQ -11.8% 5d vs peer median +3.2%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-21)
-  - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
+- **Latest price:** $0.300 (2026-12-23, ledger) · 1d -0.0%, 5d -3.2%, 20d -9.1% (market context, 2026-12-23)
+- **Since first found:** **+25.0%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: +0.0% vs IWM -3.7% = **+3.7 pts** vs IWM; direction +1 → excess +3.7% (19 days)
+- **Peers / sympathy:** no flag (self 5d -3.2% vs peer median +3.2%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -28,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for CRMTQ ([rules](../ledger/RULES.md)):
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.300 | +25.0% | +0.0% | -3.9% | +3.9% | 17 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.300 | +25.0% | +0.0% | -3.7% | +3.7% | 19 | live |

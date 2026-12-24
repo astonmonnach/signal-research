@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `spin_off` logged 2026-10-10 (daily research 10 Oct (research/daily/2026-10-10.md))
-- **Latest price:** $323.69 (2026-12-21, ledger)
-- **Since first found:** **+6.8%** (found 2026-10-10 via `spin_off` at $302.94). From the next open $304.49: +6.3% vs IWM -4.4% = **+10.7 pts** vs IWM; direction 0, tracked only (70 days)
+- **Latest price:** $336.55 (2026-12-23, ledger)
+- **Since first found:** **+11.1%** (found 2026-10-10 via `spin_off` at $302.94). From the next open $304.49: +10.5% vs IWM -4.2% = **+14.7 pts** vs IWM; direction 0, tracked only (72 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -37,4 +37,4 @@ Every [ledger](../ledger/LEDGER.md) row for MSGS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-10 | `spin_off` | 0 | +2.0% | -1.2% | $125.9M | $302.94 | $304.49 | $323.69 | +6.8% | +6.3% | -4.4% |  | 70 | live |
+| 2026-10-10 | `spin_off` | 0 | +2.0% | -1.2% | $125.9M | $302.94 | $304.49 | $336.55 | +11.1% | +10.5% | -4.2% |  | 72 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md))
-- **Latest price:** $2.49 (2026-12-23, ledger)
-- **Since first found:** **-19.8%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: -9.3% vs IWM -6.3% = **-3.0 pts** vs IWM; direction -1 → excess +3.0% (49 days)
-  - 6 more ledger rows: see Performance since found
+- **Latest price:** $2.39 (2026-12-23, ledger)
+- **Since first found:** **-23.1%** (found 2026-11-03 via `8k_reverse_split` at $3.11). From the next open $2.75: -13.1% vs IWM -6.1% = **-7.0 pts** vs IWM; direction -1 → excess +7.0% (49 days)
+  - 9 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 31 Dec 2026: RWT: 1-for-5 reverse split at 5pm
@@ -18,8 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926140100/0001104659-26-140100-index.htm))
-- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: 8-K trigger phrase "tender offer" (tender offer) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926139613/tm2632378d1_8k.htm)) · Market scan: issuer tender / buyback (`SC TO-I/A`) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926139355/0001104659-26-139355-index.htm))
+- **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before +0.8%, found day +0.8%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926140100/0001104659-26-140100-index.htm))
+- **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: 8-K trigger phrase "tender offer" (tender offer) (5d before -11.3%, found day +2.9%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926139613/tm2632378d1_8k.htm)) · Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before -11.3%, found day +2.9%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926139355/0001104659-26-139355-index.htm))
 - **[2026-12-19](../scans/2026-12-19.md#triage-notes)**: Triage, dismissed: RWT exchange offer (conditions waived; expired 18 Dec; 1-for-5 split on 31 Dec). ([triage](../watch/digests/2026-12-19-triage.md))
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before -15.2%, found day +2.1%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926139124/tm2632214d1_8k.htm))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Redwood Trust, Inc. Announces the Waiver of Conditions to and Extension of Its Exchange Offer (Business Wire) ([release](http://www.businesswire.com/news/home/20261216378007/en/Redwood-Trust-Inc.-Announces-the-Waiver-of-Conditions-to-and-Extension-of-Its-Exchange-Offer/?feedref=JjAwJuNHiystnCoBq_hl-cPRduB1a9bFJ2GUF2oqMSl7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX-cQmQc1S7JVYqsASti4BlQ)) · Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before -7.8%, found day -1.7%) ([filing](https://www.sec.gov/Archives/edgar/data/930236/000110465926137561/0001104659-26-137561-index.htm))
@@ -38,10 +38,13 @@ Every [ledger](../ledger/LEDGER.md) row for RWT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.49 | -19.8% | -9.3% | -6.3% | +3.0% | 49 | live |
-| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.49 | -8.3% | -8.9% | -0.7% | -8.2% | 35 | live |
-| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.49 | -6.9% | -7.2% | +1.1% |  | 33 | live |
-| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.49 | -8.9% | -8.6% | +0.8% | -9.5% | 29 | live |
-| 2026-12-14 | `tender_issuer_buyback` | +1 | +3.8% | -9.5% | $11.9M | $2.49 | $2.53 | $2.49 | +0.2% | -1.4% | +2.0% | -3.4% | 8 | live |
-| 2026-12-16 | `tender_issuer_buyback` | +1 | -7.8% | -1.7% | $11.7M | $2.33 | $2.33 | $2.49 | +7.1% | +7.1% | +2.2% | +4.9% | 6 | live |
-| 2026-12-18 | `8k_reverse_split` | -1 | -15.2% | +2.1% | $11.4M | $2.44 | $2.45 | $2.49 | +2.2% | +1.8% | -0.5% | -2.3% | 2 | live |
+| 2026-11-03 | `8k_reverse_split` | -1 | +0.3% | -4.0% | $8.8M | $3.11 | $2.75 | $2.39 | -23.1% | -13.1% | -6.1% | +7.0% | 49 | live |
+| 2026-11-17 | `tender_issuer_buyback` | +1 | -7.1% | -5.6% | $11.3M | $2.72 | $2.74 | $2.39 | -12.1% | -12.8% | -0.5% | -12.3% | 35 | live |
+| 2026-11-19 | `tender_issuer` | 0 | -6.8% | -2.9% | $12.0M | $2.68 | $2.69 | $2.39 | -10.8% | -11.2% | +1.3% |  | 33 | live |
+| 2026-11-23 | `tender_issuer_buyback` | +1 | -8.2% | +2.6% | $12.5M | $2.74 | $2.73 | $2.39 | -12.8% | -12.4% | +1.0% | -13.5% | 29 | live |
+| 2026-12-14 | `tender_issuer_buyback` | +1 | +3.8% | -9.5% | $11.9M | $2.49 | $2.53 | $2.39 | -4.0% | -5.5% | +2.2% | -7.7% | 8 | live |
+| 2026-12-16 | `tender_issuer_buyback` | +1 | -7.8% | -1.7% | $11.7M | $2.33 | $2.33 | $2.39 | +2.6% | +2.6% | +2.4% | +0.2% | 6 | live |
+| 2026-12-18 | `8k_reverse_split` | -1 | -15.2% | +2.1% | $11.4M | $2.44 | $2.45 | $2.39 | -2.0% | -2.5% | -0.3% | +2.2% | 2 | live |
+| 2026-12-21 | `8k_tender_offer` | 0 | -11.3% | +2.9% | $11.0M | $2.51 | $2.46 | $2.39 | -4.8% | -2.9% | -0.1% |  | 1 | live |
+| 2026-12-21 | `tender_issuer_buyback` | +1 | -11.3% | +2.9% | $11.0M | $2.51 | $2.46 | $2.39 | -4.8% | -2.9% | -0.1% | -2.8% | 1 | live |
+| 2026-12-22 | `tender_issuer_buyback` | +1 | +0.8% | +0.8% | $10.8M | $2.53 | $2.50 | $2.39 | -5.5% | -4.4% | +0.4% | -4.8% | 0 | live |

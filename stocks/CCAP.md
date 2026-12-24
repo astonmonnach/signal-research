@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer_buyback` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $10.03 (2026-12-23, ledger) · 1d +1.1%, 5d +4.2%, 20d +1.1% (market context, 2026-12-23)
-- **Since first found:** **+8.6%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: +1.3% vs IWM -4.8% = **+6.2 pts** vs IWM; direction 0, tracked only (43 days)
+- **Latest price:** $9.98 (2026-12-23, ledger) · 1d -0.3%, 5d +4.7%, 20d -0.9% (market context, 2026-12-23)
+- **Since first found:** **+8.0%** (found 2026-11-09 via `8k_special_dividend` at $9.24). From the next open $9.90: +0.8% vs IWM -4.7% = **+5.5 pts** vs IWM; direction 0, tracked only (43 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-23)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -38,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for CCAP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $10.03 | +8.6% | +1.3% | -4.8% |  | 43 | live |
-| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $10.03 | -3.4% | -2.1% | -5.9% |  | 42 | live |
+| 2026-11-09 | `8k_special_dividend` | 0 | +1.2% | -1.5% | $1.7M | $9.24 | $9.90 | $9.98 | +8.0% | +0.8% | -4.7% |  | 43 | live |
+| 2026-11-10 | `tender_issuer_buyback` | 0 | -1.9% | +12.3% | $1.9M | $10.38 | $10.25 | $9.98 | -3.9% | -2.6% | -5.7% |  | 42 | live |

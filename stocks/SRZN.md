@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $32.57 (2026-12-23, ledger)
-- **Since first found:** **+0.8%** (found 2026-11-16 via `8k_lock_up` at $32.32). From the next open $31.86: +2.2% vs IWM -2.1% = **+4.3 pts** vs IWM; direction 0, tracked only (36 days)
+- **Latest price:** $32.32 (2026-12-23, ledger)
+- **Since first found:** **+0.0%** (found 2026-11-16 via `8k_lock_up` at $32.32). From the next open $31.86: +1.4% vs IWM -1.9% = **+3.4 pts** vs IWM; direction 0, tracked only (36 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for SRZN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_lock_up` | 0 | +2.0% | +2.2% | $7.9M | $32.32 | $31.86 | $32.57 | +0.8% | +2.2% | -2.1% |  | 36 | live |
-| 2026-11-26 | `setup_supply_resale` | 0 | +7.8% | -1.9% | $6.4M | $31.71 | $32.06 | $32.57 | +2.7% | +1.6% | -2.0% |  | 26 | live |
-| 2026-11-27 | `registration_effective` | -1 | -0.1% | +0.3% | $6.5M | $31.80 | $32.59 | $32.57 | +2.4% | -0.1% | -3.1% | -3.0% | 23 | live |
+| 2026-11-16 | `8k_lock_up` | 0 | +2.0% | +2.2% | $7.9M | $32.32 | $31.86 | $32.32 | +0.0% | +1.4% | -1.9% |  | 36 | live |
+| 2026-11-26 | `setup_supply_resale` | 0 | +7.8% | -1.9% | $6.4M | $31.71 | $32.06 | $32.32 | +1.9% | +0.8% | -1.9% |  | 26 | live |
+| 2026-11-27 | `registration_effective` | -1 | -0.1% | +0.3% | $6.5M | $31.80 | $32.59 | $32.32 | +1.6% | -0.8% | -2.9% | -2.1% | 23 | live |

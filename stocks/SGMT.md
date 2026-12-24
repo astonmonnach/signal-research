@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $9.98 (2026-12-23, ledger)
-- **Since first found:** **-0.7%** (found 2026-12-13 via `setup_supply_atm` at $10.04). From the next open $10.12: -1.4% vs IWM +0.5% = **-1.9 pts** vs IWM; direction 0, tracked only (9 days)
+- **Latest price:** $9.91 (2026-12-23, ledger)
+- **Since first found:** **-1.3%** (found 2026-12-13 via `setup_supply_atm` at $10.04). From the next open $10.12: -2.1% vs IWM +0.7% = **-2.7 pts** vs IWM; direction 0, tracked only (9 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for SGMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `setup_supply_atm` | 0 | -8.2% | +3.3% | $9.4M | $10.04 | $10.12 | $9.98 | -0.7% | -1.4% | +0.5% |  | 9 | live |
+| 2026-12-13 | `setup_supply_atm` | 0 | -8.2% | +3.3% | $9.4M | $10.04 | $10.12 | $9.91 | -1.3% | -2.1% | +0.7% |  | 9 | live |
