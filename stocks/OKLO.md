@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $20.48 (2026-12-23, ledger)
-- **Since first found:** **-31.8%** (found 2026-10-15 via `linked_peer` at $30.01). From the next open $29.40: -30.3% vs IWM -3.2% = **-27.2 pts** vs IWM; direction 0, tracked only (68 days)
+- **Latest price:** $20.72 (2026-12-24, ledger)
+- **Since first found:** **-31.0%** (found 2026-10-15 via `linked_peer` at $30.01). From the next open $29.40: -29.5% vs IWM -2.7% = **-26.8 pts** vs IWM; direction 0, tracked only (69 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for OKLO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `linked_peer` | 0 | -21.1% | +3.3% | $355.7M | $30.01 | $29.40 | $20.48 | -31.8% | -30.3% | -3.2% |  | 68 | live |
+| 2026-10-15 | `linked_peer` | 0 | -21.1% | +3.3% | $355.7M | $30.01 | $29.40 | $20.72 | -31.0% | -29.5% | -2.7% |  | 69 | live |

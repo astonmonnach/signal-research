@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-23 (daily research 23 Dec (research/daily/2026-12-23.md))
-- **Latest price:** $33.23 (2026-12-23, ledger) · 1d +1.9%, 5d +7.8%, 20d +8.5% (market context, 2026-12-23)
-- **Since first found:** **-7.6%** (found 2026-11-04 via `8k_strategic_review` at $35.98). From the next open $30.52: +8.9% vs IWM -6.0% = **+14.9 pts** vs IWM; direction +1 → excess +14.9% (48 days)
+- **Latest price:** $32.92 (2026-12-24, ledger) · 1d -0.9%, 5d +3.8%, 20d +5.1% (market context, 2026-12-24)
+- **Since first found:** **-8.5%** (found 2026-11-04 via `8k_strategic_review` at $35.98). From the next open $30.52: +7.9% vs IWM -5.5% = **+13.4 pts** vs IWM; direction +1 → excess +13.4% (49 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CSV +7.8% 5d vs peer median +1.1%; peers didn't move with it. Peer groups: SIC 7200 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Peers / sympathy:** solo_move: CSV +3.8% 5d vs peer median +0.8%; peers didn't move with it. Peer groups: SIC 7200 (8) ([market context](../watch/context/latest.json), 2026-12-24)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 11 Feb 2027: CSV: 2027 nomination deadline (Engine Capital 7.3%, WATCH T043)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for CSV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_strategic_review` | +1 | -4.4% | +5.0% | $9.5M | $35.98 | $30.52 | $33.23 | -7.6% | +8.9% | -6.0% | +14.9% | 48 | live |
-| 2026-12-22 | `activist_13d` | +1 | +12.7% | +0.0% | $7.1M | $32.62 | $33.03 | $33.23 | +1.9% | +0.6% | +0.4% | +0.2% | 0 | live |
-| 2026-12-23 | `13d_activist` | 0 | +6.7% | +1.9% | $7.1M | $33.23 |  | $33.23 |  |  |  |  |  | pending |
+| 2026-11-04 | `8k_strategic_review` | +1 | -4.4% | +5.0% | $9.5M | $35.98 | $30.52 | $32.92 | -8.5% | +7.9% | -5.5% | +13.4% | 49 | live |
+| 2026-12-22 | `activist_13d` | +1 | +12.7% | +0.0% | $7.1M | $32.62 | $33.03 | $32.92 | +0.9% | -0.3% | +0.8% | -1.2% | 1 | live |
+| 2026-12-23 | `13d_activist` | 0 | +6.7% | +1.9% | $7.1M | $33.23 | $33.00 | $32.92 | -0.9% | -0.2% | +0.2% |  | 0 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $14.10 (2026-12-23, ledger) · 1d +0.3%, 5d +2.5%, 20d +14.0% (market context, 2026-12-23)
-- **Since first found:** **+4.9%** (found 2026-10-23 via `activist_13d` at $13.44). From the next open $13.38: +5.4% vs IWM -3.4% = **+8.8 pts** vs IWM; direction 0, tracked only (58 days)
-- **Peers / sympathy:** no flag (self 5d +2.5% vs peer median +2.2%). Peer groups: SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Latest price:** $14.03 (2026-12-24, ledger) · 1d -0.5%, 5d +0.7%, 20d +9.9% (market context, 2026-12-24)
+- **Since first found:** **+4.4%** (found 2026-10-23 via `activist_13d` at $13.44). From the next open $13.38: +4.9% vs IWM -2.9% = **+7.8 pts** vs IWM; direction 0, tracked only (59 days)
+- **Peers / sympathy:** no flag (self 5d +0.7% vs peer median +0.7%). Peer groups: SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-24)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -33,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for DOLE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `activist_13d` | 0 | +0.8% | -0.6% | $11.6M | $13.44 | $13.38 | $14.10 | +4.9% | +5.4% | -3.4% |  | 58 | live |
+| 2026-10-23 | `activist_13d` | 0 | +0.8% | -0.6% | $11.6M | $13.44 | $13.38 | $14.03 | +4.4% | +4.9% | -2.9% |  | 59 | live |

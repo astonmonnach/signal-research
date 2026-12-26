@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $1.06 (2026-12-23, ledger)
-- **Since first found:** **-63.4%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -62.5% vs IWM -2.4% = **-60.1 pts** vs IWM; direction -1 → excess +60.1% (70 days)
+- **Latest price:** $1.08 (2026-12-24, ledger)
+- **Since first found:** **-62.8%** (found 2026-10-13 via `registration_effective` at $2.89). From the next open $2.82: -61.9% vs IWM -1.9% = **-59.9 pts** vs IWM; direction -1 → excess +59.9% (71 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,7 +34,7 @@ Every [ledger](../ledger/LEDGER.md) row for TNON ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.06 | -63.4% | -62.5% | -2.4% | +60.1% | 70 | live |
-| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.06 | -52.0% | -52.0% | -3.4% |  | 58 | live |
-| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.06 | -41.0% | -39.6% | -4.4% | +35.2% | 40 | live |
-| 2026-12-21 | `registration_effective` | -1 | +1.0% | +3.8% | $78k ⚠ | $1.10 | $1.08 | $1.06 | -3.9% | -2.1% | -0.1% | +2.1% | 1 | live |
+| 2026-10-13 | `registration_effective` | -1 | -19.5% | -3.0% | $14.1M | $2.89 | $2.82 | $1.08 | -62.8% | -61.9% | -1.9% | +59.9% | 71 | live |
+| 2026-10-23 | `setup_supply_atm` | 0 | -23.0% | -1.8% | $12.9M | $2.20 | $2.20 | $1.08 | -51.1% | -51.1% | -2.9% |  | 59 | live |
+| 2026-11-12 | `8k_reverse_split` | -1 | -8.6% | +2.6% | $272k | $1.79 | $1.75 | $1.08 | -39.9% | -38.6% | -3.9% | +34.7% | 41 | live |
+| 2026-12-21 | `registration_effective` | -1 | +1.0% | +3.8% | $78k ⚠ | $1.10 | $1.08 | $1.08 | -2.3% | -0.5% | +0.4% | +0.9% | 2 | live |

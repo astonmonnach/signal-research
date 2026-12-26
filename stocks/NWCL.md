@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `registration_effective` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md))
-- **Latest price:** $3.16 (2026-12-23, ledger)
-- **Since first found:** **-33.5%** (found 2026-10-19 via `registration_effective` at $4.75). From the next open $4.80: -34.2% vs IWM -1.8% = **-32.4 pts** vs IWM; direction -1 → excess +32.4% (64 days)
+- **Latest price:** $3.17 (2026-12-24, ledger)
+- **Since first found:** **-33.3%** (found 2026-10-19 via `registration_effective` at $4.75). From the next open $4.80: -34.0% vs IWM -1.3% = **-32.7 pts** vs IWM; direction -1 → excess +32.7% (65 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -31,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for NWCL ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-19 | `registration_effective` | -1 | -21.3% | -19.2% | $2.1M | $4.75 | $4.80 | $3.16 | -33.5% | -34.2% | -1.8% | +32.4% | 64 | live |
-| 2026-10-20 | `registration_effective` | 0 | -35.5% | -9.9% | $2.0M | $4.28 | $4.50 | $3.16 | -26.2% | -29.8% | -3.6% |  | 63 | live |
-| 2026-12-14 | `registration_effective` | -1 | -22.3% | +8.1% | $1.7M | $2.26 | $2.38 | $3.16 | +39.8% | +32.8% | +2.2% | -30.6% | 8 | live |
+| 2026-10-19 | `registration_effective` | -1 | -21.3% | -19.2% | $2.1M | $4.75 | $4.80 | $3.17 | -33.3% | -34.0% | -1.3% | +32.7% | 65 | live |
+| 2026-10-20 | `registration_effective` | 0 | -35.5% | -9.9% | $2.0M | $4.28 | $4.50 | $3.17 | -25.9% | -29.6% | -3.2% |  | 64 | live |
+| 2026-12-14 | `registration_effective` | -1 | -22.3% | +8.1% | $1.7M | $2.26 | $2.38 | $3.17 | +40.3% | +33.2% | +2.7% | -30.5% | 9 | live |

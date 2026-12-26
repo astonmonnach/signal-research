@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_peer` logged 2026-10-06 (daily research 6 Oct (research/daily/2026-10-06.md))
-- **Latest price:** $36.81 (2026-12-23, ledger)
-- **Since first found:** **+2.3%** (found 2026-10-06 via `deal_peer` at $35.97). From the next open $35.98: +2.3% vs IWM -4.1% = **+6.4 pts** vs IWM; direction 0, tracked only (77 days)
+- **Latest price:** $37.01 (2026-12-24, ledger)
+- **Since first found:** **+2.9%** (found 2026-10-06 via `deal_peer` at $35.97). From the next open $35.98: +2.9% vs IWM -3.7% = **+6.5 pts** vs IWM; direction 0, tracked only (78 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for BSY ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-06 | `deal_peer` | 0 | +11.1% | +3.5% | $94.0M | $35.97 | $35.98 | $36.81 | +2.3% | +2.3% | -4.1% |  | 77 | live |
+| 2026-10-06 | `deal_peer` | 0 | +11.1% | +3.5% | $94.0M | $35.97 | $35.98 | $37.01 | +2.9% | +2.9% | -3.7% |  | 78 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-08 (daily research 8 Oct (research/daily/2026-10-08.md))
-- **Latest price:** $60.01 (2026-12-23, ledger) · 1d +2.2%, 5d +3.5%, 20d +6.8% (market context, 2026-12-23)
-- **Since first found:** **+10.3%** (found 2026-10-07 via `merger_vote` at $54.42). From the next open $54.37: +10.4% vs IWM -3.5% = **+13.8 pts** vs IWM; direction 0, tracked only (76 days)
+- **Latest price:** $61.02 (2026-12-24, ledger) · 1d +1.7%, 5d +5.1%, 20d +7.3% (market context, 2026-12-24)
+- **Since first found:** **+12.1%** (found 2026-10-07 via `merger_vote` at $54.42). From the next open $54.37: +12.2% vs IWM -3.0% = **+15.2 pts** vs IWM; direction 0, tracked only (77 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +3.5% vs peer median +2.8%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Peers / sympathy:** solo_move: CSR +5.1% 5d vs peer median +2.4%; peers didn't move with it. Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-24)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-24](../scans/2026-12-24.md#press-releases)**: Press: Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html)) · Press: Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace (Business Wire) ([release](http://www.businesswire.com/news/home/20261224858102/en/Independence-Realty-Trust-Announces-Anticipated-Closing-Date-of-Merger-with-Centerspace/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `4` ×2 22 Dec
 - **[2026-12-18](../scans/2026-12-18.md#press-releases)**: Press: Centerspace Declares Fourth Quarter 2026 Dividend (PR Newswire) ([release](https://www.prnewswire.com/news-releases/centerspace-declares-fourth-quarter-2026-dividend-302971443.html))
 - **[2026-11-11](../scans/2026-11-11.md#watchlist-filings)**: Filings: `8-K` 10 Nov · Research: Research: Wed 11 Nov 2026 (- **CSR/IRT:** both votes passed.) ([note](../research/daily/2026-11-11.md))
@@ -35,7 +36,7 @@ Every [ledger](../ledger/LEDGER.md) row for CSR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-07 | `merger_vote` | 0 | +0.6% | -1.9% | $19.2M | $54.42 | $54.37 | $60.01 | +10.3% | +10.4% | -3.5% |  | 76 | live |
-| 2026-10-08 | `merger_arb` | 0 | +0.0% | +0.9% | $18.4M | $54.91 | $55.52 | $60.01 | +9.3% | +8.1% | -4.1% |  | 75 | live |
-| 2026-11-02 | `8k_strategic_review` | +1 | +2.6% | +1.2% | $12.6M | $59.17 | $59.90 | $60.01 | +1.4% | +0.2% | -4.7% | +4.8% | 50 | live |
-| 2026-11-10 | `8k_merger_agreement` | 0 | -2.8% | -0.6% | $12.0M | $57.17 | $56.52 | $60.01 | +5.0% | +6.2% | -5.7% |  | 42 | live |
+| 2026-10-07 | `merger_vote` | 0 | +0.6% | -1.9% | $19.2M | $54.42 | $54.37 | $61.02 | +12.1% | +12.2% | -3.0% |  | 77 | live |
+| 2026-10-08 | `merger_arb` | 0 | +0.0% | +0.9% | $18.4M | $54.91 | $55.52 | $61.02 | +11.1% | +9.9% | -3.6% |  | 76 | live |
+| 2026-11-02 | `8k_strategic_review` | +1 | +2.6% | +1.2% | $12.6M | $59.17 | $59.90 | $61.02 | +3.1% | +1.9% | -4.2% | +6.1% | 51 | live |
+| 2026-11-10 | `8k_merger_agreement` | 0 | -2.8% | -0.6% | $12.0M | $57.17 | $56.52 | $61.02 | +6.7% | +8.0% | -5.3% |  | 43 | live |

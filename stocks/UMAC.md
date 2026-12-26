@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $11.63 (2026-12-23, ledger)
-- **Since first found:** **-40.8%** (found 2026-10-12 via `linked_peer` at $19.64). From the next open $19.31: -39.8% vs IWM -4.0% = **-35.7 pts** vs IWM; direction 0, tracked only (71 days)
+- **Latest price:** $12.21 (2026-12-24, ledger)
+- **Since first found:** **-37.8%** (found 2026-10-12 via `linked_peer` at $19.64). From the next open $19.31: -36.8% vs IWM -3.6% = **-33.2 pts** vs IWM; direction 0, tracked only (72 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for UMAC ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | -6.9% | -5.7% | $58.5M | $19.64 | $19.31 | $11.63 | -40.8% | -39.8% | -4.0% |  | 71 | live |
-| 2026-11-23 | `registration_effective` | -1 | -23.4% | +10.1% | $40.7M | $9.51 | $9.48 | $11.63 | +22.3% | +22.6% | +1.0% | -21.6% | 29 | live |
+| 2026-10-12 | `linked_peer` | 0 | -6.9% | -5.7% | $58.5M | $19.64 | $19.31 | $12.21 | -37.8% | -36.8% | -3.6% |  | 72 | live |
+| 2026-11-23 | `registration_effective` | -1 | -23.4% | +10.1% | $40.7M | $9.51 | $9.48 | $12.21 | +28.4% | +28.7% | +1.5% | -27.2% | 30 | live |

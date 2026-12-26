@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $17.79 (2026-12-23, ledger)
-- **Since first found:** **+14.5%** (found 2026-12-08 via `insider_cluster` at $15.54). From the next open $15.45: +15.2% vs IWM -1.4% = **+16.5 pts** vs IWM; direction 0, tracked only (14 days)
+- **Latest price:** $17.83 (2026-12-24, ledger)
+- **Since first found:** **+14.7%** (found 2026-12-08 via `insider_cluster` at $15.54). From the next open $15.45: +15.4% vs IWM -0.9% = **+16.3 pts** vs IWM; direction 0, tracked only (15 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for ADEA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `insider_cluster` | 0 | -5.0% | +2.8% | $20.3M | $15.54 | $15.45 | $17.79 | +14.5% | +15.2% | -1.4% |  | 14 | live |
+| 2026-12-08 | `insider_cluster` | 0 | -5.0% | +2.8% | $20.3M | $15.54 | $15.45 | $17.83 | +14.7% | +15.4% | -0.9% |  | 15 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md)); `merger_arb` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md))
-- **Latest price:** $20.28 (2026-12-23, ledger) · 1d -0.2%, 5d -0.1%, 20d +0.1% (market context, 2026-12-23)
-- **Since first found:** **-1.9%** (found 2026-10-15 via `merger_vote` at $20.67). From the next open $20.99: -3.4% vs IWM -3.2% = **-0.2 pts** vs IWM; direction 0, tracked only (68 days)
+- **Latest price:** $20.29 (2026-12-24, ledger) · 1d +0.1%, 5d -0.3%, 20d +0.5% (market context, 2026-12-24)
+- **Since first found:** **-1.8%** (found 2026-10-15 via `merger_vote` at $20.67). From the next open $20.99: -3.3% vs IWM -2.7% = **-0.6 pts** vs IWM; direction 0, tracked only (69 days)
   - 6 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.1% vs peer median +1.1%). Peer groups: SIC 8711 (7) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Peers / sympathy:** no flag (self 5d -0.3% vs peer median +2.5%). Peer groups: SIC 8711 (7) ([market context](../watch/context/latest.json), 2026-12-24)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -44,10 +44,10 @@ Every [ledger](../ledger/LEDGER.md) row for MG ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `merger_vote` | 0 | -0.9% | -0.1% | $10.8M | $20.67 | $20.99 | $20.28 | -1.9% | -3.4% | -3.2% |  | 68 | live |
-| 2026-10-16 | `merger_arb` | 0 | -0.1% | +3.8% | $8.6M | $21.46 | $21.52 | $20.28 | -5.5% | -5.8% | -1.9% |  | 65 | live |
-| 2026-10-27 | `merger_arb` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.28 | -0.8% | -0.8% | -4.8% |  | 56 | live |
-| 2026-10-27 | `merger_vote` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.28 | -0.8% | -0.8% | -4.8% |  | 56 | live |
-| 2026-10-28 | `8k_merger_agreement` | 0 | -5.3% | +0.1% | $6.4M | $20.47 | $20.40 | $20.28 | -0.9% | -0.6% | -5.5% |  | 55 | live |
-| 2026-11-13 | `8k_merger_agreement` | 0 | +0.2% | +0.0% | $7.6M | $20.20 | $20.23 | $20.28 | +0.4% | +0.2% | -3.4% |  | 37 | live |
-| 2026-11-24 | `8k_strategic_review` | +1 | +0.3% | +0.1% | $8.0M | $20.26 | $20.28 | $20.28 | +0.1% | +0.0% | +1.3% | -1.3% | 28 | live |
+| 2026-10-15 | `merger_vote` | 0 | -0.9% | -0.1% | $10.8M | $20.67 | $20.99 | $20.29 | -1.8% | -3.3% | -2.7% |  | 69 | live |
+| 2026-10-16 | `merger_arb` | 0 | -0.1% | +3.8% | $8.6M | $21.46 | $21.52 | $20.29 | -5.5% | -5.7% | -1.4% |  | 66 | live |
+| 2026-10-27 | `merger_arb` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.29 | -0.8% | -0.8% | -4.4% |  | 57 | live |
+| 2026-10-27 | `merger_vote` | 0 | -0.9% | -3.7% | $6.6M | $20.45 | $20.45 | $20.29 | -0.8% | -0.8% | -4.4% |  | 57 | live |
+| 2026-10-28 | `8k_merger_agreement` | 0 | -5.3% | +0.1% | $6.4M | $20.47 | $20.40 | $20.29 | -0.9% | -0.5% | -5.1% |  | 56 | live |
+| 2026-11-13 | `8k_merger_agreement` | 0 | +0.2% | +0.0% | $7.6M | $20.20 | $20.23 | $20.29 | +0.5% | +0.3% | -2.9% |  | 38 | live |
+| 2026-11-24 | `8k_strategic_review` | +1 | +0.3% | +0.1% | $8.0M | $20.26 | $20.28 | $20.29 | +0.1% | +0.1% | +1.8% | -1.8% | 29 | live |

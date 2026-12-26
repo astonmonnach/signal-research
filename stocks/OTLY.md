@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $11.27 (2026-12-23, ledger)
-- **Since first found:** **+62.5%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +64.0% vs IWM +0.3% = **+63.8 pts** vs IWM; direction 0, tracked only (30 days)
+- **Latest price:** $11.57 (2026-12-24, ledger)
+- **Since first found:** **+66.9%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +68.5% vs IWM +0.8% = **+67.7 pts** vs IWM; direction 0, tracked only (31 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -32,7 +32,7 @@ Every [ledger](../ledger/LEDGER.md) row for OTLY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $11.27 | +62.5% | +64.0% | +0.3% |  | 30 | live |
-| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.27 | -29.9% | -19.0% | -1.9% | -17.2% | 26 | live |
-| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.27 | -29.9% | -19.0% | -1.9% |  | 26 | live |
-| 2026-12-22 | `tender_third_party` | 0 | -5.0% | -1.8% | $3.5M | $11.44 | $11.43 | $11.27 | -1.5% | -1.4% | +0.4% |  | 0 | live |
+| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $11.57 | +66.9% | +68.5% | +0.8% |  | 31 | live |
+| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.57 | -28.0% | -16.9% | -1.4% | -15.5% | 27 | live |
+| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.57 | -28.0% | -16.9% | -1.4% |  | 27 | live |
+| 2026-12-22 | `tender_third_party` | 0 | -5.0% | -1.8% | $3.5M | $11.44 | $11.43 | $11.57 | +1.2% | +1.3% | +0.8% |  | 1 | live |

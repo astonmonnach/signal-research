@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $0.300 (2026-12-23, ledger) · 1d -0.0%, 5d -3.2%, 20d -9.1% (market context, 2026-12-23)
-- **Since first found:** **+25.0%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: +0.0% vs IWM -3.7% = **+3.7 pts** vs IWM; direction +1 → excess +3.7% (19 days)
-- **Peers / sympathy:** no flag (self 5d -3.2% vs peer median +3.2%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-23)
+- **Latest price:** $0.310 (2026-12-24, ledger) · 1d +3.3%, 5d +3.3%, 20d -11.4% (market context, 2026-12-24)
+- **Since first found:** **+29.2%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: +3.3% vs IWM -3.2% = **+6.6 pts** vs IWM; direction +1 → excess +6.6% (20 days)
+- **Peers / sympathy:** no flag (self 5d +3.3% vs peer median +4.2%). Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-24)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for CRMTQ ([rules](../ledger/RULES.md)):
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.300 | +25.0% | +0.0% | -3.7% | +3.7% | 19 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.310 | +29.2% | +3.3% | -3.2% | +6.6% | 20 | live |

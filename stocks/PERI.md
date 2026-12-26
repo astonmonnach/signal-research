@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md)); `merger_arb` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md)); `merger_arb` logged 2026-12-23 (daily research 23 Dec (research/daily/2026-12-23.md))
-- **Latest price:** $11.15 (2026-12-23, ledger)
-- **Since first found:** **-1.0%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: -0.5% vs IWM -1.9% = **+1.3 pts** vs IWM; direction 0, tracked only (26 days)
+- **Latest price:** $11.17 (2026-12-24, ledger)
+- **Since first found:** **-0.8%** (found 2026-11-26 via `merger_arb` at $11.26). From the next open $11.21: -0.4% vs IWM -1.4% = **+1.0 pts** vs IWM; direction 0, tracked only (27 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -38,6 +38,6 @@ Every [ledger](../ledger/LEDGER.md) row for PERI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.15 | -1.0% | -0.5% | -1.9% |  | 26 | live |
-| 2026-12-15 | `merger_arb` | 0 | +3.3% | -0.1% | $11.0M | $11.67 | $11.67 | $11.15 | -4.5% | -4.5% | +3.7% |  | 7 | live |
-| 2026-12-23 | `merger_arb` | 0 | -4.5% | +0.0% | $12.3M | $11.15 |  | $11.15 |  |  |  |  |  | pending |
+| 2026-11-26 | `merger_arb` | 0 | +2.8% | +0.5% | $15.4M | $11.26 | $11.21 | $11.17 | -0.8% | -0.4% | -1.4% |  | 27 | live |
+| 2026-12-15 | `merger_arb` | 0 | +3.3% | -0.1% | $11.0M | $11.67 | $11.67 | $11.17 | -4.3% | -4.3% | +4.2% |  | 8 | live |
+| 2026-12-23 | `merger_arb` | 0 | -4.5% | +0.0% | $12.3M | $11.15 | $11.16 | $11.17 | +0.2% | +0.1% | +0.2% |  | 0 | live |
