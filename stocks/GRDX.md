@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_resale` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $3.26 (2026-12-24, ledger) · 1d +1.1%, 5d +2.2%, 20d +5.3% (market context, 2026-12-24)
+- **Latest price:** $3.26 (2026-12-24, ledger) · 1d +1.9%, 5d +3.0%, 20d +6.2% (market context, 2026-12-24)
 - **Since first found:** **-29.7%** (found 2026-10-20 via `registration_effective` at $4.63). From the next open $4.55: -28.5% vs IWM -3.2% = **-25.3 pts** vs IWM; direction -1 → excess +25.3% (64 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.2% vs peer median +3.2%). Peer groups: SIC 4931 (8) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Peers / sympathy:** no flag (self 5d +3.0% vs peer median +3.2%). Peer groups: SIC 4931 (8) ([market context](../watch/context/latest.json), 2026-12-24)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 19 Jan 2027: GRDX: annual meeting; the share exchange then gives the Sellers about 55.3% and Sigma9 35.2% fully diluted (AVOID register)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)

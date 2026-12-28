@@ -315,7 +315,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [RFX](RFX.md) | RFX |  | no since 09 Dec |  | [2026-12-14](../scans/2026-12-14.md) |
 | [RGNX](RGNX.md) | going concern: "These conditions raise substantial doubt about the Company's ability to continue as a going concern within 12 months from the date these consolidated financial statements" | $6.67 (24 Dec) | -12.5% since 06 Nov | -10.8 pts | [2026-12-15](../scans/2026-12-15.md) |
 | [RIG](RIG.md) | Transocean Ltd. | $4.78 (24 Dec) | -14.6% since 12 Oct | -11.7 pts | [2026-12-14](../scans/2026-12-14.md) |
-| [RKLB](RKLB.md) | Rocket Lab Corp | $56.44 (24 Dec) | +2.1% since 15 Oct | +6.3 pts | [2026-12-18](../scans/2026-12-18.md) |
+| [RKLB](RKLB.md) | Rocket Lab Corp | $56.44 (24 Dec) | +2.1% since 15 Oct | +6.3 pts | [2026-12-27](../scans/2026-12-27.md) |
 | [RMIX](RMIX.md) | Suncrete, Inc. | $6.54 (24 Dec) | -6.2% since 25 Nov | -6.4 pts | [2026-12-03](../scans/2026-12-03.md) |
 | [RSSS](RSSS.md) | Research Solutions, Inc. | $3.15 (24 Dec) | +0.6% since 23 Nov | -1.5 pts | [2026-12-19](../scans/2026-12-19.md) |
 | [RVSB](RVSB.md) | RIVERVIEW BANCORP INC, filed by Nierenberg Investment Management Company, LLC | $6.21 (24 Dec) | +1.6% since 10 Dec | -0.5 pts | [2026-12-21](../scans/2026-12-21.md) |
@@ -329,7 +329,7 @@ One file per stock: every ticker on the watchlist (`watch/watchlist.json`), in `
 | [SEV](SEV.md) | Aptera Motors Corp | $1.28 (24 Dec) | -16.8% since 13 Oct | -14.1 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [SEVN](SEVN.md) | Jordan Matthew P. (director) bought 10,000 shares at $6.56 = $65,600 on 2026-10-30 | $7.08 (24 Dec) | +2.3% since 04 Nov | +7.1 pts | [2026-12-16](../scans/2026-12-16.md) |
 | [SGMT](SGMT.md) | Sagimet Biosciences Inc. | $10.01 (24 Dec) | -0.3% since 13 Dec | -2.2 pts | [2026-12-13](../scans/2026-12-13.md) |
-| [SGRY](SGRY.md) | Surgery Partners, Inc. | $27.75 (24 Dec) | +19.4% since 26 Oct | +23.2 pts | [2026-12-23](../scans/2026-12-23.md) |
+| [SGRY](SGRY.md) | Surgery Partners, Inc. | $27.75 (24 Dec) | +19.4% since 26 Oct | +23.2 pts | [2026-12-28](../scans/2026-12-28.md) |
 | [SMR](SMR.md) | NUSCALE POWER Corp | $3.03 (24 Dec) | -50.7% since 15 Oct | -46.7 pts | [2026-11-11](../scans/2026-11-11.md) |
 | [SNTI](SNTI.md) | Senti Biosciences Holdings, Inc. | $1.18 (24 Dec) | live since 04 Oct | -3.5 pts | [2026-12-02](../scans/2026-12-02.md) |
 | [SRZN](SRZN.md) | Surrozen, Inc./DE | $32.22 (24 Dec) | -0.3% since 16 Nov | +2.6 pts | [2026-11-27](../scans/2026-11-27.md) |
