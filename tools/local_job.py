@@ -2,9 +2,10 @@
 minutes left, and the repo stays private). Windows Task Scheduler starts it; see tools/local_jobs_setup.ps1.
 
     python tools/local_job.py press        # collectors/press_wires.py; files are committed by the next checklist run
-    python tools/local_job.py fp2-signal   # FP2 frozen paper test, signal step (about 19:40 UK, inside the NY session)
-    python tools/local_job.py fp2-fill     # FP2 fill step (after the US open)
-    python tools/local_job.py fp2-check    # lists weekdays since the move to the PC with no FP2 signal run (rule 2026-12-19)
+    python tools/local_job.py fp2-signal   # FP2 signal step. Since 29 Dec 2026 it runs on GitHub (fp2-paper.yml), not here;
+    python tools/local_job.py fp2-fill     # the PC tasks are disabled. Never run either by hand (frozen test).
+    python tools/local_job.py fp2-check    # lists weekdays from 18 Dec 2026 with no on-time FP2 signal run, on the PC or
+                                           # on GitHub (rules 2026-12-19, 2026-12-21)
     python tools/local_job.py daily        # the data steps of the old morning/evening jobs, NO Discord posts; then
                                            # privacy check, commit + push those outputs, and publish the public log
 
@@ -86,11 +87,46 @@ US_HOLIDAYS = {"2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-
                "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"}
 
 
+def in_session(t: datetime) -> bool:
+    return t.weekday() < 5 and 9 * 60 + 30 <= t.hour * 60 + t.minute < 16 * 60
+
+
+def github_signal_days(ny) -> set[str] | None:
+    """New York dates with a successful scheduled FP2 signal run on GitHub that started inside that day's session.
+    Reads only run metadata (title, start time, result) from the public API, never a run's log. None if unreachable."""
+    import json
+    import urllib.request
+    days, page = set(), 1
+    while page <= 5:
+        url = ("https://api.github.com/repos/astonmonnach/signal-research/actions/workflows/fp2-paper.yml/runs"
+               f"?per_page=100&page={page}&created=%3E%3D{FP2_FROM}")
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "fp2-check", "Accept": "application/vnd.github+json"})
+            runs = json.load(urllib.request.urlopen(req, timeout=20)).get("workflow_runs", [])
+        except Exception:
+            return None
+        for x in runs:
+            if "signal" not in x.get("display_title", "") or x.get("conclusion") != "success" or not x.get("run_started_at"):
+                continue
+            t = datetime.strptime(x["run_started_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ny)
+            if in_session(t):
+                days.add(t.strftime("%Y-%m-%d"))
+        if len(runs) < 100:
+            break
+        page += 1
+    return days
+
+
 def fp2_missed() -> list[str]:
     from datetime import date, timedelta
     from zoneinfo import ZoneInfo
     ny = ZoneInfo("America/New_York")
     ran = set()
+    gh = github_signal_days(ny)   # 29 Dec 2026: the signal step is back on GitHub
+    if gh is None:
+        print("fp2-check: GitHub run list unreachable; only the PC log was checked")
+    else:
+        ran |= gh
     log = LOGS / "fp2.log"
     if log.exists():
         for line in log.read_text(encoding="utf-8").splitlines():
@@ -102,7 +138,7 @@ def fp2_missed() -> list[str]:
                 t = datetime.strptime(line[3:20], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc).astimezone(ny)
             except ValueError:
                 continue
-            if t.weekday() < 5 and 9 * 60 + 30 <= t.hour * 60 + t.minute < 16 * 60:
+            if in_session(t):
                 ran.add(t.strftime("%Y-%m-%d"))
     now = datetime.now(timezone.utc)
     last = now.date() if now.hour * 60 + now.minute >= 20 * 60 else now.date() - timedelta(days=1)
@@ -143,7 +179,7 @@ def daily() -> int:
                              encoding="utf-8", errors="replace", creationflags=NO_WINDOW)
         out.append("public log: " + (pub.stdout.strip() or pub.stderr.strip())[-400:])
     missed = fp2_missed()
-    out.append("FP2 signal runs MISSED (PC off at 19:40 UTC): " + ", ".join(missed) if missed else "FP2 signal runs: none missed")
+    out.append("FP2 signal runs MISSED (no on-time run on the PC or GitHub): " + ", ".join(missed) if missed else "FP2 signal runs: none missed")
     with open(LOGS / "daily.log", "a", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
     return 0

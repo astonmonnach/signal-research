@@ -1,15 +1,20 @@
 name: fp2-paper
+run-name: "fp2-paper ${{ github.event.schedule == '40 19 * * 1-5' && 'signal' || github.event.schedule == '45 14 * * 1-5' && 'fill' || github.event.inputs.step }}"
 
 # FP2 forward paper log (research/movers/PREREG_FP2.md). Paper only, no orders.
 # signal: 19:40 UTC on weekdays, 20 minutes before the US close while New York is on daylight time.
 # fill: 14:45 UTC on weekdays, after the US open. Both are short jobs.
+# 17 Dec 2026: moved to the PC (Task Scheduler). 29 Dec 2026: back on GitHub (the trader's call; the repo is public, so
+# Actions minutes are free, and the PC missed every signal run from 18 Dec). The PC's FP2 tasks are disabled.
 on:
-  # 17 Dec 2026: runs on the PC at 14:45 and 19:40 UTC instead (tools/local_job.py fp2-fill / fp2-signal). Manual only here.
+  schedule:
+    - cron: "40 19 * * 1-5"
+    - cron: "45 14 * * 1-5"
   workflow_dispatch:
     inputs:
       step:
-        description: "signal, fill or status"
-        default: "status"
+        description: "signal or fill (status is refused: it prints results)"
+        default: "fill"
 
 permissions:
   contents: write
@@ -36,8 +41,10 @@ jobs:
           if [ -z "$STEP" ]; then
             if [ "${{ github.event.schedule }}" = "40 19 * * 1-5" ]; then STEP=signal; else STEP=fill; fi
           fi
-          python research/movers/fp2/live.py "$STEP"
-          python research/movers/fp2/live.py status
+          # The repo is public, so this log is public. Keep the step's output out of it, as the PC job did: the FP2
+          # results stay unseen until the pre-registered read. Errors (stderr) still show. Never run "status" here.
+          if [ "$STEP" != "signal" ] && [ "$STEP" != "fill" ]; then echo "step must be signal or fill"; exit 1; fi
+          python research/movers/fp2/live.py "$STEP" > /dev/null
       - name: Commit log
         run: |
           git config user.name "signal-lab-bot"

@@ -12,10 +12,8 @@ $days = 'Monday','Tuesday','Wednesday','Thursday','Friday'
 $jobs = @(
     @{ Name = 'SignalResearch press wires'; Arg = 'press';
        Trigger = New-ScheduledTaskTrigger -Once -At (Get-Date).Date -RepetitionInterval (New-TimeSpan -Hours 1) },
-    @{ Name = 'SignalResearch FP2 fill';    Arg = 'fp2-fill';
-       Trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $days -At '14:45'; Utc = '14:45' },
-    @{ Name = 'SignalResearch FP2 signal';  Arg = 'fp2-signal';
-       Trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $days -At '19:40'; Utc = '19:40' },
+    # FP2 fill and signal went back to GitHub Actions on 29 Dec 2026 (.github/workflows/fp2-paper.yml); the PC tasks
+    # 'SignalResearch FP2 fill' and 'SignalResearch FP2 signal' are disabled, not registered here any more.
     @{ Name = 'SignalResearch daily data';  Arg = 'daily';
        Trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek $days -At '07:15' }
 )
