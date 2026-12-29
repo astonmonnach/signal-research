@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $1.28 (2026-12-24, ledger)
-- **Since first found:** **-16.8%** (found 2026-10-13 via `registration_effective` at $1.54). From the next open $1.53: -16.0% vs IWM -1.9% = **-14.1 pts** vs IWM; direction -1 → excess +14.1% (71 days)
+- **Latest price:** $1.12 (2026-12-28, ledger)
+- **Since first found:** **-27.2%** (found 2026-10-13 via `registration_effective` at $1.54). From the next open $1.53: -26.5% vs IWM -2.2% = **-24.2 pts** vs IWM; direction -1 → excess +24.2% (75 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -32,6 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for SEV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | +1.3% | -3.4% | $554k | $1.54 | $1.53 | $1.28 | -16.8% | -16.0% | -1.9% | +14.1% | 71 | live |
-| 2026-12-15 | `registration_effective` | -1 | -3.8% | -4.0% | $531k | $1.44 | $1.44 | $1.28 | -10.8% | -10.8% | +4.2% | +15.0% | 8 | live |
-| 2026-12-16 | `setup_supply_atm` | -1 | -8.9% | -4.9% | $489k | $1.37 | $1.39 | $1.28 | -6.2% | -7.5% | +2.9% | +10.4% | 7 | live |
+| 2026-10-13 | `registration_effective` | -1 | +1.3% | -3.4% | $554k | $1.54 | $1.53 | $1.12 | -27.2% | -26.5% | -2.2% | +24.2% | 75 | live |
+| 2026-12-15 | `registration_effective` | -1 | -3.8% | -4.0% | $531k | $1.44 | $1.44 | $1.12 | -21.9% | -21.9% | +3.9% | +25.8% | 12 | live |
+| 2026-12-16 | `setup_supply_atm` | -1 | -8.9% | -4.9% | $489k | $1.37 | $1.39 | $1.12 | -17.9% | -19.1% | +2.6% | +21.6% | 11 | live |

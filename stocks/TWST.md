@@ -86,9 +86,9 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_overhang` logged 2026-09-30 (watchlist)
-- **Latest price:** $122.13 (2026-12-24, ledger) · 1d -2.2%, 5d -0.1%, 20d +13.0% (market context, 2026-12-24)
-- **Since first found:** **-36.8%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -36.8% vs IWM -3.4% = **-33.4 pts** vs IWM; direction 0, tracked only (84 days)
-- **Peers / sympathy:** no flag (self 5d -0.1% vs peer median +0.8%). Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Latest price:** $121.40 (2026-12-28, ledger) · 1d -0.6%, 5d -6.9%, 20d +10.5% (market context, 2026-12-28)
+- **Since first found:** **-37.2%** (found 2026-09-30 via `idea_overhang` at $193.24). From the next open $193.10: -37.1% vs IWM -3.7% = **-33.5 pts** vs IWM; direction 0, tracked only (88 days)
+- **Peers / sympathy:** solo_move: TWST -6.9% 5d vs peer median -0.2%; peers didn't move with it. Peer groups: genomics tools (4), SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-28)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -133,4 +133,4 @@ Every [ledger](../ledger/LEDGER.md) row for TWST ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-30 | `idea_overhang` | 0 | +13.1% | +3.8% | $350.5M | $193.24 | $193.10 | $122.13 | -36.8% | -36.8% | -3.4% |  | 84 | live |
+| 2026-09-30 | `idea_overhang` | 0 | +13.1% | +3.8% | $350.5M | $193.24 | $193.10 | $121.40 | -37.2% | -37.1% | -3.7% |  | 88 | live |

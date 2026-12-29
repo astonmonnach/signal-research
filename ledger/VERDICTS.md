@@ -4,29 +4,30 @@ Every dossier verdict, measured from the close on the day it was given against t
 
 | verdict | n | average vs benchmark | median | beat benchmark |
 |---|---|---|---|---|
-| OWN | 1 | -14.2 pts | -14.2 pts | 0/1 |
-| WATCH | 1 | -22.3 pts | -22.3 pts | 0/1 |
-| AVOID | 13 | -41.6 pts | -38.2 pts | 2/13 |
+| OWN | 1 | -13.0 pts | -13.0 pts | 0/1 |
+| WATCH | 1 | -22.1 pts | -22.1 pts | 0/1 |
+| AVOID | 14 | -44.9 pts | -49.7 pts | 2/14 |
 
 | ticker | verdict | since | move | vs benchmark |
 |---|---|---|---|---|
-| CHDN | AVOID (kill) 1/10 | 2026-10-05 | +24.0% | +26.2 pts vs MDY |
-| ELMT | AVOID now; watch the lock-up supply 8/10 | 2026-10-05 | +7.0% | +12.4 pts vs IWM |
-| THRM | AVOID (kill: closed $28.61 on 19 Oct, below the $28.92 line) 5/10 | 2026-10-20 | -3.3% | -0.6 pts vs IWM |
-| FLD | AVOID 6/10 | 2026-10-05 | -30.2% | -24.8 pts vs IWM |
-| GXAI | AVOID 5/10 | 2026-10-05 | -33.7% | -28.3 pts vs IWM |
-| DYAI | AVOID 5/10 | 2026-10-05 | -40.0% | -34.6 pts vs IWM |
-| TWST | AVOID 3/10 | 2026-10-05 | -40.4% | -38.2 pts vs MDY |
-| GOVX | AVOID 6/10 | 2026-10-05 | -61.3% | -55.9 pts vs IWM |
-| VHUB | AVOID 5/10 | 2026-10-05 | -72.1% | -66.7 pts vs IWM |
-| POLA | AVOID 6/10 | 2026-10-05 | -76.5% | -71.1 pts vs IWM |
-| CYAB | AVOID 5/10 | 2026-10-05 | -78.3% | -72.9 pts vs IWM |
-| HCTI | AVOID 6/10 | 2026-10-05 | -97.9% | -92.5 pts vs IWM |
-| GWH | AVOID 6/10 | 2026-10-05 | -99.4% | -94.0 pts vs IWM |
-| MOD | dropped, no call 5/10 | 2026-11-05 | +176.3% | +175.3 pts vs SPY |
-| MTUS | OWN 7/10 | 2026-10-05 | -19.6% | -14.2 pts vs IWM |
-| WHF | tracked, no call 5/10 | 2026-12-16 | +1.8% | -1.8 pts vs IWM |
-| VYLR | tracked, no call 2/10 | 2026-10-20 | -7.5% | -3.7 pts vs SPY |
-| HMH | tracked, no call 2/10 | 2026-10-20 | -22.8% | -20.0 pts vs IWM |
-| CTVA | tracked, no call 4/10 | 2026-10-20 | -40.1% | -38.6 pts vs MDY |
-| RYAM | WATCH 6/10 | 2026-10-05 | -27.7% | -22.3 pts vs IWM |
+| CHDN | AVOID (kill) 1/10 | 2026-10-05 | +22.9% | +25.2 pts vs MDY |
+| ELMT | AVOID now; watch the lock-up supply 8/10 | 2026-10-05 | +5.9% | +11.6 pts vs IWM |
+| THRM | AVOID (kill: closed $28.61 on 19 Oct, below the $28.92 line) 5/10 | 2026-10-20 | -3.4% | -0.3 pts vs IWM |
+| FLD | AVOID 6/10 | 2026-10-05 | -20.1% | -14.4 pts vs IWM |
+| GXAI | AVOID 5/10 | 2026-10-05 | -33.5% | -27.8 pts vs IWM |
+| DYAI | AVOID 5/10 | 2026-10-05 | -42.2% | -36.5 pts vs IWM |
+| TWST | AVOID 3/10 | 2026-10-05 | -40.8% | -38.5 pts vs MDY |
+| GOVX | AVOID 6/10 | 2026-10-05 | -66.5% | -60.8 pts vs IWM |
+| VHUB | AVOID 5/10 | 2026-10-05 | -76.7% | -71.0 pts vs IWM |
+| CYAB | AVOID 5/10 | 2026-10-05 | -78.7% | -73.0 pts vs IWM |
+| POLA | AVOID 6/10 | 2026-10-05 | -79.1% | -73.4 pts vs IWM |
+| SNTI | AVOID 6/10 | 2026-10-05 | -89.6% | -83.9 pts vs IWM |
+| HCTI | AVOID 6/10 | 2026-10-05 | -97.9% | -92.2 pts vs IWM |
+| GWH | AVOID 6/10 | 2026-10-05 | -99.4% | -93.6 pts vs IWM |
+| MOD | dropped, no call 5/10 | 2026-11-05 | +177.7% | +176.9 pts vs SPY |
+| MTUS | OWN 7/10 | 2026-10-05 | -18.7% | -13.0 pts vs IWM |
+| WHF | tracked, no call 5/10 | 2026-12-16 | +3.6% | +0.2 pts vs IWM |
+| VYLR | tracked, no call 2/10 | 2026-10-20 | -7.6% | -3.6 pts vs SPY |
+| HMH | tracked, no call 2/10 | 2026-10-20 | -22.9% | -19.8 pts vs IWM |
+| CTVA | tracked, no call 4/10 | 2026-10-20 | -39.9% | -38.4 pts vs MDY |
+| RYAM | WATCH 6/10 | 2026-10-05 | -27.8% | -22.1 pts vs IWM |

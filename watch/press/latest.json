@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "published_utc": "2026-12-28T18:30:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "MDXG",
+  "title": "MIMEDX Completes Acquisition of Sanara MedTech",
+  "link": "https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html",
+  "matched_on": "manual_call"
+ },
+ {
+  "published_utc": "2026-12-28T21:30:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "OPTT",
+  "title": "Ocean Power Technologies, Inc. Receives Notice from NYSE American Regarding Late Filing of Quarterly Report on Form 10-Q",
+  "link": "https://www.globenewswire.com/news-release/2026/12/28/3427873/9069/en/ocean-power-technologies-inc-receives-notice-from-nyse-american-regarding-late-filing-of-quarterly-report-on-form-10-q.html",
+  "matched_on": "keyword:listing standards"
+ },
+ {
+  "published_utc": "2026-12-28T21:05:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "DXLG",
+  "title": "Destination XL Group Board Reiterates Recommendation Against FullBeauty Merger",
+  "link": "https://www.globenewswire.com/news-release/2026/12/28/3427863/0/en/destination-xl-group-board-reiterates-recommendation-against-fullbeauty-merger.html",
+  "matched_on": "keyword:tender offer"
+ },
+ {
+  "published_utc": "2026-12-28T21:05:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "AMBX",
+  "title": "Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics and Previously Announced Oversubscribed Private Placement of $150 Million",
+  "link": "https://www.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html",
+  "matched_on": "keyword:Phase 3"
+ },
+ {
+  "published_utc": "2026-12-28T21:01:00Z",
+  "wire": "Business Wire",
+  "ticker": "VSTM",
+  "title": "Verastem Oncology Advances VS-7375 KRAS G12D Clinical Program and Provides Year-End Portfolio Update",
+  "link": "http://www.businesswire.com/news/home/20261228160601/en/Verastem-Oncology-Advances-VS-7375-KRAS-G12D-Clinical-Program-and-Provides-Year-End-Portfolio-Update/?feedref=JjAwJuNHiystnCoBq_hl-bQQCakZDujohEJegUyaJwquReQ0P23MrIoWkrUSV24ZevRMp3sIgu8q3wq1OF24lT93qbEzrwa15HGbLqMObxbNWfZlBntHS6jpH5ROLXsTFMkl05DM8ABqeyBleEmzJA==",
+  "matched_on": "keyword:Phase 3"
+ }
+]

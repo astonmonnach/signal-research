@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $8.64 (2026-12-24, ledger)
-- **Since first found:** **+11.2%** (found 2026-12-10 via `registration_effective` at $7.77). From the next open $7.74: +11.6% vs IWM +1.6% = **+10.0 pts** vs IWM; direction -1 → excess -10.0% (13 days)
+- **Latest price:** $8.74 (2026-12-28, ledger)
+- **Since first found:** **+12.5%** (found 2026-12-10 via `registration_effective` at $7.77). From the next open $7.74: +12.9% vs IWM +1.3% = **+11.7 pts** vs IWM; direction -1 → excess -11.7% (17 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for ATRA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `registration_effective` | -1 | -5.3% | +2.8% | $294k | $7.77 | $7.74 | $8.64 | +11.2% | +11.6% | +1.6% | -10.0% | 13 | live |
-| 2026-12-13 | `setup_supply_atm` | 0 | +1.3% | +4.5% | $300k | $8.12 | $8.10 | $8.64 | +6.4% | +6.7% | +1.1% |  | 10 | live |
+| 2026-12-10 | `registration_effective` | -1 | -5.3% | +2.8% | $294k | $7.77 | $7.74 | $8.74 | +12.5% | +12.9% | +1.3% | -11.7% | 17 | live |
+| 2026-12-13 | `setup_supply_atm` | 0 | +1.3% | +4.5% | $300k | $8.12 | $8.10 | $8.74 | +7.6% | +7.9% | +0.8% |  | 14 | live |

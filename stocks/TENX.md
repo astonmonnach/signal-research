@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-10-22 (daily research 22 Oct (research/daily/2026-10-22.md))
-- **Latest price:** $1.01 (2026-12-24, ledger) · 1d +1.0%, 5d -7.3%, 20d -25.2% (market context, 2026-12-24)
-- **Since first found:** **-42.6%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -42.6% vs IWM -2.5% = **-40.1 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $1.07 (2026-12-28, ledger) · 1d +5.9%, 5d -0.0%, 20d -23.6% (market context, 2026-12-28)
+- **Since first found:** **-39.2%** (found 2026-10-22 via `holder_buying` at $1.76). From the next open $1.76: -39.2% vs IWM -2.8% = **-36.4 pts** vs IWM; direction 0, tracked only (66 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** solo_move: TENX -7.3% 5d vs peer median +2.2%; peers didn't move with it. Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-12-24)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 28 Dec 2026: TENX: lead-plaintiff deadline in the securities class action
+- **Peers / sympathy:** no flag (self 5d -0.0% vs peer median +2.6%). Peer groups: SIC 2834 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md)**: Calendar: TENX: lead-plaintiff deadline in the securities class action ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-22](../scans/2026-12-22.md#press-releases)**: Press: DEADLINE NEXT WEEK: Berger Montague Advises Tenax Therapeutics, Inc. (NASDAQ: TENX) Investors to Contact the… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/22/3426293/0/en/deadline-next-week-berger-montague-advises-tenax-therapeutics-inc-nasdaq-tenx-investors-to-contact-the-firm-before-december-28-2026.html))
 - **[2026-12-09](../scans/2026-12-09.md#watchlist-filings)**: Filings: `4` 8 Dec
 - **[2026-12-08](../scans/2026-12-08.md#press-releases)**: Press: TENAX THERAPEUTICS, INC. (NASDAQ: TENX) CLASS ACTION DEADLINE APPROACHING: Berger Montague Advises Investors… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/tenax-therapeutics-inc-nasdaq-tenx-class-action-deadline-approaching-berger-montague-advises-investors-to-inquire-about-a-securities-fraud-class-action-by-december-28-2026-302960369.html))
@@ -38,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for TENX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-22 | `holder_buying` | 0 | +6.2% | +8.0% | $4.1M | $1.76 | $1.76 | $1.01 | -42.6% | -42.6% | -2.5% |  | 62 | live |
-| 2026-11-05 | `8k_strategic_review` | +1 | -3.7% | -9.9% | $3.5M | $1.63 | $1.64 | $1.01 | -38.0% | -38.4% | -1.4% | -37.0% | 48 | live |
+| 2026-10-22 | `holder_buying` | 0 | +6.2% | +8.0% | $4.1M | $1.76 | $1.76 | $1.07 | -39.2% | -39.2% | -2.8% |  | 66 | live |
+| 2026-11-05 | `8k_strategic_review` | +1 | -3.7% | -9.9% | $3.5M | $1.63 | $1.64 | $1.07 | -34.4% | -34.8% | -1.8% | -33.0% | 52 | live |

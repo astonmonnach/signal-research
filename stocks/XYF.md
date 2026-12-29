@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `merger_arb` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md)); `going_private` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $5.50 (2026-12-24, ledger)
-- **Since first found:** **-4.3%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -4.7% vs IWM -3.4% = **-1.3 pts** vs IWM; direction +1 → excess -1.3% (45 days)
+- **Latest price:** $5.45 (2026-12-28, ledger)
+- **Since first found:** **-5.2%** (found 2026-11-06 via `activist_13d` at $5.75). From the next open $5.77: -5.5% vs IWM -3.7% = **-1.9 pts** vs IWM; direction +1 → excess -1.9% (49 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -34,6 +34,6 @@ Every [ledger](../ledger/LEDGER.md) row for XYF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.50 | -4.3% | -4.7% | -3.4% | -1.3% | 45 | live |
-| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.50 | +3.0% | +4.4% | -5.3% |  | 43 | live |
-| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.50 | +6.2% | +3.6% | +0.8% |  | 31 | live |
+| 2026-11-06 | `activist_13d` | +1 | -3.9% | +22.3% | $337k | $5.75 | $5.77 | $5.45 | -5.2% | -5.5% | -3.7% | -1.9% | 49 | live |
+| 2026-11-10 | `merger_arb` | 0 | +14.9% | -4.0% | $390k | $5.34 | $5.27 | $5.45 | +2.1% | +3.4% | -5.6% |  | 47 | live |
+| 2026-11-21 | `going_private` | 0 | -4.2% | -1.7% | $514k | $5.18 | $5.31 | $5.45 | +5.2% | +2.6% | +0.4% |  | 35 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-25 (daily research 25 Nov (research/daily/2026-11-25.md)); `13d_activist` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $3.42 (2026-12-24, ledger) · 1d -0.3%, 5d +28.6%, 20d -8.8% (market context, 2026-12-24)
-- **Since first found:** **-40.0%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -30.4% vs IWM -4.9% = **-25.4 pts** vs IWM; direction -1 → excess +25.4% (55 days)
+- **Latest price:** $3.11 (2026-12-28, ledger) · 1d -9.1%, 5d +13.1%, 20d -12.4% (market context, 2026-12-28)
+- **Since first found:** **-45.4%** (found 2026-10-29 via `8k_reverse_split` at $5.70). From the next open $4.91: -36.7% vs IWM -5.2% = **-31.4 pts** vs IWM; direction -1 → excess +31.4% (59 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ZONE +28.6% 5d vs peer median -2.7%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Peers / sympathy:** solo_move: ZONE +13.1% 5d vs peer median -4.8%; peers didn't move with it. Peer groups: SIC 2842 (1) ([market context](../watch/context/latest.json), 2026-12-28)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 24 Feb 2027: ZONE: T027 deadline (Jacob Field 9.48%; UP call #20)
   - Fri 2 Apr 2027: ZONE: $100M Texas project contribution due (if unpaid, only its project interest is diluted)
@@ -40,7 +40,7 @@ Every [ledger](../ledger/LEDGER.md) row for ZONE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $3.42 | -40.0% | -30.4% | -4.9% | +25.4% | 55 | live |
-| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $3.42 | -4.7% | +1.2% | +1.8% | -0.7% | 29 | live |
-| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $3.42 | -8.8% | -15.3% | -1.4% |  | 27 | live |
-| 2026-12-19 | `13d_activist` | 0 | +12.7% | +3.4% | $409k | $2.75 | $2.88 | $3.42 | +24.4% | +18.8% | +0.2% |  | 3 | live |
+| 2026-10-29 | `8k_reverse_split` | -1 | +0.0% | +0.0% | $397k | $5.70 | $4.91 | $3.11 | -45.4% | -36.7% | -5.2% | +31.4% | 59 | live |
+| 2026-11-24 | `activist_13d` | +1 | +9.5% | +4.1% | $1.1M | $3.59 | $3.38 | $3.11 | -13.4% | -8.0% | +1.5% | -9.5% | 33 | live |
+| 2026-11-25 | `holder_13d` | 0 | +14.3% | +4.5% | $1.1M | $3.75 | $4.04 | $3.11 | -17.1% | -23.0% | -1.7% |  | 31 | live |
+| 2026-12-19 | `13d_activist` | 0 | +12.7% | +3.4% | $409k | $2.75 | $2.88 | $3.11 | +13.1% | +8.0% | -0.1% |  | 7 | live |

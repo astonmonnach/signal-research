@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `tender_issuer` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $9.95 (2026-12-24, ledger) · 1d +0.4%, 5d +4.5%, 20d +11.8% (market context, 2026-12-24)
-- **Since first found:** **+2.3%** (found 2026-12-18 via `8k_tender_offer` at $9.73). From the next open $9.80: +1.5% vs IWM +0.2% = **+1.3 pts** vs IWM; direction 0, tracked only (3 days)
+- **Latest price:** $9.95 (2026-12-28, ledger) · 1d +0.0%, 5d +2.3%, 20d +9.1% (market context, 2026-12-28)
+- **Since first found:** **+2.3%** (found 2026-12-18 via `8k_tender_offer` at $9.73). From the next open $9.80: +1.5% vs IWM -0.1% = **+1.6 pts** vs IWM; direction 0, tracked only (7 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +4.5% vs peer median +5.6%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Peers / sympathy:** no flag (self 5d +2.3% vs peer median +4.0%). Peer groups: SIC 1311 (8) ([market context](../watch/context/latest.json), 2026-12-28)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 19 Jan 2027: GTE: $80M Dutch-auction tender ($9.95-10.95) expires one minute after 11:59pm New York. UK holders: 30% withheld as a dividend by default, do not tender
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,6 +29,6 @@ Every [ledger](../ledger/LEDGER.md) row for GTE ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-18 | `8k_tender_offer` | 0 | -6.1% | +2.2% | $5.1M | $9.73 | $9.80 | $9.95 | +2.3% | +1.5% | +0.2% |  | 3 | live |
-| 2026-12-18 | `tender_issuer_buyback` | +1 | -6.1% | +2.2% | $5.1M | $9.73 | $9.80 | $9.95 | +2.3% | +1.5% | +0.2% | +1.3% | 3 | live |
-| 2026-12-19 | `tender_issuer` | 0 | -6.1% | +2.2% | $5.1M | $9.73 | $9.80 | $9.95 | +2.3% | +1.5% | +0.2% |  | 3 | live |
+| 2026-12-18 | `8k_tender_offer` | 0 | -6.1% | +2.2% | $5.1M | $9.73 | $9.80 | $9.95 | +2.3% | +1.5% | -0.1% |  | 7 | live |
+| 2026-12-18 | `tender_issuer_buyback` | +1 | -6.1% | +2.2% | $5.1M | $9.73 | $9.80 | $9.95 | +2.3% | +1.5% | -0.1% | +1.6% | 7 | live |
+| 2026-12-19 | `tender_issuer` | 0 | -6.1% | +2.2% | $5.1M | $9.73 | $9.80 | $9.95 | +2.3% | +1.5% | -0.1% |  | 7 | live |

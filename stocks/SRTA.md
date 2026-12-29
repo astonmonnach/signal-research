@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-16 (daily research 16 Oct (research/daily/2026-10-16.md))
-- **Latest price:** $4.51 (2026-12-24, ledger) · 1d -0.7%, 5d -3.4%, 20d -6.4% (market context, 2026-12-24)
-- **Since first found:** **+3.9%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: -0.9% vs IWM -2.7% = **+1.8 pts** vs IWM; direction +1 → excess +1.8% (69 days)
+- **Latest price:** $4.48 (2026-12-28, ledger) · 1d -0.7%, 5d -3.0%, 20d -6.7% (market context, 2026-12-28)
+- **Since first found:** **+3.2%** (found 2026-10-15 via `activist_13d` at $4.34). From the next open $4.55: -1.5% vs IWM -3.0% = **+1.5 pts** vs IWM; direction +1 → excess +1.5% (73 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -3.4% vs peer median +2.1%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Peers / sympathy:** no flag (self 5d -3.0% vs peer median +2.3%). Peer groups: SIC 4700 (8) ([market context](../watch/context/latest.json), 2026-12-28)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for SRTA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.51 | +3.9% | -0.9% | -2.7% | +1.8% | 69 | live |
-| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.51 | -0.7% | -1.1% | -1.4% |  | 66 | live |
+| 2026-10-15 | `activist_13d` | +1 | -8.5% | +1.4% | $4.1M | $4.34 | $4.55 | $4.48 | +3.2% | -1.5% | -3.0% | +1.5% | 73 | live |
+| 2026-10-16 | `activist_13d` | 0 | -2.9% | +4.6% | $4.2M | $4.54 | $4.56 | $4.48 | -1.3% | -1.8% | -1.7% |  | 70 | live |

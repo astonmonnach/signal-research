@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `deal_reaction` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md))
-- **Latest price:** $31.21 (2026-12-24, ledger)
-- **Since first found:** **-3.6%** (found 2026-10-12 via `deal_reaction` at $32.37). From the next open $32.27: -3.3% vs IWM -3.6% = **+0.3 pts** vs IWM; direction 0, tracked only (72 days)
+- **Latest price:** $31.24 (2026-12-28, ledger)
+- **Since first found:** **-3.5%** (found 2026-10-12 via `deal_reaction` at $32.37). From the next open $32.27: -3.2% vs IWM -3.9% = **+0.7 pts** vs IWM; direction 0, tracked only (76 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for HESM ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `deal_reaction` | 0 | -14.5% | +0.3% | $82.6M | $32.37 | $32.27 | $31.21 | -3.6% | -3.3% | -3.6% |  | 72 | live |
+| 2026-10-12 | `deal_reaction` | 0 | -14.5% | +0.3% | $82.6M | $32.37 | $32.27 | $31.24 | -3.5% | -3.2% | -3.9% |  | 76 | live |

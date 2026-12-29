@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $27.52 (2026-12-24, ledger) · 1d +4.0%, 5d +3.9%, 20d +9.0% (market context, 2026-12-24)
-- **Since first found:** **+4.3%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +3.9% vs IWM -0.6% = **+4.5 pts** vs IWM; direction 0, tracked only (14 days)
+- **Latest price:** $28.30 (2026-12-28, ledger) · 1d +2.8%, 5d +2.6%, 20d +11.2% (market context, 2026-12-28)
+- **Since first found:** **+7.2%** (found 2026-12-09 via `insider_cluster` at $26.39). From the next open $26.50: +6.8% vs IWM -0.9% = **+7.7 pts** vs IWM; direction 0, tracked only (18 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-28)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -34,5 +34,5 @@ Every [ledger](../ledger/LEDGER.md) row for TISI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $27.52 | +4.3% | +3.9% | -0.6% |  | 14 | live |
-| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $27.52 | -0.0% | +1.4% | +1.1% |  | 10 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +1.7% | +1.5% | $742k | $26.39 | $26.50 | $28.30 | +7.2% | +6.8% | -0.9% |  | 18 | live |
+| 2026-12-13 | `insider_cluster` | 0 | +4.6% | +3.8% | $564k | $27.53 | $27.15 | $28.30 | +2.8% | +4.2% | +0.8% |  | 14 | live |

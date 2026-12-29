@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.007 (2026-12-24, ledger)
-- **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $230.40). From the next open $534.40: -100.0% vs IWM -4.3% = **-95.7 pts** vs IWM; direction -1 → excess +95.7% (85 days)
+- **Latest price:** $1.46 (2026-12-28, ledger)
+- **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $46,080.00). From the next open $106,880.00: -100.0% vs IWM -4.6% = **-95.4 pts** vs IWM; direction -1 → excess +95.4% (89 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -48,6 +48,6 @@ Every [ledger](../ledger/LEDGER.md) row for NIVF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $851k | $230.40 | $534.40 | $0.007 | -100.0% | -100.0% | -4.3% | +95.7% | 85 | live |
-| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $120.00 | $113.00 | $0.007 | -100.0% | -100.0% | -5.1% |  | 56 | live |
-| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $814k | $23.10 | $22.40 | $0.007 | -100.0% | -100.0% | -2.9% | +97.1% | 38 | live |
+| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $749k | $46,080.00 | $106,880.00 | $1.46 | -100.0% | -100.0% | -4.6% | +95.4% | 89 | live |
+| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $24,000.00 | $22,600.00 | $1.46 | -100.0% | -100.0% | -5.4% |  | 60 | live |
+| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $812k | $4,620.00 | $4,480.00 | $1.46 | -100.0% | -100.0% | -3.2% | +96.8% | 42 | live |

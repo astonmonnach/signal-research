@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convert` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $5.71 (2026-12-24, ledger)
-- **Since first found:** **-24.3%** (found 2026-11-01 via `setup_supply_convert` at $7.54). From the next open $7.60: -24.9% vs IWM -4.8% = **-20.1 pts** vs IWM; direction 0, tracked only (52 days)
+- **Latest price:** $5.88 (2026-12-28, ledger)
+- **Since first found:** **-22.0%** (found 2026-11-01 via `setup_supply_convert` at $7.54). From the next open $7.60: -22.6% vs IWM -5.1% = **-17.5 pts** vs IWM; direction 0, tracked only (56 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 28 Dec 2026: GRRR: note conversions may start (earlier of this date or F-3 effectiveness; AVOID register)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md)**: Calendar: GRRR: note conversions may start (earlier of this date or F-3 effectiveness; AVOID register) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-23](../scans/2026-12-23.md#triage-notes)**: Triage: **GRRR** EFFECT (21 Dec): the Lind note's resale (up to 9,049,938 shares, 90% of the three lowest VWAPs, $6M a month cap) is live. ([triage](../watch/digests/2026-12-23-triage.md)) · Research: Research: Wed 23 Dec 2026 (4. AVOID updates: HUBG, RZLV, GRRR) ([note](../research/daily/2026-12-23.md))
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +14.3%, found day -10.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1903145/999999999526003911/9999999995-26-003911-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **GRRR**: up to 9,049,938 shares. Register, re-read at EFFECT. ([triage](../watch/digests/2026-12-01-triage.md)) · Research: Research: Tue 1 Dec 2026 (**Headline:** Two sessions, Friday 27 and Monday 30 Nov. A group led by 683 Capital (11.8%) nominated two…) ([note](../research/daily/2026-12-01.md))
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for GRRR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `setup_supply_convert` | 0 | +12.3% | -17.5% | $12.4M | $7.54 | $7.60 | $5.71 | -24.3% | -24.9% | -4.8% |  | 52 | live |
-| 2026-12-22 | `registration_effective` | -1 | +14.3% | -10.6% | $8.4M | $5.29 | $5.33 | $5.71 | +7.9% | +7.1% | +0.8% | -6.3% | 1 | live |
+| 2026-11-01 | `setup_supply_convert` | 0 | +12.3% | -17.5% | $12.4M | $7.54 | $7.60 | $5.88 | -22.0% | -22.6% | -5.1% |  | 56 | live |
+| 2026-12-22 | `registration_effective` | -1 | +14.3% | -10.6% | $8.4M | $5.29 | $5.33 | $5.88 | +11.2% | +10.3% | +0.5% | -9.8% | 5 | live |

@@ -79,18 +79,18 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $96.15 (2026-12-24, ledger) · 1d +3.2%, 5d +5.3%, 20d +0.5% (market context, 2026-12-24)
-- **Since first found:** **+27.0%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +26.5% vs IWM -4.3% = **+30.9 pts** vs IWM; direction +1 → excess +30.9% (86 days)
+- **Latest price:** $95.35 (2026-12-28, ledger) · 1d -0.8%, 5d +2.3%, 20d -1.9% (market context, 2026-12-28)
+- **Since first found:** **+25.9%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +25.5% vs IWM -4.7% = **+30.1 pts** vs IWM; direction +1 → excess +30.1% (90 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CHDN +5.3% 5d vs peer median +0.6%; peers didn't move with it. Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-24)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
+- **Peers / sympathy:** no flag (self 5d +2.3% vs peer median +1.1%). Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md)**: Calendar: Re-check the first scan: WHF, CHDN, RYAM ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: Churchill Downs Incorporated Announces Agreements to Sell Terre Haute Casino Resort and del Lago Resort &… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426685/12388/en/churchill-downs-incorporated-announces-agreements-to-sell-terre-haute-casino-resort-and-del-lago-resort-casino-to-clairvest-group-inc-for-940-million.html)) · Press: Clairvest Agrees to Acquire Terre Haute and del Lago from Churchill Downs (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html)) · Filings: `8-K` 21 Dec
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Two-month review: what we flagged, why, and what it did (- **Kills:** CHDN, killed on 5 Oct as a false positive, is +26.8% since. TWST, marked AVOID the same day, is…) ([note](../research/review/2026-11-10/REPORT.md))
 - **[2026-11-05](../scans/2026-11-05.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 5 Nov
@@ -107,6 +107,6 @@ Every [ledger](../ledger/LEDGER.md) row for CHDN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $96.15 | +27.0% | +26.5% | -4.3% | +30.9% | 86 | live |
-| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $96.15 | +27.0% | +26.5% | -4.3% | +30.9% | 86 | live |
-| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $96.15 | +17.3% | +11.0% | -5.1% | +16.1% | 56 | live |
+| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.35 | +25.9% | +25.5% | -4.7% | +30.1% | 90 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.35 | +25.9% | +25.5% | -4.7% | +30.1% | 90 | live |
+| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $95.35 | +16.4% | +10.1% | -5.4% | +15.4% | 60 | live |

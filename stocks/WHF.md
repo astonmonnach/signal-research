@@ -88,12 +88,11 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.28 (2026-12-24, ledger) · 1d +2.7%, 5d +1.6%, 20d +1.1% (market context, 2026-12-24)
-- **Since first found:** **+18.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +19.1% vs IWM -4.3% = **+23.5 pts** vs IWM; direction +1 → excess +23.5% (86 days)
+- **Latest price:** $8.42 (2026-12-28, ledger) · 1d +1.7%, 5d +2.1%, 20d +2.2% (market context, 2026-12-28)
+- **Since first found:** **+20.8%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +21.1% vs IWM -4.7% = **+25.8 pts** vs IWM; direction +1 → excess +25.8% (90 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-24)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-28)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Mon 28 Dec 2026: Re-check the first scan: WHF, CHDN, RYAM
   - Mon 1 Mar 2027: WHF: Macquarie bridge facility matures (T003 expired 15 Dec)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -101,6 +100,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md)**: Calendar: Re-check the first scan: WHF, CHDN, RYAM ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-15](../scans/2026-12-15.md)**: Calendar: WHF: $75M 4.000% notes due (T003) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: WHF: redeems 100% of its $34.5M notes ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 15 Dec 2026 (- **WHF:** T003 expired with no sale and only a bridge loan.) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before +3.5%, found day -2.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1552198/000135445726001193/0001354457-26-001193-index.htm)) · Triage, dismissed: UTI awards; WHF fidelity-bond 40-17G; NXTC listing certificate. ([triage](../watch/digests/2026-12-14-triage.md))
 - **[2026-12-08](../scans/2026-12-08.md#watchlist-filings)**: Filings: `8-K` 7 Dec
@@ -126,5 +126,5 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.28 | +18.8% | +19.1% | -4.3% | +23.5% | 86 | live |
-| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.28 | +0.0% | -0.7% | +2.7% |  | 9 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.42 | +20.8% | +21.1% | -4.7% | +25.8% | 90 | live |
+| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.42 | +1.7% | +1.0% | +2.3% |  | 13 | live |
