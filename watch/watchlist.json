@@ -22,7 +22,6 @@
     "IMSR",
     "SRTA",
     "GPRO",
-    "SMTI",
     "MG",
     "BMBL",
     "LCII",
@@ -80,6 +79,7 @@
     "PACK",
     "GTE",
     "FISN",
-    "CSV"
+    "CSV",
+    "RNGR"
   ]
 }

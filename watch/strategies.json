@@ -23,7 +23,6 @@
         "SRTA",
         "TALO",
         "GPRO",
-        "SMTI",
         "MG",
         "TCPC",
         "MDA",
@@ -96,7 +95,8 @@
         "BRSP",
         "RWAY",
         "SAMG",
-        "EVF"
+        "EVF",
+        "RNGR"
       ]
     },
     {
@@ -109,7 +109,6 @@
         "RXO",
         "SKYA",
         "GPRO",
-        "SMTI",
         "MG",
         "BMBL",
         "LCII",

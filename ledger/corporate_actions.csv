@@ -56,3 +56,18 @@ IZM,2026-12-21,split,0.500000,IZM,market-data splits feed (Massive /stocks/v1/sp
 CDT,2026-12-21,split,0.012500,CDT,market-data splits feed (Massive /stocks/v1/splits) read 23 Dec 2026: 1-for-80 effective 21 Dec
 BMGL,2026-12-21,split,0.100000,BMGL,market-data splits feed (Massive /stocks/v1/splits) read 23 Dec 2026: 1-for-10 effective 21 Dec
 APVO,2026-12-21,split,0.111111,APVO,market-data splits feed (Massive /stocks/v1/splits) read 23 Dec 2026: 1-for-9 effective 21 Dec
+ENLV,2026-12-28,split,0.2,,"Massive /stocks/v1/splits (split_from 5.0, split_to 1.0), added 29 Dec catch-up"
+NIVF,2026-12-28,split,0.005,,"Massive /stocks/v1/splits (split_from 200.0, split_to 1.0), added 29 Dec catch-up"
+SMX,2026-12-28,split,0.267568059,,"Massive /stocks/v1/splits (split_from 3.7373668727, split_to 1.0), added 29 Dec catch-up"
+SRTM,2026-12-28,split,0.05,,"Massive /stocks/v1/splits (split_from 20.0, split_to 1.0), added 29 Dec catch-up"
+TCRX,2026-12-28,split,0.02,,"Massive /stocks/v1/splits (split_from 50.0, split_to 1.0), added 29 Dec catch-up"
+TDTH,2026-12-28,split,0.01,,"Massive /stocks/v1/splits (split_from 100.0, split_to 1.0), added 29 Dec catch-up"
+TRAW,2026-12-28,split,0.0666666667,,"Massive /stocks/v1/splits (split_from 15.0, split_to 1.0), added 29 Dec catch-up"
+VTGN,2026-12-28,split,0.0333333333,,"Massive /stocks/v1/splits (split_from 30.0, split_to 1.0), added 29 Dec catch-up"
+YOUL,2026-12-28,split,0.05,,"Massive /stocks/v1/splits (split_from 20.0, split_to 1.0), added 29 Dec catch-up"
+BOXL,2026-12-29,split,0.0833333333,,"Massive /stocks/v1/splits (split_from 12.0, split_to 1.0), added 29 Dec catch-up"
+FFAI,2026-12-29,split,0.0125,,"Massive /stocks/v1/splits (split_from 80.0, split_to 1.0), added 29 Dec catch-up"
+HOWL,2026-12-29,split,0.0625,,"Massive /stocks/v1/splits (split_from 16.0, split_to 1.0), added 29 Dec catch-up"
+JEM,2026-12-29,split,0.05,,"Massive /stocks/v1/splits (split_from 20.0, split_to 1.0), added 29 Dec catch-up"
+SEGG,2026-12-29,split,0.1666666667,,"Massive /stocks/v1/splits (split_from 6.0, split_to 1.0), added 29 Dec catch-up"
+SES,2026-12-29,split,0.05,,"Massive /stocks/v1/splits (split_from 20.0, split_to 1.0), added 29 Dec catch-up"
