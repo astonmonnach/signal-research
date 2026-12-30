@@ -6,8 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $0.450 (2026-12-28, ledger)
-- **Since first found:** **-91.8%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -91.6% vs IWM -5.1% = **-86.5 pts** vs IWM; direction 0, tracked only (56 days)
+- **Latest price:** $0.450 (2026-12-29, ledger)
+- **Since first found:** **-91.8%** (found 2026-11-01 via `distress` at $5.46). From the next open $5.35: -91.6% vs IWM -5.3% = **-86.2 pts** vs IWM; direction 0, tracked only (57 days)
+  - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#triage-notes)**: Triage: **CABO (log-only call #13), AVOID register update:** - 23 Dec: the NYSE suspended trading after the close. ([triage](../watch/digests/2026-12-29-triage.md)) · Research: Research: Tue 29 Dec 2026 (- **Cable One (CABO), log-only call #13, never on X:**) ([note](../research/daily/2026-12-29.md))
+- **[2026-12-23](../scans/2026-12-23.md#market-wide-scan)**: Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before -6.5%, found day -12.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/form8-k.htm))
 - **[2026-12-12](../scans/2026-12-12.md#press-releases)**: Press: CoBank issues statement regarding ongoing litigation with Cable One (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/12/3420286/0/en/cobank-issues-statement-regarding-ongoing-litigation-with-cable-one.html))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **#10-13 ended, log-only (never posted on X):** IPW -26.4%, MVIS -33.3% and CABO -42.4%, right; GRRR +2.9%…) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-26](../scans/2026-11-26.md)**: Research: Research: Thu 26 Nov 2026 (- **Open public calls (25 Nov close):** BIAF -44%, XRPN -30%, TE -13% right so far; GCTS +11% and XGN +6%…) ([note](../research/daily/2026-11-26.md))
@@ -33,4 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for CABO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `distress` | 0 | -5.2% | +2.6% | $8.5M | $5.46 | $5.35 | $0.450 | -91.8% | -91.6% | -5.1% |  | 56 | live |
+| 2026-11-01 | `distress` | 0 | -5.2% | +2.6% | $8.5M | $5.46 | $5.35 | $0.450 | -91.8% | -91.6% | -5.3% |  | 57 | live |
+| 2026-12-23 | `8k_strategic_review` | +1 | -6.5% | -12.8% | $16.1M | $2.51 | $1.57 | $0.450 | -82.1% | -71.3% | -0.4% | -71.0% | 5 | live |

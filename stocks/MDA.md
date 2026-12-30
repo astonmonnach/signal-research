@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-10-15 (daily research 15 Oct (research/daily/2026-10-15.md))
-- **Latest price:** $32.04 (2026-12-28, ledger) · 1d -0.9%, 5d -0.3%, 20d +9.9% (market context, 2026-12-28)
-- **Since first found:** **+16.2%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +18.1% vs IWM -1.6% = **+19.7 pts** vs IWM; direction +1 → excess +19.6% (74 days)
+- **Latest price:** $32.53 (2026-12-29, ledger) · 1d +1.5%, 5d -3.2%, 20d +9.3% (market context, 2026-12-29)
+- **Since first found:** **+18.0%** (found 2026-10-14 via `activist_13d` at $27.57). From the next open $27.13: +19.9% vs IWM -1.8% = **+21.7 pts** vs IWM; direction +1 → excess +21.7% (75 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.3% vs peer median -4.3%). Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** missed_peer_move: peer median -9.8% 5d vs MDA -3.2%; peers moved, it didn't. Peer groups: SIC 3760 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 31 Aug 2027: MDA: latest end of the hedging period on CSG's cash-settled swap
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,7 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
-- **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: MDA SPACE ANNOUNCES ADOPTION OF SHAREHOLDER RIGHTS PLAN (PR Newswire) ([release](https://www.prnewswire.com/news-releases/mda-space-announces-adoption-of-shareholder-rights-plan-302974121.html)) · Filings: `6-K` 23 Dec
+- **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: MDA SPACE ANNOUNCES ADOPTION OF SHAREHOLDER RIGHTS PLAN (PR Newswire) ([release](https://www.prnewswire.com/news-releases/mda-space-announces-adoption-of-shareholder-rights-plan-302974121.html)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1857047/000110465926140318/tm2632400d2_ex99-1.htm)) · Filings: `6-K` 23 Dec
 - **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: MDA SPACE SECURES INTERNATIONAL MULTI-YEAR CONTRACT FOR MDA CHORUS™ DATA (PR Newswire) ([release](https://www.prnewswire.com/news-releases/mda-space-secures-international-multi-year-contract-for-mda-chorus-data-302969932.html))
 - **[2026-12-08](../scans/2026-12-08.md#press-releases)**: Press: MDA SPACE AND CANADIAN SPACE AGENCY REPURPOSE CANADARM3 TECHNOLOGIES TO DELIVER ROBOTICS TO THE MOON (PR Newswire) ([release](https://www.prnewswire.com/news-releases/mda-space-and-canadian-space-agency-repurpose-canadarm3-technologies-to-deliver-robotics-to-the-moon-302959797.html))
 - **[2026-12-04](../scans/2026-12-04.md#press-releases)**: Press: MDA SPACE SUCCESSFULLY LAUNCHES SATELLITES FOR MDA CHORUS™ CONSTELLATION (PR Newswire) ([release](https://www.prnewswire.com/news-releases/mda-space-successfully-launches-satellites-for-mda-chorus-constellation-302958158.html))
@@ -42,5 +42,5 @@ Every [ledger](../ledger/LEDGER.md) row for MDA ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $32.04 | +16.2% | +18.1% | -1.6% | +19.6% | 74 | live |
-| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $32.04 | +11.8% | +11.7% | -3.0% |  | 73 | live |
+| 2026-10-14 | `activist_13d` | +1 | -5.5% | -3.5% | $58.0M | $27.57 | $27.13 | $32.53 | +18.0% | +19.9% | -1.8% | +21.7% | 75 | live |
+| 2026-10-15 | `holder_13d` | 0 | -4.9% | +4.0% | $58.1M | $28.67 | $28.68 | $32.53 | +13.5% | +13.4% | -3.2% |  | 74 | live |

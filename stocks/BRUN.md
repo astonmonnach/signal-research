@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `supply_resale` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md))
-- **Latest price:** $4.87 (2026-12-28, ledger)
-- **Since first found:** **-42.5%** (found 2026-10-20 via `registration_effective` at $8.47). From the next open $8.85: -45.0% vs IWM -3.5% = **-41.5 pts** vs IWM; direction -1 → excess +41.5% (68 days)
+- **Latest price:** $4.81 (2026-12-29, ledger)
+- **Since first found:** **-43.2%** (found 2026-10-20 via `registration_effective` at $8.47). From the next open $8.85: -45.6% vs IWM -3.7% = **-41.9 pts** vs IWM; direction -1 → excess +41.9% (69 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for BRUN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `registration_effective` | -1 | -25.5% | -3.5% | $39.7M | $8.47 | $8.85 | $4.87 | -42.5% | -45.0% | -3.5% | +41.5% | 68 | live |
-| 2026-10-21 | `supply_resale` | 0 | -26.2% | -0.8% | $40.3M | $8.40 | $8.14 | $4.87 | -42.0% | -40.2% | -2.8% |  | 67 | live |
+| 2026-10-20 | `registration_effective` | -1 | -25.5% | -3.5% | $39.7M | $8.47 | $8.85 | $4.81 | -43.2% | -45.6% | -3.7% | +41.9% | 69 | live |
+| 2026-10-21 | `supply_resale` | 0 | -26.2% | -0.8% | $40.3M | $8.40 | $8.14 | $4.81 | -42.7% | -40.9% | -3.0% |  | 68 | live |

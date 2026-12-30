@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $1.70 (2026-12-28, ledger)
-- **Since first found:** **-49.2%** (found 2026-10-28 via `activist_13d` at $3.35). From the next open $3.30: -48.5% vs IWM -5.4% = **-43.1 pts** vs IWM; direction 0, tracked only (60 days)
+- **Latest price:** $1.61 (2026-12-29, ledger)
+- **Since first found:** **-51.9%** (found 2026-10-28 via `activist_13d` at $3.35). From the next open $3.30: -51.2% vs IWM -5.6% = **-45.6 pts** vs IWM; direction 0, tracked only (61 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -25,4 +25,4 @@ Every [ledger](../ledger/LEDGER.md) row for TONX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `activist_13d` | 0 | +15.8% | +1.8% | $608k | $3.35 | $3.30 | $1.70 | -49.2% | -48.5% | -5.4% |  | 60 | live |
+| 2026-10-28 | `activist_13d` | 0 | +15.8% | +1.8% | $608k | $3.35 | $3.30 | $1.61 | -51.9% | -51.2% | -5.6% |  | 61 | live |

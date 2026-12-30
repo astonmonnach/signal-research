@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $11.41 (2026-12-28, ledger)
-- **Since first found:** **+64.5%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +66.1% vs IWM +0.4% = **+65.6 pts** vs IWM; direction 0, tracked only (35 days)
+- **Latest price:** $10.61 (2026-12-29, ledger)
+- **Since first found:** **+53.0%** (found 2026-11-20 via `tender_third_party` at $6.93). From the next open $6.87: +54.4% vs IWM +0.2% = **+54.2 pts** vs IWM; direction 0, tracked only (36 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-30](../scans/2026-12-30.md#press-releases)**: Press: Notice Convening the Extraordinary General Meeting of Oatly Group AB (publ) (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/30/3428408/0/en/notice-convening-the-extraordinary-general-meeting-of-oatly-group-ab-publ.html))
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: tender offer (third party) (`SC TO-T/A`) (5d before -5.0%, found day -1.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1843586/000110465926139911/0001104659-26-139911-index.htm)) · Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/1843586/000184358626000030/otly-ex99_1.htm))
 - **[2026-12-21](../scans/2026-12-21.md)**: Calendar: OTLY: Verlinvest $4.13 per ADS tender expires one minute after 11:59pm New York (Platin 13D 22.3%, tracked) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-01](../scans/2026-12-01.md)**: Research: Research: Tue 1 Dec 2026 (- **Dated names:** PSNL's vote passed on 30 Nov with the Tempus deal due to complete on 1 Dec (Form 25 filed…) ([note](../research/daily/2026-12-01.md))
@@ -32,7 +33,7 @@ Every [ledger](../ledger/LEDGER.md) row for OTLY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $11.41 | +64.5% | +66.1% | +0.4% |  | 35 | live |
-| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.41 | -29.0% | -18.0% | -1.7% | -16.3% | 31 | live |
-| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $11.41 | -29.0% | -18.0% | -1.7% |  | 31 | live |
-| 2026-12-22 | `tender_third_party` | 0 | -5.0% | -1.8% | $3.5M | $11.44 | $11.43 | $11.41 | -0.3% | -0.2% | +0.5% |  | 5 | live |
+| 2026-11-20 | `tender_third_party` | 0 | -5.7% | -3.3% | $1.4M | $6.93 | $6.87 | $10.61 | +53.0% | +54.4% | +0.2% |  | 36 | live |
+| 2026-11-25 | `activist_13d` | +1 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $10.61 | -34.0% | -23.8% | -1.9% | -21.9% | 32 | live |
+| 2026-11-26 | `holder_13d` | 0 | +75.3% | +26.1% | $11.8M | $16.08 | $13.92 | $10.61 | -34.0% | -23.8% | -1.9% |  | 32 | live |
+| 2026-12-22 | `tender_third_party` | 0 | -5.0% | -1.8% | $3.5M | $11.44 | $11.43 | $10.61 | -7.3% | -7.2% | +0.3% |  | 6 | live |

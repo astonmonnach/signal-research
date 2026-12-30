@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `event_incident` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `insider_cluster` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $4.85 (2026-12-28, ledger) · 1d +0.8%, 5d -0.4%, 20d +16.3% (market context, 2026-12-28)
-- **Since first found:** **-1.6%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -2.6% vs IWM -3.9% = **+1.3 pts** vs IWM; direction 0, tracked only (76 days)
+- **Latest price:** $4.82 (2026-12-29, ledger) · 1d -0.6%, 5d -3.4%, 20d +9.1% (market context, 2026-12-29)
+- **Since first found:** **-2.2%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -3.2% vs IWM -4.1% = **+0.9 pts** vs IWM; direction 0, tracked only (77 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.4% vs peer median +3.3%). Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** no flag (self 5d -3.4% vs peer median +2.0%). Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 29 Dec
 - **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `4` 22 Dec
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1715497/000162828026080780/0001628280-26-080780-index.htm))
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `4` ×2 18 Dec
@@ -54,7 +55,7 @@ Every [ledger](../ledger/LEDGER.md) row for BORR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.85 | -1.6% | -2.6% | -3.9% |  | 76 | live |
-| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.85 | +1.0% | -3.0% | -2.2% | -0.8% | 75 | live |
-| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.85 | +22.5% | +22.5% | -3.9% |  | 62 | live |
-| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.85 | +22.5% | +23.4% | +1.5% |  | 33 | live |
+| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.82 | -2.2% | -3.2% | -4.1% |  | 77 | live |
+| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.82 | +0.4% | -3.6% | -2.5% | -1.1% | 76 | live |
+| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.82 | +21.7% | +21.7% | -4.1% |  | 63 | live |
+| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.82 | +21.7% | +22.6% | +1.3% |  | 34 | live |

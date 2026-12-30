@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `linked_peer` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md))
-- **Latest price:** $2.63 (2026-12-28, ledger)
-- **Since first found:** **-63.4%** (found 2026-10-12 via `linked_peer` at $7.19). From the next open $7.06: -62.8% vs IWM -3.9% = **-58.9 pts** vs IWM; direction 0, tracked only (76 days)
+- **Latest price:** $2.53 (2026-12-29, ledger)
+- **Since first found:** **-64.8%** (found 2026-10-12 via `linked_peer` at $7.19). From the next open $7.06: -64.2% vs IWM -4.1% = **-60.1 pts** vs IWM; direction 0, tracked only (77 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for FWDI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `linked_peer` | 0 | -10.0% | -2.0% | $18.7M | $7.19 | $7.06 | $2.63 | -63.4% | -62.8% | -3.9% |  | 76 | live |
-| 2026-11-12 | `linked_peer` | 0 | -16.6% | -5.2% | $9.0M | $5.08 | $5.10 | $2.63 | -48.2% | -48.4% | -4.2% |  | 45 | live |
+| 2026-10-12 | `linked_peer` | 0 | -10.0% | -2.0% | $18.7M | $7.19 | $7.06 | $2.53 | -64.8% | -64.2% | -4.1% |  | 77 | live |
+| 2026-11-12 | `linked_peer` | 0 | -16.6% | -5.2% | $9.0M | $5.08 | $5.10 | $2.53 | -50.2% | -50.4% | -4.4% |  | 46 | live |

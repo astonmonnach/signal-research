@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_buying` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $22.81 (2026-12-28, ledger)
-- **Since first found:** **-0.8%** (found 2026-10-28 via `holder_buying` at $23.00). From the next open $23.36: -2.4% vs IWM -5.4% = **+3.0 pts** vs IWM; direction 0, tracked only (60 days)
+- **Latest price:** $23.63 (2026-12-29, ledger)
+- **Since first found:** **+2.7%** (found 2026-10-28 via `holder_buying` at $23.00). From the next open $23.36: +1.2% vs IWM -5.6% = **+6.8 pts** vs IWM; direction 0, tracked only (61 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#press-releases)**: Press: Claritev Corporation Announces Participation in 29th Annual Needham Growth Conference (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/29/3428171/0/en/claritev-corporation-announces-participation-in-29th-annual-needham-growth-conference.html))
 - **[2026-12-08](../scans/2026-12-08.md#triage-notes)**: Triage: **CTEV** (two lines, $4.1M each): Ares bought 200,000 at $20.50, the price of H&F's block sale; a block purchase, not a market buy. ([triage](../watch/digests/2026-12-08-triage.md)) · Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1793229/000159588826000177/0001595888-26-000177-index.htm))
 - **[2026-12-04](../scans/2026-12-04.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1793229/000110465926134824/0001104659-26-134824-index.htm))
 - **[2026-12-03](../scans/2026-12-03.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1793229/000119312526487553/0001193125-26-487553-index.htm))
@@ -32,4 +33,4 @@ Every [ledger](../ledger/LEDGER.md) row for CTEV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `holder_buying` | 0 | +1.2% | +1.5% | $5.2M | $23.00 | $23.36 | $22.81 | -0.8% | -2.4% | -5.4% |  | 60 | live |
+| 2026-10-28 | `holder_buying` | 0 | +1.2% | +1.5% | $5.2M | $23.00 | $23.36 | $23.63 | +2.7% | +1.2% | -5.6% |  | 61 | live |

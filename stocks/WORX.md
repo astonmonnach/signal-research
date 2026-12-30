@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $0.990 (2026-12-28, ledger)
-- **Since first found:** **-82.1%** (found 2026-10-05 via `8k_reverse_split` at $5.52). From the next open $5.70: -82.6% vs IWM -6.0% = **-76.6 pts** vs IWM; direction -1 → excess +76.6% (83 days)
+- **Latest price:** $0.980 (2026-12-29, ledger)
+- **Since first found:** **-82.2%** (found 2026-10-05 via `8k_reverse_split` at $5.52). From the next open $5.70: -82.8% vs IWM -6.3% = **-76.5 pts** vs IWM; direction -1 → excess +76.5% (84 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -41,6 +41,6 @@ Every [ledger](../ledger/LEDGER.md) row for WORX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_reverse_split` | -1 | +18.6% | +33.0% | $17k ⚠ | $5.52 | $5.70 | $0.990 | -82.1% | -82.6% | -6.0% | +76.6% | 83 | live |
-| 2026-10-27 | `registration_effective` | -1 | -23.5% | -6.8% | $35.2M | $1.91 | $1.98 | $0.990 | -48.2% | -50.0% | -4.7% | +45.3% | 61 | live |
-| 2026-10-28 | `setup_supply_resale` | 0 | -47.8% | +0.0% | $35.2M | $1.91 | $1.83 | $0.990 | -48.2% | -45.9% | -5.4% |  | 60 | live |
+| 2026-10-05 | `8k_reverse_split` | -1 | +18.6% | +33.0% | $17k ⚠ | $5.52 | $5.70 | $0.980 | -82.2% | -82.8% | -6.3% | +76.5% | 84 | live |
+| 2026-10-27 | `registration_effective` | -1 | -23.5% | -6.8% | $35.2M | $1.91 | $1.98 | $0.980 | -48.7% | -50.5% | -4.9% | +45.6% | 62 | live |
+| 2026-10-28 | `setup_supply_resale` | 0 | -47.8% | +0.0% | $35.2M | $1.91 | $1.83 | $0.980 | -48.7% | -46.5% | -5.6% |  | 61 | live |

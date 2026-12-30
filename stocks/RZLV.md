@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-23 (daily research 23 Dec (research/daily/2026-12-23.md))
-- **Latest price:** $1.22 (2026-12-28, ledger)
-- **Since first found:** **+0.8%** (found 2026-12-23 via `setup_supply_atm` at $1.21). From the next open $1.22: +0.0% vs IWM -0.1% = **+0.1 pts** vs IWM; direction -1 → excess -0.1% (4 days)
+- **Latest price:** $1.12 (2026-12-29, ledger)
+- **Since first found:** **-7.4%** (found 2026-12-23 via `setup_supply_atm` at $1.21). From the next open $1.22: -8.2% vs IWM -0.4% = **-7.8 pts** vs IWM; direction -1 → excess +7.8% (5 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for RZLV ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | `setup_supply_atm` | -1 | +8.2% | -8.3% | $11.9M | $1.21 | $1.22 | $1.22 | +0.8% | +0.0% | -0.1% | -0.1% | 4 | live |
+| 2026-12-23 | `setup_supply_atm` | -1 | +8.2% | -8.3% | $11.9M | $1.21 | $1.22 | $1.12 | -7.4% | -8.2% | -0.4% | +7.8% | 5 | live |

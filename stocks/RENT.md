@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d_not_activism` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $1.25 (2026-12-28, ledger)
-- **Since first found:** **-55.7%** (found 2026-10-26 via `holder_13d_not_activism` at $2.82). From the next open $2.89: -56.8% vs IWM -3.9% = **-52.9 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $1.32 (2026-12-29, ledger)
+- **Since first found:** **-53.2%** (found 2026-10-26 via `holder_13d_not_activism` at $2.82). From the next open $2.89: -54.3% vs IWM -4.1% = **-50.2 pts** vs IWM; direction 0, tracked only (63 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1468327/000119312526510699/0001193125-26-510699-index.htm))
 - **[2026-10-26](../scans/2026-10-26.md#triage-notes)**: Triage: **RENT**: the "$6.1M insider buy" is the fixed $3.55 backstop of a rights offering, not open-market buying; +22.6% Mon on a ~5.25M float. ([triage](../watch/digests/2026-10-26-triage.md)) · Logged as `holder_13d_not_activism` (direction 0): Nexus, STORY3 and CHS took 1.72M sh at a fixed $3.55 as backstop of the $15M rights offering (not open-market); hold 86.2%; +22.6% Mon on a ~5.25M float; tracked, no call; source: daily research 26 Oct (research/daily/2026-10-26.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Mon 26 Oct 2026 (- **RENT:** the "$6.1M of insider buying" was the fixed $3.55 backstop of a $15M rights offering, not…) ([note](../research/daily/2026-10-26.md))
 - **[2026-10-23](../scans/2026-10-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1468327/000101297526000981/0001012975-26-000981-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1468327/000119312526430417/0001193125-26-430417-index.htm))
 - **[2026-10-16](../scans/2026-10-16.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1468327/000119312526424346/0001193125-26-424346-index.htm))
@@ -26,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for RENT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `holder_13d_not_activism` | 0 | +30.7% | +22.6% | $4.7M | $2.82 | $2.89 | $1.25 | -55.7% | -56.8% | -3.9% |  | 62 | live |
+| 2026-10-26 | `holder_13d_not_activism` | 0 | +30.7% | +22.6% | $4.7M | $2.82 | $2.89 | $1.32 | -53.2% | -54.3% | -4.1% |  | 63 | live |

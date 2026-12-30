@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_equity_line` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $0.035 (2026-12-28, ledger)
-- **Since first found:** **** (found 2026-12-01 via `registration_effective`). From the next open $0.172: -79.7% vs IWM -0.1% = **-79.6 pts** vs IWM; direction -1 → excess +79.6% (7 days)
+- **Latest price:** $0.033 (2026-12-29, ledger)
+- **Since first found:** **** (found 2026-12-01 via `registration_effective`). From the next open $0.172: -80.7% vs IWM -0.3% = **-80.4 pts** vs IWM; direction -1 → excess +80.4% (8 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for OMH ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `registration_effective` | -1 |  |  |  |  | $0.172 | $0.035 |  | -79.7% | -0.1% | +79.6% | 7 | live |
-| 2026-12-02 | `setup_supply_equity_line` | 0 |  |  |  |  | $0.172 | $0.035 |  | -79.7% | -0.1% |  | 7 | live |
+| 2026-12-01 | `registration_effective` | -1 |  |  |  |  | $0.172 | $0.033 |  | -80.7% | -0.3% | +80.4% | 8 | live |
+| 2026-12-02 | `setup_supply_equity_line` | 0 |  |  |  |  | $0.172 | $0.033 |  | -80.7% | -0.3% |  | 8 | live |

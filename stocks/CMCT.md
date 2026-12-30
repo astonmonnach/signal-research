@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $7.21 (2026-12-28, ledger)
-- **Since first found:** **+35.5%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +37.3% vs IWM -1.8% = **+39.1 pts** vs IWM; direction -1 → excess -39.1% (41 days)
-  - 3 more ledger rows: see Performance since found
+- **Latest price:** $6.49 (2026-12-29, ledger)
+- **Since first found:** **+22.0%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +23.6% vs IWM -2.0% = **+25.6 pts** vs IWM; direction -1 → excess -25.6% (42 days)
+  - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +46.9%, found day +0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000149854726000110/0001498547-26-000110-index.htm))
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000009/0001601806-26-000009-index.htm))
 - **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up" (lock-up) (5d before +13.1%, found day +19.6%) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000090831126000120/cmct-20261218.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000007/0001601806-26-000007-index.htm))
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/908311/000160180626000005/0001601806-26-000005-index.htm))
@@ -32,7 +33,8 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $7.21 | +35.5% | +37.3% | -1.8% | -39.1% | 41 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $7.21 | +23.9% | +22.8% | -2.5% | +25.4% | 27 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $7.21 | +53.4% | +55.7% | -0.9% |  | 18 | live |
-| 2026-12-21 | `8k_lock_up` | 0 | +13.1% | +19.6% | $165k | $6.10 | $6.09 | $7.21 | +18.2% | +18.4% | +0.1% |  | 6 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $6.49 | +22.0% | +23.6% | -2.0% | -25.6% | 42 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $6.49 | +11.5% | +10.6% | -2.8% | +13.3% | 28 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $6.49 | +38.1% | +40.2% | -1.2% |  | 19 | live |
+| 2026-12-21 | `8k_lock_up` | 0 | +13.1% | +19.6% | $165k | $6.10 | $6.09 | $6.49 | +6.4% | +6.6% | -0.1% |  | 7 | live |
+| 2026-12-28 | `activist_13d` | +1 | +46.9% | +0.6% | $156k | $7.21 | $6.70 | $6.49 | -10.0% | -3.1% | -0.1% | -3.0% | 0 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_overhang` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $2.50 (2026-12-28, ledger) · 1d +1.6%, 5d +9.2%, 20d +8.2% (market context, 2026-12-28)
-- **Since first found:** **+12.6%** (found 2026-12-09 via `setup_supply_overhang` at $2.22). From the next open $2.16: +15.7% vs IWM -0.9% = **+16.7 pts** vs IWM; direction 0, tracked only (18 days)
-- **Peers / sympathy:** solo_move: UROY +9.2% 5d vs peer median +1.0%; peers didn't move with it. Peer groups: SIC 1090 (7) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Latest price:** $2.43 (2026-12-29, ledger) · 1d -2.8%, 5d +8.0%, 20d +5.7% (market context, 2026-12-29)
+- **Since first found:** **+9.5%** (found 2026-12-09 via `setup_supply_overhang` at $2.22). From the next open $2.16: +12.5% vs IWM -1.2% = **+13.7 pts** vs IWM; direction 0, tracked only (19 days)
+- **Peers / sympathy:** solo_move: UROY +8.0% 5d vs peer median +0.5%; peers didn't move with it. Peer groups: SIC 1090 (7) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Sat 23 Jan 2027: UROY: 180-day lock-up on 226.7M resale shares ends (about; 60% of shares; T032)
   - Sun 31 Jan 2027: UROY: bridge loan must be repaid in full (going concern; T032)
@@ -30,4 +30,4 @@ Every [ledger](../ledger/LEDGER.md) row for UROY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `setup_supply_overhang` | 0 | -0.8% | -11.9% | $8.8M | $2.22 | $2.16 | $2.50 | +12.6% | +15.7% | -0.9% |  | 18 | live |
+| 2026-12-09 | `setup_supply_overhang` | 0 | -0.8% | -11.9% | $8.8M | $2.22 | $2.16 | $2.43 | +9.5% | +12.5% | -1.2% |  | 19 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md))
-- **Latest price:** $71.64 (2026-12-28, ledger)
-- **Since first found:** **+17.5%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: +15.8% vs IWM -1.8% = **+17.6 pts** vs IWM; direction 0, tracked only (41 days)
+- **Latest price:** $73.05 (2026-12-29, ledger)
+- **Since first found:** **+19.8%** (found 2026-11-16 via `8k_merger_agreement` at $60.96). From the next open $61.87: +18.1% vs IWM -2.0% = **+20.1 pts** vs IWM; direction 0, tracked only (42 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,6 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for SEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $71.64 | +17.5% | +15.8% | -1.8% |  | 41 | live |
-| 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $71.64 | +31.0% | +15.2% | +0.4% |  | 35 | live |
-| 2026-12-14 | `8k_merger_agreement` | 0 | -16.0% | -2.0% | $147.8M | $59.85 | $59.11 | $71.64 | +19.7% | +21.2% | +2.3% |  | 13 | live |
+| 2026-11-16 | `8k_merger_agreement` | 0 | +10.5% | -4.5% | $185.0M | $60.96 | $61.87 | $73.05 | +19.8% | +18.1% | -2.0% |  | 42 | live |
+| 2026-11-21 | `insider_cluster` | 0 | -4.8% | -11.0% | $178.2M | $54.67 | $62.18 | $73.05 | +33.6% | +17.5% | +0.2% |  | 36 | live |
+| 2026-12-14 | `8k_merger_agreement` | 0 | -16.0% | -2.0% | $147.8M | $59.85 | $59.11 | $73.05 | +22.1% | +23.6% | +2.1% |  | 14 | live |

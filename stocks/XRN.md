@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md)); `insider_cluster` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `8k_merger_agreement` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $37.84 (2026-12-28, ledger) · 1d -1.1%, 5d -1.8%, 20d +38.1% (market context, 2026-12-28)
-- **Since first found:** **+19.6%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +21.1% vs IWM -5.8% = **+26.9 pts** vs IWM; direction -1 → excess -26.9% (53 days)
+- **Latest price:** $38.61 (2026-12-29, ledger) · 1d +2.0%, 5d +1.9%, 20d +23.0% (market context, 2026-12-29)
+- **Since first found:** **+22.1%** (found 2026-11-04 via `8k_reverse_split` at $31.63). From the next open $31.26: +23.5% vs IWM -6.0% = **+29.6 pts** vs IWM; direction -1 → excess -29.6% (54 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -1.8% vs peer median +2.1%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** no flag (self 5d +1.9% vs peer median +1.5%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 29 Jan 2027: XRN: Phase 1 ($1,080,750,000) of the medical office sale to a TPG affiliate expected to close; new dividend rate due (T036)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `4` 28 Dec
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1533615/000162828026081327/0001628280-26-081327-index.htm))
 - **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `8-K` 21 Dec
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `4` 16 Dec
 - **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1533615/000162828026079783/0001628280-26-079783-index.htm))
@@ -35,8 +37,8 @@ Every [ledger](../ledger/LEDGER.md) row for XRN ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $37.84 | +19.6% | +21.1% | -5.8% | -26.9% | 53 | live |
-| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $37.84 | +42.4% | +41.4% | -4.2% | -45.6% | 45 | live |
-| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.3M | $33.25 | $32.82 | $37.84 | +13.8% | +15.3% | -1.2% |  | 19 | live |
-| 2026-12-09 | `insider_cluster` | 0 | +6.0% | -2.8% | $7.1M | $32.32 | $32.13 | $37.84 | +17.1% | +17.8% | -0.9% |  | 18 | live |
-| 2026-12-13 | `8k_merger_agreement` | 0 | -3.7% | +9.1% | $7.7M | $35.09 | $35.00 | $37.84 | +7.8% | +8.1% | +0.8% |  | 14 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | +4.9% | +4.1% | $6.6M | $31.63 | $31.26 | $38.61 | +22.1% | +23.5% | -6.0% | -29.6% | 54 | live |
+| 2026-11-12 | `registration_effective` | -1 | -14.7% | -1.4% | $6.9M | $26.58 | $26.77 | $38.61 | +45.3% | +44.2% | -4.4% | -48.7% | 46 | live |
+| 2026-12-08 | `insider_cluster` | 0 | +6.1% | -0.2% | $7.3M | $33.25 | $32.82 | $38.61 | +16.1% | +17.6% | -1.5% |  | 20 | live |
+| 2026-12-09 | `insider_cluster` | 0 | +6.0% | -2.8% | $7.1M | $32.32 | $32.13 | $38.61 | +19.5% | +20.2% | -1.2% |  | 19 | live |
+| 2026-12-13 | `8k_merger_agreement` | 0 | -3.7% | +9.1% | $7.7M | $35.09 | $35.00 | $38.61 | +10.0% | +10.3% | +0.6% |  | 15 | live |

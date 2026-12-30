@@ -21,8 +21,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.240 (2026-12-28, ledger)
-- **Since first found:** **-81.0%** (found 2026-09-28 via `registration_effective` at $1.26). From the next open $1.28: -81.2% vs IWM -4.7% = **-76.6 pts** vs IWM; direction -1 → excess +76.6% (90 days)
+- **Latest price:** $0.230 (2026-12-29, ledger)
+- **Since first found:** **-81.8%** (found 2026-09-28 via `registration_effective` at $1.26). From the next open $1.28: -82.0% vs IWM -4.9% = **-77.2 pts** vs IWM; direction -1 → excess +77.2% (91 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -32,6 +32,7 @@
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#press-releases)**: Press: Polar Power Announces Reverse Stock Split (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/29/3428224/0/en/polar-power-announces-reverse-stock-split.html))
 - **[2026-12-10](../scans/2026-12-10.md#triage-notes)**: Triage: **CJMB**, **POLA**: Nasdaq bid-price notices (register updates). **BLND**: NYSE price notice (register NEW, unchecked). ([triage](../watch/digests/2026-12-10-triage.md))
 - **[2026-12-09](../scans/2026-12-09.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +75.0%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1622345/000149315226055998/form8-k.htm))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **Register updates:** CRMT (Chapter 11 on 24 Nov, $2.5M for common holders), DGNX, DAIC, POLA, EONR, BURU, EDVA. ([triage](../watch/digests/2026-11-24-triage.md))
@@ -53,8 +54,8 @@ Every [ledger](../ledger/LEDGER.md) row for POLA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `registration_effective` | -1 | +4.8% | -3.8% | $137k ⚠ | $1.26 | $1.28 | $0.240 | -81.0% | -81.2% | -4.7% | +76.6% | 90 | live |
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -13.8% | +3.6% | $195k ⚠ | $1.16 | $1.17 | $0.240 | -79.3% | -79.5% | -5.2% |  | 84 | live |
-| 2026-10-16 | `8k_reverse_split` | -1 | -11.1% | -12.5% | $208k ⚠ | $0.840 | $0.910 | $0.240 | -71.4% | -73.6% | -1.7% | +71.9% | 70 | live |
-| 2026-10-21 | `activist_13d` | +1 | -35.5% | +15.5% | $882k | $0.820 | $0.800 | $0.240 | -70.7% | -70.0% | -2.8% | -67.2% | 67 | live |
-| 2026-12-09 | `8k_reverse_split` | -1 | +75.0% | +0.0% | $10.6M | $0.350 | $0.330 | $0.240 | -31.4% | -27.3% | -0.9% | +26.3% | 18 | live |
+| 2026-09-28 | `registration_effective` | -1 | +4.8% | -3.8% | $137k ⚠ | $1.26 | $1.28 | $0.230 | -81.8% | -82.0% | -4.9% | +77.2% | 91 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -13.8% | +3.6% | $195k ⚠ | $1.16 | $1.17 | $0.230 | -80.2% | -80.3% | -5.5% |  | 85 | live |
+| 2026-10-16 | `8k_reverse_split` | -1 | -11.1% | -12.5% | $208k ⚠ | $0.840 | $0.910 | $0.230 | -72.6% | -74.7% | -1.9% | +72.8% | 71 | live |
+| 2026-10-21 | `activist_13d` | +1 | -35.5% | +15.5% | $882k | $0.820 | $0.800 | $0.230 | -72.0% | -71.2% | -3.0% | -68.3% | 68 | live |
+| 2026-12-09 | `8k_reverse_split` | -1 | +75.0% | +0.0% | $10.6M | $0.350 | $0.330 | $0.230 | -34.3% | -30.3% | -1.2% | +29.1% | 19 | live |

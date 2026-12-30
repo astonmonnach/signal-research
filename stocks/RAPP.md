@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $22.32 (2026-12-28, ledger)
-- **Since first found:** **-11.9%** (found 2026-10-26 via `insider_cluster` at $25.33). From the next open $25.11: -11.1% vs IWM -3.9% = **-7.2 pts** vs IWM; direction 0, tracked only (62 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $22.24 (2026-12-29, ledger)
+- **Since first found:** **-12.2%** (found 2026-10-26 via `insider_cluster` at $25.33). From the next open $25.11: -11.4% vs IWM -4.1% = **-7.3 pts** vs IWM; direction 0, tracked only (63 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -7.7%, found day -1.9%) ([filing](https://www.sec.gov/Archives/edgar/data/2012593/999999999526003945/9999999995-26-003945-index.htm))
 - **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/2012593/000119312526501355/0001193125-26-501355-index.htm))
 - **[2026-10-30](../scans/2026-10-30.md#market-wide-scan)**: Market scan: 8-K trigger phrase "lock-up, tender offer" (tender offer) (5d before -8.7%, found day +3.5%) ([filing](https://www.sec.gov/Archives/edgar/data/2012593/000119312526441851/d49801dex12.htm)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/2012593/000119312526439863/0001193125-26-439863-index.htm)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2012593/000110465926120789/0001104659-26-120789-index.htm))
 - **[2026-10-28](../scans/2026-10-28.md)**: Research: Research: Wed 28 Oct 2026 (- **RAPP** priced at $21.00, 23.7% below Tuesday's close and below all six insider buys at $26.10-27.35…) ([note](../research/daily/2026-10-28.md))
@@ -32,5 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for RAPP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `insider_cluster` | 0 | -5.9% | -2.3% | $27.0M | $25.33 | $25.11 | $22.32 | -11.9% | -11.1% | -3.9% |  | 62 | live |
-| 2026-10-30 | `8k_tender_offer` | 0 | -8.7% | +3.5% | $36.6M | $25.05 | $25.16 | $22.32 | -10.9% | -11.3% | -5.1% |  | 56 | live |
+| 2026-10-26 | `insider_cluster` | 0 | -5.9% | -2.3% | $27.0M | $25.33 | $25.11 | $22.24 | -12.2% | -11.4% | -4.1% |  | 63 | live |
+| 2026-10-30 | `8k_tender_offer` | 0 | -8.7% | +3.5% | $36.6M | $25.05 | $25.16 | $22.24 | -11.2% | -11.6% | -5.3% |  | 57 | live |
+| 2026-12-28 | `registration_effective` | -1 | -7.7% | -1.9% | $13.4M | $22.32 | $22.23 | $22.24 | -0.4% | +0.0% | -0.1% | -0.1% | 0 | live |

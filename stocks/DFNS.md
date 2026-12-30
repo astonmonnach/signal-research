@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $0.592 (2026-12-28, ledger)
-- **Since first found:** **-85.6%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -85.8% vs IWM -3.2% = **-82.5 pts** vs IWM; direction -1 → excess +82.5% (63 days)
-  - 2 more ledger rows: see Performance since found
+- **Latest price:** $0.604 (2026-12-29, ledger)
+- **Since first found:** **-85.3%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -85.5% vs IWM -3.5% = **-82.0 pts** vs IWM; direction -1 → excess +82.0% (64 days)
+  - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -17,6 +17,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: share registration (S-1) (`S-1`) (5d before -1.5%, found day -8.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm))
+- **[2026-12-23](../scans/2026-12-23.md#market-wide-scan)**: Market scan: uncategorised (`CORRESP`) ([filing](https://www.sec.gov/Archives/edgar/data/1787518/000121390025044140/0001213900-25-044140-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +5.8%, found day +19.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526005713/dfns8k113026.htm))
 - **[2026-11-27](../scans/2026-11-27.md)**: Research: Research: Fri 27 Nov 2026 (- **Closed this week, all DOWN calls and all right (X timing):** DFNS -66%, NCT -56%, TMCR -25%, OSTX -27%…) ([note](../research/daily/2026-11-27.md))
 - **[2026-11-24](../scans/2026-11-24.md#triage-notes)**: Triage: **#2-5 closed on 23 Nov, all right:** DFNS +67.0%, NCT +56.4%, TMCR +26.2%, OSTX +25.4%. Closed record: 4 right, 2 wrong. ([triage](../watch/digests/2026-11-24-triage.md)) · Triage: **DFNS:** 10-Q on time; shares +74% through the equity line. ([triage](../watch/digests/2026-11-24-triage.md)) · Triage: DFNS/WORX 10-Qs (23 Nov): filed. ([triage](../watch/digests/2026-11-24-triage.md)) · Research: Research: Tue 24 Nov 2026 (**Headline:** Monday 23 Nov was the rebound: Nvidia's board reinstated Jensen Huang as CEO and NQ had another…) ([note](../research/daily/2026-11-24.md))
@@ -36,6 +38,7 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $0.592 | -85.6% | -85.8% | -3.2% | +82.5% | 63 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $0.592 | -84.7% | -84.9% | -3.9% |  | 62 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $0.592 | -61.3% | -51.7% | -3.0% | +48.7% | 26 | live |
+| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $0.604 | -85.3% | -85.5% | -3.5% | +82.0% | 64 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $0.604 | -84.4% | -84.5% | -4.1% |  | 63 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $0.604 | -60.5% | -50.7% | -3.2% | +47.5% | 27 | live |
+| 2026-12-28 | `share_registration` | -1 | -1.5% | -8.5% | $4.5M | $0.592 | $0.577 | $0.604 | +2.0% | +4.7% | -0.1% | -4.8% | 0 | live |

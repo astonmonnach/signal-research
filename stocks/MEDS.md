@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_deal_dilution` logged 2026-10-27 (daily research 27 Oct (research/daily/2026-10-27.md)); `setup_supply_resale` logged 2026-12-02 (daily research 2 Dec (research/daily/2026-12-02.md))
-- **Latest price:** $0.511 (2026-12-28, ledger)
-- **Since first found:** **-81.4%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -81.1% vs IWM -3.5% = **-77.6 pts** vs IWM; direction 0, tracked only (68 days)
+- **Latest price:** $0.500 (2026-12-29, ledger)
+- **Since first found:** **-81.8%** (found 2026-10-20 via `8k_lock_up` at $2.75). From the next open $2.70: -81.5% vs IWM -3.7% = **-77.8 pts** vs IWM; direction 0, tracked only (69 days)
   - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -19,6 +19,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md)**: Research: Research: Tue 29 Dec 2026 (- **Open calls:** MEDS kept selling shares at about $0.51 (28-29 Dec), and Cable One (log-only call #13) was…) ([note](../research/daily/2026-12-29.md))
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226058356/0001493152-26-058356-index.htm))
 - **[2026-12-23](../scans/2026-12-23.md#triage-notes)**: Triage: **MEDS** Form 4 (22 Dec, late): interim co-CEO 5,000 shares on 20 Nov and 5,000 on 27 Nov at $1.09 (footnote says a $1.55 average; doesn't match). ([triage](../watch/digests/2026-12-23-triage.md)) · Research: Research: Wed 23 Dec 2026 (3. MEDS fell 37% on Tuesday; the empty Yahoo bar) ([note](../research/daily/2026-12-23.md))
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/2030763/000149315226057855/0001493152-26-057855-index.htm))
 - **[2026-12-15](../scans/2026-12-15.md)**: Research: Research: Tue 15 Dec 2026 (3. MEDS (call #24): the cap comes off about 4 Jan) ([note](../research/daily/2026-12-15.md))
@@ -44,9 +46,9 @@ Every [ledger](../ledger/LEDGER.md) row for MEDS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $0.511 | -81.4% | -81.1% | -3.5% |  | 68 | live |
-| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $0.511 | -76.7% | -75.2% | -3.9% |  | 62 | live |
-| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $0.511 | -75.2% | -74.7% | -4.7% |  | 61 | live |
-| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $0.511 | -56.3% | -60.5% | -2.5% | +58.0% | 27 | live |
-| 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $0.511 | -61.9% | -54.8% | -3.0% | +51.8% | 26 | live |
-| 2026-12-02 | `setup_supply_resale` | 0 | -19.3% | -7.5% | $17.2M | $1.24 | $1.25 | $0.511 | -58.8% | -59.1% | -2.8% |  | 25 | live |
+| 2026-10-20 | `8k_lock_up` | 0 | -13.0% | +3.0% | $21.2M | $2.75 | $2.70 | $0.500 | -81.8% | -81.5% | -3.7% |  | 69 | live |
+| 2026-10-26 | `8k_tender_offer` | 0 | -15.2% | -1.8% | $14.8M | $2.19 | $2.06 | $0.500 | -77.2% | -75.7% | -4.1% |  | 63 | live |
+| 2026-10-27 | `setup_supply_deal_dilution` | 0 | -18.0% | -5.9% | $14.6M | $2.06 | $2.02 | $0.500 | -75.7% | -75.2% | -4.9% |  | 62 | live |
+| 2026-11-30 | `8k_reverse_split` | -1 | +119.8% | -26.9% | $16.0M | $1.17 | $1.29 | $0.500 | -57.3% | -61.4% | -2.8% | +58.6% | 28 | live |
+| 2026-12-01 | `registration_effective` | -1 | -12.7% | +14.5% | $17.0M | $1.34 | $1.13 | $0.500 | -62.7% | -55.8% | -3.2% | +52.6% | 27 | live |
+| 2026-12-02 | `setup_supply_resale` | 0 | -19.3% | -7.5% | $17.2M | $1.24 | $1.25 | $0.500 | -59.7% | -60.0% | -3.0% |  | 26 | live |

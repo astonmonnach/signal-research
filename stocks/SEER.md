@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `below_cash` logged 2026-11-01 (daily research 30 Oct, written 1 Nov (research/daily/2026-10-30.md)); `tender_issuer_buyback` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.96 (2026-12-28, ledger) · 1d +0.5%, 5d -0.5%, 20d +37.1% (market context, 2026-12-28)
-- **Since first found:** **+1.0%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: +3.7% vs IWM -5.2% = **+8.9 pts** vs IWM; direction +1 → excess +8.9% (59 days)
+- **Latest price:** $1.99 (2026-12-29, ledger) · 1d +1.5%, 5d +2.6%, 20d +9.9% (market context, 2026-12-29)
+- **Since first found:** **+2.6%** (found 2026-10-29 via `8k_strategic_review` at $1.94). From the next open $1.89: +5.3% vs IWM -5.5% = **+10.8 pts** vs IWM; direction +1 → excess +10.8% (60 days)
   - 5 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.5% vs peer median +0.3%). Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-28)
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 29 Dec 2026: SEER: $40M tender at $2.05-2.35 expires 5pm New York
+- **Peers / sympathy:** no flag (self 5d +2.6% vs peer median -0.4%). Peer groups: SIC 3826 (8) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md)**: Calendar: SEER: $40M tender at $2.05-2.35 expires 5pm New York ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-15](../scans/2026-12-15.md#press-releases)**: Press: Seer Narrows Q4 and Full Year 2026 Revenue Expectations (GlobeNewswire, published Mon 14 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/14/3421186/0/en/seer-narrows-q4-and-full-year-2026-revenue-expectations.html)) · Filings: `SC TO-I/A` 14 Dec, `8-K` 14 Dec
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: issuer tender / buyback (`SC TO-I/A`) (5d before +1.6%, found day -1.6%) ([filing](https://www.sec.gov/Archives/edgar/data/1726445/000119312526495976/0001193125-26-495976-index.htm))
 - **[2026-12-02](../scans/2026-12-02.md#triage-notes)**: Triage: **SEER** (tracked): the Radoff-JEC group fell below 5%, selling about 1.48M shares at $1.81-1.90, below the tender's $2.05 floor. ([triage](../watch/digests/2026-12-02-triage.md)) · Filings: `SCHEDULE 13D/A` 1 Dec · Research: Research: Wed 2 Dec 2026 (3. SEER: the activist sold out below the tender floor) ([note](../research/daily/2026-12-02.md))
@@ -43,9 +43,9 @@ Every [ledger](../ledger/LEDGER.md) row for SEER ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-29 | `8k_strategic_review` | +1 | -2.0% | -2.5% | $390k | $1.94 | $1.89 | $1.96 | +1.0% | +3.7% | -5.2% | +8.9% | 59 | live |
-| 2026-11-01 | `below_cash` | 0 | -1.5% | -13.4% | $411k | $1.68 | $1.68 | $1.96 | +16.7% | +16.7% | -5.1% |  | 56 | live |
-| 2026-11-02 | `activist_13d` | +1 | -14.7% | +3.0% | $378k | $1.73 | $1.75 | $1.96 | +13.3% | +12.0% | -4.5% | +16.5% | 55 | live |
-| 2026-11-30 | `tender_issuer_buyback` | +1 | +3.2% | +26.6% | $1.5M | $1.81 | $1.83 | $1.96 | +8.3% | +7.1% | -2.5% | +9.7% | 27 | live |
-| 2026-12-01 | `tender_issuer_buyback` | 0 | +33.1% | +1.1% | $1.5M | $1.83 | $1.85 | $1.96 | +7.1% | +6.0% | -3.0% |  | 26 | live |
-| 2026-12-14 | `tender_issuer_buyback` | +1 | +1.6% | -1.6% | $1.9M | $1.84 | $1.87 | $1.96 | +6.5% | +4.8% | +2.3% | +2.5% | 13 | live |
+| 2026-10-29 | `8k_strategic_review` | +1 | -2.0% | -2.5% | $390k | $1.94 | $1.89 | $1.99 | +2.6% | +5.3% | -5.5% | +10.8% | 60 | live |
+| 2026-11-01 | `below_cash` | 0 | -1.5% | -13.4% | $411k | $1.68 | $1.68 | $1.99 | +18.4% | +18.4% | -5.3% |  | 57 | live |
+| 2026-11-02 | `activist_13d` | +1 | -14.7% | +3.0% | $378k | $1.73 | $1.75 | $1.99 | +15.0% | +13.7% | -4.7% | +18.4% | 56 | live |
+| 2026-11-30 | `tender_issuer_buyback` | +1 | +3.2% | +26.6% | $1.5M | $1.81 | $1.83 | $1.99 | +9.9% | +8.7% | -2.8% | +11.5% | 28 | live |
+| 2026-12-01 | `tender_issuer_buyback` | 0 | +33.1% | +1.1% | $1.5M | $1.83 | $1.85 | $1.99 | +8.7% | +7.6% | -3.2% |  | 27 | live |
+| 2026-12-14 | `tender_issuer_buyback` | +1 | +1.6% | -1.6% | $1.9M | $1.84 | $1.87 | $1.99 | +8.2% | +6.4% | +2.1% | +4.3% | 14 | live |

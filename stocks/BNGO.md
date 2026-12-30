@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_pipe` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.950 (2026-12-28, ledger)
-- **Since first found:** **-22.1%** (found 2026-10-27 via `share_registration` at $1.22). From the next open $1.23: -22.8% vs IWM -4.7% = **-18.1 pts** vs IWM; direction -1 → excess +18.1% (61 days)
-  - 4 more ledger rows: see Performance since found
+- **Latest price:** $0.940 (2026-12-29, ledger)
+- **Since first found:** **-22.9%** (found 2026-10-27 via `share_registration` at $1.22). From the next open $1.23: -23.6% vs IWM -4.9% = **-18.7 pts** vs IWM; direction -1 → excess +18.7% (62 days)
+  - 5 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Tue 19 Jan 2027: BNGO: about the last day to file the PIPE resale registration (30 business days after the 3 Dec closing, arith; AVOID register)
@@ -18,6 +18,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#triage-notes)**: Triage, dismissed: **Supply, register only (under $1 or illiquid):** LTRN, SOAR, MASK, CNCK, SXTP, LVWR, RADX, BLRX, NCEL, VERI, RIME, AIAI, OPTT, CTOR, CTXR, AMSS… ([triage](../watch/digests/2026-12-29-triage.md))
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before +6.6%, found day -2.1%) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/999999999526003944/9999999995-26-003944-index.htm))
 - **[2026-12-17](../scans/2026-12-17.md#press-releases)**: Press: Bionano Highlights 19 Presentations Featuring Optical Genome Mapping at the American Society of Hematology… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/17/3424046/0/en/bionano-highlights-19-presentations-featuring-optical-genome-mapping-at-the-american-society-of-hematology-meeting-a-280-year-over-year-increase.html))
 - **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1411690/000141169026000067/0001411690-26-000067-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md#triage-notes)**: Triage: **Register updates:** ABVC, CJMB, KSCP, NNOX, AUID, LAB/TRLN, SLGB, GMHS, CHSN, NRSN (eased; deadline moved to 30 Mar), YAAS, GCDTF, BGL, GIBO, TGHL… ([triage](../watch/digests/2026-12-13-triage.md))
@@ -36,8 +38,9 @@ Every [ledger](../ledger/LEDGER.md) row for BNGO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-27 | `share_registration` | -1 | -4.9% | +5.2% | $345k | $1.22 | $1.23 | $0.950 | -22.1% | -22.8% | -4.7% | +18.1% | 61 | live |
-| 2026-11-06 | `registration_effective` | -1 | -8.3% | +4.5% | $233k | $1.15 | $1.14 | $0.950 | -17.4% | -16.7% | -3.7% | +13.0% | 49 | live |
-| 2026-11-10 | `8k_strategic_review` | +1 | +0.0% | +6.0% | $230k | $1.23 | $1.17 | $0.950 | -22.8% | -18.8% | -5.6% | -13.2% | 47 | live |
-| 2026-12-03 | `8k_strategic_review` | +1 | +35.8% | -8.2% | $395k | $1.01 | $1.02 | $0.950 | -5.9% | -6.9% | -3.5% | -3.3% | 24 | live |
-| 2026-12-08 | `setup_supply_pipe` | 0 | +14.8% | -1.0% | $386k | $1.00 | $1.02 | $0.950 | -5.0% | -6.9% | -1.2% |  | 19 | live |
+| 2026-10-27 | `share_registration` | -1 | -4.9% | +5.2% | $345k | $1.22 | $1.23 | $0.940 | -22.9% | -23.6% | -4.9% | +18.7% | 62 | live |
+| 2026-11-06 | `registration_effective` | -1 | -8.3% | +4.5% | $233k | $1.15 | $1.14 | $0.940 | -18.3% | -17.5% | -3.9% | +13.6% | 50 | live |
+| 2026-11-10 | `8k_strategic_review` | +1 | +0.0% | +6.0% | $230k | $1.23 | $1.17 | $0.940 | -23.6% | -19.7% | -5.8% | -13.9% | 48 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | +35.8% | -8.2% | $395k | $1.01 | $1.02 | $0.940 | -6.9% | -7.8% | -3.8% | -4.1% | 25 | live |
+| 2026-12-08 | `setup_supply_pipe` | 0 | +14.8% | -1.0% | $386k | $1.00 | $1.02 | $0.940 | -6.0% | -7.8% | -1.5% |  | 20 | live |
+| 2026-12-28 | `registration_effective` | -1 | +6.6% | -2.1% | $233k | $0.950 | $0.940 | $0.940 | -1.1% | +0.0% | -0.1% | -0.1% | 0 | live |

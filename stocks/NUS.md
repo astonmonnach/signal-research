@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `8k_merger_agreement` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md))
-- **Latest price:** $5.19 (2026-12-28, ledger) · 1d -0.2%, 5d +0.2%, 20d +26.6% (market context, 2026-12-28)
-- **Since first found:** **+0.6%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.4% vs IWM -0.9% = **+2.3 pts** vs IWM; direction 0, tracked only (18 days)
+- **Latest price:** $5.17 (2026-12-29, ledger) · 1d -0.4%, 5d -0.8%, 20d +25.5% (market context, 2026-12-29)
+- **Since first found:** **+0.2%** (found 2026-12-09 via `8k_merger_agreement` at $5.16). From the next open $5.12: +1.0% vs IWM -1.2% = **+2.1 pts** vs IWM; direction 0, tracked only (19 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +0.2% vs peer median +3.7%). Peer groups: SIC 5122 (7) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** no flag (self 5d -0.8% vs peer median -1.0%). Peer groups: SIC 5122 (7) ([market context](../watch/context/latest.json), 2026-12-29)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `DEFA14A` 28 Dec, `8-K` 28 Dec
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `8-K` 18 Dec, `8-K` 16 Dec
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before -0.8%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1021561/000114036126048844/ef20088158_ex99-1.htm))
 - **[2026-12-14](../scans/2026-12-14.md#press-releases)**: Press: $HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Nu Skin Enterprises, Inc. (NYSE… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/14/3420400/0/en/hareholder-alert-the-m-a-class-action-firm-announces-an-investigation-of-nu-skin-enterprises-inc-nyse-nus.html))
@@ -31,6 +32,6 @@ Every [ledger](../ledger/LEDGER.md) row for NUS ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 | `8k_merger_agreement` | 0 | -11.3% | +42.9% | $6.8M | $5.16 | $5.12 | $5.19 | +0.6% | +1.4% | -0.9% |  | 18 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | +32.0% | +1.2% | $7.5M | $5.22 | $5.20 | $5.19 | -0.6% | -0.2% | +1.3% |  | 17 | live |
-| 2026-12-18 | `8k_merger_agreement` | 0 | -0.8% | +0.0% | $10.8M | $5.18 | $5.19 | $5.19 | +0.2% | +0.0% | -0.1% |  | 7 | live |
+| 2026-12-09 | `8k_merger_agreement` | 0 | -11.3% | +42.9% | $6.8M | $5.16 | $5.12 | $5.17 | +0.2% | +1.0% | -1.2% |  | 19 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | +32.0% | +1.2% | $7.5M | $5.22 | $5.20 | $5.17 | -1.0% | -0.6% | +1.0% |  | 18 | live |
+| 2026-12-18 | `8k_merger_agreement` | 0 | -0.8% | +0.0% | $10.8M | $5.18 | $5.19 | $5.17 | -0.2% | -0.4% | -0.3% |  | 8 | live |

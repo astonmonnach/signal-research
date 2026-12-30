@@ -25,8 +25,8 @@ Cash was $6.5M at 30 Jun against $21.7M of burn in the first half, and the compa
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $1.18 (2026-12-28, ledger)
-- **Since first found:** **-88.9%** (found 2026-10-04 via `setup_supply_deficiency` at $10.63). From the next open $10.23: -88.5% vs IWM -5.2% = **-83.2 pts** vs IWM; direction 0, tracked only (84 days)
+- **Latest price:** $1.84 (2026-12-29, ledger)
+- **Since first found:** **-82.7%** (found 2026-10-04 via `setup_supply_deficiency` at $10.63). From the next open $10.23: -82.0% vs IWM -5.5% = **-76.6 pts** vs IWM; direction 0, tracked only (85 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -56,8 +56,8 @@ Every [ledger](../ledger/LEDGER.md) row for SNTI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -5.5% | -0.6% | $385k | $10.63 | $10.23 | $1.18 | -88.9% | -88.5% | -5.2% |  | 84 | live |
-| 2026-10-15 | `8k_merger_agreement` | 0 | -27.0% | +8.7% | $542k | $8.65 | $8.18 | $1.18 | -86.3% | -85.6% | -3.0% |  | 73 | live |
-| 2026-10-26 | `8k_merger_agreement` | 0 | -16.4% | -6.9% | $970k | $5.78 | $5.54 | $1.18 | -79.6% | -78.7% | -3.9% |  | 62 | live |
-| 2026-10-27 | `8k_merger_agreement` | 0 | -22.9% | +6.9% | $1.8M | $6.17 | $5.97 | $1.18 | -80.9% | -80.2% | -4.7% |  | 61 | live |
-| 2026-11-18 | `8k_reverse_split` | -1 | -31.2% | -10.3% | $1.6M | $2.87 | $2.85 | $1.18 | -58.9% | -58.6% | -1.4% | +57.2% | 39 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -5.5% | -0.6% | $385k | $10.63 | $10.23 | $1.84 | -82.7% | -82.0% | -5.5% |  | 85 | live |
+| 2026-10-15 | `8k_merger_agreement` | 0 | -27.0% | +8.7% | $542k | $8.65 | $8.18 | $1.84 | -78.7% | -77.5% | -3.2% |  | 74 | live |
+| 2026-10-26 | `8k_merger_agreement` | 0 | -16.4% | -6.9% | $970k | $5.78 | $5.54 | $1.84 | -68.1% | -66.8% | -4.1% |  | 63 | live |
+| 2026-10-27 | `8k_merger_agreement` | 0 | -22.9% | +6.9% | $1.8M | $6.17 | $5.97 | $1.84 | -70.2% | -69.2% | -4.9% |  | 62 | live |
+| 2026-11-18 | `8k_reverse_split` | -1 | -31.2% | -10.3% | $1.6M | $2.87 | $2.85 | $1.84 | -35.9% | -35.4% | -1.7% | +33.8% | 40 | live |

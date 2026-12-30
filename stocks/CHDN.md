@@ -79,10 +79,10 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $95.35 (2026-12-28, ledger) · 1d -0.8%, 5d +2.3%, 20d -1.9% (market context, 2026-12-28)
-- **Since first found:** **+25.9%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +25.5% vs IWM -4.7% = **+30.1 pts** vs IWM; direction +1 → excess +30.1% (90 days)
-  - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +2.3% vs peer median +1.1%). Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Latest price:** $95.89 (2026-12-29, ledger) · 1d +0.6%, 5d +2.8%, 20d +0.8% (market context, 2026-12-29)
+- **Since first found:** **+26.6%** (found 2026-09-28 via `8k_strategic_review` at $75.72). From the next open $76.00: +26.2% vs IWM -4.9% = **+31.1 pts** vs IWM; direction +1 → excess +31.1% (91 days)
+  - 3 more ledger rows: see Performance since found
+- **Peers / sympathy:** no flag (self 5d +2.8% vs peer median +2.1%). Peer groups: SIC 7948 (1) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -90,8 +90,9 @@ Sector de-rating (online and HRM competition), floating-rate debt, and no-sale r
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `8-K` 23 Dec
 - **[2026-12-28](../scans/2026-12-28.md)**: Calendar: Re-check the first scan: WHF, CHDN, RYAM ([calendar](../calendar/catalyst-dates.ics))
-- **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: Churchill Downs Incorporated Announces Agreements to Sell Terre Haute Casino Resort and del Lago Resort &… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426685/12388/en/churchill-downs-incorporated-announces-agreements-to-sell-terre-haute-casino-resort-and-del-lago-resort-casino-to-clairvest-group-inc-for-940-million.html)) · Press: Clairvest Agrees to Acquire Terre Haute and del Lago from Churchill Downs (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html)) · Filings: `8-K` 21 Dec
+- **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: Churchill Downs Incorporated Announces Agreements to Sell Terre Haute Casino Resort and del Lago Resort &… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426685/12388/en/churchill-downs-incorporated-announces-agreements-to-sell-terre-haute-casino-resort-and-del-lago-resort-casino-to-clairvest-group-inc-for-940-million.html)) · Press: Clairvest Agrees to Acquire Terre Haute and del Lago from Churchill Downs (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/23/3426689/0/en/clairvest-agrees-to-acquire-terre-haute-and-del-lago-from-churchill-downs.html)) · Market scan: 8-K trigger phrase "strategic alternatives" (strategic review / alternatives) (5d before +2.3%, found day +0.6%) ([filing](https://www.sec.gov/Archives/edgar/data/20212/000002021226000093/projectoaks-clairvestxthan.htm)) · Filings: `8-K` 21 Dec
 - **[2026-11-10](../scans/2026-11-10.md)**: Research: Two-month review: what we flagged, why, and what it did (- **Kills:** CHDN, killed on 5 Oct as a false positive, is +26.8% since. TWST, marked AVOID the same day, is…) ([note](../research/review/2026-11-10/REPORT.md))
 - **[2026-11-05](../scans/2026-11-05.md#watchlist-filings)**: Filings: `SCHEDULE 13G` 5 Nov
 - **[2026-11-02](../scans/2026-11-02.md)**: Research: Research: Mon 2 Nov 2026 (- **CHDN, a dropped idea that rose:** the 5 Oct kill (at $77.57) said the "strategic alternatives" 8-K was a…) ([note](../research/daily/2026-11-02.md))
@@ -107,6 +108,7 @@ Every [ledger](../ledger/LEDGER.md) row for CHDN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.35 | +25.9% | +25.5% | -4.7% | +30.1% | 90 | live |
-| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.35 | +25.9% | +25.5% | -4.7% | +30.1% | 90 | live |
-| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $95.35 | +16.4% | +10.1% | -5.4% | +15.4% | 60 | live |
+| 2026-09-28 | `8k_strategic_review` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.89 | +26.6% | +26.2% | -4.9% | +31.1% | 91 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -2.6% | -5.1% | $92.0M | $75.72 | $76.00 | $95.89 | +26.6% | +26.2% | -4.9% | +31.1% | 91 | live |
+| 2026-10-28 | `8k_strategic_review` | +1 | -1.8% | +0.5% | $88.8M | $81.95 | $86.63 | $95.89 | +17.0% | +10.7% | -5.6% | +16.3% | 61 | live |
+| 2026-12-23 | `8k_strategic_review` | +1 | +2.3% | +0.6% | $97.5M | $93.15 | $93.12 | $95.89 | +2.9% | +3.0% | -0.4% | +3.3% | 5 | live |

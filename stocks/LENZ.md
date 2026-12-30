@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $2.76 (2026-12-28, ledger) · 1d +0.7%, 5d +6.2%, 20d -10.7% (market context, 2026-12-28)
-- **Since first found:** **-3.8%** (found 2026-12-15 via `holder_buying` at $2.87). From the next open $2.87: -3.8% vs IWM +3.9% = **-7.7 pts** vs IWM; direction 0, tracked only (12 days)
-- **Peers / sympathy:** solo_move: LENZ +6.2% 5d vs peer median +1.7%; peers didn't move with it. Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Latest price:** $2.71 (2026-12-29, ledger) · 1d -1.8%, 5d +1.1%, 20d -16.4% (market context, 2026-12-29)
+- **Since first found:** **-5.6%** (found 2026-12-15 via `holder_buying` at $2.87). From the next open $2.87: -5.6% vs IWM +3.6% = **-9.2 pts** vs IWM; direction 0, tracked only (13 days)
+- **Peers / sympathy:** no flag (self 5d +1.1% vs peer median +1.7%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `4` 23 Dec
+- **[2026-12-23](../scans/2026-12-23.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1815776/000137360426000095/0001373604-26-000095-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md#watchlist-filings)**: Filings: `SCHEDULE 13G/A` 14 Dec, `4` 14 Dec; +34 older (Mar – Nov 2026) first picked up
 - **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **LENZ (reader B):** BML Investment Partners (14.0%, passive 13G) bought 975,424 shares on 11 Dec at $2.57-2.59 ($2.52M, no plan). ([triage](../watch/digests/2026-12-15-triage.md)) · Logged as `holder_buying` (direction 0): BML (14.0%, passive 13G) bought $2.52M on 11 Dec; $87.0M value vs $197.3M cash and $17.75M liabilities at 30 Sep (arith); burn $94.6M in nine months; TF1 fails; tracked T039; source: daily research 15 Dec (research/daily/2026-12-15.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 15 Dec 2026 (2. LENZ: a 14% holder buying at under half of cash) ([note](../research/daily/2026-12-15.md))
 - **[2026-12-14](../scans/2026-12-14.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1815776/000137360426000091/0001373604-26-000091-index.htm))
@@ -30,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for LENZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | `holder_buying` | 0 | +3.0% | +3.6% | $2.1M | $2.87 | $2.87 | $2.76 | -3.8% | -3.8% | +3.9% |  | 12 | live |
+| 2026-12-15 | `holder_buying` | 0 | +3.0% | +3.6% | $2.1M | $2.87 | $2.87 | $2.71 | -5.6% | -5.6% | +3.6% |  | 13 | live |

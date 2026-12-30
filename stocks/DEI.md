@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-12-10 (daily research 10 Dec (research/daily/2026-12-10.md)); `insider_cluster` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $10.10 (2026-12-28, ledger) · 1d +0.2%, 5d +3.4%, 20d +2.9% (market context, 2026-12-28)
-- **Since first found:** **+5.3%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: +5.8% vs IWM +1.3% = **+4.5 pts** vs IWM; direction 0, tracked only (17 days)
+- **Latest price:** $9.90 (2026-12-29, ledger) · 1d -2.0%, 5d -0.4%, 20d +2.7% (market context, 2026-12-29)
+- **Since first found:** **+3.2%** (found 2026-12-10 via `insider_cluster` at $9.59). From the next open $9.55: +3.7% vs IWM +1.0% = **+2.6 pts** vs IWM; direction 0, tracked only (18 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (self 5d +3.4% vs peer median +2.1%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** no flag (self 5d -0.4% vs peer median +1.5%). Peer groups: SIC 6798 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Fri 8 Jan 2027: DEI: T033 deadline - close above the 50-day (about $9.76) re-runs TF1 for an UP call
   - Thu 21 Jan 2027: DEI: public UP call #25 ends (20 trading days, rule UP1; exits earlier on a close 10% below entry)
@@ -32,5 +32,5 @@ Every [ledger](../ledger/LEDGER.md) row for DEI ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $10.10 | +5.3% | +5.8% | +1.3% |  | 17 | live |
-| 2026-12-19 | `insider_cluster` | 0 | +1.9% | +0.0% | $27.1M | $9.77 | $9.78 | $10.10 | +3.4% | +3.3% | -0.1% |  | 7 | live |
+| 2026-12-10 | `insider_cluster` | 0 | -3.2% | +3.5% | $24.4M | $9.59 | $9.55 | $9.90 | +3.2% | +3.7% | +1.0% |  | 18 | live |
+| 2026-12-19 | `insider_cluster` | 0 | +1.9% | +0.0% | $27.1M | $9.77 | $9.78 | $9.90 | +1.3% | +1.2% | -0.3% |  | 8 | live |

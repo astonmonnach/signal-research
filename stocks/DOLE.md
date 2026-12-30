@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `activist_13d` logged 2026-10-23 (daily research 23 Oct (research/daily/2026-10-23.md))
-- **Latest price:** $14.02 (2026-12-28, ledger) · 1d -0.1%, 5d +0.4%, 20d +7.4% (market context, 2026-12-28)
-- **Since first found:** **+4.3%** (found 2026-10-23 via `activist_13d` at $13.44). From the next open $13.38: +4.8% vs IWM -3.2% = **+8.0 pts** vs IWM; direction 0, tracked only (63 days)
-- **Peers / sympathy:** no flag (self 5d +0.4% vs peer median +0.7%). Peer groups: SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Latest price:** $14.24 (2026-12-29, ledger) · 1d +1.6%, 5d +3.6%, 20d +9.9% (market context, 2026-12-29)
+- **Since first found:** **+6.0%** (found 2026-10-23 via `activist_13d` at $13.44). From the next open $13.38: +6.4% vs IWM -3.5% = **+9.9 pts** vs IWM; direction 0, tracked only (64 days)
+- **Peers / sympathy:** solo_move: DOLE +3.6% 5d vs peer median +0.8%; peers didn't move with it. Peer groups: SIC 0100 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,8 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `4` ×3 28 Dec
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1857475/000211289526000007/0002112895-26-000007-index.htm))
 - **[2026-11-19](../scans/2026-11-19.md)**: Research: Research: Thu 19 Nov 2026 (- **Linked names:** TRIP -- fund:Pale Fire Capital -- DOLE (links added today).) ([note](../research/daily/2026-11-19.md))
 - **[2026-11-17](../scans/2026-11-17.md#triage-notes)**: Triage: **T010 SSTI, T012 TENX, T013 DOLE: expired at the 16 Nov deadline.** ([triage](../watch/digests/2026-11-17-triage.md)) · Research: Research: Tue 17 Nov 2026 (- **Triggers:** T010 SSTI, T012 TENX and T013 DOLE expired at their 16 Nov deadline. TENX's 13G/As show…) ([note](../research/daily/2026-11-17.md))
 - **[2026-11-12](../scans/2026-11-12.md#triage-notes)**: Triage: **DOLE** Form 4: the executive chairman's children sold 55 shares at $13.87 (T013 not fired). **TENX** Adage 13G/A: 2.26%, below 5% (T012). ([triage](../watch/digests/2026-11-12-triage.md)) · Filings: `4` 12 Nov · Research: Research: Thu 12 Nov 2026 (- **Holders:** DOLE (the executive chairman's children sold 55 shares; T013 not fired), TENX (Adage below 5%…) ([note](../research/daily/2026-11-12.md))
@@ -33,4 +35,4 @@ Every [ledger](../ledger/LEDGER.md) row for DOLE ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `activist_13d` | 0 | +0.8% | -0.6% | $11.6M | $13.44 | $13.38 | $14.02 | +4.3% | +4.8% | -3.2% |  | 63 | live |
+| 2026-10-23 | `activist_13d` | 0 | +0.8% | -0.6% | $11.6M | $13.44 | $13.38 | $14.24 | +6.0% | +6.4% | -3.5% |  | 64 | live |

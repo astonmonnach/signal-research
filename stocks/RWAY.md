@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.34 (2026-12-28, ledger) · 1d +0.8%, 5d +7.6%, 20d +0.3% (market context, 2026-12-28)
-- **Since first found:** **-2.2%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -2.2% vs IWM -4.5% = **+2.3 pts** vs IWM; direction 0, tracked only (55 days)
-  - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Latest price:** $6.34 (2026-12-29, ledger) · 1d -0.0%, 5d -0.2%, 20d -0.0% (market context, 2026-12-29)
+- **Since first found:** **-2.2%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -2.2% vs IWM -4.7% = **+2.6 pts** vs IWM; direction 0, tracked only (56 days)
+  - 4 more ledger rows: see Performance since found
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 11 Mar 2027: RWAY: adviser group tender at $7.00 expires (up to 1,975,000 shares)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before +7.7%, found day +0.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000135445726001226/0001354457-26-001226-index.htm))
 - **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `SC 14D9` 21 Dec, `SC TO-T` 21 Dec · Research: Research: Wed 23 Dec 2026 (- **RWAY (watchlist):** the adviser group tenders for 4.8% at $7.00 until 11 Mar 2027, 41% below NAV. That is…) ([note](../research/daily/2026-12-23.md)) · Triage, dismissed: RWAY (watchlist): adviser group tenders for 1,975,000 shares (4.8%) at $7.00 to 11 Mar 2027, 41% below NAV; about +0.8% to a holding after proration… ([triage](../watch/digests/2026-12-23-triage.md))
 - **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: Runway Growth Capital, BC Partners Credit, Mount Logan and Affiliated Purchasers Commence Tender Offer for… (PR Newswire) ([release](https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html)) · Market scan: tender offer (third party) (`SC TO-T`) (5d before -4.8%, found day +7.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1653384/000175093226000008/0001750932-26-000008-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 7 Dec, `SCHEDULE 13D/A` 3 Dec; +20 older (May – Nov 2026) first picked up · Research: Research: Thu 10 Dec 2026 (- **IBKR:** yesterday's list changes made with the trader's yes (AVOID 405 -> 441; FCFS, UROY, TRMD, TISI…) ([note](../research/daily/2026-12-10.md))
@@ -34,7 +35,8 @@ Every [ledger](../ledger/LEDGER.md) row for RWAY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.34 | -2.2% | -2.2% | -4.5% |  | 55 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.34 | +1.8% | +1.9% | -1.8% | +3.7% | 20 | live |
-| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.34 | +1.6% | +1.6% | -0.9% |  | 18 | live |
-| 2026-12-21 | `tender_third_party` | 0 | -4.8% | +7.8% | $2.8M | $6.35 | $6.35 | $6.34 | -0.2% | -0.2% | +0.1% |  | 6 | live |
+| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.34 | -2.2% | -2.2% | -4.7% |  | 56 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.34 | +1.8% | +1.9% | -2.0% | +3.9% | 21 | live |
+| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.34 | +1.6% | +1.6% | -1.2% |  | 19 | live |
+| 2026-12-21 | `tender_third_party` | 0 | -4.8% | +7.8% | $2.8M | $6.35 | $6.35 | $6.34 | -0.2% | -0.2% | -0.1% |  | 7 | live |
+| 2026-12-28 | `delisting` | 0 | +7.7% | +0.8% | $2.6M | $6.34 | $6.35 | $6.34 | +0.0% | -0.2% | -0.1% |  | 0 | live |

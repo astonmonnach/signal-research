@@ -104,10 +104,10 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `longterm_research` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $22.55 (2026-12-28, ledger) · 1d -1.0%, 5d -0.6%, 20d +18.2% (market context, 2026-12-28)
-- **Since first found:** **+14.8%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: +17.3% vs IWM -4.7% = **+21.9 pts** vs IWM; direction +1 → excess +21.9% (91 days)
+- **Latest price:** $22.76 (2026-12-29, ledger) · 1d +0.9%, 5d -5.5%, 20d +19.5% (market context, 2026-12-29)
+- **Since first found:** **+15.9%** (found 2026-09-25 via `s1_dod_contract` at $19.64). From the next open $19.23: +18.4% vs IWM -4.9% = **+23.3 pts** vs IWM; direction +1 → excess +23.3% (92 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.6% vs peer median +4.9%). Peer groups: defence metals (4), SIC 3490 (7) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** solo_move: ELMT -5.5% 5d vs peer median +2.1%; peers didn't move with it. Peer groups: defence metals (4), SIC 3490 (7) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -115,6 +115,7 @@ This is the textbook METHOD failure mode 1: the right node, found after the re-r
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `4` 28 Dec
 - **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: `144` 22 Dec, `4` 22 Dec, `4` ×2 21 Dec, `144` 21 Dec
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `144` 17 Dec
 - **[2026-12-15](../scans/2026-12-15.md#triage-notes)**: Triage: **ELMT (watchlist):** the Department of War funded the remaining $250M of preferred. About +10.5% mid-session. ([triage](../watch/digests/2026-12-15-triage.md)) · Filings: `8-K` 14 Dec
@@ -152,8 +153,8 @@ Every [ledger](../ledger/LEDGER.md) row for ELMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-25 | `s1_dod_contract` | +1 | -10.2% | -0.5% | $26.4M | $19.64 | $19.23 | $22.55 | +14.8% | +17.3% | -4.7% | +21.9% | 91 | live |
-| 2026-10-05 | `longterm_research` | 0 | +12.7% | -3.8% | $29.1M | $21.29 | $21.63 | $22.55 | +5.9% | +4.2% | -6.0% |  | 83 | live |
-| 2026-11-10 | `longterm_research` | 0 | -0.6% | -11.9% | $10.6M | $19.38 | $20.29 | $22.55 | +16.4% | +11.1% | -5.6% |  | 47 | live |
-| 2026-11-24 | `share_registration` | -1 | -4.2% | -6.3% | $10.0M | $17.09 | $16.25 | $22.55 | +31.9% | +38.8% | +1.5% | -37.3% | 33 | live |
-| 2026-12-02 | `registration_effective` | -1 | +9.8% | -0.4% | $11.0M | $19.94 | $20.00 | $22.55 | +13.1% | +12.8% | -2.8% | -15.5% | 25 | live |
+| 2026-09-25 | `s1_dod_contract` | +1 | -10.2% | -0.5% | $26.4M | $19.64 | $19.23 | $22.76 | +15.9% | +18.4% | -4.9% | +23.3% | 92 | live |
+| 2026-10-05 | `longterm_research` | 0 | +12.7% | -3.8% | $29.1M | $21.29 | $21.63 | $22.76 | +6.9% | +5.2% | -6.3% |  | 84 | live |
+| 2026-11-10 | `longterm_research` | 0 | -0.6% | -11.9% | $10.6M | $19.38 | $20.29 | $22.76 | +17.4% | +12.2% | -5.8% |  | 48 | live |
+| 2026-11-24 | `share_registration` | -1 | -4.2% | -6.3% | $10.0M | $17.09 | $16.25 | $22.76 | +33.2% | +40.1% | +1.3% | -38.8% | 34 | live |
+| 2026-12-02 | `registration_effective` | -1 | +9.8% | -0.4% | $11.0M | $19.94 | $20.00 | $22.76 | +14.1% | +13.8% | -3.0% | -16.8% | 26 | live |

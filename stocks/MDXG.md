@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `linked_peer` logged 2026-10-18 (daily research 18 Oct (research/daily/2026-10-18.md))
-- **Latest price:** $3.34 (2026-12-28, ledger)
-- **Since first found:** **-24.6%** (found 2026-10-16 via `8k_merger_agreement` at $4.43). From the next open $4.44: -24.8% vs IWM -1.7% = **-23.1 pts** vs IWM; direction 0, tracked only (70 days)
-  - 1 more ledger row: see Performance since found
+- **Latest price:** $3.40 (2026-12-29, ledger)
+- **Since first found:** **-23.2%** (found 2026-10-16 via `8k_merger_agreement` at $4.43). From the next open $4.44: -23.4% vs IWM -1.9% = **-21.5 pts** vs IWM; direction 0, tracked only (71 days)
+  - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 29 Jul 2027: SMTI/MDXG: merger end date (extendable to 29 Jan 2028 for antitrust; FTC Second Request 15 Oct)
@@ -19,6 +19,7 @@ _Deep dive pending._
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
 - **[2026-12-29](../scans/2026-12-29.md#press-releases)**: Press: MIMEDX Completes Acquisition of Sanara MedTech (GlobeNewswire, published Mon 28 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/28/3427821/0/en/mimedx-completes-acquisition-of-sanara-medtech.html))
+- **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +10.1%, found day -0.9%) ([filing](https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/mdxg-20261228.htm))
 - **[2026-12-23](../scans/2026-12-23.md#press-releases)**: Press: MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX’s Proposed… (GlobeNewswire, published Tue 22 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/22/3426524/0/en/mimedx-and-sanara-medtech-announce-termination-of-ftc-waiting-period-in-connection-with-mimedx-s-proposed-acquisition-of-sanara-medtech.html))
 - **[2026-10-18](../scans/2026-10-18.md#triage-notes)**: Triage: **SMTI / MDXG**: the FTC issued a Second Request on MiMedx's takeover of Sanara ($33 cash plus 0.4735 MDXG). ([triage](../watch/digests/2026-10-18-triage.md)) · Logged as `linked_peer` (direction 0): SMTI deal counterparty (buyer, part stock): -5.3% to $4.43 on 16 Oct; source: daily research 18 Oct (research/daily/2026-10-18.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 18 Oct 2026 (- **The filings:** (09:20) and (09:01). Both came before Friday's open. The Second Request was received on 15…) ([note](../research/daily/2026-10-18.md))
 - **[2026-10-16](../scans/2026-10-16.md#market-wide-scan)**: Market scan: 8-K trigger phrase "agreement and plan of merger" (8k merger agreement) (5d before +1.3%, found day -5.3%) ([filing](https://www.sec.gov/Archives/edgar/data/1376339/000121390026110041/ea0308833-8k425_mimedx.htm))
@@ -29,5 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for MDXG ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-16 | `8k_merger_agreement` | 0 | +1.3% | -5.3% | $5.2M | $4.43 | $4.44 | $3.34 | -24.6% | -24.8% | -1.7% |  | 70 | live |
-| 2026-10-18 | `linked_peer` | 0 | +1.3% | -5.3% | $5.2M | $4.43 | $4.44 | $3.34 | -24.6% | -24.8% | -1.7% |  | 70 | live |
+| 2026-10-16 | `8k_merger_agreement` | 0 | +1.3% | -5.3% | $5.2M | $4.43 | $4.44 | $3.40 | -23.2% | -23.4% | -1.9% |  | 71 | live |
+| 2026-10-18 | `linked_peer` | 0 | +1.3% | -5.3% | $5.2M | $4.43 | $4.44 | $3.40 | -23.2% | -23.4% | -1.9% |  | 71 | live |
+| 2026-12-28 | `8k_merger_agreement` | 0 | +10.1% | -0.9% | $5.8M | $3.34 | $3.59 | $3.40 | +1.8% | -5.3% | -0.1% |  | 0 | live |

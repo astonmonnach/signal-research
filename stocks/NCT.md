@@ -6,17 +6,17 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_registered_direct` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $8.42 (2026-12-28, ledger)
-- **Since first found:** **+468.9%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +443.2% vs IWM -3.9% = **+447.1 pts** vs IWM; direction 0, tracked only (62 days)
+- **Latest price:** $11.41 (2026-12-29, ledger)
+- **Since first found:** **+671.0%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +636.1% vs IWM -4.1% = **+640.2 pts** vs IWM; direction 0, tracked only (63 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 29 Dec 2026: NCT: EGM on a share consolidation
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md)**: Calendar: NCT: EGM on a share consolidation ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-21](../scans/2026-12-21.md#market-wide-scan)**: Market scan: uncategorised (`UPLOAD`) ([filing](https://www.sec.gov/Archives/edgar/data/2018529/000000000026005339/0000000000-26-005339-index.htm))
 - **[2026-12-13](../scans/2026-12-13.md)**: Research: Daily gainers, second read at 42 sessions: what happened next (checked 13 Dec 2026) (- **409 clean rows.** 11 left out: no Yahoo bar on the day or before it (CRMT twice, KPTI, ADIL, MERC, TGHL…) ([note](../research/movers/outcomes-2026-12-13.md))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (``) ([filing](https://www.sec.gov/Archives/edgar/data/2018529/000121390026124938/ea031346601ex99-2.htm))
@@ -40,4 +40,4 @@ Every [ledger](../ledger/LEDGER.md) row for NCT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $8.42 | +468.9% | +443.2% | -3.9% |  | 62 | live |
+| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $11.41 | +671.0% | +636.1% | -4.1% |  | 63 | live |

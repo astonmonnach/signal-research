@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-23 (daily research 23 Dec (research/daily/2026-12-23.md))
-- **Latest price:** $32.70 (2026-12-28, ledger) · 1d -0.7%, 5d +3.7%, 20d +3.2% (market context, 2026-12-28)
-- **Since first found:** **-9.1%** (found 2026-11-04 via `8k_strategic_review` at $35.98). From the next open $30.52: +7.1% vs IWM -5.8% = **+13.0 pts** vs IWM; direction +1 → excess +13.0% (53 days)
+- **Latest price:** $32.58 (2026-12-29, ledger) · 1d -0.4%, 5d -0.1%, 20d +4.2% (market context, 2026-12-29)
+- **Since first found:** **-9.4%** (found 2026-11-04 via `8k_strategic_review` at $35.98). From the next open $30.52: +6.8% vs IWM -6.0% = **+12.8 pts** vs IWM; direction +1 → excess +12.8% (54 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: CSV +3.7% 5d vs peer median -0.1%; peers didn't move with it. Peer groups: SIC 7200 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** no flag (self 5d -0.1% vs peer median -1.4%). Peer groups: SIC 7200 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 11 Feb 2027: CSV: 2027 nomination deadline (Engine Capital 7.3%, WATCH T043)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `SCHEDULE 13D` 22 Dec; +36 older (Feb – Dec 2026) first picked up
 - **[2026-12-23](../scans/2026-12-23.md#triage-notes)**: Triage: **CSV** new 13D (22 Dec, after the close): Engine Capital 7.3%, about $30.04 a share in all, still buying at $32.85 on 22 Dec; first 13D in its EDGAR… ([triage](../watch/digests/2026-12-23-triage.md)) · Logged as `13d_activist` (direction 0): Engine Capital first 13D 7.3% after the 22 Dec close, about $30.04 cost, still buying at $32.85; ATM ended unused; fails TF1 (36% below 52-week high); WATCH T043; source: daily research 23 Dec (research/daily/2026-12-23.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 23 Dec 2026 (2. CSV (Carriage Services): Engine Capital's first 13D, 7.3%) ([note](../research/daily/2026-12-23.md))
 - **[2026-12-22](../scans/2026-12-22.md#market-wide-scan)**: Market scan: activist / new 5% holder (13D) (`SCHEDULE 13D`) (5d before +12.7%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1016281/000092189526003369/0000921895-26-003369-index.htm))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13G`) ([filing](https://www.sec.gov/Archives/edgar/data/1016281/000091957426008419/0000919574-26-008419-index.htm))
@@ -30,6 +31,6 @@ Every [ledger](../ledger/LEDGER.md) row for CSV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-04 | `8k_strategic_review` | +1 | -4.4% | +5.0% | $9.5M | $35.98 | $30.52 | $32.70 | -9.1% | +7.1% | -5.8% | +13.0% | 53 | live |
-| 2026-12-22 | `activist_13d` | +1 | +12.7% | +0.0% | $7.1M | $32.62 | $33.03 | $32.70 | +0.2% | -1.0% | +0.5% | -1.5% | 5 | live |
-| 2026-12-23 | `13d_activist` | 0 | +6.7% | +1.9% | $7.1M | $33.23 | $33.00 | $32.70 | -1.6% | -0.9% | -0.1% |  | 4 | live |
+| 2026-11-04 | `8k_strategic_review` | +1 | -4.4% | +5.0% | $9.5M | $35.98 | $30.52 | $32.58 | -9.4% | +6.8% | -6.0% | +12.8% | 54 | live |
+| 2026-12-22 | `activist_13d` | +1 | +12.7% | +0.0% | $7.1M | $32.62 | $33.03 | $32.58 | -0.1% | -1.4% | +0.3% | -1.6% | 6 | live |
+| 2026-12-23 | `13d_activist` | 0 | +6.7% | +1.9% | $7.1M | $33.23 | $33.00 | $32.58 | -2.0% | -1.3% | -0.4% |  | 5 | live |

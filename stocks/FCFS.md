@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $177.58 (2026-12-28, ledger) · 1d -0.6%, 5d +0.3%, 20d -1.1% (market context, 2026-12-28)
-- **Since first found:** **+0.7%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: +0.8% vs IWM -1.2% = **+2.0 pts** vs IWM; direction 0, tracked only (19 days)
-- **Peers / sympathy:** no flag (self 5d +0.3% vs peer median -3.3%). Peer groups: SIC 5900 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Latest price:** $173.47 (2026-12-29, ledger) · 1d -2.3%, 5d -2.6%, 20d -1.0% (market context, 2026-12-29)
+- **Since first found:** **-1.6%** (found 2026-12-08 via `8k_tender_offer` at $176.38). From the next open $176.14: -1.5% vs IWM -1.5% = **-0.1 pts** vs IWM; direction 0, tracked only (20 days)
+- **Peers / sympathy:** no flag (self 5d -2.6% vs peer median -1.5%). Peer groups: SIC 5900 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -28,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for FCFS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $177.58 | +0.7% | +0.8% | -1.2% |  | 19 | live |
+| 2026-12-08 | `8k_tender_offer` | 0 | +2.3% | -1.6% | $83.3M | $176.38 | $176.14 | $173.47 | -1.6% | -1.5% | -1.5% |  | 20 | live |

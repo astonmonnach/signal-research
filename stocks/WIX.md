@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `holder_13d` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $58.33 (2026-12-28, ledger)
-- **Since first found:** **-7.2%** (found 2026-11-23 via `activist_13d` at $62.88). From the next open $63.62: -8.3% vs IWM +1.2% = **-9.5 pts** vs IWM; direction +1 → excess -9.5% (34 days)
+- **Latest price:** $57.64 (2026-12-29, ledger)
+- **Since first found:** **-8.3%** (found 2026-11-23 via `activist_13d` at $62.88). From the next open $63.62: -9.4% vs IWM +1.0% = **-10.4 pts** vs IWM; direction +1 → excess -10.4% (35 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for WIX ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-23 | `activist_13d` | +1 | -12.1% | +6.5% | $68.5M | $62.88 | $63.62 | $58.33 | -7.2% | -8.3% | +1.2% | -9.5% | 34 | live |
-| 2026-11-24 | `holder_13d` | 0 | -5.4% | +4.5% | $70.9M | $65.74 | $64.77 | $58.33 | -11.3% | -9.9% | +1.5% |  | 33 | live |
+| 2026-11-23 | `activist_13d` | +1 | -12.1% | +6.5% | $68.5M | $62.88 | $63.62 | $57.64 | -8.3% | -9.4% | +1.0% | -10.4% | 35 | live |
+| 2026-11-24 | `holder_13d` | 0 | -5.4% | +4.5% | $70.9M | $65.74 | $64.77 | $57.64 | -12.3% | -11.0% | +1.3% |  | 34 | live |

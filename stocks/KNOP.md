@@ -6,13 +6,11 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_13d` logged 2026-11-21 (daily research 21 Nov (research/daily/2026-11-21.md)); `activist_13d` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md)); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md)); `13d_activist` logged 2026-12-23 (daily research 23 Dec (research/daily/2026-12-23.md))
-- **Latest price:** $11.75 (2026-12-28, ledger) · 1d +0.3%, 5d +17.5%, 20d +30.4% (market context, 2026-12-28)
-- **Since first found:** **+60.5%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +32.8% vs IWM +0.4% = **+32.3 pts** vs IWM; direction 0, tracked only (35 days)
+- **Latest price:** $11.78 (2026-12-29, ledger) · 1d +0.3%, 5d -0.7%, 20d +29.6% (market context, 2026-12-29)
+- **Since first found:** **+60.9%** (found 2026-11-21 via `holder_13d` at $7.32). From the next open $8.85: +33.1% vs IWM +0.2% = **+32.9 pts** vs IWM; direction 0, tracked only (36 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: KNOP +17.5% 5d vs peer median +0.5%; peers didn't move with it. Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** no flag (self 5d -0.7% vs peer median +0.5%). Peer groups: SIC 4400 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) 14:00 UK annual meeting IN LONDON, Level 30, 20 Fenchurch Street (who may attend not stated; re-check, the 2025 one failed quorum)
-  - Tue 29 Dec 2026: KNOP: (moved from 22 Dec) annual meeting, 2pm UK (WATCH T024)
   - Wed 30 Dec 2026: KNOP: Eli Knutsen dropdown ($114.5M from the sponsor) expected to close (WATCH T024)
   - Tue 2 Feb 2027: KNOP: Series A holders may force redemption (cash at 70% or units at 80% of issue price)
   - Thu 18 Feb 2027: KNOP: T024 deadline, 90 days after KNOT paid $12.50 for Astaris's units
@@ -22,6 +20,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#press-releases)**: Press: KNOT Offshore Partners LP Announces Results of 2026 Annual Meeting (Business Wire) ([release](http://www.businesswire.com/news/home/20261229429195/en/KNOT-Offshore-Partners-LP-Announces-Results-of-2026-Annual-Meeting/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Filings: `6-K` 29 Dec · Calendar: KNOP: (moved from 22 Dec) 14:00 UK annual meeting IN LONDON, Level 30, 20 Fenchurch Street (who may attend not stated; re-check, the 2025 one failed quorum) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: KNOP: (moved from 22 Dec) annual meeting, 2pm UK (WATCH T024) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-23](../scans/2026-12-23.md#triage-notes)**: Triage: **KNOP** 13D/A x2 + Form 4 (21 Dec): KNOT bought 683 Capital's 4,036,424 units at $12.50 ($50,455,300; rest closes January 2027) and made a… ([triage](../watch/digests/2026-12-23-triage.md)) · Logged as `13d_activist` (direction 0): T024 fired 21 Dec: KNOT non-binding $12.50 cash for all units, bought 683's block; +18.6% that day; 7.1% gap left to an unsigned offer from a 54.9% holder; tracked, no call; source: daily research 23 Dec (research/daily/2026-12-23.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Filings: `4` 21 Dec, `SCHEDULE 13D/A` ×2 21 Dec, `6-K` 21 Dec · Research: Research: Wed 23 Dec 2026 (1. KNOP: tracked trigger T024 fired on 21 Dec, seen today) ([note](../research/daily/2026-12-23.md))
 - **[2026-12-21](../scans/2026-12-21.md#press-releases)**: Press: 683 Capital Investor Group Agrees to Withdraw Director Nominations for KNOP Annual Meeting and to Sell Common… (Business Wire) ([release](http://www.businesswire.com/news/home/20261220772093/en/683-Capital-Investor-Group-Agrees-to-Withdraw-Director-Nominations-for-KNOP-Annual-Meeting-and-to-Sell-Common-Units-to-Knutsen-NYK-Knutsen-NYK-Makes-Buyout-Offer-to-KNOP/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Press: KNOT Offshore Partners LP Receives Buyout Offer from Knutsen NYK Offshore Tankers AS for $12.50 Per Unit (Business Wire) ([release](http://www.businesswire.com/news/home/20261221332938/en/KNOT-Offshore-Partners-LP-Receives-Buyout-Offer-from-Knutsen-NYK-Offshore-Tankers-AS-for-12.50-Per-Unit/?feedref=JjAwJuNHiystnCoBq_hl-UWmYgx6iPKhA_Rsj6bM1eN7cpar2z2OJ_5SQGMGwVHJgBtFNItNzWaC-E-WdoEDnkz6i6lCdteeEqxiTxGYcX9zxIiZbtSUJbeLYjZQct7s)) · Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1564180/000110465926139650/0001104659-26-139650-index.htm)) · Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1564180/000108514626000970/0001085146-26-000970-index.htm))
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `6-K` 17 Dec · Research: Research: Sat 19 Dec 2026 (- **KNOP (T024):** ISS backs both 683 Capital nominees. Meeting 29 Dec.) ([note](../research/daily/2026-12-19.md))
@@ -53,8 +52,8 @@ Every [ledger](../ledger/LEDGER.md) row for KNOP ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $11.75 | +60.5% | +32.8% | +0.4% |  | 35 | live |
-| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $11.75 | +29.3% | +24.3% | -2.5% | +26.9% | 27 | live |
-| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $11.75 | +22.0% | +21.4% | -3.0% |  | 26 | live |
-| 2026-12-09 | `13d_activist` | 0 | +6.9% | -2.0% | $1.5M | $10.08 | $10.01 | $11.75 | +16.6% | +17.4% | -0.9% |  | 18 | live |
-| 2026-12-23 | `13d_activist` | 0 | +25.3% | -0.4% | $1.8M | $11.65 | $11.65 | $11.75 | +0.9% | +0.9% | -0.1% |  | 4 | live |
+| 2026-11-21 | `holder_13d` | 0 | -13.4% | -8.4% | $1.3M | $7.32 | $8.85 | $11.78 | +60.9% | +33.1% | +0.2% |  | 36 | live |
+| 2026-11-30 | `activist_13d` | +1 | +12.8% | +0.9% | $1.6M | $9.09 | $9.45 | $11.78 | +29.6% | +24.7% | -2.8% | +27.4% | 28 | live |
+| 2026-12-01 | `activist_13d` | 0 | +24.2% | +5.9% | $1.3M | $9.63 | $9.68 | $11.78 | +22.3% | +21.7% | -3.2% |  | 27 | live |
+| 2026-12-09 | `13d_activist` | 0 | +6.9% | -2.0% | $1.5M | $10.08 | $10.01 | $11.78 | +16.9% | +17.7% | -1.2% |  | 19 | live |
+| 2026-12-23 | `13d_activist` | 0 | +25.3% | -0.4% | $1.8M | $11.65 | $11.65 | $11.78 | +1.1% | +1.1% | -0.4% |  | 5 | live |

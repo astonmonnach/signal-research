@@ -6,11 +6,13 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_hostile` logged 2026-10-20 (daily research 20 Oct (research/daily/2026-10-20.md)); `merger_arb` logged 2026-11-04 (daily research 4 Nov (research/daily/2026-11-04.md)); `merger_arb` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $4.23 (2026-12-28, ledger) · 1d -0.9%, 5d +6.3%, 20d +0.5% (market context, 2026-12-28)
-- **Since first found:** **+6.5%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +6.3% vs IWM -3.5% = **+9.8 pts** vs IWM; direction 0, tracked only (68 days)
+- **Latest price:** $4.10 (2026-12-29, ledger) · 1d -3.1%, 5d +8.5%, 20d -3.1% (market context, 2026-12-29)
+- **Since first found:** **+3.3%** (found 2026-10-20 via `merger_hostile` at $3.97). From the next open $3.98: +3.0% vs IWM -3.7% = **+6.7 pts** vs IWM; direction 0, tracked only (69 days)
   - 2 more ledger rows: see Performance since found
-- **Peers / sympathy:** solo_move: ACB +6.3% 5d vs peer median -0.7%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** solo_move: ACB +8.5% 5d vs peer median -1.0%; peers didn't move with it. Peer groups: SIC 2833 (8) ([market context](../watch/context/latest.json), 2026-12-29)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
+  - Wed 30 Dec 2026: ACB: election deadline 5pm Toronto for the Organigram consideration (cash, shares or mix, prorated)
+  - Mon 4 Jan 2027: ACB: final-order court hearing on the Organigram arrangement; closing expected in January
   - Wed 6 Jan 2027: ACB: earliest closing of the Organigram arrangement
   - Mon 25 Jan 2027: ACB: (moved) Curaleaf's competing offer now expires 11:59 pm Mountain 25 Jan 2027, extended 4 Dec, terms unchanged (T021)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -19,6 +21,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#watchlist-filings)**: Filings: `6-K` ×2 23 Dec
 - **[2026-12-24](../scans/2026-12-24.md#press-releases)**: Press: Aurora Shareholders Approve Arrangement with Organigram; Election Deadline Set for December 30, 2026 (Business Wire, published Wed 23 Dec) ([release](http://www.businesswire.com/news/home/20261223920821/en/Aurora-Shareholders-Approve-Arrangement-with-Organigram-Election-Deadline-Set-for-December-30-2026/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==))
 - **[2026-12-23](../scans/2026-12-23.md)**: Calendar: ACB/OGI: shareholder meetings on the Organigram deal (proxy cut-offs 21 Dec; T021) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: ACB/OGI: target date for both shareholder meetings on the Organigram arrangement (T021) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: ACB: JOIN 14:00 UK Organigram vote and 14:30 UK Aurora vote (guests listen only) ([calendar](../calendar/catalyst-dates.ics)) · Calendar: ACB: special meeting on the Organigram arrangement confirmed (virtual; T021) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-16](../scans/2026-12-16.md#press-releases)**: Press: Organigram and Aurora Shareholders are Reminded to Vote FOR the Arrangement by December 21; Egan-Jones is… (Business Wire, published Tue 15 Dec) ([release](http://www.businesswire.com/news/home/20261215132657/en/Organigram-and-Aurora-Shareholders-are-Reminded-to-Vote-FOR-the-Arrangement-by-December-21-Egan-Jones-is-Third-Proxy-Advisory-Firm-to-Recommend-in-Favour-of-Organigram-and-Aurora-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==)) · Filings: `6-K` 16 Dec · Research: Research: Wed 16 Dec 2026 (- **Watchlist:** KNOP's board letter for the 29 Dec vote; ACB's third proxy adviser for the 21 Dec deadline…) ([note](../research/daily/2026-12-16.md))
@@ -54,6 +57,6 @@ Every [ledger](../ledger/LEDGER.md) row for ACB ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $4.23 | +6.5% | +6.3% | -3.5% |  | 68 | live |
-| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $4.23 | -19.3% | -18.6% | -5.8% |  | 53 | live |
-| 2026-12-13 | `merger_arb` | 0 | -12.0% | +0.3% | $3.1M | $3.76 | $3.76 | $4.23 | +12.5% | +12.5% | +0.8% |  | 14 | live |
+| 2026-10-20 | `merger_hostile` | 0 | -9.0% | +0.3% | $4.8M | $3.97 | $3.98 | $4.10 | +3.3% | +3.0% | -3.7% |  | 69 | live |
+| 2026-11-04 | `merger_arb` | 0 | +24.3% | +1.6% | $6.4M | $5.24 | $5.20 | $4.10 | -21.8% | -21.1% | -6.0% |  | 54 | live |
+| 2026-12-13 | `merger_arb` | 0 | -12.0% | +0.3% | $3.1M | $3.76 | $3.76 | $4.10 | +9.0% | +9.0% | +0.6% |  | 15 | live |

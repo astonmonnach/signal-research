@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `other` logged 2026-11-19 (daily research 19 Nov (research/daily/2026-11-19.md)); `setup_supply_resale` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $11.07 (2026-12-28, ledger)
-- **Since first found:** **-11.3%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -11.0% vs IWM -1.4% = **-9.6 pts** vs IWM; direction 0, tracked only (39 days)
+- **Latest price:** $11.23 (2026-12-29, ledger)
+- **Since first found:** **-10.0%** (found 2026-11-18 via `8k_lock_up` at $12.48). From the next open $12.44: -9.7% vs IWM -1.7% = **-8.1 pts** vs IWM; direction 0, tracked only (40 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,8 +33,8 @@ Every [ledger](../ledger/LEDGER.md) row for INR ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $11.07 | -11.3% | -11.0% | -1.4% |  | 39 | live |
-| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $11.07 | -5.7% | -4.3% | +1.5% |  | 38 | live |
-| 2026-12-02 | `delisting` | 0 | +11.7% | +2.5% | $3.8M | $12.58 | $12.52 | $11.07 | -12.0% | -11.6% | -2.8% |  | 25 | live |
-| 2026-12-14 | `registration_effective` | -1 | -11.9% | -5.8% | $3.5M | $10.34 | $10.26 | $11.07 | +7.1% | +7.9% | +2.3% | -5.5% | 13 | live |
-| 2026-12-15 | `setup_supply_resale` | -1 | -12.7% | -2.2% | $3.5M | $10.11 | $10.16 | $11.07 | +9.5% | +9.0% | +3.9% | -5.1% | 12 | live |
+| 2026-11-18 | `8k_lock_up` | 0 | -3.9% | -0.6% | $3.4M | $12.48 | $12.44 | $11.23 | -10.0% | -9.7% | -1.7% |  | 40 | live |
+| 2026-11-19 | `other` | 0 | -7.1% | -5.9% | $3.5M | $11.74 | $11.57 | $11.23 | -4.3% | -2.9% | +1.2% |  | 39 | live |
+| 2026-12-02 | `delisting` | 0 | +11.7% | +2.5% | $3.8M | $12.58 | $12.52 | $11.23 | -10.7% | -10.3% | -3.0% |  | 26 | live |
+| 2026-12-14 | `registration_effective` | -1 | -11.9% | -5.8% | $3.5M | $10.34 | $10.26 | $11.23 | +8.6% | +9.4% | +2.1% | -7.3% | 14 | live |
+| 2026-12-15 | `setup_supply_resale` | -1 | -12.7% | -2.2% | $3.5M | $10.11 | $10.16 | $11.23 | +11.1% | +10.5% | +3.6% | -6.9% | 13 | live |

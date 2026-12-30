@@ -6,13 +6,13 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `merger_arb` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $2.77 (2026-12-28, ledger) · 1d +0.7%, 5d +7.4%, 20d +111.5% (market context, 2026-12-28)
-- **Since first found:** **+99.3%** (found 2026-12-14 via `8k_merger_agreement` at $1.39). From the next open $2.82: -1.8% vs IWM +2.3% = **-4.1 pts** vs IWM; direction 0, tracked only (13 days)
+- **Latest price:** $2.88 (2026-12-29, ledger) · 1d +4.0%, 5d +10.8%, 20d +125.0% (market context, 2026-12-29)
+- **Since first found:** **+107.2%** (found 2026-12-14 via `8k_merger_agreement` at $1.39). From the next open $2.82: +2.1% vs IWM +2.1% = **+0.0 pts** vs IWM; direction 0, tracked only (14 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SPWH +7.4% 5d vs peer median -3.1%; peers didn't move with it. Peer groups: SIC 5940 (4) ([market context](../watch/context/latest.json), 2026-12-28)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: SPWH +10.8% 5d vs peer median +2.4%; peers didn't move with it. Peer groups: SIC 5940 (4) ([market context](../watch/context/latest.json), 2026-12-29)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Tue 29 Dec 2026: SPWH: Bass Pro owner's $3.05 cash tender must start by about this date (10 business days after 14 Dec, arith)
+  - Tue 12 Jan 2027: SPWH: Bass Pro owner's $3.05 cash tender expires one minute after 11:59pm ET (T040)
   - Wed 14 Apr 2027: SPWH: outside date of the Bass Pro owner's $3.05 deal (11:59pm Eastern)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -20,6 +20,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-29](../scans/2026-12-29.md#triage-notes)**: Triage: **SPWH (T040):** the Bass Pro owner's $3.05 tender started with an SC TO-T on 29 Dec and expires one minute after 11:59pm ET on 12 Jan 2027. ([triage](../watch/digests/2026-12-29-triage.md)) · Filings: `SC 14D9` 29 Dec, `SC TO-T` 29 Dec · Calendar: SPWH: Bass Pro owner's $3.05 cash tender must start by about this date (10 business days after 14 Dec, arith) ([calendar](../calendar/catalyst-dates.ics)) · Research: Research: Tue 29 Dec 2026 (- **SPWH (T040):** the $3.05 tender started on 29 Dec and expires 12 Jan 2027, with no HSR condition.) ([note](../research/daily/2026-12-29.md))
 - **[2026-12-19](../scans/2026-12-19.md#watchlist-filings)**: Filings: `SCHEDULE 13D/A` 18 Dec
 - **[2026-12-18](../scans/2026-12-18.md#market-wide-scan)**: Market scan: uncategorised (`SCHEDULE 13D/A`) ([filing](https://www.sec.gov/Archives/edgar/data/1132105/000080724926000101/0000807249-26-000101-index.htm))
 - **[2026-12-16](../scans/2026-12-16.md#watchlist-filings)**: Filings: `8-K` 14 Dec, `10-Q` 9 Dec, `8-K` 9 Dec; +29 older (Nov – Nov 2026) first picked up
@@ -32,5 +33,5 @@ Every [ledger](../ledger/LEDGER.md) row for SPWH ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | `8k_merger_agreement` | 0 | -15.2% | -0.7% | $986k | $1.39 | $2.82 | $2.77 | +99.3% | -1.8% | +2.3% |  | 13 | live |
-| 2026-12-15 | `merger_arb` | 0 | -12.6% | +92.8% | $3.5M | $2.68 | $2.66 | $2.77 | +3.4% | +4.1% | +3.9% |  | 12 | live |
+| 2026-12-14 | `8k_merger_agreement` | 0 | -15.2% | -0.7% | $986k | $1.39 | $2.82 | $2.88 | +107.2% | +2.1% | +2.1% |  | 14 | live |
+| 2026-12-15 | `merger_arb` | 0 | -12.6% | +92.8% | $3.5M | $2.68 | $2.66 | $2.88 | +7.5% | +8.3% | +3.6% |  | 13 | live |

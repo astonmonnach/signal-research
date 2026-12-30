@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `supply_offering` logged 2026-10-21 (daily research 21 Oct (research/daily/2026-10-21.md))
-- **Latest price:** $8.38 (2026-12-28, ledger)
-- **Since first found:** **+43.2%** (found 2026-10-21 via `8k_lock_up` at $5.85). From the next open $5.60: +49.6% vs IWM -2.8% = **+52.4 pts** vs IWM; direction 0, tracked only (67 days)
+- **Latest price:** $8.61 (2026-12-29, ledger)
+- **Since first found:** **+47.2%** (found 2026-10-21 via `8k_lock_up` at $5.85). From the next open $5.60: +53.8% vs IWM -3.0% = **+56.7 pts** vs IWM; direction 0, tracked only (68 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for TKNO ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `8k_lock_up` | 0 | -10.1% | -20.8% | $4.1M | $5.85 | $5.60 | $8.38 | +43.2% | +49.6% | -2.8% |  | 67 | live |
-| 2026-10-21 | `supply_offering` | 0 | -10.1% | -20.8% | $4.1M | $5.85 | $5.60 | $8.38 | +43.2% | +49.6% | -2.8% |  | 67 | live |
+| 2026-10-21 | `8k_lock_up` | 0 | -10.1% | -20.8% | $4.1M | $5.85 | $5.60 | $8.61 | +47.2% | +53.8% | -3.0% |  | 68 | live |
+| 2026-10-21 | `supply_offering` | 0 | -10.1% | -20.8% | $4.1M | $5.85 | $5.60 | $8.61 | +47.2% | +53.8% | -3.0% |  | 68 | live |
