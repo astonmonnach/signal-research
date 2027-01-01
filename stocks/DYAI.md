@@ -23,8 +23,8 @@
 ## Status
 
 - **Tracked because:** `setup_supply_deficiency` logged 2026-10-04 (KNRX-like screen)
-- **Latest price:** $0.240 (2026-12-29, ledger)
-- **Since first found:** **-47.8%** (found 2026-10-04 via `setup_supply_deficiency` at $0.460). From the next open $0.460: -47.8% vs IWM -5.5% = **-42.4 pts** vs IWM; direction 0, tracked only (85 days)
+- **Latest price:** $0.220 (2026-12-31, ledger)
+- **Since first found:** **-52.2%** (found 2026-10-04 via `setup_supply_deficiency` at $0.460). From the next open $0.460: -52.2% vs IWM -7.8% = **-44.4 pts** vs IWM; direction 0, tracked only (87 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -45,4 +45,4 @@ Every [ledger](../ledger/LEDGER.md) row for DYAI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-04 | `setup_supply_deficiency` | 0 | -2.3% | +7.0% | $87k ⚠ | $0.460 | $0.460 | $0.240 | -47.8% | -47.8% | -5.5% |  | 85 | live |
+| 2026-10-04 | `setup_supply_deficiency` | 0 | -2.3% | +7.0% | $87k ⚠ | $0.460 | $0.460 | $0.220 | -52.2% | -52.2% | -7.8% |  | 87 | live |

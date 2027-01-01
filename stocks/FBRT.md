@@ -6,17 +6,17 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_buy` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $6.57 (2026-12-29, ledger)
-- **Since first found:** **+6.0%** (found 2026-11-06 via `insider_buy` at $6.20). From the next open $6.21: +5.8% vs IWM -3.9% = **+9.7 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $6.23 (2026-12-31, ledger)
+- **Since first found:** **+0.5%** (found 2026-11-06 via `insider_buy` at $6.20). From the next open $6.21: +0.3% vs IWM -6.3% = **+6.6 pts** vs IWM; direction 0, tracked only (52 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 31 Dec 2026: FBRT: $50M buyback authorisation ends (CEO bought ~$1.0M on 3 Nov; tracked)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **2026-12-31**: Calendar: FBRT: $50M buyback authorisation ends (CEO bought ~$1.0M on 3 Nov; tracked) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-06](../scans/2026-11-06.md#triage-notes)**: Triage: **FBRT:** the CEO bought about $1.0M through a family trust at $6.14. 0.44x book; buyback runs to 31 Dec. Tracked. ([triage](../watch/digests/2026-11-06-triage.md)) · Logged as `insider_buy` (direction 0): CEO ~$1.0M via family trust at $6.14; 0.44x book; buyback to 31 Dec; one real buyer; tracked; source: daily research 6 Nov (research/daily/2026-11-06.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 6 Nov 2026 (**Headline:** A correction first. Yesterday we called Saba's 13D on VVR "the first push"; it isn't. Saba ran…) ([note](../research/daily/2026-11-06.md))
 - **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1562528/000110465926123375/0001104659-26-123375-index.htm))
 - **[2026-11-04](../scans/2026-11-04.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1562528/000110465926122724/0001104659-26-122724-index.htm))
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for FBRT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `insider_buy` | 0 | +1.9% | -1.3% | $7.5M | $6.20 | $6.21 | $6.57 | +6.0% | +5.8% | -3.9% |  | 50 | live |
+| 2026-11-06 | `insider_buy` | 0 | +1.9% | -1.3% | $7.5M | $6.20 | $6.21 | $6.23 | +0.5% | +0.3% | -6.3% |  | 52 | live |

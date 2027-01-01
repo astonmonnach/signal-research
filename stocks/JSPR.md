@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_resale` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $13.29 (2026-12-29, ledger)
-- **Since first found:** **-25.3%** (found 2026-10-05 via `8k_merger_agreement` at $17.79). From the next open $18.00: -26.2% vs IWM -6.3% = **-19.9 pts** vs IWM; direction 0, tracked only (84 days)
+- **Latest price:** $14.65 (2026-12-31, ledger)
+- **Since first found:** **-17.6%** (found 2026-10-05 via `8k_merger_agreement` at $17.79). From the next open $18.00: -18.6% vs IWM -8.6% = **-10.0 pts** vs IWM; direction 0, tracked only (86 days)
   - 11 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -39,15 +39,15 @@ Every [ledger](../ledger/LEDGER.md) row for JSPR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `8k_merger_agreement` | 0 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $13.29 | -25.3% | -26.2% | -6.3% |  | 84 | live |
-| 2026-10-05 | `8k_reverse_split` | -1 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $13.29 | -25.3% | -26.2% | -6.3% | +19.9% | 84 | live |
-| 2026-10-07 | `8k_tender_offer` | 0 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $13.29 | -22.3% | -21.3% | -3.5% |  | 82 | live |
-| 2026-10-07 | `tender_issuer_buyback` | +1 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $13.29 | -22.3% | -21.3% | -3.5% | -17.8% | 82 | live |
-| 2026-10-23 | `tender_issuer_buyback` | +1 | -6.8% | +2.8% | $205k | $15.30 | $15.30 | $13.29 | -13.1% | -13.1% | -3.5% | -9.7% | 64 | live |
-| 2026-11-04 | `8k_reverse_split` | -1 | -7.5% | +6.5% | $220k | $15.33 | $14.91 | $13.29 | -13.3% | -10.9% | -6.0% | +4.8% | 54 | live |
-| 2026-11-09 | `8k_tender_offer` | 0 | +8.1% | -2.9% | $303k | $16.37 | $15.24 | $13.29 | -18.8% | -12.8% | -4.7% |  | 49 | live |
-| 2026-11-16 | `8k_reverse_split` | -1 | -18.9% | -14.0% | $384k | $11.77 | $11.96 | $13.29 | +12.9% | +11.1% | -2.0% | -13.1% | 42 | live |
-| 2026-12-10 | `8k_merger_agreement` | 0 | -8.6% | -10.4% | $460k | $11.79 | $12.18 | $13.29 | +12.7% | +9.1% | +1.0% |  | 18 | live |
-| 2026-12-13 | `setup_supply_resale` | 0 | -27.0% | -0.8% | $465k | $11.69 | $11.69 | $13.29 | +13.7% | +13.7% | +0.6% |  | 15 | live |
-| 2026-12-16 | `registration_effective` | -1 | -13.4% | -0.6% | $453k | $11.49 | $11.89 | $13.29 | +15.7% | +11.8% | +2.3% | -9.4% | 12 | live |
-| 2026-12-18 | `tender_issuer_buyback` | +1 | -1.2% | -1.5% | $473k | $11.47 | $11.90 | $13.29 | +15.9% | +11.7% | -0.3% | +12.0% | 8 | live |
+| 2026-10-05 | `8k_merger_agreement` | 0 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $14.65 | -17.6% | -18.6% | -8.6% |  | 86 | live |
+| 2026-10-05 | `8k_reverse_split` | -1 | -7.2% | +5.0% | $212k ⚠ | $17.79 | $18.00 | $14.65 | -17.6% | -18.6% | -8.6% | +10.0% | 86 | live |
+| 2026-10-07 | `8k_tender_offer` | 0 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $14.65 | -14.3% | -13.3% | -5.9% |  | 84 | live |
+| 2026-10-07 | `tender_issuer_buyback` | +1 | -10.4% | +1.8% | $222k ⚠ | $17.10 | $16.89 | $14.65 | -14.3% | -13.3% | -5.9% | -7.3% | 84 | live |
+| 2026-10-23 | `tender_issuer_buyback` | +1 | -6.8% | +2.8% | $205k | $15.30 | $15.30 | $14.65 | -4.2% | -4.2% | -5.9% | +1.6% | 66 | live |
+| 2026-11-04 | `8k_reverse_split` | -1 | -7.5% | +6.5% | $220k | $15.33 | $14.91 | $14.65 | -4.4% | -1.7% | -8.4% | -6.7% | 56 | live |
+| 2026-11-09 | `8k_tender_offer` | 0 | +8.1% | -2.9% | $303k | $16.37 | $15.24 | $14.65 | -10.5% | -3.9% | -7.1% |  | 51 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | -18.9% | -14.0% | $384k | $11.77 | $11.96 | $14.65 | +24.5% | +22.5% | -4.4% | -26.9% | 44 | live |
+| 2026-12-10 | `8k_merger_agreement` | 0 | -8.6% | -10.4% | $460k | $11.79 | $12.18 | $14.65 | +24.3% | +20.3% | -1.5% |  | 20 | live |
+| 2026-12-13 | `setup_supply_resale` | 0 | -27.0% | -0.8% | $465k | $11.69 | $11.69 | $14.65 | +25.3% | +25.3% | -1.9% |  | 17 | live |
+| 2026-12-16 | `registration_effective` | -1 | -13.4% | -0.6% | $453k | $11.49 | $11.89 | $14.65 | +27.5% | +23.2% | -0.2% | -23.4% | 14 | live |
+| 2026-12-18 | `tender_issuer_buyback` | +1 | -1.2% | -1.5% | $473k | $11.47 | $11.90 | $14.65 | +27.7% | +23.1% | -2.8% | +25.9% | 10 | live |

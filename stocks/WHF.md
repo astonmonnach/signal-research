@@ -88,10 +88,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_catalyst` logged 2026-09-28 (first catalyst scan (X post 28 Sep))
-- **Latest price:** $8.36 (2026-12-29, ledger) · 1d -0.7%, 5d +3.5%, 20d +4.5% (market context, 2026-12-29)
-- **Since first found:** **+19.9%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +20.3% vs IWM -4.9% = **+25.2 pts** vs IWM; direction +1 → excess +25.2% (91 days)
+- **Latest price:** $8.31 (2026-12-31, ledger) · 1d -0.6%, 5d +3.1%, 20d +3.5% (market context, 2026-12-31)
+- **Since first found:** **+19.2%** (found 2026-09-28 via `idea_catalyst` at $6.97). From the next open $6.95: +19.6% vs IWM -7.2% = **+26.8 pts** vs IWM; direction +1 → excess +26.8% (93 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Mon 1 Mar 2027: WHF: Macquarie bridge facility matures (T003 expired 15 Dec)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -126,5 +126,5 @@ Every [ledger](../ledger/LEDGER.md) row for WHF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.36 | +19.9% | +20.3% | -4.9% | +25.2% | 91 | live |
-| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.36 | +1.0% | +0.2% | +2.1% |  | 14 | live |
+| 2026-09-28 | `idea_catalyst` | +1 | -4.5% | -1.0% | $749k | $6.97 | $6.95 | $8.31 | +19.2% | +19.6% | -7.2% | +26.8% | 93 | live |
+| 2026-12-14 | `delisting` | 0 | +3.5% | -2.1% | $616k | $8.28 | $8.34 | $8.31 | +0.4% | -0.4% | -0.4% |  | 16 | live |

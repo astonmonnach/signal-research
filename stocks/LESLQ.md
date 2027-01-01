@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `distress` logged 2026-12-29 (daily research 29 Dec (research/daily/2026-12-29.md))
-- **Latest price:** $0.010 (2026-12-29, ledger)
-- **Since first found:** **-60.0%** (found 2026-12-11 via `delisting` at $0.025). From the next open $0.022: -54.5% vs IWM +0.6% = **-55.1 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $0.014 (2026-12-31, ledger)
+- **Since first found:** **-44.0%** (found 2026-12-11 via `delisting` at $0.025). From the next open $0.022: -36.4% vs IWM -1.9% = **-34.4 pts** vs IWM; direction 0, tracked only (17 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 31 Dec 2026: LESLQ: Chapter 11 plan effective date expected (about); existing shares cancelled (AVOID register)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **2026-12-31**: Calendar: LESLQ: Chapter 11 plan effective date expected (about); existing shares cancelled (AVOID register) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-29](../scans/2026-12-29.md#triage-notes)**: Triage: **LESLQ, AVOID register (under $1):** Chapter 11 plan confirmed 23 Dec; "All Existing Equity Interests shall be cancelled"; effective about 31 Dec. ([triage](../watch/digests/2026-12-29-triage.md)) · Logged as `distress` (direction -1): Chapter 11 plan confirmed, equity cancelled; under $1; register only; source: daily research 29 Dec (research/daily/2026-12-29.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 29 Dec 2026 (- **LESLQ:** plan confirmed, existing shares cancelled, still trading at about $0.02. AVOID register (under…) ([note](../research/daily/2026-12-29.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: delisting (`25-NSE`) (5d before +0.0%, found day +0.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1821806/000135445726001180/0001354457-26-001180-index.htm))
 
@@ -27,5 +27,5 @@ Every [ledger](../ledger/LEDGER.md) row for LESLQ ([rules](../ledger/RULES.md)):
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 | `delisting` | 0 | +0.0% | +0.0% | $6k ⚠ | $0.025 | $0.022 | $0.010 | -60.0% | -54.5% | +0.6% |  | 15 | live |
-| 2026-12-29 | `distress` | -1 | -16.0% | -52.4% | $2k ⚠ | $0.010 |  | $0.010 |  |  |  |  |  | pending |
+| 2026-12-11 | `delisting` | 0 | +0.0% | +0.0% | $6k ⚠ | $0.025 | $0.022 | $0.014 | -44.0% | -36.4% | -1.9% |  | 17 | live |
+| 2026-12-29 | `distress` | -1 | -16.0% | -52.4% | $2k ⚠ | $0.010 | $0.010 | $0.014 | +40.0% | +40.0% | -2.5% | -42.5% | 1 | live |

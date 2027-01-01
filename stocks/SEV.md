@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-16 (daily research 16 Dec (research/daily/2026-12-16.md))
-- **Latest price:** $1.14 (2026-12-29, ledger)
-- **Since first found:** **-26.2%** (found 2026-10-13 via `registration_effective` at $1.54). From the next open $1.53: -25.5% vs IWM -2.5% = **-23.0 pts** vs IWM; direction -1 → excess +23.0% (76 days)
+- **Latest price:** $1.01 (2026-12-31, ledger)
+- **Since first found:** **-34.6%** (found 2026-10-13 via `registration_effective` at $1.54). From the next open $1.53: -34.0% vs IWM -4.9% = **-29.1 pts** vs IWM; direction -1 → excess +29.1% (78 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
@@ -18,6 +18,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-30](../scans/2026-12-30.md#press-releases)**: Press: Aptera Announces Pricing of $10 Million Registered Direct Offering and Concurrent Private Placement Priced… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/30/3428565/0/en/aptera-announces-pricing-of-10-million-registered-direct-offering-and-concurrent-private-placement-priced-at-market.html))
 - **[2026-12-16](../scans/2026-12-16.md#triage-notes)**: Triage: **SEV (reader C):** going concern; equity line and Cantor ATM reopen about 11 Jan. ([triage](../watch/digests/2026-12-16-triage.md)) · Logged as `setup_supply_atm` (direction -1): Going concern; equity line and Cantor ATM reopen about 11 Jan; passes the public-call tests but supply only restarts near the end of a 20-day window; register only; source: daily research 16 Dec (research/daily/2026-12-16.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Wed 16 Dec 2026 (**Headline:** No new call. The SAMG trigger fired: Equinox (12.9%) published its letter. It asks to…) ([note](../research/daily/2026-12-16.md))
 - **[2026-12-15](../scans/2026-12-15.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -3.8%, found day -4.0%) ([filing](https://www.sec.gov/Archives/edgar/data/1786471/999999999526003823/9999999995-26-003823-index.htm))
 - **[2026-12-07](../scans/2026-12-07.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1786471/000149315226055618/0001493152-26-055618-index.htm))
@@ -32,6 +33,6 @@ Every [ledger](../ledger/LEDGER.md) row for SEV ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-13 | `registration_effective` | -1 | +1.3% | -3.4% | $554k | $1.54 | $1.53 | $1.14 | -26.2% | -25.5% | -2.5% | +23.0% | 76 | live |
-| 2026-12-15 | `registration_effective` | -1 | -3.8% | -4.0% | $531k | $1.44 | $1.44 | $1.14 | -20.8% | -20.8% | +3.6% | +24.5% | 13 | live |
-| 2026-12-16 | `setup_supply_atm` | -1 | -8.9% | -4.9% | $489k | $1.37 | $1.39 | $1.14 | -16.8% | -18.0% | +2.3% | +20.3% | 12 | live |
+| 2026-10-13 | `registration_effective` | -1 | +1.3% | -3.4% | $554k | $1.54 | $1.53 | $1.01 | -34.6% | -34.0% | -4.9% | +29.1% | 78 | live |
+| 2026-12-15 | `registration_effective` | -1 | -3.8% | -4.0% | $531k | $1.44 | $1.44 | $1.01 | -29.9% | -29.9% | +1.1% | +30.9% | 15 | live |
+| 2026-12-16 | `setup_supply_atm` | -1 | -8.9% | -4.9% | $489k | $1.37 | $1.39 | $1.01 | -26.3% | -27.3% | -0.2% | +27.1% | 14 | live |

@@ -6,18 +6,18 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-01 (daily research 1 Dec (research/daily/2026-12-01.md))
-- **Latest price:** $1.15 (2026-12-29, ledger)
-- **Since first found:** **-21.2%** (found 2026-11-19 via `delisting` at $1.46). From the next open $1.47: -21.5% vs IWM +1.2% = **-22.7 pts** vs IWM; direction 0, tracked only (39 days)
+- **Latest price:** $1.14 (2026-12-31, ledger)
+- **Since first found:** **-21.9%** (found 2026-11-19 via `delisting` at $1.46). From the next open $1.47: -22.2% vs IWM -1.3% = **-20.9 pts** vs IWM; direction 0, tracked only (41 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Wed 30 Dec 2026: OPEN: public DOWN call #23 ends (exit line $1.46)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-30](../scans/2026-12-30.md)**: Calendar: OPEN: public DOWN call #23 ends (exit line $1.46) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-12-16](../scans/2026-12-16.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1801169/000196272926000010/0001962729-26-000010-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#triage-notes)**: Triage: **OPEN**: $300M at-the-market programme. DOWN call #23. ([triage](../watch/digests/2026-12-01-triage.md)) · Logged as `setup_supply_atm` (direction 0): $300M Virtu ATM; public DOWN call #23; source: daily research 1 Dec (research/daily/2026-12-01.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 1 Dec 2026 (3. OPEN: a $300M programme at a third of its August buyback price (DOWN call #23)) ([note](../research/daily/2026-12-01.md))
 - **[2026-11-27](../scans/2026-11-27.md#market-wide-scan)**: Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1801169/000114036126045884/0001140361-26-045884-index.htm))
@@ -30,5 +30,5 @@ Every [ledger](../ledger/LEDGER.md) row for OPEN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-19 | `delisting` | 0 | -7.0% | +15.0% | $61.5M | $1.46 | $1.47 | $1.15 | -21.2% | -21.5% | +1.2% |  | 39 | live |
-| 2026-12-01 | `setup_supply_atm` | 0 | -10.7% | +1.7% | $60.2M | $1.18 | $1.17 | $1.15 | -3.0% | -2.1% | -3.2% |  | 27 | live |
+| 2026-11-19 | `delisting` | 0 | -7.0% | +15.0% | $61.5M | $1.46 | $1.47 | $1.14 | -21.9% | -22.2% | -1.3% |  | 41 | live |
+| 2026-12-01 | `setup_supply_atm` | 0 | -10.7% | +1.7% | $60.2M | $1.18 | $1.17 | $1.14 | -3.8% | -3.0% | -5.6% |  | 29 | live |

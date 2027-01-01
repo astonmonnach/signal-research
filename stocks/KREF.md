@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `activist_13d` logged 2026-12-29 (daily research 29 Dec (research/daily/2026-12-29.md))
-- **Latest price:** $5.32 (2026-12-29, ledger)
-- **Since first found:** **-5.5%** (found 2026-10-28 via `8k_strategic_review` at $5.63). From the next open $5.53: -3.9% vs IWM -5.6% = **+1.7 pts** vs IWM; direction +1 → excess +1.7% (61 days)
+- **Latest price:** $4.92 (2026-12-31, ledger)
+- **Since first found:** **-12.6%** (found 2026-10-28 via `8k_strategic_review` at $5.63). From the next open $5.53: -11.1% vs IWM -8.0% = **-3.1 pts** vs IWM; direction +1 → excess -3.1% (63 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -27,6 +27,6 @@ Every [ledger](../ledger/LEDGER.md) row for KREF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-28 | `8k_strategic_review` | +1 | +5.3% | -5.2% | $5.6M | $5.63 | $5.53 | $5.32 | -5.5% | -3.9% | -5.6% | +1.7% | 61 | live |
-| 2026-12-28 | `activist_13d` | +1 | +2.1% | -1.4% | $5.0M | $4.78 | $4.97 | $5.32 | +11.3% | +7.0% | -0.1% | +7.1% | 0 | live |
-| 2026-12-29 | `activist_13d` | 0 | +2.6% | +11.3% | $5.1M | $5.32 |  | $5.32 |  |  |  |  |  | pending |
+| 2026-10-28 | `8k_strategic_review` | +1 | +5.3% | -5.2% | $5.6M | $5.63 | $5.53 | $4.92 | -12.6% | -11.1% | -8.0% | -3.1% | 63 | live |
+| 2026-12-28 | `activist_13d` | +1 | +2.1% | -1.4% | $5.0M | $4.78 | $4.97 | $4.92 | +2.9% | -1.0% | -2.6% | +1.6% | 2 | live |
+| 2026-12-29 | `activist_13d` | 0 | +2.6% | +11.3% | $5.1M | $5.32 | $5.38 | $4.92 | -7.5% | -8.6% | -2.5% |  | 1 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json)
-- **Latest price:** $0.290 (2026-12-29, ledger) · 1d -6.5%, 5d -3.3%, 20d +61.1% (market context, 2026-12-29)
-- **Since first found:** **+20.8%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: -3.3% vs IWM -3.8% = **+0.4 pts** vs IWM; direction +1 → excess +0.4% (25 days)
-- **Peers / sympathy:** solo_move: CRMTQ -3.3% 5d vs peer median +1.5%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Latest price:** $0.260 (2026-12-31, ledger) · 1d -7.1%, 5d -13.3%, 20d +23.8% (market context, 2026-12-31)
+- **Since first found:** **+8.3%** (found 2026-12-03 via `8k_strategic_review` at $0.240). From the next open $0.300: -13.3% vs IWM -6.2% = **-7.2 pts** vs IWM; direction +1 → excess -7.2% (27 days)
+- **Peers / sympathy:** solo_move: CRMTQ -13.3% 5d vs peer median -1.6%; peers didn't move with it. Peer groups: SIC 5500 (8) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2027-01-01](../scans/2027-01-01.md#press-releases)**: Press: America's Car-Mart Announces Intention to Complete Delisting of Common Stock from Nasdaq (GlobeNewswire, published Thu 31 Dec) ([release](https://www.globenewswire.com/news-release/2026/12/31/3428947/9718/en/america-s-car-mart-announces-intention-to-complete-delisting-of-common-stock-from-nasdaq.html))
 - **[2026-12-23](../scans/2026-12-23.md#watchlist-filings)**: Filings: +35 older (Aug – Dec 2026) first picked up
 - **[2026-12-19](../scans/2026-12-19.md)**: Research: Research: Sat 19 Dec 2026 (- **CRMT** is in Chapter 11 and trades as CRMTQ (OTC).) ([note](../research/daily/2026-12-19.md))
 - **[2026-12-11](../scans/2026-12-11.md#market-wide-scan)**: Market scan: uncategorised (`NT 10-Q`) ([filing](https://www.sec.gov/Archives/edgar/data/799850/000162828026078555/0001628280-26-078555-index.htm))
@@ -27,4 +28,4 @@ Every [ledger](../ledger/LEDGER.md) row for CRMTQ ([rules](../ledger/RULES.md)):
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.290 | +20.8% | -3.3% | -3.8% | +0.4% | 25 | live |
+| 2026-12-03 | `8k_strategic_review` | +1 | -36.4% | +14.3% | $839k | $0.240 | $0.300 | $0.260 | +8.3% | -13.3% | -6.2% | -7.2% | 27 | live |

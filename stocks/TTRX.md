@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $5.05 (2026-12-29, ledger)
-- **Since first found:** **-49.1%** (found 2026-11-10 via `setup_supply_atm` at $9.92). From the next open $10.11: -50.1% vs IWM -5.8% = **-44.3 pts** vs IWM; direction 0, tracked only (48 days)
+- **Latest price:** $4.66 (2026-12-31, ledger)
+- **Since first found:** **-53.0%** (found 2026-11-10 via `setup_supply_atm` at $9.92). From the next open $10.11: -53.9% vs IWM -8.2% = **-45.8 pts** vs IWM; direction 0, tracked only (50 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -31,5 +31,5 @@ Every [ledger](../ledger/LEDGER.md) row for TTRX ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-10 | `setup_supply_atm` | 0 | +1.5% | +1.3% | $969k | $9.92 | $10.11 | $5.05 | -49.1% | -50.1% | -5.8% |  | 48 | live |
-| 2026-11-17 | `registration_effective` | -1 | -12.7% | +0.0% | $1.0M | $8.55 | $8.74 | $5.05 | -41.0% | -42.3% | -0.6% | +41.7% | 41 | live |
+| 2026-11-10 | `setup_supply_atm` | 0 | +1.5% | +1.3% | $969k | $9.92 | $10.11 | $4.66 | -53.0% | -53.9% | -8.2% |  | 50 | live |
+| 2026-11-17 | `registration_effective` | -1 | -12.7% | +0.0% | $1.0M | $8.55 | $8.74 | $4.66 | -45.5% | -46.7% | -3.1% | +43.6% | 43 | live |

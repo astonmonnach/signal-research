@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_preferred` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.49 (2026-12-29, ledger)
-- **Since first found:** **+22.0%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +23.6% vs IWM -2.0% = **+25.6 pts** vs IWM; direction -1 → excess -25.6% (42 days)
+- **Latest price:** $5.81 (2026-12-31, ledger)
+- **Since first found:** **+9.2%** (found 2026-11-16 via `8k_reverse_split` at $5.32). From the next open $5.25: +10.7% vs IWM -4.4% = **+15.1 pts** vs IWM; direction -1 → excess -15.1% (44 days)
   - 4 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -33,8 +33,8 @@ Every [ledger](../ledger/LEDGER.md) row for CMCT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $6.49 | +22.0% | +23.6% | -2.0% | -25.6% | 42 | live |
-| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $6.49 | +11.5% | +10.6% | -2.8% | +13.3% | 28 | live |
-| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $6.49 | +38.1% | +40.2% | -1.2% |  | 19 | live |
-| 2026-12-21 | `8k_lock_up` | 0 | +13.1% | +19.6% | $165k | $6.10 | $6.09 | $6.49 | +6.4% | +6.6% | -0.1% |  | 7 | live |
-| 2026-12-28 | `activist_13d` | +1 | +46.9% | +0.6% | $156k | $7.21 | $6.70 | $6.49 | -10.0% | -3.1% | -0.1% | -3.0% | 0 | live |
+| 2026-11-16 | `8k_reverse_split` | -1 | +35.2% | +6.6% | $176k | $5.32 | $5.25 | $5.81 | +9.2% | +10.7% | -4.4% | -15.1% | 44 | live |
+| 2026-11-30 | `activist_13d` | +1 | +4.4% | -2.8% | $252k | $5.82 | $5.87 | $5.81 | -0.2% | -1.0% | -5.2% | +4.2% | 30 | live |
+| 2026-12-09 | `setup_supply_convertible_preferred` | 0 | -22.4% | +2.6% | $293k | $4.70 | $4.63 | $5.81 | +23.6% | +25.5% | -3.6% |  | 21 | live |
+| 2026-12-21 | `8k_lock_up` | 0 | +13.1% | +19.6% | $165k | $6.10 | $6.09 | $5.81 | -4.8% | -4.6% | -2.6% |  | 9 | live |
+| 2026-12-28 | `activist_13d` | +1 | +46.9% | +0.6% | $156k | $7.21 | $6.70 | $5.81 | -19.4% | -13.3% | -2.6% | -10.7% | 2 | live |

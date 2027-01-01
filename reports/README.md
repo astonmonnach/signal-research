@@ -25,6 +25,7 @@ Weekly (ISO weeks, Monday to Sunday), monthly and quarterly reports: what the sc
 
 ## Monthly
 
+- [2027-01](monthly/2027-01.md)
 - [2026-12](monthly/2026-12.md)
 - [2026-11](monthly/2026-11.md)
 - [2026-10](monthly/2026-10.md)
@@ -32,6 +33,7 @@ Weekly (ISO weeks, Monday to Sunday), monthly and quarterly reports: what the sc
 
 ## Quarterly
 
+- [2027-Q1](quarterly/2027-Q1.md)
 - [2026-Q4](quarterly/2026-Q4.md)
 - [2026-Q3](quarterly/2026-Q3.md)
 

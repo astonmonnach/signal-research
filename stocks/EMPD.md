@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `tender_issuer_buyback` logged 2026-11-26 (daily research 26 Nov (research/daily/2026-11-26.md))
-- **Latest price:** $1.69 (2026-12-29, ledger)
-- **Since first found:** **-22.8%** (found 2026-11-26 via `tender_issuer_buyback` at $2.19). From the next open $2.33: -27.5% vs IWM -1.9% = **-25.5 pts** vs IWM; direction 0, tracked only (32 days)
+- **Latest price:** $1.71 (2026-12-31, ledger)
+- **Since first found:** **-21.9%** (found 2026-11-26 via `tender_issuer_buyback` at $2.19). From the next open $2.33: -26.6% vs IWM -4.4% = **-22.2 pts** vs IWM; direction 0, tracked only (34 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for EMPD ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-26 | `tender_issuer_buyback` | 0 | +8.1% | +2.8% | $869k | $2.19 | $2.33 | $1.69 | -22.8% | -27.5% | -1.9% |  | 32 | live |
+| 2026-11-26 | `tender_issuer_buyback` | 0 | +8.1% | +2.8% | $869k | $2.19 | $2.33 | $1.71 | -21.9% | -26.6% | -4.4% |  | 34 | live |

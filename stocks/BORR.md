@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `insider_cluster` logged 2026-10-12 (daily research 12 Oct (research/daily/2026-10-12.md)); `event_incident` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md)); `insider_cluster` logged 2026-11-24 (daily research 24 Nov (research/daily/2026-11-24.md))
-- **Latest price:** $4.82 (2026-12-29, ledger) · 1d -0.6%, 5d -3.4%, 20d +9.1% (market context, 2026-12-29)
-- **Since first found:** **-2.2%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -3.2% vs IWM -4.1% = **+0.9 pts** vs IWM; direction 0, tracked only (77 days)
+- **Latest price:** $4.67 (2026-12-31, ledger) · 1d +0.2%, 5d -5.1%, 20d +4.9% (market context, 2026-12-31)
+- **Since first found:** **-5.3%** (found 2026-10-12 via `insider_cluster` at $4.93). From the next open $4.98: -6.2% vs IWM -6.5% = **+0.3 pts** vs IWM; direction 0, tracked only (79 days)
   - 3 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -3.4% vs peer median +2.0%). Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Peers / sympathy:** solo_move: BORR -5.1% 5d vs peer median +0.4%; peers didn't move with it. Peer groups: SIC 1381 (8) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -55,7 +55,7 @@ Every [ledger](../ledger/LEDGER.md) row for BORR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.82 | -2.2% | -3.2% | -4.1% |  | 77 | live |
-| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.82 | +0.4% | -3.6% | -2.5% | -1.1% | 76 | live |
-| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.82 | +21.7% | +21.7% | -4.1% |  | 63 | live |
-| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.82 | +21.7% | +22.6% | +1.3% |  | 34 | live |
+| 2026-10-12 | `insider_cluster` | 0 | +22.3% | +3.1% | $33.9M | $4.93 | $4.98 | $4.67 | -5.3% | -6.2% | -6.5% |  | 79 | live |
+| 2026-10-13 | `activist_13d` | +1 | +18.8% | -2.6% | $36.2M | $4.80 | $5.00 | $4.67 | -2.7% | -6.6% | -4.9% | -1.7% | 78 | live |
+| 2026-10-26 | `event_incident` | 0 | -3.1% | -10.0% | $44.2M | $3.96 | $3.96 | $4.67 | +17.9% | +17.9% | -6.5% |  | 65 | live |
+| 2026-11-24 | `insider_cluster` | 0 | +19.4% | +3.9% | $37.0M | $3.96 | $3.93 | $4.67 | +17.9% | +18.8% | -1.2% |  | 36 | live |

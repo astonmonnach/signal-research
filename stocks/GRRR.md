@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convert` logged 2026-11-01 (daily research 2 Nov, written 1 Nov (research/daily/2026-11-02.md))
-- **Latest price:** $5.32 (2026-12-29, ledger)
-- **Since first found:** **-29.5%** (found 2026-11-01 via `setup_supply_convert` at $7.54). From the next open $7.60: -30.1% vs IWM -5.3% = **-24.7 pts** vs IWM; direction 0, tracked only (57 days)
+- **Latest price:** $4.75 (2026-12-31, ledger)
+- **Since first found:** **-37.0%** (found 2026-11-01 via `setup_supply_convert` at $7.54). From the next open $7.60: -37.5% vs IWM -7.7% = **-29.8 pts** vs IWM; direction 0, tracked only (59 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -37,5 +37,5 @@ Every [ledger](../ledger/LEDGER.md) row for GRRR ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-01 | `setup_supply_convert` | 0 | +12.3% | -17.5% | $12.4M | $7.54 | $7.60 | $5.32 | -29.5% | -30.1% | -5.3% |  | 57 | live |
-| 2026-12-22 | `registration_effective` | -1 | +14.3% | -10.6% | $8.4M | $5.29 | $5.33 | $5.32 | +0.5% | -0.3% | +0.3% | +0.6% | 6 | live |
+| 2026-11-01 | `setup_supply_convert` | 0 | +12.3% | -17.5% | $12.4M | $7.54 | $7.60 | $4.75 | -37.0% | -37.5% | -7.7% |  | 59 | live |
+| 2026-12-22 | `registration_effective` | -1 | +14.3% | -10.6% | $8.4M | $5.29 | $5.33 | $4.75 | -10.2% | -10.9% | -2.2% | +8.7% | 8 | live |

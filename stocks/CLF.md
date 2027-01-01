@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05)); `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $13.81 (2026-12-29, ledger)
-- **Since first found:** **+13.2%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: +7.2% vs IWM -6.3% = **+13.5 pts** vs IWM; direction 0, tracked only (84 days)
+- **Latest price:** $13.21 (2026-12-31, ledger)
+- **Since first found:** **+8.3%** (found 2026-10-05 via `longterm_research` at $12.20). From the next open $12.88: +2.6% vs IWM -8.6% = **+11.2 pts** vs IWM; direction 0, tracked only (86 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -38,5 +38,5 @@ Every [ledger](../ledger/LEDGER.md) row for CLF ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $13.81 | +13.2% | +7.2% | -6.3% |  | 84 | live |
-| 2026-12-13 | `insider_cluster` | 0 | -5.3% | -3.9% | $183.4M | $10.42 | $10.38 | $13.81 | +32.5% | +33.0% | +0.6% |  | 15 | live |
+| 2026-10-05 | `longterm_research` | 0 | -7.1% | +7.8% | $180.9M | $12.20 | $12.88 | $13.21 | +8.3% | +2.6% | -8.6% |  | 86 | live |
+| 2026-12-13 | `insider_cluster` | 0 | -5.3% | -3.9% | $183.4M | $10.42 | $10.38 | $13.21 | +26.8% | +27.3% | -1.9% |  | 17 | live |

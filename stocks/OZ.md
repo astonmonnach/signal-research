@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-12-29 (daily research 29 Dec (research/daily/2026-12-29.md))
-- **Latest price:** $29.75 (2026-12-29, ledger)
-- **Since first found:** **+1.0%** (found 2026-12-23 via `registration_effective` at $29.45). From the next open $28.47: +4.5% vs IWM -0.4% = **+4.9 pts** vs IWM; direction -1 → excess -4.9% (5 days)
+- **Latest price:** $28.00 (2026-12-31, ledger)
+- **Since first found:** **-4.9%** (found 2026-12-23 via `registration_effective` at $29.45). From the next open $28.47: -1.6% vs IWM -2.8% = **+1.2 pts** vs IWM; direction -1 → excess -1.2% (7 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-30](../scans/2026-12-30.md#press-releases)**: Press: Belpointe OZ Announces VIV Surpasses 90% Leased as Property Nears Stabilization (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/30/3428451/0/en/belpointe-oz-announces-viv-surpasses-90-leased-as-property-nears-stabilization.html))
 - **[2026-12-29](../scans/2026-12-29.md#triage-notes)**: Triage: **OZ, AVOID register:** $250M continuous primary of units, about 2.3x the market value (arith). ([triage](../watch/digests/2026-12-29-triage.md)) · Logged as `setup_supply_atm` (direction -1): $250M continuous primary, about 2.3x market value; register only; source: daily research 29 Dec (research/daily/2026-12-29.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Tue 29 Dec 2026 (- **OZ:** a $250M continuous primary of units, about 2.3x the market value. AVOID register only: buyers are…) ([note](../research/daily/2026-12-29.md))
 - **[2026-12-23](../scans/2026-12-23.md#market-wide-scan)**: Market scan: registration declared effective (`EFFECT`) (5d before -2.9%, found day -1.8%) ([filing](https://www.sec.gov/Archives/edgar/data/1807046/999999999526003924/9999999995-26-003924-index.htm)) · Market scan: uncategorised (`424B5`) ([filing](https://www.sec.gov/Archives/edgar/data/1807046/000149315226058162/0001493152-26-058162-index.htm))
 - **[2026-12-17](../scans/2026-12-17.md#market-wide-scan)**: Market scan: uncategorised (`S-3`) ([filing](https://www.sec.gov/Archives/edgar/data/1807046/000149315226057208/0001493152-26-057208-index.htm))
@@ -28,5 +29,5 @@ Every [ledger](../ledger/LEDGER.md) row for OZ ([rules](../ledger/RULES.md)): fo
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-23 | `registration_effective` | -1 | -2.9% | -1.8% | $756k | $29.45 | $28.47 | $29.75 | +1.0% | +4.5% | -0.4% | -4.9% | 5 | live |
-| 2026-12-29 | `setup_supply_atm` | -1 | -3.1% | +6.8% | $1.1M | $29.75 |  | $29.75 |  |  |  |  |  | pending |
+| 2026-12-23 | `registration_effective` | -1 | -2.9% | -1.8% | $756k | $29.45 | $28.47 | $28.00 | -4.9% | -1.6% | -2.8% | -1.2% | 7 | live |
+| 2026-12-29 | `setup_supply_atm` | -1 | -3.1% | +6.8% | $1.1M | $29.75 | $29.75 | $28.00 | -5.9% | -5.9% | -2.5% | +3.3% | 1 | live |

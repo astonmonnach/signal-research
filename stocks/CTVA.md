@@ -89,10 +89,10 @@
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `idea_spinoff` logged 2026-09-29 (watchlist thread (X 29 Sep)); `longterm_research` logged 2026-11-12 (daily research 12 Nov (research/daily/2026-11-12.md)); `insider_cluster` logged 2026-11-17 (daily research 17 Nov (research/daily/2026-11-17.md))
-- **Latest price:** $7.70 (2026-12-29, ledger) · 1d -0.7%, 5d -0.8%, 20d -5.2% (market context, 2026-12-29)
-- **Since first found:** **+540.1%** (found 2026-09-29 via `idea_spinoff` at $11.68). From the next open $11.69: +539.8% vs IWM -4.8% = **+544.7 pts** vs IWM; direction 0, tracked only (90 days). Includes +1.0 VYLR (spin)
+- **Latest price:** $7.50 (2026-12-31, ledger) · 1d +1.1%, 5d -2.2%, 20d -8.1% (market context, 2026-12-31)
+- **Since first found:** **+522.2%** (found 2026-09-29 via `idea_spinoff` at $11.68). From the next open $11.69: +521.9% vs IWM -7.2% = **+529.1 pts** vs IWM; direction 0, tracked only (92 days). Includes +1.0 VYLR (spin)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (self 5d -0.8% vs peer median +0.6%). Peer groups: crop inputs (5), seeds / ag (1), SIC 0100 (7) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Peers / sympathy:** no flag (self 5d -2.2% vs peer median -1.8%). Peer groups: crop inputs (5), seeds / ag (1), SIC 0100 (6) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -131,10 +131,10 @@ Every [ledger](../ledger/LEDGER.md) row for CTVA ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `idea_spinoff` | 0 | -1.7% | +0.2% | $403.9M | $11.68 | $11.69 | $7.70 | +540.1% | +539.8% | -4.8% |  | 90 | live |
-| 2026-10-05 | `8k_spin_off` | 0 | +1.2% | +3.9% | $528.3M | $12.39 | $13.08 | $7.70 | -37.9% | -41.1% | -6.3% |  | 84 | live |
-| 2026-11-12 | `8k_spin_off` | 0 | -1.0% | -24.3% | $256.3M | $9.19 | $9.11 | $7.70 | -16.2% | -15.5% | -4.4% |  | 46 | live |
-| 2026-11-12 | `longterm_research` | 0 | -1.0% | -24.3% | $256.3M | $9.19 | $9.11 | $7.70 | -16.2% | -15.5% | -4.4% |  | 46 | live |
-| 2026-11-17 | `insider_cluster` | 0 | -25.4% | -2.4% | $256.2M | $8.82 | $8.68 | $7.70 | -12.7% | -11.3% | -0.6% |  | 41 | live |
+| 2026-09-29 | `idea_spinoff` | 0 | -1.7% | +0.2% | $403.9M | $11.68 | $11.69 | $7.50 | +522.2% | +521.9% | -7.2% |  | 92 | live |
+| 2026-10-05 | `8k_spin_off` | 0 | +1.2% | +3.9% | $528.3M | $12.39 | $13.08 | $7.50 | -39.5% | -42.7% | -8.6% |  | 86 | live |
+| 2026-11-12 | `8k_spin_off` | 0 | -1.0% | -24.3% | $256.3M | $9.19 | $9.11 | $7.50 | -18.4% | -17.7% | -6.8% |  | 48 | live |
+| 2026-11-12 | `longterm_research` | 0 | -1.0% | -24.3% | $256.3M | $9.19 | $9.11 | $7.50 | -18.4% | -17.7% | -6.8% |  | 48 | live |
+| 2026-11-17 | `insider_cluster` | 0 | -25.4% | -2.4% | $256.2M | $8.82 | $8.68 | $7.50 | -15.0% | -13.6% | -3.1% |  | 43 | live |
 
 _Corporate-action adjustment: +1.0 VYLR (spin)._

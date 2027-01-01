@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `longterm_research` logged 2026-10-05 (long-term nth research (research/longterm-2026-10-05))
-- **Latest price:** $3.06 (2026-12-29, ledger)
-- **Since first found:** **-22.5%** (found 2026-10-05 via `longterm_research` at $3.95). From the next open $4.02: -23.9% vs IWM -6.3% = **-17.6 pts** vs IWM; direction 0, tracked only (84 days)
+- **Latest price:** $2.85 (2026-12-31, ledger)
+- **Since first found:** **-27.9%** (found 2026-10-05 via `longterm_research` at $3.95). From the next open $4.02: -29.1% vs IWM -8.6% = **-20.5 pts** vs IWM; direction 0, tracked only (86 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -29,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for UAMY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-05 | `longterm_research` | 0 | -11.3% | -1.0% | $22.7M | $3.95 | $4.02 | $3.06 | -22.5% | -23.9% | -6.3% |  | 84 | live |
+| 2026-10-05 | `longterm_research` | 0 | -11.3% | -1.0% | $22.7M | $3.95 | $4.02 | $2.85 | -27.9% | -29.1% | -8.6% |  | 86 | live |

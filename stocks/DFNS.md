@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $0.604 (2026-12-29, ledger)
-- **Since first found:** **-85.3%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -85.5% vs IWM -3.5% = **-82.0 pts** vs IWM; direction -1 → excess +82.0% (64 days)
+- **Latest price:** $0.584 (2026-12-31, ledger)
+- **Since first found:** **-85.8%** (found 2026-10-23 via `registration_effective` at $4.11). From the next open $4.16: -86.0% vs IWM -5.9% = **-80.1 pts** vs IWM; direction -1 → excess +80.1% (66 days)
   - 3 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -17,6 +17,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-30](../scans/2026-12-30.md#press-releases)**: Press: T3 Defense Delivers €1.0 Million in Power-Generation Systems for Integration into International Tactical… (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/30/3428530/0/en/t3-defense-delivers-1-0-million-in-power-generation-systems-for-integration-into-international-tactical-defense-program.html))
 - **[2026-12-28](../scans/2026-12-28.md#market-wide-scan)**: Market scan: share registration (S-1) (`S-1`) (5d before -1.5%, found day -8.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm))
 - **[2026-12-23](../scans/2026-12-23.md#market-wide-scan)**: Market scan: uncategorised (`CORRESP`) ([filing](https://www.sec.gov/Archives/edgar/data/1787518/000121390025044140/0001213900-25-044140-index.htm))
 - **[2026-12-01](../scans/2026-12-01.md#market-wide-scan)**: Market scan: 8-K trigger phrase "reverse stock split" (reverse split) (5d before +5.8%, found day +19.5%) ([filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526005713/dfns8k113026.htm))
@@ -38,7 +39,7 @@ Every [ledger](../ledger/LEDGER.md) row for DFNS ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $0.604 | -85.3% | -85.5% | -3.5% | +82.0% | 64 | live |
-| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $0.604 | -84.4% | -84.5% | -4.1% |  | 63 | live |
-| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $0.604 | -60.5% | -50.7% | -3.2% | +47.5% | 27 | live |
-| 2026-12-28 | `share_registration` | -1 | -1.5% | -8.5% | $4.5M | $0.592 | $0.577 | $0.604 | +2.0% | +4.7% | -0.1% | -4.8% | 0 | live |
+| 2026-10-23 | `registration_effective` | -1 | -17.8% | -18.6% | $3.2M | $4.11 | $4.16 | $0.584 | -85.8% | -86.0% | -5.9% | +80.1% | 66 | live |
+| 2026-10-26 | `setup_supply_eloc` | 0 | -14.7% | -5.8% | $3.2M | $3.87 | $3.91 | $0.584 | -84.9% | -85.1% | -6.5% |  | 65 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | +5.8% | +19.5% | $2.5M | $1.53 | $1.23 | $0.584 | -61.8% | -52.3% | -5.6% | +46.7% | 29 | live |
+| 2026-12-28 | `share_registration` | -1 | -1.5% | -8.5% | $4.5M | $0.592 | $0.577 | $0.584 | -1.4% | +1.2% | -2.6% | -3.8% | 2 | live |

@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `setup_supply_atm` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $2.86 (2026-12-29, ledger) · 1d +1.1%, 5d -11.7%, 20d -20.8% (market context, 2026-12-29)
-- **Since first found:** **-14.9%** (found 2026-12-10 via `registration_effective` at $3.36). From the next open $3.32: -13.9% vs IWM +1.0% = **-14.9 pts** vs IWM; direction -1 → excess +14.9% (18 days)
+- **Latest price:** $2.60 (2026-12-31, ledger) · 1d -2.6%, 5d -14.2%, 20d -32.8% (market context, 2026-12-31)
+- **Since first found:** **-22.6%** (found 2026-12-10 via `registration_effective` at $3.36). From the next open $3.32: -21.7% vs IWM -1.5% = **-20.2 pts** vs IWM; direction -1 → excess +20.2% (20 days)
   - 1 more ledger row: see Performance since found
-- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: FISN -11.7% 5d vs peer median +2.0%; peers didn't move with it. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Peers / sympathy:** UNRELIABLE (possible corporate action in window): solo_move: FISN -14.2% 5d vs peer median -1.5%; peers didn't move with it. Peer groups: SIC 4911 (8) ([market context](../watch/context/latest.json), 2026-12-31)
   - warning: a >40% one-day move in the last 20 sessions: possible spin-off/split/corporate action; Yahoo doesn't adjust spin-offs, so 5d/20d may be distorted
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -36,5 +36,5 @@ Every [ledger](../ledger/LEDGER.md) row for FISN ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | `registration_effective` | -1 | +1.0% | -14.1% | $2.3M | $3.36 | $3.32 | $2.86 | -14.9% | -13.9% | +1.0% | +14.9% | 18 | live |
-| 2026-12-19 | `setup_supply_atm` | -1 | +14.6% | -1.3% | $4.0M | $3.80 | $3.73 | $2.86 | -24.7% | -23.3% | -0.3% | +23.0% | 8 | live |
+| 2026-12-10 | `registration_effective` | -1 | +1.0% | -14.1% | $2.3M | $3.36 | $3.32 | $2.60 | -22.6% | -21.7% | -1.5% | +20.2% | 20 | live |
+| 2026-12-19 | `setup_supply_atm` | -1 | +14.6% | -1.3% | $4.0M | $3.80 | $3.73 | $2.60 | -31.6% | -30.3% | -2.8% | +27.5% | 10 | live |

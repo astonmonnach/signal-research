@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_convertible_resale` logged 2026-12-08 (daily research 8 Dec (research/daily/2026-12-08.md))
-- **Latest price:** $0.511 (2026-12-29, ledger)
-- **Since first found:** **-62.7%** (found 2026-12-01 via `8k_reverse_split` at $1.37). From the next open $1.34: -61.9% vs IWM -3.2% = **-58.7 pts** vs IWM; direction -1 → excess +58.7% (27 days)
+- **Latest price:** $1.03 (2026-12-31, ledger)
+- **Since first found:** **-24.8%** (found 2026-12-01 via `8k_reverse_split` at $1.37). From the next open $1.34: -23.1% vs IWM -5.6% = **-17.5 pts** vs IWM; direction -1 → excess +17.5% (29 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -30,6 +30,6 @@ Every [ledger](../ledger/LEDGER.md) row for VIVK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | `8k_reverse_split` | -1 | -55.6% | -8.6% | $9.6M | $1.37 | $1.34 | $0.511 | -62.7% | -61.9% | -3.2% | +58.7% | 27 | live |
-| 2026-12-04 | `8k_reverse_split` | -1 | -36.7% | -4.6% | $9.4M | $1.24 | $1.14 | $0.511 | -58.8% | -55.2% | -3.0% | +52.2% | 22 | live |
-| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -27.9% | -12.0% | $3.1M | $0.951 | $0.964 | $0.511 | -46.3% | -47.0% | -1.5% |  | 20 | live |
+| 2026-12-01 | `8k_reverse_split` | -1 | -55.6% | -8.6% | $9.6M | $1.37 | $1.34 | $1.03 | -24.8% | -23.1% | -5.6% | +17.5% | 29 | live |
+| 2026-12-04 | `8k_reverse_split` | -1 | -36.7% | -4.6% | $9.4M | $1.24 | $1.14 | $1.03 | -16.9% | -9.7% | -5.4% | +4.2% | 24 | live |
+| 2026-12-08 | `setup_supply_convertible_resale` | 0 | -27.9% | -12.0% | $3.1M | $0.951 | $0.964 | $1.03 | +8.3% | +6.9% | -3.9% |  | 22 | live |

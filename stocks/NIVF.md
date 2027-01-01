@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_eloc` logged 2026-10-28 (daily research 28 Oct (research/daily/2026-10-28.md))
-- **Latest price:** $1.10 (2026-12-29, ledger)
-- **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $46,080.00). From the next open $106,880.00: -100.0% vs IWM -4.8% = **-95.2 pts** vs IWM; direction -1 → excess +95.2% (90 days)
+- **Latest price:** $1.01 (2026-12-31, ledger)
+- **Since first found:** **-100.0%** (found 2026-09-29 via `registration_effective` at $46,080.00). From the next open $106,880.00: -100.0% vs IWM -7.2% = **-92.8 pts** vs IWM; direction -1 → excess +92.8% (92 days)
   - 2 more ledger rows: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -49,6 +49,6 @@ Every [ledger](../ledger/LEDGER.md) row for NIVF ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $749k | $46,080.00 | $106,880.00 | $1.10 | -100.0% | -100.0% | -4.8% | +95.2% | 90 | live |
-| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $24,000.00 | $22,600.00 | $1.10 | -100.0% | -100.0% | -5.6% |  | 61 | live |
-| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $812k | $4,620.00 | $4,480.00 | $1.10 | -100.0% | -100.0% | -3.5% | +96.5% | 43 | live |
+| 2026-09-29 | `registration_effective` | -1 | -52.1% | -79.1% | $749k | $46,080.00 | $106,880.00 | $1.01 | -100.0% | -100.0% | -7.2% | +92.8% | 92 | live |
+| 2026-10-28 | `setup_supply_eloc` | 0 | -42.5% | +4.3% | $7.5M | $24,000.00 | $22,600.00 | $1.01 | -100.0% | -100.0% | -8.0% |  | 63 | live |
+| 2026-11-13 | `registration_effective` | -1 | -43.1% | -16.6% | $812k | $4,620.00 | $4,480.00 | $1.01 | -100.0% | -100.0% | -5.8% | +94.1% | 45 | live |

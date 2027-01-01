@@ -6,10 +6,10 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-09 (daily research 9 Dec (research/daily/2026-12-09.md))
-- **Latest price:** $6.34 (2026-12-29, ledger) · 1d -0.0%, 5d -0.2%, 20d -0.0% (market context, 2026-12-29)
-- **Since first found:** **-2.2%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -2.2% vs IWM -4.7% = **+2.6 pts** vs IWM; direction 0, tracked only (56 days)
+- **Latest price:** $6.28 (2026-12-31, ledger) · 1d -0.5%, 5d -0.0%, 20d -0.5% (market context, 2026-12-31)
+- **Since first found:** **-3.1%** (found 2026-11-02 via `delisting` at $6.48). From the next open $6.48: -3.1% vs IWM -7.1% = **+4.0 pts** vs IWM; direction 0, tracked only (58 days)
   - 4 more ledger rows: see Performance since found
-- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Peers / sympathy:** no flag (no peer median) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Thu 11 Mar 2027: RWAY: adviser group tender at $7.00 expires (up to 1,975,000 shares)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -35,8 +35,8 @@ Every [ledger](../ledger/LEDGER.md) row for RWAY ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.34 | -2.2% | -2.2% | -4.7% |  | 56 | live |
-| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.34 | +1.8% | +1.9% | -2.0% | +3.9% | 21 | live |
-| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.34 | +1.6% | +1.6% | -1.2% |  | 19 | live |
-| 2026-12-21 | `tender_third_party` | 0 | -4.8% | +7.8% | $2.8M | $6.35 | $6.35 | $6.34 | -0.2% | -0.2% | -0.1% |  | 7 | live |
-| 2026-12-28 | `delisting` | 0 | +7.7% | +0.8% | $2.6M | $6.34 | $6.35 | $6.34 | +0.0% | -0.2% | -0.1% |  | 0 | live |
+| 2026-11-02 | `delisting` | 0 | +0.9% | -0.6% | $1.7M | $6.48 | $6.48 | $6.28 | -3.1% | -3.1% | -7.1% |  | 58 | live |
+| 2026-12-07 | `activist_13d` | +1 | -1.3% | -0.2% | $2.6M | $6.23 | $6.22 | $6.28 | +0.8% | +1.0% | -4.4% | +5.4% | 23 | live |
+| 2026-12-09 | `13d_activist` | 0 | -1.1% | +0.5% | $2.7M | $6.24 | $6.24 | $6.28 | +0.6% | +0.6% | -3.6% |  | 21 | live |
+| 2026-12-21 | `tender_third_party` | 0 | -4.8% | +7.8% | $2.8M | $6.35 | $6.35 | $6.28 | -1.1% | -1.1% | -2.6% |  | 9 | live |
+| 2026-12-28 | `delisting` | 0 | +7.7% | +0.8% | $2.6M | $6.34 | $6.35 | $6.28 | -0.9% | -1.1% | -2.6% |  | 2 | live |

@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `holder_buying` logged 2026-12-15 (daily research 15 Dec (research/daily/2026-12-15.md))
-- **Latest price:** $2.71 (2026-12-29, ledger) · 1d -1.8%, 5d +1.1%, 20d -16.4% (market context, 2026-12-29)
-- **Since first found:** **-5.6%** (found 2026-12-15 via `holder_buying` at $2.87). From the next open $2.87: -5.6% vs IWM +3.6% = **-9.2 pts** vs IWM; direction 0, tracked only (13 days)
-- **Peers / sympathy:** no flag (self 5d +1.1% vs peer median +1.7%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Latest price:** $2.70 (2026-12-31, ledger) · 1d +3.9%, 5d -2.0%, 20d -17.2% (market context, 2026-12-31)
+- **Since first found:** **-5.9%** (found 2026-12-15 via `holder_buying` at $2.87). From the next open $2.87: -5.9% vs IWM +1.1% = **-7.0 pts** vs IWM; direction 0, tracked only (15 days)
+- **Peers / sympathy:** no flag (self 5d -2.0% vs peer median -0.2%). Peer groups: SIC 2836 (8) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
@@ -32,4 +32,4 @@ Every [ledger](../ledger/LEDGER.md) row for LENZ ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | `holder_buying` | 0 | +3.0% | +3.6% | $2.1M | $2.87 | $2.87 | $2.71 | -5.6% | -5.6% | +3.6% |  | 13 | live |
+| 2026-12-15 | `holder_buying` | 0 | +3.0% | +3.6% | $2.1M | $2.87 | $2.87 | $2.70 | -5.9% | -5.9% | +1.1% |  | 15 | live |

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_atm` logged 2026-11-10 (daily research 10 Nov (research/daily/2026-11-10.md))
-- **Latest price:** $1.02 (2026-12-29, ledger)
-- **Since first found:** **-49.8%** (found 2026-10-21 via `registration_effective` at $2.03). From the next open $2.00: -49.0% vs IWM -3.0% = **-46.0 pts** vs IWM; direction -1 → excess +46.0% (68 days)
+- **Latest price:** $0.969 (2026-12-31, ledger)
+- **Since first found:** **-52.3%** (found 2026-10-21 via `registration_effective` at $2.03). From the next open $2.00: -51.5% vs IWM -5.4% = **-46.1 pts** vs IWM; direction -1 → excess +46.1% (70 days)
   - 1 more ledger row: see Performance since found
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
@@ -28,5 +28,5 @@ Every [ledger](../ledger/LEDGER.md) row for DRK ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-21 | `registration_effective` | -1 | -10.2% | +0.0% | $469k | $2.03 | $2.00 | $1.02 | -49.8% | -49.0% | -3.0% | +46.0% | 68 | live |
-| 2026-11-10 | `setup_supply_atm` | 0 | -1.7% | -3.8% | $195k | $1.63 | $1.69 | $1.02 | -37.6% | -39.6% | -5.8% |  | 48 | live |
+| 2026-10-21 | `registration_effective` | -1 | -10.2% | +0.0% | $469k | $2.03 | $2.00 | $0.969 | -52.3% | -51.5% | -5.4% | +46.1% | 70 | live |
+| 2026-11-10 | `setup_supply_atm` | 0 | -1.7% | -3.8% | $195k | $1.63 | $1.69 | $0.969 | -40.7% | -42.7% | -8.2% |  | 50 | live |

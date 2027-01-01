@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-12-13 (daily research 13 Dec (research/daily/2026-12-13.md))
-- **Latest price:** $18.27 (2026-12-29, ledger)
-- **Since first found:** **+5.7%** (found 2026-12-13 via `insider_cluster` at $17.28). From the next open $17.37: +5.2% vs IWM +0.6% = **+4.6 pts** vs IWM; direction 0, tracked only (15 days)
+- **Latest price:** $18.05 (2026-12-31, ledger)
+- **Since first found:** **+4.5%** (found 2026-12-13 via `insider_cluster` at $17.28). From the next open $17.37: +3.9% vs IWM -1.9% = **+5.8 pts** vs IWM; direction 0, tracked only (17 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -16,6 +16,7 @@ _Deep dive pending._
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **[2026-12-30](../scans/2026-12-30.md#press-releases)**: Press: Mobia Medical to Participate in the 45th Annual J.P. Morgan Healthcare Conference (GlobeNewswire) ([release](https://www.globenewswire.com/news-release/2026/12/30/3428514/0/en/mobia-medical-to-participate-in-the-45th-annual-j-p-morgan-healthcare-conference.html))
 - **[2026-12-13](../scans/2026-12-13.md#new-setups)**: Logged as `insider_cluster` (direction 0): CEO and CCO bought $253k together (arith); TF1 passes; already +39% from the CEO's $12.40 buy; tracked, no call; source: daily research 13 Dec (research/daily/2026-12-13.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Sun 13 Dec 2026 (- **MOBI:** the CEO and CCO bought; TF1 passes, but the stock is already +39% from the CEO's buy.) ([note](../research/daily/2026-12-13.md))
 - **[2026-12-10](../scans/2026-12-10.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1489993/000119312526493522/0001193125-26-493522-index.htm))
 - **[2026-11-30](../scans/2026-11-30.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1489993/000119312526482442/0001193125-26-482442-index.htm))
@@ -28,4 +29,4 @@ Every [ledger](../ledger/LEDGER.md) row for MOBI ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | `insider_cluster` | 0 | +2.8% | +3.1% | $4.2M | $17.28 | $17.37 | $18.27 | +5.7% | +5.2% | +0.6% |  | 15 | live |
+| 2026-12-13 | `insider_cluster` | 0 | +2.8% | +3.1% | $4.2M | $17.28 | $17.37 | $18.05 | +4.5% | +3.9% | -1.9% |  | 17 | live |

@@ -6,17 +6,17 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `insider_cluster` logged 2026-11-06 (daily research 6 Nov (research/daily/2026-11-06.md))
-- **Latest price:** $10.89 (2026-12-29, ledger)
-- **Since first found:** **-2.4%** (found 2026-11-06 via `insider_cluster` at $11.16). From the next open $11.33: -3.9% vs IWM -3.9% = **+0.0 pts** vs IWM; direction 0, tracked only (50 days)
+- **Latest price:** $10.33 (2026-12-31, ledger)
+- **Since first found:** **-7.4%** (found 2026-11-06 via `insider_cluster` at $11.16). From the next open $11.33: -8.8% vs IWM -6.3% = **-2.5 pts** vs IWM; direction 0, tracked only (52 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
-- **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
-  - Thu 31 Dec 2026: BXMT: record date for the cut $0.30 dividend (CEO and director bought 4 Nov; tracked)
+- **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
 
 ## Timeline
 
 Every dated mention, newest first: S1 signals, the market-wide scan, watchlist filings, press releases, ideas and setups logged, triage notes, trades, past calendar events and research notes. One line per date; the date links to that day's scan.
 
+- **2026-12-31**: Calendar: BXMT: record date for the cut $0.30 dividend (CEO and director bought 4 Nov; tracked) ([calendar](../calendar/catalyst-dates.ics))
 - **[2026-11-06](../scans/2026-11-06.md#triage-notes)**: Triage: **BXMT:** the CEO ($1.04M) and a director ($114k) bought at about $11.50 on 4 Nov, after a 36% dividend cut. 0.65x book. Tracked, no dated trigger. ([triage](../watch/digests/2026-11-06-triage.md)) · Logged as `insider_cluster` (direction 0): CEO $1.04M + director $114k at ~$11.50 on 4 Nov after a 36% dividend cut; 0.65x book; tracked, no dated trigger; source: daily research 6 Nov (research/daily/2026-11-06.md) ([manual_calls.csv](../ledger/manual_calls.csv)) · Research: Research: Fri 6 Nov 2026 (**Headline:** A correction first. Yesterday we called Saba's 13D on VVR "the first push"; it isn't. Saba ran…) ([note](../research/daily/2026-11-06.md))
 - **[2026-11-05](../scans/2026-11-05.md#market-wide-scan)**: Market scan: uncategorised (`4`) ([filing](https://www.sec.gov/Archives/edgar/data/1061630/000106163026000102/0001061630-26-000102-index.htm))
 
@@ -26,4 +26,4 @@ Every [ledger](../ledger/LEDGER.md) row for BXMT ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-06 | `insider_cluster` | 0 | +5.3% | -2.5% | $41.2M | $11.16 | $11.33 | $10.89 | -2.4% | -3.9% | -3.9% |  | 50 | live |
+| 2026-11-06 | `insider_cluster` | 0 | +5.3% | -2.5% | $41.2M | $11.16 | $11.33 | $10.33 | -7.4% | -8.8% | -6.3% |  | 52 | live |

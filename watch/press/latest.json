@@ -1,10 +1,58 @@
 [
  {
-  "published_utc": "2026-12-30T11:00:00Z",
+  "published_utc": "2026-12-31T22:05:00Z",
   "wire": "GlobeNewswire",
-  "ticker": "OTLY",
-  "title": "Notice Convening the Extraordinary General Meeting of Oatly Group AB (publ)",
-  "link": "https://www.globenewswire.com/news-release/2026/12/30/3428408/0/en/notice-convening-the-extraordinary-general-meeting-of-oatly-group-ab-publ.html",
-  "matched_on": "manual_call"
+  "ticker": "GTE",
+  "title": "Gran Tierra Energy Inc. Announces Appointment of New Director",
+  "link": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
+  "matched_on": "watchlist"
+ },
+ {
+  "published_utc": "2026-12-31T21:44:00Z",
+  "wire": "PR Newswire",
+  "ticker": "GPRO",
+  "title": "GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement",
+  "link": "https://www.prnewswire.com/news-releases/gopro-postpones-stockholders-meeting-to-february-18-2027-sets-new-record-date-and-will-supplement-proxy-statement-302977146.html",
+  "matched_on": "watchlist"
+ },
+ {
+  "published_utc": "2026-12-31T21:05:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "SEER",
+  "title": "Seer, Inc. Announces Final Results of Modified Dutch Auction Tender Offer",
+  "link": "https://www.globenewswire.com/news-release/2026/12/31/3428944/0/en/seer-inc-announces-final-results-of-modified-dutch-auction-tender-offer.html",
+  "matched_on": "watchlist;keyword:tender offer"
+ },
+ {
+  "published_utc": "2026-12-31T21:05:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "CRMTQ",
+  "title": "America's Car-Mart Announces Intention to Complete Delisting of Common Stock from Nasdaq",
+  "link": "https://www.globenewswire.com/news-release/2026/12/31/3428947/9718/en/america-s-car-mart-announces-intention-to-complete-delisting-of-common-stock-from-nasdaq.html",
+  "matched_on": "watchlist"
+ },
+ {
+  "published_utc": "2026-12-31T22:00:00Z",
+  "wire": "PR Newswire",
+  "ticker": "AZ",
+  "title": "A2Z Extends Share Repurchase Program",
+  "link": "https://www.prnewswire.com/news-releases/a2z-extends-share-repurchase-program-302976977.html",
+  "matched_on": "keyword:share repurchase"
+ },
+ {
+  "published_utc": "2026-12-31T21:45:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "ABR",
+  "title": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+  "link": "https://www.globenewswire.com/news-release/2026/12/31/3428951/0/en/arbor-realty-trust-receives-nyse-continued-listing-standards-notice.html",
+  "matched_on": "keyword:listing standards"
+ },
+ {
+  "published_utc": "2026-12-31T13:30:00Z",
+  "wire": "GlobeNewswire",
+  "ticker": "INBS",
+  "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+  "link": "https://www.globenewswire.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+  "matched_on": "keyword:definitive agreement"
  }
 ]

@@ -6,8 +6,8 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** `setup_supply_registered_direct` logged 2026-10-26 (daily research 26 Oct (research/daily/2026-10-26.md))
-- **Latest price:** $11.41 (2026-12-29, ledger)
-- **Since first found:** **+671.0%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +636.1% vs IWM -4.1% = **+640.2 pts** vs IWM; direction 0, tracked only (63 days)
+- **Latest price:** $8.22 (2026-12-31, ledger)
+- **Since first found:** **+455.4%** (found 2026-10-26 via `setup_supply_registered_direct` at $1.48). From the next open $1.55: +430.3% vs IWM -6.5% = **+436.8 pts** vs IWM; direction 0, tracked only (65 days)
 - **Peers / sympathy:** not in the market-context universe ([watch/context/latest.json](../watch/context/latest.json))
 - **Next dated events:** none in the [calendar](../calendar/catalyst-dates.ics)
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -40,4 +40,4 @@ Every [ledger](../ledger/LEDGER.md) row for NCT ([rules](../ledger/RULES.md)): f
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $11.41 | +671.0% | +636.1% | -4.1% |  | 63 | live |
+| 2026-10-26 | `setup_supply_registered_direct` | 0 | -6.7% | +17.5% | $1.3M | $1.48 | $1.55 | $8.22 | +455.4% | +430.3% | -6.5% |  | 65 | live |

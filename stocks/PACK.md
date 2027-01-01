@@ -6,9 +6,9 @@ _Deep dive pending._
 ## Status
 
 - **Tracked because:** [watchlist](../watch/watchlist.json); `13d_activist` logged 2026-12-19 (daily research 19 Dec (research/daily/2026-12-19.md))
-- **Latest price:** $3.25 (2026-12-29, ledger) · 1d +0.0%, 5d +6.6%, 20d +4.5% (market context, 2026-12-29)
-- **Since first found:** **+9.8%** (found 2026-12-19 via `13d_activist` at $2.96). From the next open $2.95: +10.2% vs IWM -0.3% = **+10.5 pts** vs IWM; direction 0, tracked only (8 days)
-- **Peers / sympathy:** solo_move: PACK +6.6% 5d vs peer median -1.1%; peers didn't move with it. Peer groups: SIC 2670 (4) ([market context](../watch/context/latest.json), 2026-12-29)
+- **Latest price:** $3.26 (2026-12-31, ledger) · 1d +0.3%, 5d +3.5%, 20d -0.3% (market context, 2026-12-31)
+- **Since first found:** **+10.1%** (found 2026-12-19 via `13d_activist` at $2.96). From the next open $2.95: +10.5% vs IWM -2.8% = **+13.3 pts** vs IWM; direction 0, tracked only (10 days)
+- **Peers / sympathy:** solo_move: PACK +3.5% 5d vs peer median -1.2%; peers didn't move with it. Peer groups: SIC 2670 (4) ([market context](../watch/context/latest.json), 2026-12-31)
 - **Next dated events** ([calendar](../calendar/catalyst-dates.ics)):
   - Wed 31 Mar 2027: PACK: T042 deadline - JS Capital (41.0%) proposal or more buying, else close
 - **Files:** [ledger](../ledger/LEDGER.md) · [all dossiers](README.md)
@@ -27,4 +27,4 @@ Every [ledger](../ledger/LEDGER.md) row for PACK ([rules](../ledger/RULES.md)): 
 
 | found | category | dir | 5d before | found day | $vol/day | found @ | entry @ | now | since found | since entry | IWM | excess | days | status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-19 | `13d_activist` | 0 | +3.2% | +2.8% | $1.6M | $2.96 | $2.95 | $3.25 | +9.8% | +10.2% | -0.3% |  | 8 | live |
+| 2026-12-19 | `13d_activist` | 0 | +3.2% | +2.8% | $1.6M | $2.96 | $2.95 | $3.26 | +10.1% | +10.5% | -2.8% |  | 10 | live |
